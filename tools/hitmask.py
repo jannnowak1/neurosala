@@ -25,7 +25,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 def main(path):
     path = pathlib.Path(path)
-    legend = json.loads(path.with_suffix(".legend.json").read_text())
+    legend = json.loads(path.with_suffix(".legend.json").read_text(encoding="utf-8"))
     legend = {k.lower(): v for k, v in legend.items()}
     im = Image.open(path).convert("RGBA")
     w, h = im.size
@@ -53,11 +53,14 @@ def main(path):
         print("UWAGA: strefy bez pikseli:", sorted(missing))
     (ROOT / "assets").mkdir(exist_ok=True)
     im.save(ROOT / "assets" / f"{path.stem}.hit.png")
-    (ROOT / "assets" / f"{path.stem}.hit.json").write_text(json.dumps({"size": [w, h], "zones": zones}, indent=1))
+    (ROOT / "assets" / f"{path.stem}.hit.json").write_text(json.dumps({"size": [w, h], "zones": zones}, indent=1), encoding="utf-8")
     for n, z in zones.items():
         print(f"{n:12s} {z['px']:6d} px  bbox {z['bbox']}")
     return 1 if bad or missing else 0
 
 
 if __name__ == "__main__":
+    if len(sys.argv) != 2 or sys.argv[1] in ("-h", "--help"):
+        print(__doc__)
+        sys.exit(0 if len(sys.argv) == 2 else 2)
     sys.exit(main(sys.argv[1]))

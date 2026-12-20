@@ -43,7 +43,7 @@ def pack(files, out, fps, cols):
     out.parent.mkdir(parents=True, exist_ok=True)
     atlas.save(out)
     meta = {"frame": [fw, fh], "count": len(frames), "cols": cols, "fps": fps}
-    out.with_suffix(".json").write_text(json.dumps(meta))
+    out.with_suffix(".json").write_text(json.dumps(meta), encoding="utf-8")
     print(f"atlas {atlas.size} ({len(frames)} klatek) -> {out}")
 
 

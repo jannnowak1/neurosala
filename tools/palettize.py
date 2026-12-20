@@ -21,7 +21,7 @@ PALETTE_FILE = ROOT / "art" / "palette.hex"
 
 
 def load_palette():
-    cols = [l.strip() for l in PALETTE_FILE.read_text().splitlines() if l.strip()]
+    cols = [l.strip() for l in PALETTE_FILE.read_text(encoding="utf-8-sig").splitlines() if l.strip()]
     rgb = [tuple(int(c[i:i + 2], 16) for i in (0, 2, 4)) for c in cols]
     flat = [v for c in rgb for v in c]
     flat += flat[:3] * (256 - len(rgb))
