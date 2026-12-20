@@ -43,7 +43,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 </style>
 <header class="top">
   <div class="brand"><canvas id="logo" width="16" height="16" style="width:32px;height:32px"></canvas><span>NEUROSALA <small>symulator neurochirurgii</small></span></div>
-  <nav><button class="btn" id="bLec">Sala wykładowa</button><button class="btn" id="bEnc">Encyklopedia</button><button class="btn" id="bMenu">Menu</button></nav>
+  <nav><button class="btn" id="bSnd" aria-pressed="true">Dźwięk: wł.</button><button class="btn" id="bLec">Sala wykładowa</button><button class="btn" id="bEnc">Encyklopedia</button><button class="btn" id="bMenu">Menu</button></nav>
 </header>
 
 <style>
@@ -215,6 +215,45 @@ function loadArt(){ARTN.forEach(n=>{if(IMG[n])return;const im=new Image();artLef
 function frame(c,n,fw,fh,i,x,y,dw=fw,dh=fh){if(!ok(n))return;c.drawImage(IMG[n],(i%8)*fw,Math.floor(i/8)*fh,fw,fh,Math.round(x),Math.round(y),dw,dh)}
 function sceneCv(id,n){const cv=$(id);if(!cv)return;cv.width=320;cv.height=200;const c=cv.getContext('2d');c.fillStyle='#14142a';c.fillRect(0,0,320,200);if(ok(n))c.drawImage(IMG[n],0,0);return c}
 function iconImg(k){return `<img src="assets/icon_${ICON[k]}.png" alt="" width="32" height="32">`}
+/* ======================= DŹWIĘK: synteza Web Audio w stylu kart z lat 90 ======================= */
+const SND=(()=>{let ac=null,master=null,nb=null,on=(()=>{try{return localStorage.getItem('neurosalaSnd')!=='0'}catch(e){return true}})();const last={};
+ function init(){if(ac||!on)return ac;const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;ac=new A();master=ac.createGain();master.gain.value=.35;master.connect(ac.destination);
+  nb=ac.createBuffer(1,ac.sampleRate,ac.sampleRate);const d=nb.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;return ac}
+ const T=()=>ac.currentTime;
+ function env(g,t,a,dur,v){g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+a);g.gain.exponentialRampToValueAtTime(.0008,t+dur)}
+ function tone(f,dur,type='square',v=.25,f2=null,at=0){if(!ac)return;const t=T()+at,o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+dur);env(g,t,.004,dur,v);o.connect(g).connect(master);o.start(t);o.stop(t+dur+.02)}
+ function noise(dur,fr=2000,v=.25,type='bandpass',q=1,at=0,fr2=null){if(!ac)return;const t=T()+at,s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=nb;s.loop=true;f.type=type;f.frequency.setValueAtTime(fr,t);if(fr2)f.frequency.exponentialRampToValueAtTime(fr2,t+dur);f.Q.value=q;env(g,t,.005,dur,v);s.connect(f).connect(g).connect(master);s.start(t,Math.random()*.5);s.stop(t+dur+.02)}
+ function buzz(f,dur,v=.18,at=0,vib=0){if(!ac)return;const t=T()+at,o=ac.createOscillator(),g=ac.createGain();o.type='sawtooth';o.frequency.value=f;if(vib){const l=ac.createOscillator(),lg=ac.createGain();l.frequency.value=vib;lg.gain.value=f*.08;l.connect(lg).connect(o.frequency);l.start(t);l.stop(t+dur)}
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.03);g.gain.setValueAtTime(v,t+dur-.05);g.gain.linearRampToValueAtTime(0,t+dur);const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=f*6;o.connect(lp).connect(g).connect(master);o.start(t);o.stop(t+dur+.02)}
+ /* ogranicznik: ten sam dźwięk nie częściej niż co ms */
+ const lim=(k,ms)=>{const n=performance.now();if(last[k]&&n-last[k]<ms)return false;last[k]=n;return true};
+ const P={
+  click:()=>tone(1320,.03,'square',.08),
+  pick:()=>{tone(660,.04,'square',.1);tone(990,.05,'square',.1,null,.045)},
+  ok:()=>{[523,659,784].forEach((f,i)=>tone(f,.09,'square',.11,null,i*.07))},
+  bad:()=>{buzz(150,.32,.2);tone(110,.3,'square',.08,80)},
+  beep:spo2=>tone(Math.max(330,880-(99-Math.min(99,spo2))*28),.075,'triangle',.18),
+  alarm:()=>{[0,.18,.36].forEach(a=>tone(988,.12,'square',.1,null,a))},
+  flat:()=>tone(988,2.6,'square',.12),
+  scalpel:()=>noise(.09,5200,.14,'highpass',.7),
+  drill:()=>{buzz(95,.75,.22,0,28);noise(.75,1800,.1,'bandpass',2)},
+  krani:()=>{buzz(420,.5,.14,0,40);noise(.5,4200,.08,'bandpass',3)},
+  crunch:()=>{noise(.18,500,.35,'lowpass',1);noise(.12,900,.25,'bandpass',2,.12)},
+  suck:()=>noise(.16,1400,.16,'bandpass',4,0,2600),
+  zap:()=>{for(let i=0;i<5;i++)noise(.03,3000+Math.random()*3000,.22,'bandpass',2,i*.045);buzz(60,.25,.08)},
+  clip:()=>{noise(.02,4000,.3,'highpass',1);tone(2400,.05,'square',.06)},
+  clink:()=>{tone(1850,.35,'triangle',.12);tone(2780,.28,'triangle',.08)},
+  stitch:()=>noise(.12,3000,.12,'bandpass',6,0,1200),
+  screw:()=>{tone(2200,.03,'square',.08);buzz(240,.25,.08,.04,30);tone(2200,.03,'square',.08,null,.3)},
+  staple:()=>{noise(.025,5000,.35,'highpass',1);tone(1700,.04,'square',.1)},
+  splash:()=>noise(.5,2500,.22,'lowpass',1,0,500),
+  light:()=>tone(2600,.025,'square',.08),
+  tock:()=>tone(320,.12,'sine',.45,140),
+  thud:()=>{tone(90,.16,'sine',.5,50);noise(.06,400,.2,'lowpass')},
+  win:()=>{[523,659,784,1047,784,1047].forEach((f,i)=>tone(f,.13,'square',.11,null,i*.12))},
+  lose:()=>{[392,370,349,330].forEach((f,i)=>tone(f,.35,'triangle',.16,null,i*.32))}};
+ return{play(k,a,ms){if(!on||!init())return;if(ac.state==='suspended')ac.resume();if(ms&&!lim(k,ms))return;P[k]&&P[k](a)},
+  get on(){return on},toggle(){on=!on;try{localStorage.setItem('neurosalaSnd',on?'1':'0')}catch(e){}if(on)init();return on}}})();
 function quantGray(ctx,w,h,lv=12){const im=ctx.getImageData(0,0,w,h),d=im.data,st=255/(lv-1);for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4,o=BAY[(y&3)*4+(x&3)]*2.5;const v=Math.max(0,Math.min(255,Math.round((d[i]+o)/st)*st));d[i]=d[i+1]=d[i+2]=v}ctx.putImageData(im,0,0)}
 const SPR={
  zar:{p:{H:'#5a3a24',S:'#e2b496',G:'#14142a',E:'#3b2a1f',N:'#c08a70',M:'#9a1a1e',W:'#f2f2e4',C:'#2a7a92',T:'#9090a8'},m:["................","....HHHHHHHH....","...HHHHHHHHHH...","..HHSSSSSSSSHH..","..HSSSSSSSSSSH..","..HSGGGSSGGGSH..","..HSGESGGSEGSH..","..HSSSSSSSSSSH..","..HHSSSNNSSSHH..","...HSSSSSSSSH...","...HSSSMMSSSH...","....SSSSSSSS....","...WWWCCCCWWW...","..WWWWTCCTWWWW..","..WWWWWCCWWWWW..",".WWWWWWWWWWWWWW."]},
@@ -367,13 +406,13 @@ function newGame(){const d=DIFF[diff];
   f:{},ord:{},flags:{},log:[],lessons:[],snap:null,mentor:'Przerwa jasna, potem senność. Klasyka, której nie wolno przegapić. Wybierz narzędzie z pasa i kliknij w pacjenta.',say:null,dx:'',or:null,icu:{},res:null,dead:false};
  tool=null;log('Przyjęcie: Marek K., 24 lata');screen='game';render();scrollTo(0,0)}
 function newOR(){return{anes:0,abx:0,to:0,prep:0,scrub:0,gloves:0,pos:null,checked:0,mark:null,path:[],cut:[],cutDone:0,bleed:[],holes:[],locked:0,sel:-1,edges:[],ret:0,free:0,boneOff:0,clots:[],evac:0,mma:null,tacks:[],boneBack:0,plates:[],close:[],closed:0,blood:0,loss:0,fluidT:0,dura:0,mono:0,off:0,cov:1,lowT:0}}
-function log(x,k){s.log.unshift({t:s.t,x,k:k||''})}
+function log(x,k){s.log.unshift({t:s.t,x,k:k||''});if(k==='bad')SND.play('bad');else if(k==='ok')SND.play('ok',0,250)}
 function snapshot(){const x=JSON.parse(JSON.stringify(s));x.snap=null;s.snap=x}
 function mistake(text,harm,label){snapshot();s.mistakes++;s.harm+=harm||0;if(text&&!s.lessons.includes(text))s.lessons.push(text);if(label)log(label,'bad');if(text)s.mentor=text;checkDeath()}
 function advance(m){s.t+=m;if(!s.flags.evac){s.gcsF=Math.max(3,s.gcsF-m*.035*D().det*(s.flags.mann?.6:1));s.minGcs=Math.min(s.minGcs,s.gcsF);
   if(s.scene==='er'&&s.gcsF<9){s.base.sbp=150+(9-s.gcsF)*9;s.base.hr=Math.max(45,72-(9-s.gcsF)*5)}}
  if(s.scene!=='or')for(const k of['hr','sbp','dbp','spo2'])s.v[k]+=(s.base[k]-s.v[k])*Math.min(1,m*.08)}
-function checkDeath(){if(s.dead||s.scene==='end')return false;if(s.harm>=12||s.gcsF<=4.5){s.dead=true;finish();return true}return false}
+function checkDeath(){if(s.dead||s.scene==='end')return false;if(s.harm>=12||s.gcsF<=4.5){s.dead=true;SND.play('flat');finish();return true}return false}
 function gcsParts(g){g=Math.round(g);const T={15:[4,5,6],14:[3,5,6],13:[3,4,6],12:[3,3,6],11:[2,3,6],10:[2,3,5],9:[2,2,5],8:[2,2,4],7:[1,2,4],6:[1,1,4],5:[1,1,3],4:[1,1,2],3:[1,1,1]};return T[Math.max(3,Math.min(15,g))]}
 
 /* ======================= IZBA PRZYJĘĆ ======================= */
@@ -439,7 +478,7 @@ function popupPupils(){const fixed=s.gcsF<10;let fR=0,fL=0,lit=0;
   c.save();c.translate(320,0);c.scale(-1,1);frame(c,'anim_pupil_left',160,96,Math.floor(fL),0,0);c.restore();
   c.fillStyle='#000';c.fillRect(159,0,2,96);c.font='16px VT323';c.fillStyle='#40e0ff';c.fillText('P',5,14);c.fillText('L',307,14);
   const vis=st.x>-50,x=vis?st.x:250,y=vis?st.y:46;if(vis||lit>0)frame(c,'anim_penlight',48,48,on?1:0,x-9,y-8)},
-  ev=>{if(ev==='btn')lit=1.6})}
+  ev=>{if(ev==='btn')lit=1.6;if(ev==='down'||ev==='btn')SND.play('light')})}
 /* ręka: unieś i puść; ręka z niedowładem opada szybciej */
 function popupArm(weak){let f=8,mode='rest',hold=0;const fps=weak?18:6;
  animBox(weak?'RĘKA: LEWA KOŃCZYNA GÓRNA':'RĘKA: PRAWA KOŃCZYNA GÓRNA',weak?'Lewa ręka opada szybko i bezwładnie: niedowład.':'Prawa ręka opada powoli, pacjent ją kontroluje.',
@@ -447,20 +486,20 @@ function popupArm(weak){let f=8,mode='rest',hold=0;const fps=weak?18:6;
   if(mode==='drag')f=Math.max(0,Math.min(8,8-(st.y0-st.y)/7));
   else if(mode==='lift'){f-=dt*12;if(f<=0){f=0;mode='hold';hold=.6}}
   else if(mode==='hold'){hold-=dt;if(hold<=0)mode='fall'}
-  else if(mode==='fall'){f+=dt*fps;if(f>=8){f=8;mode='rest'}}
+  else if(mode==='fall'){f+=dt*fps;if(f>=8){f=8;mode='rest';SND.play('thud')}}
   c.fillStyle='#14142a';c.fillRect(0,0,160,120);frame(c,'anim_arm_drop',160,120,Math.round(f),0,0)},
   ev=>{if(ev==='down')mode='drag';if(ev==='up'&&mode==='drag'){if(f<7){mode='hold';hold=.15}else{f=8;mode='rest'}}if(ev==='btn'&&mode==='rest')mode='lift'})}
 function popupKnee(brisk){let f=-1;
  animBox('MŁOTECZEK: ODRUCH KOLANOWY',brisk?'Lewy odruch kolanowy wyraźnie żywszy niż prawy: wzmożone odruchy po stronie niedowładu.':'Prawy odruch kolanowy prawidłowy.',
   'Kliknij w obrazek: uderzenie młoteczkiem w więzadło rzepki.','Uderz młoteczkiem',96,96,'pointer',(c,dt)=>{
   if(f>=0){f+=dt*(brisk?14:8);if(f>=7)f=-1}c.fillStyle='#14142a';c.fillRect(0,0,96,96);frame(c,'anim_hammer',96,96,f<0?0:Math.floor(f),0,0)},
-  ev=>{if((ev==='down'||ev==='btn')&&f<0)f=0})}
+  ev=>{if((ev==='down'||ev==='btn')&&f<0){f=0;SND.play('tock')}})}
 function popupSole(bab){let f=-1;
  animBox('MŁOTECZEK: ODRUCH PODESZWOWY',bab?'Paluch unosi się do góry, palce rozchodzą się wachlarzowato: objaw Babińskiego dodatni.':'Palce zginają się podeszwowo: odruch prawidłowy.',
   'Przytrzymaj przycisk i pociągnij trzonkiem młoteczka po bocznym brzegu podeszwy.','Pociągnij po podeszwie',128,96,'crosshair',(c,dt,st)=>{
   if(f>=0)f=Math.min(6.99,f+dt*8);c.fillStyle='#14142a';c.fillRect(0,0,128,96);frame(c,bab?'anim_babinski':'anim_plantar_normal',128,96,f<0?0:Math.floor(f),0,0);
   if(st.down){c.fillStyle='#ffd800';c.fillRect(Math.round(st.x)-1,Math.round(st.y)-1,3,3)}},
-  (ev,st)=>{if(ev==='down')f=-1;if((ev==='move'&&st.down&&st.path>40&&f<0)||ev==='btn')f=0})}
+  (ev,st)=>{if(ev==='down')f=-1;if((ev==='move'&&st.down&&st.path>40&&f<0)||ev==='btn'){f=0;SND.play('stitch')}})}
 const ORD=[
  {id:'abc',g:'Ocena',l:'Ocena ABCDE',t:3,r:'Drogi oddechowe drożne, oddech wydolny, saturacja 97%, tętno 78, ciśnienie 138/82. Kołnierz zostaje.'},
  {id:'hx',g:'Ocena',l:'Wywiad od ratowników',t:1,r:'Upadek z hulajnogi bez kasku, uderzenie skronią o krawężnik. Krótka utrata przytomności, potem rozmawiał. W karetce dwa razy wymiotował i robi się senny. Leków nie bierze.'},
@@ -594,21 +633,21 @@ function fDown(e){if(!s||s.scene!=='or'||paused)return;const p=fieldPt(e),o=s.or
  if(X==='ssak'){down=true;suck(p);return}
  if(X==='raney'||X==='bip'||X==='mono'){
   if(o.mma&&dist(p,o.mma)<34){if(X==='raney'){s.mentor='Klipsy Raneya są na skórę. Na krwawiącą tętnicę na oponie: bipolar.';render();return}
-   if(blocked()){render();return}o.mma=null;advance(2);if(X==='mono')mistake('Nóż jednobiegunowy na oponie: prąd płynie przez mózg. Tu używa się bipolaru.',1,'Monopolar na oponie');else log('Tętnica oponowa skoagulowana','ok');
+   if(blocked()){render();return}o.mma=null;advance(2);SND.play('zap');if(X==='mono')mistake('Nóż jednobiegunowy na oponie: prąd płynie przez mózg. Tu używa się bipolaru.',1,'Monopolar na oponie');else log('Tętnica oponowa skoagulowana','ok');
    s.mentor='Krwawienie zatamowane. Teraz nici: 4 szwy podwieszające na brzegu okna kostnego.';render();return}
   const b=o.bleed.find(b=>b.on&&dist(p,b)<28);
-  if(b){b.on=0;b.clip=X==='raney';advance(.3);if(!o.bleed.some(x=>x.on))s.mentor='Brzegi skóry suche.'+(o.ret?'':' Teraz haki: kliknij w środek cięcia.');render();return}
+  if(b){b.on=0;b.clip=X==='raney';advance(.3);SND.play(X==='raney'?'clip':'zap');if(!o.bleed.some(x=>x.on))s.mentor='Brzegi skóry suche.'+(o.ret?'':' Teraz haki: kliknij w środek cięcia.');render();return}
   if(X==='mono'&&o.boneOff&&inPoly(p,poly())&&!o.mono){o.mono=1;mistake('Nóż jednobiegunowy na oponie i przy mózgu to ryzyko oparzenia kory.',1,'Monopolar na oponie');render();return}
   s.mentor=X==='raney'?'Klipsy zakłada się na krwawiące punkty na brzegach cięcia (czerwone, pulsujące).':'Koagulujesz suchą tkankę. Bez efektu.';render();return}
  if(X==='haki'){if(o.ret){s.mentor='Płat skórny jest już odchylony.';render();return}
   if(!o.cutDone){s.mentor='Najpierw dokończ cięcie skóry: brakujące fragmenty świecą na żółto.';render();return}
-  if(!inEll(p,win(),-60)){s.mentor='Załóż haki w obrębie cięcia.';render();return}o.ret=1;advance(4);log('Płat skórny odchylony','ok');s.mentor='Kość odsłonięta. Perforator: 3–5 otworów, szeroko wokół miejsca krwiaka, przy brzegu odsłoniętej kości.';render();return}
+  if(!inEll(p,win(),-60)){s.mentor='Załóż haki w obrębie cięcia.';render();return}o.ret=1;advance(4);SND.play('clink');log('Płat skórny odchylony','ok');s.mentor='Kość odsłonięta. Perforator: 3–5 otworów, szeroko wokół miejsca krwiaka, przy brzegu odsłoniętej kości.';render();return}
  if(X==='perf'){if(!o.ret){s.mentor='Kość nie jest jeszcze odsłonięta (haki).';render();return}if(o.locked){s.mentor='Otwory są już łączone kraniotomem.';render();return}
   if(!inEll(p,win(),6)){s.mentor='Ten punkt nie leży na odsłoniętej kości (jasne pole).';render();return}
   if(o.holes.some(h=>dist(h,p)<45)){s.mentor='Za blisko poprzedniego otworu.';render();return}
   if(o.holes.length>=6){s.mentor='Wystarczy otworów. Teraz kraniotom.';render();return}
   if(blocked()){render();return}
-  o.holes.push({x:p.x,y:p.y,b:rightSide()&&inEll(p,T)?1:0});advance(2);log('Otwór trepanacyjny '+o.holes.length,'ok');
+  SND.play('drill');o.holes.push({x:p.x,y:p.y,b:rightSide()&&inEll(p,T)?1:0});advance(2);log('Otwór trepanacyjny '+o.holes.length,'ok');
   s.mentor=o.holes.length>=3?'Możesz dodać jeszcze otwór albo wziąć kraniotom: klikaj otwory po kolei dookoła.':'Kolejny otwór. Rozstaw je szeroko.';render();return}
  if(X==='krani'){if(o.holes.length<3){s.mentor='Potrzebujesz co najmniej trzech otworów.';render();return}if(o.free){s.mentor='Płat jest już wolny. Elewator.';render();return}
   const hi=o.holes.findIndex(h=>dist(h,p)<30);if(hi<0){s.mentor='Kraniotom prowadzi się od otworu do otworu. Kliknij w otwór.';render();return}
@@ -616,28 +655,28 @@ function fDown(e){if(!s||s.scene!=='or'||paused)return;const p=fieldPt(e),o=s.or
   o.locked=1;const ord=orderedHoles(),n=ord.length;
   if(o.sel<0||o.sel===hi){o.sel=hi;s.mentor='Teraz kliknij sąsiedni otwór (podświetlony).';render();return}
   const a=ord.indexOf(o.sel),b=ord.indexOf(hi);if(!((a+1)%n===b||(b+1)%n===a)){s.mentor='Tniemy po obwodzie, do sąsiedniego otworu (podświetlone), nie w poprzek płata.';render();return}
-  const key=[Math.min(o.sel,hi),Math.max(o.sel,hi)].join('-');if(!o.edges.includes(key)){o.edges.push(key);advance(2)}
+  const key=[Math.min(o.sel,hi),Math.max(o.sel,hi)].join('-');if(!o.edges.includes(key)){o.edges.push(key);advance(2);SND.play('krani')}
   o.sel=hi;if(o.edges.length>=n){o.free=1;o.sel=-1;log('Płat kostny wycięty','ok');s.mentor='Płat wolny. Elewator: kliknij w środek płata.'}render();return}
  if(X==='elew'){if(!o.free){s.mentor='Płat nie jest jeszcze wycięty kraniotomem.';render();return}if(o.boneOff)return;if(!inPoly(p,poly())){s.mentor='Podważ płat w obrębie cięcia kraniotomem.';render();return}
-  o.boneOff=1;advance(3);if(!rightSide()){wrongSide();render();return}
+  o.boneOff=1;advance(3);SND.play('crunch');if(!rightSide()){wrongSide();render();return}
   const P=poly();let tot=0,inn=0;for(let x=T.x-T.rx;x<=T.x+T.rx;x+=8)for(let y=T.y-T.ry;y<=T.y+T.ry;y+=8){const q={x,y};if(inEll(q,T)){tot++;if(inPoly(q,P))inn++}}
   o.cov=inn/tot;for(let x=T.x-T.rx;x<=T.x+T.rx;x+=22)for(let y=T.y-T.ry;y<=T.y+T.ry;y+=22){const q={x:x+(Math.random()-.5)*8,y:y+(Math.random()-.5)*8};if(inEll(q,T,6)&&inPoly(q,P))o.clots.push({x:q.x,y:q.y,r:16+Math.random()*7})}
   log('Płat zdjęty: widać skrzep','ok');if(o.cov<.6)mistake('Okno kostne objęło tylko część krwiaka. Otwory rozmieszcza się szeroko wokół zbiornika widocznego na TK.',1,'Za małe okno kostne');
   s.mentor=(o.cov<.6?'Część krwiaka zostanie pod kością. ':'')+'Ssak: przytrzymaj i przesuwaj po ciemnych skrzepach.';
   if(!o.clots.length)o.clots.push({x:(P[0].x+P[1].x+P[2].x)/3,y:(P[0].y+P[1].y+P[2].y)/3,r:16});render();return}
- if(X==='irr'){o.blood=Math.max(0,o.blood-.35);advance(.5);s.mentor='Płuczesz pole solą fizjologiczną.';render();return}
+ if(X==='irr'){SND.play('splash');o.blood=Math.max(0,o.blood-.35);advance(.5);s.mentor='Płuczesz pole solą fizjologiczną.';render();return}
  if(X==='nici'){if(!o.evac||o.mma){s.mentor=o.mma?'Najpierw zatamuj krwawienie z tętnicy (bipolar).':'Najpierw usuń krwiak.';render();return}if(o.boneBack){s.mentor='Płat jest już na miejscu.';render();return}
   if(edgeDist(p,poly())>30){s.mentor='Szew podwieszający zakłada się na brzegu okna kostnego (jasna obwódka).';render();return}
   if(o.tacks.some(t=>dist(t,p)<34)){s.mentor='Rozstaw szwy szerzej.';render();return}
-  o.tacks.push(p);advance(2);log('Szew podwieszający '+o.tacks.length,'ok');s.mentor=o.tacks.length>=4?'Opona podwieszona. Płytki: najpierw kliknij w środek okna, żeby założyć płat.':'Kolejny szew na brzegu okna ('+o.tacks.length+' z 4).';render();return}
+  o.tacks.push(p);advance(2);SND.play('stitch');log('Szew podwieszający '+o.tacks.length,'ok');s.mentor=o.tacks.length>=4?'Opona podwieszona. Płytki: najpierw kliknij w środek okna, żeby założyć płat.':'Kolejny szew na brzegu okna ('+o.tacks.length+' z 4).';render();return}
  if(X==='plyt'){if(!o.evac||o.mma){s.mentor='Za wcześnie na zamykanie.';render();return}
   if(!o.boneBack){if(!inPoly(p,poly())){s.mentor='Kliknij w środek okna kostnego, żeby założyć płat.';render();return}
    if(o.tacks.length<4){if(D().warn&&!o.tw){o.tw=1;warn('Bez 4 szwów podwieszających zostaje martwa przestrzeń, w której może zebrać się nowy krwiak. Weź najpierw nici.',()=>{},'Rozumiem');return}mistake('Płat założony bez podwieszenia opony: ryzyko nawrotu krwiaka.',1,'Brak szwów podwieszających')}
-   o.boneBack=1;advance(3);log('Płat kostny założony','ok');s.mentor='Teraz 3 płytki tytanowe na szczelinie wokół płata.';render();return}
+   o.boneBack=1;advance(3);SND.play('crunch');log('Płat kostny założony','ok');s.mentor='Teraz 3 płytki tytanowe na szczelinie wokół płata.';render();return}
   if(o.plates.length>=3){s.mentor='Płat stabilny. Zszywacz wzdłuż cięcia.';render();return}
   if(edgeDist(p,poly())>32){s.mentor='Płytkę zakłada się na szczelinie między płatem a czaszką (obwódka płata).';render();return}
   if(o.plates.some(t=>dist(t,p)<40)){s.mentor='Rozstaw płytki szerzej.';render();return}
-  o.plates.push(p);advance(2);log('Płytka '+o.plates.length,'ok');s.mentor=o.plates.length>=3?'Płat stabilny. Zszywacz: przytrzymaj i przeciągnij wzdłuż całego cięcia.':'Kolejna płytka ('+o.plates.length+' z 3).';render();return}
+  o.plates.push(p);advance(2);SND.play('screw');log('Płytka '+o.plates.length,'ok');s.mentor=o.plates.length>=3?'Płat stabilny. Zszywacz: przytrzymaj i przeciągnij wzdłuż całego cięcia.':'Kolejna płytka ('+o.plates.length+' z 3).';render();return}
  s.mentor='Tym narzędziem nic tu nie zrobisz.';render()}
 function fMove(e){if(!down||!s||s.scene!=='or'||paused)return;const p=fieldPt(e);if(tool==='skalpel')cutAt(p);else if(tool==='ssak')suck(p);else if(tool==='zszyw')stapleAt(p);last=p}
 function fUp(){if(down){down=false;if(s&&s.or){s.or.off=0;const o=s.or;
@@ -645,13 +684,13 @@ function fUp(){if(down){down=false;if(s&&s.or){s.or.off=0;const o=s.or;
  if(!o.closed&&o.close.length&&o.plates.length>=3&&o.close.filter(x=>x).length>=o.close.length*.85)finishClose();
  render()}}}
 function cutAt(p){const o=s.or;let near=false;
- o.path.forEach((q,i)=>{if(dist(p,q)<22){near=true;if(!o.cut[i]){o.cut[i]=1;s.t+=.12;if(i%5===2)o.bleed.push({x:q.x+(Math.random()-.5)*8,y:q.y+(Math.random()-.5)*8,on:1,clip:0})}}});
+ o.path.forEach((q,i)=>{if(dist(p,q)<22){near=true;if(!o.cut[i]){o.cut[i]=1;s.t+=.12;SND.play('scalpel',0,70);if(i%5===2)o.bleed.push({x:q.x+(Math.random()-.5)*8,y:q.y+(Math.random()-.5)*8,on:1,clip:0})}}});
  if(!near&&inEll(p,{x:400,y:250,rx:330,ry:230})){o.off++;if(o.off===18){mistake('Nacięcie poza zaplanowaną linią: niepotrzebna rana i krwawienie.',1,'Cięcie poza linią');render()}}
  if(o.cut.every(x=>x))finishCut()}
 function finishCut(){const o=s.or;if(o.cutDone)return;o.cut=o.cut.map(()=>1);o.cutDone=1;log('Cięcie skóry','ok');s.mentor='Brzegi krwawią. Klipsy na czerwone, pulsujące punkty, potem haki.';render()}
-function stapleAt(p){const o=s.or;o.path.forEach((q,i)=>{if(dist(p,q)<24&&!o.close[i]){o.close[i]=1;s.t+=.15}});if(o.close.every(x=>x))finishClose()}
+function stapleAt(p){const o=s.or;o.path.forEach((q,i)=>{if(dist(p,q)<24&&!o.close[i]){o.close[i]=1;s.t+=.15;if(i%3===0)SND.play('staple',0,60)}});if(o.close.every(x=>x))finishClose()}
 function finishClose(){const o=s.or;if(o.closed)return;o.close=o.close.map(()=>1);o.closed=1;log('Rana zszyta','ok');s.mentor='Koniec operacji. Pacjent jedzie na intensywną terapię.';render();setTimeout(()=>{if(s&&s.scene==='or'){s.scene='icu';$('main').innerHTML='';render();scrollTo(0,0)}},1400)}
-function suck(p){const o=s.or;o.blood=Math.max(0,o.blood-.015);if(!o.boneOff)return;
+function suck(p){const o=s.or;SND.play('suck',0,140);o.blood=Math.max(0,o.blood-.015);if(!o.boneOff)return;
  for(const c of o.clots)if(dist(p,c)<c.r+26)c.r-=1.6;const n=o.clots.length;o.clots=o.clots.filter(c=>c.r>8);if(n!==o.clots.length)s.t+=.3;
  if(!o.clots.length&&!o.evac){o.evac=1;s.flags.evac=1;const P=poly();let c={x:P.reduce((a,q)=>a+q.x,0)/P.length+24,y:P.reduce((a,q)=>a+q.y,0)/P.length-14};if(!inPoly(c,P))c={x:P.reduce((a,q)=>a+q.x,0)/P.length,y:P.reduce((a,q)=>a+q.y,0)/P.length};o.mma=c;
   if(o.cov<.6)s.harm+=1;log('Krwiak usunięty, mózg odbarczony','ok');s.mentor='Krwiak usunięty, opona tętni. Ale z gałęzi tętnicy oponowej środkowej pulsuje krew! Bipolar na krwawiący punkt.';render()}}
@@ -741,7 +780,7 @@ function outcome(){const sev=s.harm+Math.max(0,13-s.minGcs)*.9;
  if(sev<9)return{t:'Ciężka niepełnosprawność',g:'GOS 3',c:'var(--ye)',d:'Przeżył, ale wymaga pomocy w codziennym życiu.'};
  return{t:'Stan wegetatywny',g:'GOS 2',c:'var(--rd)',d:'Przeżył z ciężkim uszkodzeniem mózgu.'}}
 const PAR=170;
-function finish(){const o=outcome(),pen=s.lectures*D().lp,sc=s.dead?0:Math.round(Math.max(0,100-s.mistakes*4-s.harm*5-pen-Math.max(0,s.t-PAR)*.2));
+function finish(){setTimeout(()=>SND.play(s.dead?'lose':'win'),s.dead?2700:300);const o=outcome(),pen=s.lectures*D().lp,sc=s.dead?0:Math.round(Math.max(0,100-s.mistakes*4-s.harm*5-pen-Math.max(0,s.t-PAR)*.2));
  s.res={...o,sc,st:s.dead?0:sc>=85?3:sc>=60?2:1};s.scene='end';if(!s.dead){save.best=Math.max(save.best||0,sc);persist()}log(s.dead?'Zgon pacjenta':'Koniec przypadku',s.dead?'bad':'ok');tool=null;$('main').innerHTML='';render();scrollTo(0,0)}
 function renderEnd(){const r=s.res,canU=s.dead&&s.snap&&s.undos>0;
  $('main').innerHTML=`<div class="panel"><div class="ttl"><span>WYNIK LECZENIA</span><span>poziom ${D().n}</span></div><div class="pb"><p class="mut">Krwiak nadtwardówkowy · Marek K., 24 lata</p><h2 class="outc" style="color:${r.c}">${r.t}</h2><p>${r.d} <span class="mut">(${r.g} w Glasgowskiej Skali Wyników)</span></p>
@@ -845,12 +884,16 @@ function loop(ts){requestAnimationFrame(loop);const dt=Math.min(.1,(ts-lt)/1000|
  if(s.scene==='or'&&!paused&&!s.dead){orTick(dt);acc+=dt;if(acc>.05){acc=0;drawField()}if(Math.floor(ts/400)!==Math.floor((ts-dt*1000)/400))vitals();if(s.scene!=='or')return}
  const cv=$('ecg'),Wc=Math.floor(cv.clientWidth/3),Hc=24;if(!Wc)return;if(cv.width!==Wc){cv.width=Wc;cv.height=Hc;x0=0}
  const c=cv.getContext('2d'),hr=s.dead?0:Math.max(30,s.v.hr),steps=Math.max(1,Math.round(dt*30));
- for(let k=0;k<steps;k++){const x=x0;ph=(ph+hr/60/30)%1;const y1=Math.round(s.dead?12:12-ecgV(ph)*10),y2=Math.round(s.dead?21:21-plV(ph)*5);
+ const snd=!paused&&!s.dead&&(s.scene==='er'||s.scene==='or');
+ if(snd&&(s.v.sbp<90||s.v.spo2<92||s.v.hr>115||s.v.hr<50))SND.play('alarm',0,3000);
+ for(let k=0;k<steps;k++){const x=x0,pp=ph;ph=(ph+hr/60/30)%1;if(snd&&ph<pp)SND.play('beep',s.v.spo2);const y1=Math.round(s.dead?12:12-ecgV(ph)*10),y2=Math.round(s.dead?21:21-plV(ph)*5);
   c.fillStyle='#000';c.fillRect(x+1,0,5,Hc);c.fillStyle='#3cff5a';const a=Math.min(prev[0],y1),b=Math.max(prev[0],y1);c.fillRect(x,a,1,b-a+1);c.fillStyle='#40e0ff';const a2=Math.min(prev[1],y2),b2=Math.max(prev[1],y2);c.fillRect(x,a2,1,b2-a2+1);prev=[y1,y2];x0=x+1>=Wc?0:x+1}}
 requestAnimationFrame(loop);
 
 /* ======================= ZDARZENIA ======================= */
 document.addEventListener('click',e=>{const b=e.target.closest('button,[data-reg]');if(!b)return;const d=b.dataset;
+ if(b.id==='bSnd'){const v=SND.toggle();b.textContent='Dźwięk: '+(v?'wł.':'wył.');b.setAttribute('aria-pressed',v);if(v)SND.play('pick');return}
+ if(d.tool||d.ert)SND.play('pick');else if(b.tagName==='BUTTON')SND.play('click');
  if(d.diff){diff=d.diff;renderMenu();return}
  if(d.case){newGame();return}
  if(d.enc){encI=+d.enc;enc();return}
@@ -876,12 +919,12 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('modal').hidden){closeM()
 addEventListener('pointerup',fUp);
 
 function start(d){if(d&&d.s){s=d.s;screen=d.screen||'menu';diff=d.diff||diff}
- sprite($('logo'),'zar');loadArt();render();
+ sprite($('logo'),'zar');loadArt();{const b=$('bSnd');b.textContent='Dźwięk: '+(SND.on?'wł.':'wył.');b.setAttribute('aria-pressed',SND.on)}render();
  document.fonts&&document.fonts.ready.then(()=>{if(s&&screen==='game')render()})}
 function artReady(){sceneCv('heroArt','scene_hall');const p=$('pcv');if(p)delete p.dataset.ok;if(s&&screen==='game')render();if($('hall')&&hallFig)drawHall($('hall'),hallFig)}
 window.claude?.hot?.snapshot?.(()=>({s,screen,diff}));
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
-window.__ns={get s(){return s},fDown,fMove,fUp,render};
+window.__ns={get s(){return s},fDown,fMove,fUp,render,SND};
 }
 </script>
 </body>
