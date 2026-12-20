@@ -217,7 +217,7 @@ function sceneCv(id,n){const cv=$(id);if(!cv)return;cv.width=320;cv.height=200;c
 function iconImg(k){return `<img src="assets/icon_${ICON[k]}.png" alt="" width="32" height="32">`}
 /* ======================= DŹWIĘK: synteza Web Audio w stylu kart z lat 90 ======================= */
 const SND=(()=>{let ac=null,master=null,nb=null,on=(()=>{try{return localStorage.getItem('neurosalaSnd')!=='0'}catch(e){return true}})();const last={};
- function init(){if(ac||!on)return ac;const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;ac=new A();master=ac.createGain();master.gain.value=.35;master.connect(ac.destination);
+ function init(){if(ac||!on)return ac;const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;ac=new A();master=ac.createGain();master.gain.value=.55;master.connect(ac.destination);
   nb=ac.createBuffer(1,ac.sampleRate,ac.sampleRate);const d=nb.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;return ac}
  const T=()=>ac.currentTime;
  function env(g,t,a,dur,v){g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+a);g.gain.exponentialRampToValueAtTime(.0008,t+dur)}
@@ -247,13 +247,22 @@ const SND=(()=>{let ac=null,master=null,nb=null,on=(()=>{try{return localStorage
   screw:()=>{tone(2200,.03,'square',.08);buzz(240,.25,.08,.04,30);tone(2200,.03,'square',.08,null,.3)},
   staple:()=>{noise(.025,5000,.35,'highpass',1);tone(1700,.04,'square',.1)},
   splash:()=>noise(.5,2500,.22,'lowpass',1,0,500),
-  light:()=>tone(2600,.025,'square',.08),
-  tock:()=>tone(320,.12,'sine',.45,140),
-  thud:()=>{tone(90,.16,'sine',.5,50);noise(.06,400,.2,'lowpass')},
+  light:()=>{tone(2600,.02,'square',.1);noise(.015,6000,.2,'highpass',1,.012)},
+  tock:()=>{tone(210,.09,'sine',.6,95);noise(.035,900,.35,'lowpass',1)},
+  kick:()=>noise(.22,500,.25,'bandpass',1.2,0,1600),
+  thud:()=>{tone(75,.22,'sine',.7,38);noise(.14,260,.5,'lowpass',1);noise(.25,2600,.08,'bandpass',.8,.02)},
+  rustle:()=>{for(let i=0;i<6;i++)noise(.09+Math.random()*.07,2200+Math.random()*2200,.1+Math.random()*.08,'bandpass',.8,i*.07)},
+  scratch:()=>{for(let i=0;i<7;i++)noise(.05,4200+Math.random()*1800,.16,'highpass',1,i*.055)},
+  pen:()=>{tone(2600,.02,'square',.1);noise(.015,6000,.2,'highpass',1,.012)},
   win:()=>{[523,659,784,1047,784,1047].forEach((f,i)=>tone(f,.13,'square',.11,null,i*.12))},
   lose:()=>{[392,370,349,330].forEach((f,i)=>tone(f,.35,'triangle',.16,null,i*.32))}};
  return{play(k,a,ms){if(!on||!init())return;if(ac.state==='suspended')ac.resume();if(ms&&!lim(k,ms))return;P[k]&&P[k](a)},
   get on(){return on},toggle(){on=!on;try{localStorage.setItem('neurosalaSnd',on?'1':'0')}catch(e){}if(on)init();return on}}})();
+/* głosy: synteza mowy przeglądarki po polsku (Windows: Adam, Paulina; Chrome: Google polski) */
+const VOICE=(()=>{const ss=window.speechSynthesis;let vs=[];const load=()=>{vs=ss?ss.getVoices().filter(v=>/^pl/i.test(v.lang)):[]};if(ss){load();ss.addEventListener?.('voiceschanged',load)}
+ const pick=male=>(male?vs.find(v=>/adam|krzysztof|jacek|male\b|mężczy/i.test(v.name)):vs.find(v=>/paulina|zofia|ewa|agnieszka|google/i.test(v.name)))||vs[0];
+ const P={patient:[1,.6,.78],anest:[1,1.05,1.08],nurse:[0,1.1,1.08],doctor:[0,1,1]};
+ return{say(t,who='doctor'){if(!t||!SND.on||!ss)return;if(!vs.length)load();if(!vs.length)return;ss.cancel();const u=new SpeechSynthesisUtterance(t),p=P[who];u.lang='pl-PL';u.voice=pick(p[0]);u.pitch=p[1];u.rate=p[2];u.volume=1;ss.speak(u)},stop(){ss&&ss.cancel()}}})();
 function quantGray(ctx,w,h,lv=12){const im=ctx.getImageData(0,0,w,h),d=im.data,st=255/(lv-1);for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4,o=BAY[(y&3)*4+(x&3)]*2.5;const v=Math.max(0,Math.min(255,Math.round((d[i]+o)/st)*st));d[i]=d[i+1]=d[i+2]=v}ctx.putImageData(im,0,0)}
 const SPR={
  zar:{p:{H:'#5a3a24',S:'#e2b496',G:'#14142a',E:'#3b2a1f',N:'#c08a70',M:'#9a1a1e',W:'#f2f2e4',C:'#2a7a92',T:'#9090a8'},m:["................","....HHHHHHHH....","...HHHHHHHHHH...","..HHSSSSSSSSHH..","..HSSSSSSSSSSH..","..HSGGGSSGGGSH..","..HSGESGGSEGSH..","..HSSSSSSSSSSH..","..HHSSSNNSSSHH..","...HSSSSSSSSH...","...HSSSMMSSSH...","....SSSSSSSS....","...WWWCCCCWWW...","..WWWWTCCTWWWW..","..WWWWWCCWWWWW..",".WWWWWWWWWWWWWW."]},
@@ -439,7 +448,7 @@ function drawPatient(){const cv=$('pcv');if(!cv||cv.dataset.ok)return;cv.width=3
 function erAct(reg){if(!tool){say('Najpierw wybierz narzędzie z pasa obok pacjenta.',1);render();return}
  const [E,V,M]=gcsParts(s.gcsF),g=Math.round(s.gcsF),k=tool+':'+reg;let t=1,msg='Nic istotnego tym sposobem nie stwierdzasz.',bad=1;
  const A={
-  'glos:twarz':()=>{s.f.E=1;s.f.V=1;bad=0;return `„Panie Marku, słyszy mnie pan?” ${E>=3?'Otwiera oczy na głos':E===2?'Otwiera oczy dopiero na ból':'Nie otwiera oczu'} (E${E}). ${V>=4?'Odpowiada, ale jest splątany: „co… gdzie ja jestem?”':V===3?'Pojedyncze, niepasujące słowa':V===2?'Tylko jęczy':'Brak odpowiedzi'} (V${V}).`},
+  'glos:twarz':()=>{s.f.E=1;s.f.V=1;bad=0;VOICE.say(V>=4?'Co... gdzie ja jestem? Głowa... boli mnie głowa...':V===3?'Hulajnoga... mama... dom...':V===2?'Mmmmh... yyyy...':'','patient');return `„Panie Marku, słyszy mnie pan?” ${E>=3?'Otwiera oczy na głos':E===2?'Otwiera oczy dopiero na ból':'Nie otwiera oczu'} (E${E}). ${V>=4?'Odpowiada, ale jest splątany: „co… gdzie ja jestem?”':V===3?'Pojedyncze, niepasujące słowa':V===2?'Tylko jęczy':'Brak odpowiedzi'} (V${V}).`},
   'glos:glowa':()=>A['glos:twarz'](),'glos:oczy':()=>A['glos:twarz'](),
   'reka:dlonP':()=>{s.f.M=1;bad=0;popupArm(false);return `„Proszę ścisnąć moją rękę.” ${M===6?'Spełnia polecenie':'Nie spełnia poleceń, na ból '+(M===5?'lokalizuje':'cofa kończynę')} (M${M}). Prawa ręka: siła prawidłowa, 5/5.`},
   'reka:dlonL':()=>{s.f.M=1;s.f.weak=1;bad=0;popupArm(true);return `„A teraz drugą.” ${M===6?'Spełnia polecenie':'Nie spełnia poleceń'} (M${M}). Lewa ręka wyraźnie słabsza: siła 4/5.`},
@@ -488,18 +497,18 @@ function popupArm(weak){let f=8,mode='rest',hold=0;const fps=weak?18:6;
   else if(mode==='hold'){hold-=dt;if(hold<=0)mode='fall'}
   else if(mode==='fall'){f+=dt*fps;if(f>=8){f=8;mode='rest';SND.play('thud')}}
   c.fillStyle='#14142a';c.fillRect(0,0,160,120);frame(c,'anim_arm_drop',160,120,Math.round(f),0,0)},
-  ev=>{if(ev==='down')mode='drag';if(ev==='up'&&mode==='drag'){if(f<7){mode='hold';hold=.15}else{f=8;mode='rest'}}if(ev==='btn'&&mode==='rest')mode='lift'})}
+  ev=>{if(ev==='down'){mode='drag';SND.play('rustle')}if(ev==='up'&&mode==='drag'){if(f<7){mode='hold';hold=.15}else{f=8;mode='rest'}}if(ev==='btn'&&mode==='rest'){mode='lift';SND.play('rustle')}})}
 function popupKnee(brisk){let f=-1;
  animBox('MŁOTECZEK: ODRUCH KOLANOWY',brisk?'Lewy odruch kolanowy wyraźnie żywszy niż prawy: wzmożone odruchy po stronie niedowładu.':'Prawy odruch kolanowy prawidłowy.',
   'Kliknij w obrazek: uderzenie młoteczkiem w więzadło rzepki.','Uderz młoteczkiem',96,96,'pointer',(c,dt)=>{
-  if(f>=0){f+=dt*(brisk?14:8);if(f>=7)f=-1}c.fillStyle='#14142a';c.fillRect(0,0,96,96);frame(c,'anim_hammer',96,96,f<0?0:Math.floor(f),0,0)},
+  if(f>=0){const pf=f;f+=dt*(brisk?14:8);if(pf<3&&f>=3)SND.play('kick');if(f>=7)f=-1}c.fillStyle='#14142a';c.fillRect(0,0,96,96);frame(c,'anim_hammer',96,96,f<0?0:Math.floor(f),0,0)},
   ev=>{if((ev==='down'||ev==='btn')&&f<0){f=0;SND.play('tock')}})}
 function popupSole(bab){let f=-1;
  animBox('MŁOTECZEK: ODRUCH PODESZWOWY',bab?'Paluch unosi się do góry, palce rozchodzą się wachlarzowato: objaw Babińskiego dodatni.':'Palce zginają się podeszwowo: odruch prawidłowy.',
   'Przytrzymaj przycisk i pociągnij trzonkiem młoteczka po bocznym brzegu podeszwy.','Pociągnij po podeszwie',128,96,'crosshair',(c,dt,st)=>{
   if(f>=0)f=Math.min(6.99,f+dt*8);c.fillStyle='#14142a';c.fillRect(0,0,128,96);frame(c,bab?'anim_babinski':'anim_plantar_normal',128,96,f<0?0:Math.floor(f),0,0);
   if(st.down){c.fillStyle='#ffd800';c.fillRect(Math.round(st.x)-1,Math.round(st.y)-1,3,3)}},
-  (ev,st)=>{if(ev==='down')f=-1;if((ev==='move'&&st.down&&st.path>40&&f<0)||ev==='btn'){f=0;SND.play('stitch')}})}
+  (ev,st)=>{if(ev==='down')f=-1;if((ev==='move'&&st.down&&st.path>40&&f<0)||ev==='btn'){f=0;SND.play('scratch')}})}
 const ORD=[
  {id:'abc',g:'Ocena',l:'Ocena ABCDE',t:3,r:'Drogi oddechowe drożne, oddech wydolny, saturacja 97%, tętno 78, ciśnienie 138/82. Kołnierz zostaje.'},
  {id:'hx',g:'Ocena',l:'Wywiad od ratowników',t:1,r:'Upadek z hulajnogi bez kasku, uderzenie skronią o krawężnik. Krótka utrata przytomności, potem rozmawiał. W karetce dwa razy wymiotował i robi się senny. Leków nie bierze.'},
@@ -842,10 +851,10 @@ function lecList(){const cur=s&&screen==='game'?lecFor():null;$('mbox').classNam
  <div class="lecl">${LEC.map((l,i)=>`<button class="btn ${l.id===cur?'pri':''}" data-lec="${l.id}">${i+1}. ${l.t}</button>`).join('')}</div><div class="row"><button class="btn" id="lX">Zamknij</button></div></div>`;openM();$('lX').onclick=()=>{closeM();if(s&&screen==='game')render()}}
 
 /* ======================= WIDOKI WSPÓLNE ======================= */
-let mentorSaid='',talkT=0,hallT=0,teamT=0;
+let mentorSaid='',staffSaid='',talkT=0,hallT=0,teamT=0;
 function drawMentor(cv,f=0){if(!cv)return;if(!ok('char_mentor')){sprite(cv,'zar');return}if(cv.width!==64){cv.width=64;cv.height=64}const c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.clearRect(0,0,64,64);frame(c,'char_mentor',64,64,f,0,0)}
 function mentorCard(){const inf=x=>x>=99?'∞':x,auto=D().auto;const ht=nextHint().t;const t=auto&&ht?ht:s.mentor;
- setTimeout(()=>{drawMentor($('mspr'));if(t!==mentorSaid){mentorSaid=t;talkT=performance.now()+1800}},0);
+ setTimeout(()=>{drawMentor($('mspr'));if(t!==mentorSaid){mentorSaid=t;talkT=performance.now()+1800}if(s.mentor!==staffSaid){staffSaid=s.mentor;const m=/^(Anestezjolog|Pielęgniarka): „([^”]+)”/.exec(s.mentor||'');if(m)VOICE.say(m[2],m[1]==='Anestezjolog'?'anest':'nurse')}},0);
  return `<div class="panel"><div class="ttl"><span>MENTOR</span><span>${D().n}</span></div><div class="pb"><div class="mentor"><canvas id="mspr"></canvas><div><b>dr Halina Zaręba</b><p>${t}</p>${auto&&s.mentor&&s.mentor!==t?`<p class="mut" style="margin-top:4px">${s.mentor}</p>`:''}</div></div>
  ${s.scene!=='end'?`<button class="btn lecbtn" id="bRecall">Przypomnij sobie wykład${D().lp?` (−${D().lp} pkt)`:''}</button>`:''}
  <div class="tools"><button class="btn" id="bUndo" ${!s.snap||s.undos<=0?'disabled':''}>Cofnij błąd (${inf(s.undos)})</button><button class="btn" id="bEnc2">Encyklopedia</button></div>
@@ -892,7 +901,7 @@ requestAnimationFrame(loop);
 
 /* ======================= ZDARZENIA ======================= */
 document.addEventListener('click',e=>{const b=e.target.closest('button,[data-reg]');if(!b)return;const d=b.dataset;
- if(b.id==='bSnd'){const v=SND.toggle();b.textContent='Dźwięk: '+(v?'wł.':'wył.');b.setAttribute('aria-pressed',v);if(v)SND.play('pick');return}
+ if(b.id==='bSnd'){const v=SND.toggle();b.textContent='Dźwięk: '+(v?'wł.':'wył.');b.setAttribute('aria-pressed',v);if(v)SND.play('pick');else VOICE.stop();return}
  if(d.tool||d.ert)SND.play('pick');else if(b.tagName==='BUTTON')SND.play('click');
  if(d.diff){diff=d.diff;renderMenu();return}
  if(d.case){newGame();return}
