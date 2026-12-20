@@ -51,4 +51,8 @@ Dlaczego tak: Pro najlepiej trzyma kadr i anatomię. Tylko on pokazał całego p
 **Ograniczenia, o których trzeba pamiętać:**
 - Pro rysuje izbę w lekkim rzucie z góry pod kątem (¾), a nie idealnie pionowo. To akceptujemy, bo jest czytelne i pasuje do przygodówek.
 - Kolor tęczówki model ignoruje (zawsze wychodzi brązowa). Dla gry to bez znaczenia.
-- Wywołanie Pro trwa 1–3 min. W MCP dawaj `timeout_seconds: 300`.
+- Wywołanie Pro trwa 1–3 min. W MCP dawaj `timeout_seconds: 300` albo używaj zadań asynchronicznych (`start_inference_job`), po 2 naraz (limit slotów API).
+
+**Ikony 32×32 (etap 2):** `rd_core__default`, prompt bez bazowego wstępu: `<opis przedmiotu>, lying diagonally, dark 1px outline, soft light from top-left, on a plain white background` + `remove_bg=true`. Białe przedmioty (dymek, zszywacz) dostają `on a plain light grey background`. Tańszy `rd_craft__item` (0,03 USD) rysuje prościej i bez konturu, ale przydaje się jako zapas: młoteczek wyszedł w nim lepiej niż w Core.
+
+**Lokacje (etap 2), wnioski:** przy sali operacyjnej trzeba wprost napisać, że odsłonięta jest tylko ogolona głowa (`head held in a metal head clamp`), bo inaczej model odsłania brzuch. Przy płaskich elementach, na które gra coś nakłada (przeglądarka klisz), pisz `straight frontal view … facing the viewer squarely, edges perfectly horizontal and vertical`.

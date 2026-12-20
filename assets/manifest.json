@@ -83,6 +83,196 @@
         106
       ],
       "notes": "panel = świecący prostokąt [x1,y1,x2,y2] na klisze TK."
+    },
+    "icon_marker": {
+      "file": "icon_marker.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5003"
+    },
+    "icon_scalpel": {
+      "file": "icon_scalpel.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5001"
+    },
+    "icon_raney": {
+      "file": "icon_raney.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5004"
+    },
+    "icon_retractor": {
+      "file": "icon_retractor.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5005"
+    },
+    "icon_perforator": {
+      "file": "icon_perforator.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5006"
+    },
+    "icon_craniotome": {
+      "file": "icon_craniotome.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5007"
+    },
+    "icon_elevator": {
+      "file": "icon_elevator.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5008"
+    },
+    "icon_suction": {
+      "file": "icon_suction.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5029 (próba 2)"
+    },
+    "icon_irrigation": {
+      "file": "icon_irrigation.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5010"
+    },
+    "icon_bipolar": {
+      "file": "icon_bipolar.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5011"
+    },
+    "icon_monopolar": {
+      "file": "icon_monopolar.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5012"
+    },
+    "icon_suture": {
+      "file": "icon_suture.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5013"
+    },
+    "icon_plates": {
+      "file": "icon_plates.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5014"
+    },
+    "icon_stapler": {
+      "file": "icon_stapler.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5025 (próba 2)"
+    },
+    "icon_voice": {
+      "file": "icon_voice.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5016"
+    },
+    "icon_hand": {
+      "file": "icon_hand.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5017"
+    },
+    "icon_penlight": {
+      "file": "icon_penlight.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5018"
+    },
+    "icon_hammer": {
+      "file": "icon_hammer.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_craft__item seed 5002"
+    },
+    "icon_stethoscope": {
+      "file": "icon_stethoscope.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 5019"
     }
   }
 }
