@@ -1,8 +1,88 @@
 {
   "_info": "Grafiki gotowe do użycia w grze. Wszystkie w palecie art/palette.hex, rozmiar natywny (bez skalowania).",
   "assets": {
-    "scene_er":  {"file": "scene_er.png",  "size": [320, 200], "frames": 1, "source": "retrodiffusion rd_pro__default seed 1001"},
-    "close_eye": {"file": "close_eye.png", "size": [160, 96],  "frames": 1, "source": "retrodiffusion rd_core__default seed 2001"},
-    "or_skin":   {"file": "or_skin.png",   "size": [320, 208], "frames": 1, "source": "retrodiffusion rd_pro__default seed 3001", "notes": "Baza warstw pola operacyjnego (etap 4)."}
+    "scene_er": {
+      "file": "scene_er.png",
+      "size": [
+        320,
+        200
+      ],
+      "frames": 1,
+      "source": "retrodiffusion rd_pro__default seed 1001"
+    },
+    "close_eye": {
+      "file": "close_eye.png",
+      "size": [
+        160,
+        96
+      ],
+      "frames": 1,
+      "source": "retrodiffusion rd_core__default seed 2001"
+    },
+    "or_skin": {
+      "file": "or_skin.png",
+      "size": [
+        320,
+        208
+      ],
+      "frames": 1,
+      "source": "retrodiffusion rd_pro__default seed 3001",
+      "notes": "Baza warstw pola operacyjnego (etap 4)."
+    },
+    "scene_hall": {
+      "file": "scene_hall.png",
+      "size": [
+        320,
+        200
+      ],
+      "frames": 1,
+      "source": "retrodiffusion rd_pro__default seed 4001",
+      "notes": "6 drzwi (2 lewe, 1 na końcu, 3 prawe); maska wybierze 5 aktywnych."
+    },
+    "scene_or": {
+      "file": "scene_or.png",
+      "size": [
+        320,
+        200
+      ],
+      "frames": 1,
+      "source": "retrodiffusion rd_pro__default seed 4012 (próba 2)",
+      "notes": "Głowa w klamrze Mayfielda, ciało pod obłożeniami."
+    },
+    "scene_icu": {
+      "file": "scene_icu.png",
+      "size": [
+        320,
+        200
+      ],
+      "frames": 1,
+      "source": "retrodiffusion rd_pro__default seed 4003"
+    },
+    "scene_lecture": {
+      "file": "scene_lecture.png",
+      "size": [
+        320,
+        200
+      ],
+      "frames": 1,
+      "source": "retrodiffusion rd_pro__default seed 4004",
+      "notes": "Tablica pusta, na środku zasłania ją dolną krawędzią mównica."
+    },
+    "scene_lightbox": {
+      "file": "scene_lightbox.png",
+      "size": [
+        320,
+        200
+      ],
+      "frames": 1,
+      "source": "retrodiffusion rd_pro__default seed 4015 (próba 2)",
+      "panel": [
+        61,
+        40,
+        258,
+        106
+      ],
+      "notes": "panel = świecący prostokąt [x1,y1,x2,y2] na klisze TK."
+    }
   }
 }
