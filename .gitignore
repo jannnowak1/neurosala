@@ -1,0 +1,8 @@
+art/raw/*
+!art/raw/.gitkeep
+reference/*
+!reference/README.md
+review/
+__pycache__/
+.env
+*.key
