@@ -273,6 +273,144 @@
       "frames": 1,
       "transparent": true,
       "source": "retrodiffusion rd_core__default seed 5019"
+    },
+    "anim_pupil_left": {
+      "file": "anim_pupil_left.png",
+      "atlas": "anim_pupil_left.json",
+      "size": [
+        160,
+        96
+      ],
+      "frames": 10,
+      "fps": 12,
+      "source": "tools/pupil.py z close_eye.png",
+      "notes": "Lewe oko: 5 → 2 mm, żywa reakcja (latencja 1 klatka)."
+    },
+    "anim_pupil_right": {
+      "file": "anim_pupil_right.png",
+      "atlas": "anim_pupil_right.json",
+      "size": [
+        160,
+        96
+      ],
+      "frames": 10,
+      "fps": 8,
+      "source": "tools/pupil.py z close_eye.png",
+      "notes": "Prawe oko: 6 → 4 mm, leniwa reakcja (latencja 2 klatki)."
+    },
+    "anim_penlight": {
+      "file": "anim_penlight.png",
+      "atlas": "anim_penlight.json",
+      "size": [
+        48,
+        48
+      ],
+      "frames": 2,
+      "fps": 2,
+      "source": "pixellab create_image_pro seed 6008 (kandydat 13)",
+      "notes": "Klatka 0 zgaszona, 1 zapalona. Kursor: środek światła ok. (9,8)."
+    },
+    "anim_arm_drop": {
+      "file": "anim_arm_drop.png",
+      "atlas": "anim_arm_drop.json",
+      "size": [
+        160,
+        120
+      ],
+      "frames": 9,
+      "fps": 12,
+      "source": "pixellab create_image_pro seed 6005 + animate_image seed 7001",
+      "notes": "Klatka 0 = ręka uniesiona, 8 = leży. Ta sama animacja dla ręki zdrowej i z niedowładem: gra steruje tempem (zdrowa wolno, z niedowładem szybko). Unoszenie = klatki od końca."
+    },
+    "anim_arm_drop_normal": {
+      "alias": "anim_arm_drop",
+      "fps": 6
+    },
+    "anim_arm_drop_weak": {
+      "alias": "anim_arm_drop",
+      "fps": 18
+    },
+    "anim_hammer": {
+      "file": "anim_hammer.png",
+      "atlas": "anim_hammer.json",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 7,
+      "fps": 10,
+      "source": "pixellab create_image_pro seed 6006 (kandydat 2) + animate_image seed 7002",
+      "notes": "Odruch kolanowy: wykop podudzia w klatkach 3–5."
+    },
+    "anim_babinski": {
+      "file": "anim_babinski.png",
+      "atlas": "anim_babinski.json",
+      "size": [
+        128,
+        96
+      ],
+      "frames": 7,
+      "fps": 8,
+      "source": "pixellab create_image_pro seed 6017 (kandydat 2) + animate_image seed 7023",
+      "notes": "Objaw Babińskiego (lewa stopa): paluch w górę, palce rozchodzą się."
+    },
+    "anim_plantar_normal": {
+      "file": "anim_plantar_normal.png",
+      "atlas": "anim_plantar_normal.json",
+      "size": [
+        128,
+        96
+      ],
+      "frames": 7,
+      "fps": 8,
+      "source": "pixellab create_image_pro seed 6017 (kandydat 2) + animate_image seed 7024",
+      "notes": "Prawidłowy odruch podeszwowy: palce zginają się w dół. Ta sama baza co anim_babinski."
+    },
+    "char_mentor": {
+      "file": "char_mentor.png",
+      "atlas": "char_mentor.json",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 5,
+      "fps": 8,
+      "source": "pixellab create_image_pro seed 6001 (kandydat 5) + animate_image seed 7005",
+      "notes": "Dr Halina Zaręba, mówienie. Klatka 0 = usta zamknięte."
+    },
+    "char_professor": {
+      "file": "char_professor.png",
+      "atlas": "char_professor.json",
+      "size": [
+        64,
+        96
+      ],
+      "frames": 7,
+      "fps": 6,
+      "source": "pixellab create_image_pro seed 6002 (kandydat 0) + animate_image seed 7006",
+      "notes": "Prof. Wiesław Krajewski, pisze kredą; zwrócony w prawo (stoi przy lewej krawędzi tablicy)."
+    },
+    "char_nurse": {
+      "file": "char_nurse.png",
+      "atlas": "char_nurse.json",
+      "size": [
+        48,
+        64
+      ],
+      "frames": 2,
+      "fps": 2,
+      "source": "pixellab create_image_pro seed 6013 (kandydat 2) + animate_image seed 7013"
+    },
+    "char_anesthetist": {
+      "file": "char_anesthetist.png",
+      "atlas": "char_anesthetist.json",
+      "size": [
+        48,
+        64
+      ],
+      "frames": 2,
+      "fps": 2,
+      "source": "pixellab create_image_pro seed 6014 (kandydat 2) + animate_image seed 7014"
     }
   }
 }
