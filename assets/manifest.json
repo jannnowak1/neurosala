@@ -411,6 +411,148 @@
       "frames": 2,
       "fps": 2,
       "source": "pixellab create_image_pro seed 6014 (kandydat 2) + animate_image seed 7014"
+    },
+    "or_skin_bare": {
+      "file": "or_skin_bare.png",
+      "size": [
+        320,
+        208
+      ],
+      "source": "or_skin + zamiana barw jodyny na skórę (python)",
+      "notes": "Pole przed dezynfekcją (ogolone)."
+    },
+    "or_skin_hair": {
+      "file": "or_skin_hair.png",
+      "size": [
+        320,
+        208
+      ],
+      "source": "or_skin_bare + włosy (python)",
+      "notes": "Pole przed goleniem i dezynfekcją. Geometria 1:1 z or_skin."
+    },
+    "or_tex_bone": {
+      "file": "or_tex_bone.png",
+      "size": [
+        32,
+        32
+      ],
+      "source": "tools/or_sprites.py",
+      "notes": "Bezszwowa tekstura kości, wklejana w kształt okna kostnego.",
+      "tile": true
+    },
+    "or_tex_muscle": {
+      "file": "or_tex_muscle.png",
+      "size": [
+        32,
+        32
+      ],
+      "source": "retrodiffusion rd_craft__texture seed 8102",
+      "notes": "Bezszwowa tekstura mięśnia skroniowego na brzegu okna.",
+      "tile": true
+    },
+    "or_dura": {
+      "file": "or_dura.png",
+      "size": [
+        128,
+        112
+      ],
+      "source": "pixellab create_image_pro seed 8004 (kand. 0) + inpaint_image_pro_flash seed 8014",
+      "notes": "Opona twarda z tętnicą oponową środkową; centrować w oknie kostnym i przyciąć do wielokąta płata."
+    },
+    "or_flap": {
+      "file": "or_flap.png",
+      "size": [
+        96,
+        48
+      ],
+      "source": "pixellab create_image_pro seed 8005 (kand. 5)",
+      "notes": "Płat skórny odchylony w stronę ucha, z hakami; dolny brzeg okna.",
+      "transparent": true
+    },
+    "or_burrhole": {
+      "file": "or_burrhole.png",
+      "size": [
+        16,
+        16
+      ],
+      "source": "pixellab create_image_pro seed 8002 (kand. 15)",
+      "notes": "Otwór trepanacyjny.",
+      "transparent": true
+    },
+    "or_burrhole_blood": {
+      "file": "or_burrhole_blood.png",
+      "size": [
+        16,
+        16
+      ],
+      "source": "tools/or_sprites.py z or_burrhole",
+      "notes": "Otwór nad krwiakiem (krew na dnie).",
+      "transparent": true
+    },
+    "or_plate": {
+      "file": "or_plate.png",
+      "size": [
+        12,
+        6
+      ],
+      "source": "tools/or_sprites.py",
+      "notes": "Płytka tytanowa.",
+      "transparent": true
+    },
+    "or_raney": {
+      "file": "or_raney.png",
+      "size": [
+        5,
+        9
+      ],
+      "source": "tools/or_sprites.py",
+      "notes": "Klips Raneya na brzegu skóry.",
+      "transparent": true
+    },
+    "or_staple": {
+      "file": "or_staple.png",
+      "size": [
+        8,
+        3
+      ],
+      "source": "tools/or_sprites.py",
+      "notes": "Zszywka skórna, poprzecznie do cięcia.",
+      "transparent": true
+    },
+    "or_tack": {
+      "file": "or_tack.png",
+      "size": [
+        5,
+        5
+      ],
+      "source": "tools/or_sprites.py",
+      "notes": "Szew podwieszający oponę.",
+      "transparent": true
+    },
+    "or_clots": {
+      "file": "or_clots.png",
+      "atlas": "or_clots.json",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 4,
+      "source": "pixellab create_image_pro seed 8001 (kand. 0,3,14,26), przyciemnione",
+      "notes": "4 warianty skrzepu (to warianty, nie animacja).",
+      "transparent": true
+    },
+    "anim_mma_bleed": {
+      "file": "anim_mma_bleed.png",
+      "atlas": "anim_mma_bleed.json",
+      "size": [
+        16,
+        16
+      ],
+      "frames": 7,
+      "fps": 10,
+      "source": "pixellab create_image_pro seed 8006 (kand. 2) + animate_image seed 8016",
+      "notes": "Pulsujące krwawienie z gałęzi tętnicy oponowej środkowej.",
+      "transparent": true
     }
   }
 }
