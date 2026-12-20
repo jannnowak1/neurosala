@@ -21,4 +21,34 @@ Negatyw: `blurry, anti-aliased, 3d render, photo, gradient banding, text, waterm
 - **Pole operacyjne:** widok z góry na prawą stronę głowy pacjenta leżącego z głową obróconą w lewo. Ucho na dole w środku, przód głowy po prawej stronie kadru. Obłożenia chirurgiczne w kolorze morskim dookoła.
 
 ## Ustalone ustawienia
-(uzupełnia agent po etapie 1: model, styl, rozmiar generowania, sposób skalowania, prompt bazowy, dithering)
+Ustalone w etapie 1 (2026-12-20) na podstawie próbek `scene_er`, `close_eye` i `or_skin` z modeli RD Lite, Core i Pro. Od teraz się ich trzymamy.
+
+**Model i styl (Retro Diffusion):**
+| Rodzaj grafiki | Styl | Koszt |
+|---|---|---|
+| Lokacje 320×200, pole operacyjne 320×208 | `rd_pro__default` | 0,26 USD |
+| Zbliżenia badania, ikony, małe sprite'y | `rd_core__default` | 0,10 USD |
+| Szybkie szkice kompozycji (nie do gry) | `rd_lite__default` | 0,05 USD |
+
+Dlaczego tak: Pro najlepiej trzyma kadr i anatomię. Tylko on pokazał całego pacjenta ze stopami i poprawnie ułożył głowę na polu operacyjnym (ucho na dole w środku, twarz w prawo). Core dał najbardziej „VGA-owe” oko, a Pro malował oko zbyt malarsko, z makijażem. Lite myli kadry, więc nadaje się tylko do szkiców.
+
+**Rozmiar:** generujemy od razu w rozmiarze docelowym z `assets.json` (320×200, 320×208, 160×96…). Bez `upscale_output_factor` i bez skalowania w potoku: `palettize.py` dostaje obraz 1:1.
+
+**Prompt bazowy** (dokleja się prompt z `assets.json`):
+`early 1990s VGA DOS adventure game scene: <prompt>, muted hospital green and teal tones, dark outlines, soft light from top-left, no text, no UI`
+- Do zbliżeń zamiast „adventure game scene” wpisujemy `early 1990s VGA DOS game, medical illustration:`, a do pola operacyjnego `early 1990s VGA DOS game, surgical atlas view from directly above:`.
+- Nie piszemy „pixel art” ani „transparent background”, bo styl RD sam to robi. Negatywy są ignorowane przez model v2, więc ich nie podajemy. Krew i drastyczność ograniczamy w treści promptu (`clean and not gory`).
+- Stronę ciała podajemy jawnie względem obrazu, np. `bruise on the left side of the image at his right temple`. Bez tego model daje siniak symetrycznie.
+- Gdy maska potrzebuje stref całego ciała: `whole body visible from head to bare feet`.
+- Ziarno (`seed`) stałe na grafikę i zapisane w `assets/manifest.json`, żeby dało się odtworzyć wynik.
+- Sprite'y na przezroczystym tle: `on a plain white background` + `remove_bg=true`.
+
+**Paleta i dithering:**
+- Nie używamy `input_palette` w RD. Test na `or_skin` dał zielone obłożenia i czerwone plamy przy szyi. Kolory wymusza dopiero `palettize.py`.
+- `palettize.py --dither none` jako domyślne. Floyd-Steinberg tylko wyjątkowo, bo sieje szum na całych ścianach. Dithering, którego chcemy, robi już sam generator na gradientach.
+- W etapie 1 zmieniliśmy paletę: 9 kolorów, których nie używa `index.html`, zastąpiła rampa morska (teal) do obłożeń i strojów (`0f3c3c 116466 1d8a80 3fae9c`), szpitalne szarozielenie (`477a6c 699687 8d9685`), jasny szaroniebieski `acc8ce` i pomarańcz jodyny `bd6b38`. Średni błąd koloru na próbkach spadł z 2245 do 1000.
+
+**Ograniczenia, o których trzeba pamiętać:**
+- Pro rysuje izbę w lekkim rzucie z góry pod kątem (¾), a nie idealnie pionowo. To akceptujemy, bo jest czytelne i pasuje do przygodówek.
+- Kolor tęczówki model ignoruje (zawsze wychodzi brązowa). Dla gry to bez znaczenia.
+- Wywołanie Pro trwa 1–3 min. W MCP dawaj `timeout_seconds: 300`.

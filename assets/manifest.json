@@ -1,0 +1,8 @@
+{
+  "_info": "Grafiki gotowe do użycia w grze. Wszystkie w palecie art/palette.hex, rozmiar natywny (bez skalowania).",
+  "assets": {
+    "scene_er":  {"file": "scene_er.png",  "size": [320, 200], "frames": 1, "source": "retrodiffusion rd_pro__default seed 1001"},
+    "close_eye": {"file": "close_eye.png", "size": [160, 96],  "frames": 1, "source": "retrodiffusion rd_core__default seed 2001"},
+    "or_skin":   {"file": "or_skin.png",   "size": [320, 208], "frames": 1, "source": "retrodiffusion rd_pro__default seed 3001", "notes": "Baza warstw pola operacyjnego (etap 4)."}
+  }
+}
