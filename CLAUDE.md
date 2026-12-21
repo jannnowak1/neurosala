@@ -69,3 +69,26 @@ GitHub Pages z gałęzi `main`, katalog główny. Link dla Jana i kolegi.
 - [ ] Brak tekstu w grafice (napisy robi gra).
 - [ ] Nic nie przypomina konkretnego kadru z oryginału.
 - [ ] Medycznie wiarygodne: strona prawa/lewa, położenie ucha, kształt cięcia, tętnica oponowa środkowa nad uchem.
+
+## Druga faza: więcej przypadków (od 2026-12-21)
+
+Cel Jana: przypadki z mieszanymi objawami, żeby nie istniał jeden algorytm; rozbudowana encyklopedia z łatwą nawigacją przy każdym przypadku; więcej wykładowców z różnymi animacjami (stary profesor z lampą naftową + dwie nowoczesne postacie, dobierane do przypadku i badania).
+
+Zasada projektowa: **każdy przypadek łamie jakiś nawyk z innego**. Przykłady: w krwiaku nadtwardówkowym nie otwiera się opony, w podtwardówkowym trzeba; w urazie steroidy szkodzą, w guzie z obrzękiem są wskazane; w urazie nie obniża się ciśnienia, w niezabezpieczonym tętniaku tak; w urazie badaniem z wyboru jest TK, w guzie rezonans z kontrastem; nie każdy krwiak się operuje.
+
+### Etap 7: silnik przypadków
+Refaktor `index.html`: dane przypadku (`CASES`) zamiast stałych: pacjent, wywiad, wyniki badań przy łóżku, zlecenia i ich wyniki, obraz TK/MR (proceduralny), rozpoznania, decyzje, procedura na sali (kraniotomia z oponą zamkniętą/otwartą, otwory + dren, drenaż komorowy), pytania na OIOM-ie, wykłady i hasła encyklopedii przypisane do przypadku. Przypadek 1 ma działać jak dotąd.
+
+### Etap 8: nowe przypadki
+1. Krwiak nadtwardówkowy, uraz (jest).
+2. Ostry krwiak podtwardówkowy lewostronny u 74-latki na warfarynie: odwrócenie antykoagulacji (koncentrat czynników zespołu protrombiny + wit. K) przed operacją, afazja, kraniotomia z otwarciem opony.
+3. Przewlekły krwiak podtwardówkowy u 81-latka (upadki tygodnie temu, splątanie, niedowład, aspiryna): dwa otwory trepanacyjne, płukanie, dren podtwardówkowy; kraniotomia to błąd.
+4. Mały krwiak nadtwardówkowy u 19-latki po alkoholu (GCS obniżony przez alkohol, krwiak < 30 cm³, bez przesunięcia): leczenie zachowawcze i kontrolne TK; operacja to błąd.
+5. Krwotok podpajęczynówkowy z tętniaka, ostre wodogłowie: drenaż komorowy, nimodypina, angio-TK, zabezpieczenie tętniaka (koiling), ciśnienie skurczowe < 160.
+6. Guz płata czołowego z napadem padaczkowym: rezonans z kontrastem, deksametazon, lek przeciwpadaczkowy, operacja planowa.
+
+### Etap 9: wykładowcy i grafiki
+Trzech wykładowców (prof. Wiesław Krajewski: stara sala, lampa naftowa, kreda; neuroradiolożka z nowoczesną salą i ekranem; młody neurochirurg naczyniowy w pracowni symulacji). Kilka animacji na postać. Nowe sceny izby przyjęć dla pacjentów, sale wykładowe, baza pola operacyjnego do drenażu komorowego.
+
+### Etap 10: encyklopedia i wykłady
+Encyklopedia z tagami przypadków: zakładka „Ten przypadek”, linki z karty pacjenta i wykładów, „zobacz też”, wyszukiwarka. Wykłady do każdego przypadku, wykładowca dobrany do tematu.
