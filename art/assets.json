@@ -470,6 +470,246 @@
    "frames": 1,
    "prompt": "",
    "notes": "Zmiana planu w etapie 4: geometria pola zależy od gracza (marker, otwory, wielokąt kraniotomii), więc zamiast pełnoekranowych warstw są tła (or_skin_hair/bare/or_skin), tekstury (kość, mięsień, opona) i sprite'y (otwory, skrzepy, płat, klipsy, płytki, zszywki, szwy, krwawienie). Gra składa je w locie. Lista w assets/manifest.json."
+  },
+  {
+   "id": "icon_finger",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "prompt": "single gloved index finger pointing up, examiner's hand, medical exam icon, dark outline, light from top left",
+   "notes": "Ikona narzędzia Palec (pas izby przyjęć). Teraz wektor w ERTOOLS."
+  },
+  {
+   "id": "icon_ice",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "prompt": "small clear plastic bag filled with ice cubes, medical ice pack icon, dark outline",
+   "notes": "Ikona Lód (próba z lodem)."
+  },
+  {
+   "id": "icon_pin_fork",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "prompt": "neurological pin with round head crossed with a steel tuning fork, sensory exam icon, dark outline",
+   "notes": "Ikona Igła i kamerton."
+  },
+  {
+   "id": "icon_ophthalmoscope",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "prompt": "handheld direct ophthalmoscope, black handle, small round head with lens, icon, dark outline",
+   "notes": "Ikona Oftalmoskop."
+  },
+  {
+   "id": "icon_slitlamp",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "prompt": "slit lamp microscope seen from the side, chin rest and light tower, icon, dark outline",
+   "notes": "Ikona Lampa szczelinowa."
+  },
+  {
+   "id": "icon_lp_needle",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "prompt": "long thin spinal needle with clear hub and stylet, lumbar puncture icon, dark outline",
+   "notes": "Ikona Punkcja (igła do nakłucia lędźwiowego)."
+  },
+  {
+   "id": "close_eyes_pair",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    160,
+    80
+   ],
+   "frames": 1,
+   "prompt": "close-up of a patient's face strip showing both open eyes and eyebrows, neutral skin, brown irises, front view, atlas style, light from top left",
+   "notes": "Tło popupEyes/popupIce; tęczówki i powieki dalej rysuje kod, żeby ruszały się z palcem."
+  },
+  {
+   "id": "anim_eyes_gaze",
+   "stage": 12,
+   "tool": "pixellab",
+   "size": [
+    160,
+    80
+   ],
+   "frames": 9,
+   "prompt": "both eyes looking in 9 gaze directions (center, left, right, up, down, four diagonals), same face crop",
+   "notes": "Alternatywa: klatki kierunków spojrzenia zamiast rysowania kodem."
+  },
+  {
+   "id": "anim_lid_droop",
+   "stage": 12,
+   "tool": "pixellab",
+   "size": [
+    160,
+    80
+   ],
+   "frames": 6,
+   "prompt": "upper eyelids slowly drooping over the eyes during sustained upgaze, fatigue, 6 frames",
+   "notes": "Męczliwość w miastenii."
+  },
+  {
+   "id": "face_front_exam",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    120,
+    100
+   ],
+   "frames": 1,
+   "prompt": "frontal portrait of a middle-aged patient's face, neutral expression, plain dark background, atlas style, symmetric lighting from top left",
+   "notes": "Baza popupFace; mimika jako nakładki."
+  },
+  {
+   "id": "anim_face_commands",
+   "stage": 12,
+   "tool": "pixellab",
+   "size": [
+    120,
+    100
+   ],
+   "frames": 8,
+   "prompt": "same face: raise eyebrows, squeeze eyes shut, show teeth, stick out tongue; healthy side moves, one side weak",
+   "notes": "Porażenie obwodowe i ośrodkowe jako dwie wersje."
+  },
+  {
+   "id": "anim_finger_nose",
+   "stage": 12,
+   "tool": "pixellab",
+   "size": [
+    160,
+    96
+   ],
+   "frames": 8,
+   "prompt": "side view of a seated patient touching their nose then the examiner's finger, arm extended, 8 frames",
+   "notes": "Próba palec–nos; dysmetria dokładana przez kod."
+  },
+  {
+   "id": "gait_floor_top",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    200,
+    100
+   ],
+   "frames": 1,
+   "prompt": "top-down view of a hospital corridor floor with a straight painted line, pale grey tiles",
+   "notes": "Tło chodu i próby Romberga."
+  },
+  {
+   "id": "anim_gait_types",
+   "stage": 12,
+   "tool": "pixellab",
+   "size": [
+    64,
+    64
+   ],
+   "frames": 8,
+   "prompt": "elderly patient walking toward camera in hospital gown: normal, wide-based ataxic, short shuffling magnetic steps",
+   "notes": "Chód; 3 serie po 8 klatek."
+  },
+  {
+   "id": "body_sensory_map",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    120,
+    160
+   ],
+   "frames": 1,
+   "prompt": "simple front view outline of a standing human body in underwear, neutral pose, arms slightly away from body, plain dark background, atlas style",
+   "notes": "Sylwetka do mapy czucia; maska stref zostaje proceduralna (lub art/masks/ przez hitmask.py)."
+  },
+  {
+   "id": "eye_slitlamp",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    160,
+    96
+   ],
+   "frames": 1,
+   "prompt": "extreme close-up of a brown eye in darkness, cornea and limbus, as seen through a slit lamp, no beam",
+   "notes": "Tło lampy szczelinowej; pierścień Kaysera-Fleischera i wiązka nakłada kod."
+  },
+  {
+   "id": "fundus_normal",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    200,
+    150
+   ],
+   "frames": 1,
+   "prompt": "retina fundus photograph, orange-red background, sharp pale yellow optic disc on the right, branching red vessels, macula darker spot",
+   "notes": "Dno oka prawidłowe."
+  },
+  {
+   "id": "fundus_papilledema",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    200,
+    150
+   ],
+   "frames": 1,
+   "prompt": "retina fundus view, swollen optic disc with blurred margins, vessels disappearing at disc edge, small flame hemorrhages",
+   "notes": "Tarcza zastoinowa (ten sam kadr co fundus_normal: inpainting tarczy)."
+  },
+  {
+   "id": "fundus_atrophy",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    200,
+    150
+   ],
+   "frames": 1,
+   "prompt": "retina fundus view, very pale white sharply outlined optic disc, thin vessels",
+   "notes": "Zanik nerwu wzrokowego (inpainting tarczy)."
+  },
+  {
+   "id": "back_lp",
+   "stage": 12,
+   "tool": "retrodiffusion",
+   "size": [
+    200,
+    100
+   ],
+   "frames": 1,
+   "prompt": "patient lying on the left side seen from behind, curved lower back, spinous processes and iliac crests visible, schematic atlas style, no blood",
+   "notes": "Tło punkcji lędźwiowej; poziomy i igła rysuje kod."
   }
  ]
 }
