@@ -187,6 +187,11 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 .enc nav button[aria-current=true]{background:var(--ye);color:#000}
 .enc input{width:100%;min-height:40px;background:#000;border:2px solid var(--hi);padding:4px 8px;font:20px var(--vt);margin-bottom:6px}
 .enc article p{margin:.3em 0 .6em}
+.enc article{max-height:66vh;overflow:auto;padding-right:6px}
+.enc article h4{font:700 15px var(--px);color:var(--cy);margin:12px 0 2px}
+.enc article ul{margin:2px 0 6px;padding-left:20px}
+.enc article dt{color:var(--ye);margin-top:4px}.enc article dd{margin:0 0 4px 14px}
+.enc article a{color:var(--cy)}
 @media(max-width:660px){.enc{grid-template-columns:minmax(0,1fr)}.enc nav{max-height:180px}}
 .lec canvas{width:100%;display:block;background:#000;image-rendering:pixelated}
 .lec .slide{min-height:150px;padding:8px 2px}
@@ -203,6 +208,7 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 </style>
 <div class="modal" id="modal" hidden><div class="mbox panel" id="mbox"></div></div>
 
+<script src="data/choroby.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -366,6 +372,21 @@ const ENC=[
  ['Po operacji','Pierwsza doba','Nadzór na intensywnej terapii lub sali nadzoru: GCS i źrenice co godzinę. Kontrolne TK w ciągu doby, natychmiast przy pogorszeniu. Najgroźniejsze powikłanie to nawrót krwiaka.'],
  ['Po operacji','Powikłania','Nawrót krwiaka, zakażenie rany lub opon, napady padaczkowe, wyciek płynu mózgowo-rdzeniowego. Większości zapobiega staranna hemostaza, aseptyka i szwy podwieszające.'],
  ['Po operacji','Glasgowska Skala Wyników (GOS)','Ocena wyniku leczenia: 5 dobry powrót do zdrowia, 4 umiarkowana niepełnosprawność (samodzielny), 3 ciężka niepełnosprawność (zależny od innych), 2 stan wegetatywny, 1 zgon. Szybko operowany krwiak nadtwardówkowy ma zwykle bardzo dobre rokowanie.']];
+/* hasła z bazy chorób (data/choroby.js) dopisywane do ENC jako [kategoria, nazwa, tekst do szukania, html, id];
+   dotychczasowe hasła mają tylko trzy pola i zostają bez zmian */
+{const CH=window.CHOROBY||[],OB=window.OBJAWY||{},IN=window.CHOROBY_INNE||{},
+ KAT={toksyny:'Zatrucia',zakazenia:'Zakażenia',autoimmunologiczne:'Autoimmunologiczne',metaboliczne:'Metaboliczne',naczyniowe:'Naczynia',nerwowo_miesniowe:'Nerwowo-mięśniowe',plyn:'Płyn'},
+ CZ={zawsze:'zawsze',czesto:'często',czasem:'czasem',rzadko:'rzadko'},OD={godziny:'w ciągu godzin',dni:'w ciągu dni',tygodnie:'po tygodniach',miesiace:'po miesiącach',lata:'po latach'},
+ BN={karboksyhemoglobina:'Karboksyhemoglobina',pulsoksymetr:'Pulsoksymetr',gazometria:'Gazometria',ekg:'EKG',tk_mr:'TK / MR',serologia:'Serologia',plyn:'Płyn mózgowo-rdzeniowy',posiewy:'Posiewy',przeciwciala:'Przeciwciała',pcr:'PCR',obrazowanie_miednicy:'Obrazowanie miednicy',mr_plyn:'MR i płyn',krew:'Krew',mr:'MR',plyn_eeg:'Płyn i EEG',lampa_szczelinowa:'Lampa szczelinowa',ceruloplazmina:'Ceruloplazmina',miedz_w_moczu:'Miedź w moczu',biopsja_watroby:'Biopsja wątroby',genetyka:'Genetyka',d_dimer:'D-dimer',naczynia:'Badanie naczyń',zrenice:'Źrenice',krople_do_oczu:'Krople do oczu',proba_z_lodem:'Próba z lodem',proba_odpoczynku:'Próba odpoczynku',emg:'EMG',tk_klatki:'TK klatki piersiowej',spirometria:'Pojemność życiowa',toksyna:'Toksyna',parametry:'Parametry życiowe',hiv:'HIV',punkcja:'Punkcja lędźwiowa',test_upustowy:'Test upustowy',testy_poznawcze:'Testy poznawcze'},
+ esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),li=a=>a&&a.length?'<ul>'+a.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':'';
+ CH.forEach(c=>ENC.push([KAT[c.kategoria]||'Choroby',c.nazwa,[c.skrot,c.objawy.map(o=>OB[o.id]).join(', '),c.slady.join(', '),c.przebieg].join(' '),'',c.id]));
+ CH.forEach(c=>{const e=ENC.find(x=>x[4]===c.id),nm=id=>{const d=CH.find(x=>x.id===id),t=d?d.nazwa:IN[id]||id;return ENC.some(x=>x[1]===t)?`<button class="btn" style="min-height:30px;padding:1px 8px;margin:2px" data-encn="${esc(t)}">${esc(t)}</button>`:`<span class="btn" style="display:inline-block;min-height:30px;padding:1px 8px;margin:2px;cursor:default;opacity:.75">${esc(t)}</span>`};
+  e[3]=`<p>${esc(c.skrot)}</p><h4>OBJAWY</h4><ul>${c.objawy.map(o=>`<li>${esc(OB[o.id]||o.id)} <span class="mut">(${CZ[o.czestosc]||o.czestosc}, ${OD[o.od]||o.od})</span></li>`).join('')}</ul>
+  <h4>BADANIA</h4><dl>${Object.entries(c.badania).map(([k,v])=>`<dt>${esc(BN[k]||k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+  <h4>ŚLADY W WYWIADZIE I OTOCZENIU</h4>${li(c.slady)}<h4>PUŁAPKI</h4>${li(c.pulapki)}
+  <h4>LECZENIE</h4>${li(c.leczenie.dobre)}${c.leczenie.zle&&c.leczenie.zle.length?'<p class="mut" style="margin:4px 0 0">Błędy:</p>'+li(c.leczenie.zle):''}
+  <h4>PRZEBIEG</h4><p>${esc(c.przebieg)}</p><h4>MYLONA Z</h4><p>${c.mylona_z.map(nm).join('')}</p>
+  <h4>ŹRÓDŁA</h4><ul>${c.zrodla.map(z=>`<li><a href="${esc(z.url)}" target="_blank" rel="noopener">${esc(z.tytul)}</a>, ${esc(z.wydawca||'')}${z.aktualizacja?', akt. '+esc(z.aktualizacja):''}, dostęp ${esc(z.dostep)}</li>`).join('')}</ul>`})}
 
 /* ======================= WYKŁADY ======================= */
 const LEC=[
@@ -1423,7 +1444,7 @@ function enc(){const inG=s&&screen==='game',cs=inG?C().enc.map(t=>ENC.findIndex(
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>ENCYKLOPEDIA NEUROCHIRURGA</span><span>${ENC.length} haseł</span></div><div class="pb">
  <div class="row" style="justify-content:flex-start;margin:0 0 8px">${inG?`<button class="btn ${tab==='case'?'pri':''}" id="eTc">Ten przypadek (${cs.length})</button>`:''}<button class="btn ${tab==='all'?'pri':''}" id="eTa">Wszystkie hasła</button></div>
  <div class="enc"><div><input id="encS" placeholder="Szukaj hasła…" value="${encQ.replace(/"/g,'&quot;')}" aria-label="Szukaj w encyklopedii"><nav>${list.map(([e,i])=>{const h=tab==='all'&&e[0]!==cat?`<div class="cat">${(cat=e[0]).toUpperCase()}</div>`:'';return h+`<button data-enc="${i}" aria-current="${i===encI}">${e[1]}</button>`}).join('')||'<p class="mut">Brak wyników.</p>'}</nav></div>
- <article><p class="mut" style="margin:0">${E[0]}${inCases.length?' · w przypadkach: '+inCases.map(([k,c])=>c.n).join(', '):''}</p><h3 style="color:var(--ye);font-size:24px">${E[1]}</h3><p>${E[2]}</p>
+ <article><p class="mut" style="margin:0">${E[0]}${inCases.length?' · w przypadkach: '+inCases.map(([k,c])=>c.n).join(', '):''}</p><h3 style="color:var(--ye);font-size:24px">${E[1]}</h3>${E[3]||`<p>${E[2]}</p>`}
  ${lecs.length?`<p class="mut" style="margin:10px 0 2px">Wykład:</p>${lecs.map(l=>`<button class="btn" style="min-height:34px;padding:2px 8px;margin:2px" data-lec="${l.id}">${LECT[l.who||'prof'].n.split(' ').slice(-1)[0]}: ${l.t}</button>`).join('')}`:''}
  ${see.length?`<p class="mut" style="margin:10px 0 2px">Zobacz też:</p>${see.map(([e,i])=>`<button class="btn" style="min-height:34px;padding:2px 8px;margin:2px" data-enc="${i}">${e[1]}</button>`).join('')}`:''}</article></div>
  <div class="row"><button class="btn" id="eL">Sala wykładowa</button><button class="btn pri" id="eX">Zamknij</button></div></div>`;openM();
