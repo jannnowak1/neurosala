@@ -76,7 +76,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
       <div class="diffs" id="diffs"></div>
       <div class="lbl">PRZYPADKI</div>
       <div id="cases"></div>
-      <div class="lbl">TRYB DETEKTYWA (W BUDOWIE)</div>
+      <div class="lbl">TRYB DETEKTYWA</div>
       <div id="kcases"></div>
       <button class="btn case" id="bKruk"><span class="num">?</span><span><b>Gabinet doc. Kruka</b><span>ćwiczenie przy tablicy różnicowej: choroba z bazy, dowody, odprawa z zespołem</span></span><em id="kBest"></em></button>
       <p class="mut" style="font-size:18px">Gra edukacyjna. Pacjent jest fikcyjny, a procedura uproszczona; gra nie służy do podejmowania decyzji medycznych.</p>
@@ -110,7 +110,13 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .rez{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;margin-bottom:8px}
 .rez canvas{width:48px;height:64px;image-rendering:pixelated;background:#0f3c3c;border:2px solid #000}
 .rez p{margin:2px 0 4px}
-.kinv{display:flex;flex-direction:column;gap:5px}.kinv .btn{text-align:left;margin:0}
+.kinv{display:flex;flex-direction:column;gap:5px}.kinv .btn.done{color:#585878}.kinv .btn .mut{color:#3b3b5a}
+.kbed{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:10px;align-items:start}.kbed canvas{width:100%;image-rendering:pixelated;background:#000}
+.kbt{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.kbt .tb{min-height:50px;font-size:11px}.kbt .tb[aria-pressed=true]{outline:3px solid var(--ye);outline-offset:-4px}
+.kbr{display:flex;flex-wrap:wrap;gap:4px}.kbr .btn{margin:0;font-size:14px;padding:3px 7px}
+@media(max-width:760px){.kbed{grid-template-columns:minmax(0,1fr)}}
+.klec{display:flex;flex-direction:column;gap:6px;margin:8px 0}.klec label{font-size:19px;cursor:pointer}.klec input{width:18px;height:18px;vertical-align:middle}
+.lok{color:var(--gr)}.lbad{color:#ff8a7a}.kinv .btn{text-align:left;margin:0}
 .tsay{font-size:20px;margin:0 0 6px}.tsay b{color:var(--ye)}.tgot{color:var(--gr);margin:0 0 6px}
 .topt{display:flex;flex-direction:column;gap:5px;margin:6px 0}.topt .btn{text-align:left;margin:0}.topt .btn.done{color:var(--mut)}
 .tpres summary{cursor:pointer;font:18px var(--vt);color:var(--cy);padding:4px 0}.tev{max-height:38vh;overflow:auto}
@@ -581,7 +587,7 @@ function drawScan(cv,slice=2,bone=false,small=false,sc){sc=sc||lbScan||{type:'no
  o.fillStyle='#40e0ff';o.font='16px VT323';o.fillText('P',4,n/2+4);o.fillText('L',n-10,n/2+4);if(!small){o.fillStyle='#a9b8dc';o.font='14px VT323';o.fillText(`${sc.mri?'MR':'TK'}  w${slice+1}/5  ${bone?'KOŚĆ':'MÓZG'}`,4,12)}}
 
 /* ======================= STAN ======================= */
-function newGame(cid){cid=cid||'edh';const d=DIFF[diff],c=CASES[cid];
+function newGame(cid){cid=cid||'edh';BCTX=null;const d=DIFF[diff],c=CASES[cid];
  s={cid,diff,scene:'er',t:0,v:{...c.v},base:{...c.v},gcsF:c.gcs,minGcs:c.gcs,harm:0,mistakes:0,undos:d.undos,lectures:0,lecUsed:{},
   f:{},ord:{},flags:{...(c.flags||{})},chart:{},log:[],lessons:[],snap:null,mentor:c.mentor0,say:null,dx:'',or:null,icu:{},res:null,dead:false};
  tool=null;lbSlice=2;lbBone=false;log(`Przyjęcie: ${c.pat.name}, ${c.pat.age} ${lat(c.pat.age)}`);screen='game';$('main').innerHTML='';render();scrollTo(0,0)}
@@ -699,14 +705,14 @@ const BED0={oczy:{oczoplas:0,porazenie:null,opad:{P:0,L:0},mecz:0,lod:false,horn
  mozdzek:{pn:{P:0,L:0},romberg:false,chod:'prawidlowy',strona:'L'},czucie:{wzor:null,mod:'oba'},lampa:{kf:false},dno:{tarcza:'prawidlowa'},
  lp:{masa:false,cisnienie:'prawidłowe',plyn:'przejrzysty i bezbarwny',upust:false}};
 function BED(k){const b=(C().bed||{})[k],d=BED0[k];return d&&typeof d==='object'?{...d,...(b||{})}:(b!==undefined?b:d)}
-const coop=()=>{const [E,V,M]=gcsParts(s.gcsF);return M===6&&V>=4};
+const coop=()=>{const [E,V,M]=gcsParts(bG());return M===6&&V>=4};
 const BK={bg:'#14142a',ink:'#000000',sk:'#e2b496',sk2:'#c08a70',sk3:'#8a5a48',lid:'#d6a38c',wh:'#f2f2e4',ir:'#6b4a32',ir2:'#3b2a1f',ye:'#ffd800',cy:'#40e0ff',gr:'#3cff5a',rd:'#d4141a',rd2:'#9a1a1e',or:'#bd6b38',or2:'#9c5a2a',disc:'#f4cc8c',gy:'#585878',gy2:'#9090a8',gy3:'#c8c8d4',ice:'#c7d4da',ice2:'#9fd4e0',br:'#c4803e',dk:'#2e2e4e',hair:'#3b2a1f',pink:'#ff5a4e',ochre:'#e0a85e'};
 function pr(c,col,x,y,w,h){c.fillStyle=col;c.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))}
 function pell(c,col,cx,cy,rx,ry){c.fillStyle=col;cx=Math.round(cx);cy=Math.round(cy);rx=Math.round(rx);ry=Math.round(ry);for(let dy=-ry;dy<=ry;dy++){const w=Math.round(rx*Math.sqrt(Math.max(0,1-(dy*dy)/(ry*ry||1))));c.fillRect(cx-w,cy+dy,2*w+1,1)}}
 function ptxt(c,t,x,y,col){c.font='14px VT323';c.fillStyle=col||BK.cy;c.fillText(t,x,y)}
 const stn=x=>x==='L'?'lewej':'prawej',cap1=t=>t[0].toUpperCase()+t.slice(1);
 /* wynik badania ujawniony w okienku: wpis do karty, dziennika i dymka pod pacjentem */
-function bedDone(msg,key,val,bad){if(key)note(key,val||msg);s.say={t:msg,bad:!!bad};log(msg.slice(0,40)+(msg.length>40?'…':''),bad?'bad':'ok');const e=$('anT');if(e)e.textContent=msg}
+function bedDone(msg,key,val,bad){if(BCTX){BCTX.done(msg,key,val,bad);return}if(key)note(key,val||msg);s.say={t:msg,bad:!!bad};log(msg.slice(0,40)+(msg.length>40?'…':''),bad?'bad':'ok');const e=$('anT');if(e)e.textContent=msg}
 /* oko z bliska: gałka, tęczówka przesunięta o (ix,iy), powieka zakrywa górną część (lid 0..1) */
 function eyeDraw(c,cx,cy,rx,ry,ix,iy,ir,pp,lid){pell(c,BK.wh,cx,cy,rx,ry);pell(c,BK.ir,cx+ix,cy+iy,ir,ir);pell(c,BK.ir2,cx+ix,cy+iy,ir-2,ir-2);pell(c,BK.ink,cx+ix,cy+iy,pp,pp);pr(c,BK.wh,cx+ix-3,cy+iy-3,2,2);
  const ly=cy-ry+Math.round(lid*2*ry);
@@ -803,7 +809,7 @@ function popupFN(sd){const m=BED('mozdzek'),d=(m.pn||{})[sd]||0,co=coop(),Sd=sd=
 function popupGait(){const m=BED('mozdzek'),lp=BED('lp');
  if(!coop())return 'Chory nie spełnia poleceń: chodu i próby Romberga nie ocenisz.';
  if(m.chod==='niemozliwy')return 'W tym stanie chory nie wstaje do oceny chodu. Wróć do tego, gdy stan na to pozwoli.';
- const tapT=s.flags.tapT,tap=lp.upust&&tapT!==undefined&&s.t-tapT>=120,early=lp.upust&&tapT!==undefined&&!tap;
+ const tapT=bS().flags.tapT,tap=lp.upust&&tapT!==undefined&&bS().t-tapT>=120,early=lp.upust&&tapT!==undefined&&!tap;
  const ty=tap&&m.chod==='magnetyczny'?'poprawa':m.chod;
  const P={prawidlowy:{st:14,sp:4,jit:0,v:22},ataktyczny:{st:11,sp:9,jit:5,v:13},magnetyczny:{st:4,sp:7,jit:1,v:6,drag:1},poprawa:{st:9,sp:5,jit:1,v:12},niedowladny:{st:9,sp:4,jit:1,v:10,circ:1}}[ty]||{st:14,sp:4,jit:0,v:22};
  const T={prawidlowy:'Chód prawidłowy, po linii pewnie.',ataktyczny:'Chód na szerokiej podstawie, chwiejny, chory zbacza z linii: chód ataktyczny.',magnetyczny:'Drobne, szurające kroki na szerokiej podstawie, stopy jakby przyklejone do podłogi: chód magnetyczny.',
@@ -822,7 +828,7 @@ function popupGait(){const m=BED('mozdzek'),lp=BED('lp');
  return null}
 
 /* IGŁA I KAMERTON: gracz bada punkty na ciele, sam rysuje mapę zaburzeń i nazywa jej typ */
-function popupSens(){const cz=BED('czucie'),V=gcsParts(s.gcsF)[1];if(V<4)return 'Chory nie współpracuje: czucia nie ocenisz, zostaje reakcja na ból.';
+function popupSens(){const cz=BED('czucie'),V=gcsParts(bG())[1];if(V<4)return 'Chory nie współpracuje: czucia nie ocenisz, zostaje reakcja na ból.';
  const W=120,H=160,mk=document.createElement('canvas');mk.width=W;mk.height=H;const mc=mk.getContext('2d');
  const PARTS=[[1,0,'e',60,14,9,10],[2,0,'r',56,23,8,5],[3,0,'r',42,28,36,26],[4,0,'r',44,54,32,24],[5,0,'r',54,78,12,10],[6,1,'r',32,30,9,30],[6,2,'r',79,30,9,30],[7,1,'r',30,60,9,24],[7,2,'r',81,60,9,24],[8,1,'e',34,90,5,6],[8,2,'e',86,90,5,6],
   [9,1,'r',44,78,10,36],[9,2,'r',66,78,10,36],[10,1,'r',45,114,9,30],[10,2,'r',66,114,9,30],[11,1,'r',42,144,12,6],[11,2,'r',66,144,12,6]];
@@ -889,22 +895,22 @@ function popupLP(){const lp=BED('lp');let ph='place',dep=0,pop=0,ix=0,drip=0,man
    if(ev==='down'&&ph==='place'){const sp=SP.find(q=>Math.abs(q[1]-st.x)<10);if(!sp)return;if(sp[0]==='L2/L3'){say_('Za wysoko: u części dorosłych rdzeń kręgowy kończy się na tym poziomie. Kłuj na linii grzebieni biodrowych albo poziom niżej: L3/L4 lub L4/L5.');return}
     ix=sp[1];ph='needle';say_(`Poziom ${sp[0]}. Wkłuwaj igłę: przytrzymaj przycisk myszy. Puść, gdy poczujesz „pyknięcie” przy przejściu przez więzadło żółte i oponę.`);return}
    if(ev==='up'&&ph==='needle'){if(dep<40){say_('Za płytko: igła jest jeszcze w więzadłach. Wkłuwaj dalej.');return}
-    ph='in';advance(10);
+    ph='in';bAdv(10);
     if(lp.masa){ph='done';s.gcsF=Math.max(3,s.gcsF-2.5);s.minGcs=Math.min(s.minGcs,s.gcsF);mistake('Punkcja lędźwiowa przy efekcie masy w czaszce: upust płynu z kanału kręgowego zwiększa różnicę ciśnień i może wgłobić mózg. Gdy TK pokazuje efekt masy albo podejrzewasz wzmożone ciśnienie śródczaszkowe, punkcji się nie robi.',4,'Punkcja przy efekcie masy');
      bedDone('Po kilku kroplach płynu chory gwałtownie się pogarsza: spada przytomność, poszerza się źrenica. To wgłobienie. Igła wyjęta.','Punkcja lędźwiowa','powikłana wgłobieniem',1);return}
     say_('Płyn kapie. Na manometrze odczytaj ciśnienie otwarcia, potem pobierz płyn albo upuść 40 ml.');return}
-   if(ev==='pob'&&ph==='in'&&!took){took=1;advance(5);bedDone(`Ciśnienie otwarcia ${lp.cisnienie}. Płyn ${lp.plyn}. Próbki do laboratorium: cytoza, białko, glukoza, w razie potrzeby posiew i badania swoiste.`,'Punkcja lędźwiowa',`ciśnienie ${lp.cisnienie}; płyn ${lp.plyn}`);return}
-   if(ev==='ups'&&ph==='in'){if(s.flags.tapT!==undefined){say_('Test upustowy już wykonany.');return}s.flags.tapT=s.t;advance(10);bedDone(`Upuszczono 40 ml płynu (ciśnienie otwarcia ${lp.cisnienie}). Chód oceń ponownie po kilku godzinach: poprawa nie zawsze przychodzi od razu.`,'Test upustowy','upuszczono 40 ml o '+fmt(s.t))}
+   if(ev==='pob'&&ph==='in'&&!took){took=1;bAdv(5);bedDone(`Ciśnienie otwarcia ${lp.cisnienie}. Płyn ${lp.plyn}. Próbki do laboratorium: cytoza, białko, glukoza, w razie potrzeby posiew i badania swoiste.`,'Punkcja lędźwiowa',`ciśnienie ${lp.cisnienie}; płyn ${lp.plyn}`);return}
+   if(ev==='ups'&&ph==='in'){if(bS().flags.tapT!==undefined){say_('Test upustowy już wykonany.');return}bS().flags.tapT=bS().t;bAdv(10);bedDone(`Upuszczono 40 ml płynu (ciśnienie otwarcia ${lp.cisnienie}). Chód oceń ponownie po kilku godzinach: poprawa nie zawsze przychodzi od razu.`,'Test upustowy','upuszczono 40 ml o '+fmt(bS().t))}
    if((ev==='pob'||ev==='ups')&&ph!=='in')say_('Najpierw wybierz poziom i wkłuj igłę do przestrzeni z płynem.')});
  return null}
 
 /* generyczne badania: używane, gdy przypadek nie definiuje własnego klucza w exam */
 const BEDX={
  'palec:oczy':()=>popupEyes(),'palec:twarz':()=>popupFace(),'palec:dlonP':()=>popupFN('P'),'palec:dlonL':()=>popupFN('L'),'palec:stopaP':()=>popupGait(),'palec:stopaL':()=>popupGait(),
- 'latarka:oczy':()=>{const o=BED('oczy');popupPupils({horner:o.horner,argyll:o.argyll});note('Źrenice',o.argyll?'Argyll Robertson':o.horner?'zespół Hornera '+(o.horner==='L'?'L':'P'):'równe, reagują');return null},
+ 'latarka:oczy':()=>{const o=BED('oczy');popupPupils({horner:o.horner,argyll:o.argyll});(BCTX?(k,v)=>BCTX.done('',k,v):note)('Źrenice',o.argyll?'Argyll Robertson':o.horner?'zespół Hornera '+(o.horner==='L'?'L':'P'):'równe, reagują');return null},
  'lod:oczy':()=>popupIce(),'wziernik:oczy':()=>popupFundus(),'lampa:oczy':()=>popupSlit(),
  'igla:*':()=>popupSens(),
- 'punkcja:*':()=>{if(BED('lp').masa&&D().warn&&!s.f.lpw){warn('Zastanów się. U tego chorego w czaszce jest efekt masy. Punkcja lędźwiowa może wtedy wgłobić mózg.',()=>{s.f.lpw=1;popupLP()},'Kłuj mimo to');return null}popupLP();return null}};
+ 'punkcja:*':()=>{if(BED('lp').masa&&D().warn&&!bS().f.lpw){warn('Zastanów się. U tego chorego w czaszce jest efekt masy. Punkcja lędźwiowa może wtedy wgłobić mózg.',()=>{bS().f.lpw=1;popupLP()},'Kłuj mimo to');return null}popupLP();return null}};
 /* ======================= PRZYPADKI ======================= */
 /* Każdy przypadek łamie jakiś nawyk z innego: nie ma jednego algorytmu. */
 const lat=n=>n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14)?'lata':'lat';
@@ -1329,7 +1335,7 @@ tumor:{n:'Pierwszy napad',sub:'Guz mózgu · tryb planowy · średni',par:140,
 };
 /* przypadki zapowiedziane w menu */
 const CASE_SOON=[];
-const C=()=>CASES[s.cid];
+const C=()=>BCTX?BCTX.c:CASES[s.cid];
 
 /* ======================= ZLECENIA, OBRAZY, DECYZJE ======================= */
 function order(id,force){const c=C(),o=c.ord.find(x=>x.id===id);if(!o)return;if(o.img&&s.ord[id]){openLB(o.img);return}if(s.ord[id])return;
@@ -1709,7 +1715,7 @@ function render(){$('menu').hidden=screen!=='menu';$('game').hidden=screen!=='ga
  if(screen==='menu'){renderMenu();return}
  if(screen==='kruk'){renderKruk();return}
  if(s.scene==='er')renderER();else if(s.scene==='or')renderOR();else if(s.scene==='icu')renderICU();else renderEnd();if(s.scene==='end')mentorCard();vitals();sideUI()}
-function renderMenu(){sceneCv('heroArt','scene_hall');if($('kcases'))$('kcases').innerHTML=Object.values(window.PRZYPADKI_D||{}).map((P,i)=>`<button class="btn case" data-kcase="${P.id}"><span class="num">D${i+1}</span><span><b>${P.tytul}</b><span>przypadek detektywistyczny (w budowie): rozmowy, wizyta domowa, tablica</span></span><em></em></button>`).join('');if($('kBest'))$('kBest').textContent=save.kruk?'rekord: '+save.kruk+' pkt':'nowy';$('diffs').innerHTML=Object.entries(DIFF).map(([k,d])=>`<button class="btn diff" data-diff="${k}" aria-pressed="${k===diff}"><b>${d.n}</b><span>${d.d}</span></button>`).join('');
+function renderMenu(){sceneCv('heroArt','scene_hall');if($('kcases'))$('kcases').innerHTML=Object.values(window.PRZYPADKI_D||{}).map((P,i)=>`<button class="btn case" data-kcase="${P.id}"><span class="num">D${i+1}</span><span><b>${P.tytul}</b><span>${P.sub||'przypadek detektywistyczny'}</span></span><em>${(save.kd||{})[P.id]!=null?'rekord: '+save.kd[P.id]+' pkt':'nowy'}</em></button>`).join('');if($('kBest'))$('kBest').textContent=save.kruk?'rekord: '+save.kruk+' pkt':'nowy';$('diffs').innerHTML=Object.entries(DIFF).map(([k,d])=>`<button class="btn diff" data-diff="${k}" aria-pressed="${k===diff}"><b>${d.n}</b><span>${d.d}</span></button>`).join('');
  const B=save.best,bst=k=>typeof B==='object'&&B?B[k]:k==='edh'?B:null;
  $('cases').innerHTML=Object.entries(CASES).map(([k,c],i)=>`<button class="btn case" data-case="${k}"><span class="num">${i+1}</span><span><b>${c.n}</b><span>${c.sub}</span></span><em>${bst(k)!=null?'rekord: '+bst(k)+' pkt':'nowy'}</em></button>`).join('')+CASE_SOON.map((c,i)=>`<button class="btn case" disabled><span class="num">${Object.keys(CASES).length+i+1}</span><span><b>${c[0]}</b><span>w przygotowaniu: ${c[1]}</span></span><em></em></button>`).join('');}
 
@@ -1744,7 +1750,8 @@ function kW(eid,h){const e=K.ev[eid];if(e.za||e.pr||(!e.obj&&!e.only))return (e.
 const kAllEv=()=>[...K.box,...Object.values(K.pins).flatMap(p=>[...p.za,...p.pr])];
 function kWhere(eid){for(const [h,p] of Object.entries(K.pins)){if(p.za.includes(eid))return [h,'za'];if(p.pr.includes(eid))return [h,'pr']}return null}
 function kUnpin(eid){const w=kWhere(eid);if(w){const a=K.pins[w[0]][w[1]];a.splice(a.indexOf(eid),1)}else{const i=K.box.indexOf(eid);if(i>=0)K.box.splice(i,1)}}
-function kPin(eid,h,side){if(!K.pins[h])return;kUnpin(eid);K.pins[h][side].push(eid);K.sel=null;SND.play('tock');kCheckOlsn()}
+function kPin(eid,h,side){if(!K.pins[h])return;kUnpin(eid);K.pins[h][side].push(eid);K.sel=null;SND.play('tock');
+ if(K.P&&KD().hint){const b=kBad().find(x=>x[0]===eid);if(b){const e=K.ev[eid];K.say=`Hm. „${e.t}” ${b[2]==='za'?'za hipotezą':'przeciw hipotezie'} „${hypName(h)}”? ${e.pul||'Zastanów się, czy ten dowód naprawdę tak działa.'}`}}kCheckOlsn()}
 function kToBox(eid){kUnpin(eid);K.box.push(eid);K.sel=null}
 function kAddHyp(id){if(!id||K.hyps.some(x=>x.id===id))return;if(K.hyps.length>=5){K.say='Pięć hipotez naraz to już nie tablica, tylko lista zakupów. Skreśl albo zdejmij którąś.';return}K.hyps.push({id,x:false});K.pins[id]={za:[],pr:[]};SND.play('pick')}
 function kDelHyp(id){const p=K.pins[id];if(p)[...p.za,...p.pr].forEach(e=>K.box.push(e));delete K.pins[id];K.hyps=K.hyps.filter(x=>x.id!==id)}
@@ -1768,10 +1775,10 @@ function kBrief(){if(K.done)return;K.briefs++;const d0=K.day;kHours(1);const ev=
  {const b=best(cand.filter(h=>CHB[h]&&['zakazenia','toksyny'].includes(CHB[h].kategoria)));
   P.push({who:'lis',h:b&&b[0],t:b?`A pytał ktoś o zwierzęta, jedzenie i wyjazdy? Stawiam na ${hypName(b[0])}. Pasuje ${why(b[0])||'więcej, niż się wydaje'}.`:'Nie widzę tu niczego zakaźnego ani zatrucia. Co mnie, przyznaję, trochę martwi.'})}
  K.props=P;K.chess++;if(K.day===d0)K.say=KRUK_LINES[(K.briefs)%KRUK_LINES.length];render()}
-function kHours(n){K.h-=n;if(K.h<=0){K.day++;K.h=8;if(K.P){const Dn=(K.P.dni||{})[K.day];if(Dn){K.say=Dn.t;(Dn.daje||[]).forEach(e=>kGive(e))}else K.say='Nowy dzień. Chory bez większych zmian, ale czas leci.';return}const nx=K.later.shift();if(nx){const id='e'+(Object.keys(K.ev).length+1);K.ev[id]={...nx,nowy:true};K.box.push(id);K.say=`Nowy dzień. W nocy pojawił się nowy objaw: ${nx.t.toLowerCase()}.`}else K.say='Nowy dzień. Chory bez większych zmian, ale czas leci.'}}
+function kHours(n){K.h-=n;K.min=(K.min||0)+n*60;if(K.h<=0){K.day++;K.h=K.P?KD().h:8;if(K.P){const Dn=(K.P.dni||{})[K.day];if(Dn){K.say=Dn.t;(Dn.daje||[]).forEach(e=>kGive(e))}else K.say='Nowy dzień. Chory bez większych zmian, ale czas leci.';return}const nx=K.later.shift();if(nx){const id='e'+(Object.keys(K.ev).length+1);K.ev[id]={...nx,nowy:true};K.box.push(id);K.say=`Nowy dzień. W nocy pojawił się nowy objaw: ${nx.t.toLowerCase()}.`}else K.say='Nowy dzień. Chory bez większych zmian, ale czas leci.'}}
 function kFinal(id){if(K.done)return;const ok_=id===K.dz,bad=kBad();let pts=0;
  if(ok_)pts=Math.max(10,100+(K.olsn?50:0)-10*K.briefs-15*bad.length-(K.struckDz?30:0)-20*(K.day-1)-(K.help?25:0));
- K.done={id,ok:ok_,pts,bad:bad.length};if(ok_){save.kruk=Math.max(save.kruk||0,pts);persist()}render();scrollTo(0,0)}
+ K.done={id,ok:ok_,pts,bad:bad.length,stage:K.P?'leczenie':'epilog'};if(ok_&&!K.P){save.kruk=Math.max(save.kruk||0,pts);persist()}render();scrollTo(0,0)}
 /* scena gabinetu: tablica odzwierciedla stan, Kruk z termosem, szachownica, rezydenci na odprawie */
 function kScene(c,o={}){pr(c,'#0f3c3c',0,0,320,120);pr(c,'#116466',0,0,320,4);pr(c,'#3b2a1f',0,98,320,22);pr(c,'#2e2e4e',0,98,320,1);
  pr(c,'#000000',236,10,46,40);pr(c,'#14142a',238,12,42,36);pr(c,'#c8c8d4',266,18,5,5);pr(c,'#585878',258,12,2,36);pr(c,'#585878',238,29,42,2);
@@ -1787,14 +1794,19 @@ function kLoop(){if(kLoopOn)return;kLoopOn=true;let lt=performance.now();const f
   kT+=Math.min(.1,(ts-lt)/1000);lt=ts;const c=cv.getContext('2d');c.imageSmoothingEnabled=false;kScene(c,{t:kT});requestAnimationFrame(f)};requestAnimationFrame(f)}
 function kCard(eid,pinned){const e=K.ev[eid],src={objaw:'objaw',wywiad:'wywiad, ślad'}[e.src]||e.src;return `<button class="evc${K.sel===eid?' sel':''}${e.nowy?' nowy':''}" data-ev="${eid}"${pinned?' data-pinned="1"':''} aria-pressed="${K.sel===eid}"><span class="src">${src}${e.nowy?' · nowy':''}</span>${e.t}</button>`}
 function renderKruk(){const el=$('kruk');if(!K){kruNew();return}
- if(K.done){const D=CHB[K.dz],d=K.done;el.innerHTML=`<div class="kk1"><div class="panel"><div class="ttl" style="background:${d.ok?'var(--gr)':'var(--ye)'}"><span>${d.ok?'ROZPOZNANIE TRAFNE':'ROZPOZNANIE CHYBIONE'}</span><span>${d.ok?d.pts+' pkt':'0 pkt'}</span></div><div class="pb">
+ if(K.done&&K.done.stage==='leczenie'){const P=K.P,d=K.done,L=K.lOrd||(K.lOrd=shuf(P.leczenie.map(x=>x.id)));el.innerHTML=`<div class="kk1"><div class="panel"><div class="ttl"><span>LECZENIE</span><span>rozpoznanie: ${hypName(d.id)}</span></div><div class="pb">
+  <p>${P.pacjent.n} czeka na decyzję. Zaznacz wszystko, co zlecasz, i niczego ponad to. Bez dawek: wystarczy nazwa leczenia.</p>
+  <div class="klec">${L.map(id=>{const x=P.leczenie.find(y=>y.id===id);return `<label><input type="checkbox" data-kle="${x.id}"> ${x.t}${x.op?' <span class="mut">(operacja)</span>':''}</label>`}).join('')}</div>
+  <div class="row"><button class="btn pri" id="kTreat">Zatwierdź leczenie</button></div></div></div></div>`;return}
+ if(K.done){const D=CHB[K.dz],d=K.done,tr=d.tr;el.innerHTML=`<div class="kk1"><div class="panel"><div class="ttl" style="background:${d.ok?'var(--gr)':'var(--ye)'}"><span>${d.ok?'ROZPOZNANIE TRAFNE':'ROZPOZNANIE CHYBIONE'}</span><span>${d.ok?d.pts+' pkt':'0 pkt'}</span></div><div class="pb">
   <p>${d.ok?`Postawiłeś rozpoznanie: <b>${D.nazwa}</b>.`:`Postawiłeś: <b>${hypName(d.id)}</b>. Chory miał: <b>${D.nazwa}</b>.`} Dni: ${K.day}. Odprawy: ${K.briefs}. Błędnie przypięte dowody: ${d.bad}.${K.olsn?' Olśnienie: tak (+50).':''}${K.struckDz?' Skreśliłeś po drodze właściwą hipotezę (−30).':''}${K.help?' Rozpoznanie podsunął zespół (−25).':''}</p>
+  ${d.epi?`<h4>Epilog</h4><p>${d.epi}</p>`:''}${tr?`<h4>Twoje leczenie</h4><ul>${K.P.leczenie.filter(x=>d.lecz.includes(x.id)||x.ok>0).map(x=>`<li class="${x.ok<0?'lbad':d.lecz.includes(x.id)?(x.ok>0?'lok':''):'lbad'}">${d.lecz.includes(x.id)?'✓':'✗ brak:'} ${x.t}${x.ok<0||!d.lecz.includes(x.id)?' — '+x.wyj:''}</li>`).join('')}</ul>${tr.req.length?`<p class="lbad">Zabrakło przed decyzją: ${tr.req.map(e=>'„'+K.ev[e].t+'”').join(', ')}.</p>`:''}${K.harm?`<p class="lbad">Zbędne badania inwazyjne albo szkodliwe: −${5*K.harm} pkt.</p>`:''}`:''}
   <p>${D.skrot}</p><h4>Leczenie</h4><ul>${D.leczenie.dobre.map(x=>`<li>${x}</li>`).join('')}</ul><h4>Pułapki</h4><ul>${D.pulapki.map(x=>`<li>${x}</li>`).join('')}</ul>
   ${kBad().length?`<h4>Błędy na tablicy</h4><ul>${kBad().map(b=>`<li>„${K.ev[b[0]].t}” ${b[2]==='za'?'za hipotezą':'przeciw hipotezie'} „${hypName(b[1])}”${K.ev[b[0]].pul?': '+K.ev[b[0]].pul:''}</li>`).join('')}</ul>`:''}<h4>Źródła</h4><ul>${[...D.zrodla,...((K.P&&K.P.zrodla)||[])].filter((z,i,a)=>a.findIndex(y=>y.url===z.url)===i).map(z=>`<li><a href="${z.url}" target="_blank" rel="noopener">${z.tytul}</a> (${z.wydawca})</li>`).join('')}</ul>
   <div class="row"><button class="btn" data-encn="${D.nazwa}">Hasło w encyklopedii</button><button class="btn pri" id="kNew">${K.P?'Jeszcze raz':'Nowe ćwiczenie'}</button><button class="btn" id="kMenu">Menu</button></div></div></div></div>`;return}
  const opts=[...Object.keys(CHB),...Object.keys(INNE)].sort((a,b)=>hypName(a).localeCompare(hypName(b),'pl')).map(id=>`<option value="${id}">${hypName(id)}</option>`).join('');
  el.innerHTML=`<div class="kk"><div class="kmain">
-  <div class="panel"><div class="ttl"><span>TABLICA RÓŻNICOWA</span><span>dzień ${K.day} · zostało ${K.h} h dyżuru</span></div><div class="pb">
+  <div class="panel"><div class="ttl"><span>TABLICA RÓŻNICOWA</span><span>dzień ${K.day} · zostało ${kH()} dyżuru</span></div><div class="pb">
    <div class="board" id="board">${K.hyps.length?K.hyps.map(h=>`<div class="hyp${h.x?' x':''}"><h4>${hypName(h.id)}</h4><div class="hb"><button class="btn" data-khs="${h.id}">${h.x?'Przywróć':'Skreśl'}</button><button class="btn" data-khd="${h.id}" title="Zdejmij z tablicy">Zdejmij</button>${ENC.some(e=>e[1]===hypName(h.id))?`<button class="btn" data-encn="${hypName(h.id)}">Hasło</button>`:''}<button class="btn pri" data-khf="${h.id}">To jest to</button></div>
     <div class="dz za" data-dz="${h.id}:za" role="button" tabindex="0" aria-label="Za hipotezą ${hypName(h.id)}"><span class="dzl">ZA</span>${K.pins[h.id].za.map(e=>kCard(e,1)).join('')}</div>
     <div class="dz pr" data-dz="${h.id}:pr" role="button" tabindex="0" aria-label="Przeciw hipotezie ${hypName(h.id)}"><span class="dzl">PRZECIW</span>${K.pins[h.id].pr.map(e=>kCard(e,1)).join('')}</div></div>`).join(''):'<p class="mut" style="color:#14142a">Tablica jest pusta. Przypnij pierwszą hipotezę poniżej.</p>'}</div>
@@ -1803,7 +1815,7 @@ function renderKruk(){const el=$('kruk');if(!K){kruNew();return}
   </div><div class="kside">
   <div class="panel"><div class="ttl"><span>GABINET DOC. IGNACEGO KRUKA</span></div><canvas id="kcv" width="320" height="120" aria-label="Gabinet: Kruk z termosem, tablica, szachownica i trójka rezydentów"></canvas><div class="pb"><p class="ksay"><b>Kruk:</b> ${K.say}</p></div></div>
   <div class="panel"><div class="ttl"><span>SKRZYNKA DOWODÓW</span><span>${K.box.length}</span></div><div class="pb box dz" data-dz="box">${K.box.map(e=>kCard(e)).join('')||'<p class="mut">Pusta: wszystko jest na tablicy.</p>'}</div></div>
-  ${K.P?`<div class="panel"><div class="ttl"><span>ŚLEDZTWO</span><span>${K.P.tytul}</span></div><div class="pb kinv">${Object.entries(K.P.osoby).map(([k,o])=>`<button class="btn" data-ktalk="${k}">Rozmowa: ${o.n} <span class="mut">(${o.rola})</span></button>`).join('')}${K.P.wizyta?`<button class="btn" data-kvisit="1">Wizyta domowa: ${K.P.wizyta.n.split(':')[0]} ${K.visitedDay===K.day?'(już tu dziś byłeś)':'('+K.P.wizyta.h+' h)'}</button>`:''}<p class="mut" style="margin:4px 0 0">Każde nowe pytanie zajmuje kwadrans, przedstawienie dowodu też.</p></div></div>`:''}
+  ${K.P?`<div class="panel"><div class="ttl"><span>ŚLEDZTWO</span><span>${K.P.tytul}</span></div><div class="pb kinv">${Object.entries(K.P.osoby).map(([k,o])=>`<button class="btn" data-ktalk="${k}">Rozmowa: ${o.n} <span class="mut">(${o.rola})</span></button>`).join('')}${K.P.wizyta?`<button class="btn" data-kvisit="1">Wizyta domowa: ${K.P.wizyta.n.split(':')[0]} ${K.visitedDay===K.day?'(już tu dziś byłeś)':'('+K.P.wizyta.h+' h)'}</button>`:''}<button class="btn" data-kbed="1">Badanie przy łóżku (kwadrans za badanie)</button>${K.P.zlecenia?`<div class="lbl" style="margin:6px 0 0">ZLECENIA</div>${Object.entries(K.P.zlecenia).map(([k,z])=>`<button class="btn${K.ordered[k]?' done':''}" data-kord="${k}"${K.ordered[k]?' disabled':''}>${K.ordered[k]?'✓ ':''}${z.n} (${z.h} h)</button>`).join('')}`:''}<p class="mut" style="margin:4px 0 0">Każde nowe pytanie zajmuje kwadrans, przedstawienie dowodu też.</p></div></div>`:''}
   <div class="panel"><div class="ttl"><span>PACJENT</span>${K.P?`<span>${K.P.pacjent.n}, ${K.P.pacjent.wiek} ${lat(K.P.pacjent.wiek)}</span>`:''}</div><div class="pb"><p style="margin:0">${K.intro}</p></div></div>
   <div class="panel"><div class="ttl"><span>ODPRAWA</span><span>${K.briefs}</span></div><div class="pb">${K.props.map(p=>`<div class="rez"><canvas data-rspr="${p.who}" width="48" height="64"></canvas><div><b style="color:${REZ[p.who].col}">${REZ[p.who].n}</b> <span class="mut">${REZ[p.who].r}</span><p>${p.t}</p>${p.h&&!K.hyps.some(x=>x.id===p.h)?`<button class="btn" data-kprop="${p.h}">Przypnij: ${hypName(p.h)}</button>`:''}</div></div>`).join('')||'<p class="mut" style="margin:0">Zwołaj zespół, gdy utkniesz. Każdy z trojga rezydentów myśli inaczej i każdy czasem się myli.</p>'}
    <div class="row" style="flex-wrap:wrap"><button class="btn pri" id="kBrief">Odprawa (1 h)</button><button class="btn" id="kNew">${K.P?'Od nowa':'Nowe ćwiczenie'}</button><button class="btn" id="kMenu">Menu</button></div></div></div>
@@ -1813,12 +1825,12 @@ function renderKruk(){const el=$('kruk');if(!K){kruNew();return}
 /* ---------- etap 14: przypadki z danych, rozmowy, przedstawianie dowodów, wizyta domowa ---------- */
 const PD=window.PRZYPADKI_D||{};
 function kruStart(cid){const P=PD[cid];if(!P)return;const ev={};for(const [k,e] of Object.entries(P.dowody))ev[k]={...e};
- K={cid,P,dz:P.dz,ev,later:[],box:Object.keys(P.dowody).filter(k=>P.dowody[k].start),intro:P.intro+' '+P.kruk,zrodla:P.zrodla,hyps:[],pins:{},sel:null,day:1,h:8,briefs:0,props:[],help:false,struckDz:false,olsn:false,done:null,say:KRUK_LINES[0],chess:0,flags:{},asked:{},shown:{},visitedDay:0};
- screen='kruk';render();scrollTo(0,0)}
+ K={cid,P,dz:P.dz,ev,later:[],box:Object.keys(P.dowody).filter(k=>P.dowody[k].start),intro:P.intro+' '+P.kruk,zrodla:P.zrodla,hyps:[],pins:{},sel:null,day:1,diff,h:KDIFF[diff].h,min:0,ordered:{},harm:0,briefs:0,props:[],help:false,struckDz:false,olsn:false,done:null,say:KRUK_LINES[0],chess:0,flags:{},asked:{},shown:{},visitedDay:0};
+ screen='kruk';BCTX=null;render();scrollTo(0,0);kAdmission()}
 /* nowy dowód trafia do skrzynki (raz); zwraca true, gdy był nowy */
 function kGive(id){if(!id||!K.ev[id]||kAllEv().includes(id))return false;K.ev[id].nowy=true;K.box.push(id);return true}
 function kTalkView(pid,N,extra){const O=K.P.osoby[pid],known=kAllEv();
- $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>ROZMOWA: ${O.n.toUpperCase()}</span><span>${O.rola} · dzień ${K.day}, zostało ${K.h} h</span></div><div class="pb">
+ $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>ROZMOWA: ${O.n.toUpperCase()}</span><span>${O.rola} · dzień ${K.day}, zostało ${kH()}</span></div><div class="pb">
   <p class="tsay"><b>${O.n}:</b> „${N.t}”</p>${extra?`<p class="tgot">${extra}</p>`:''}
   <div class="topt">${(N.op||[]).filter(o=>!o.wym||K.flags[o.wym]||known.includes(o.wym)).map((o,i)=>`<button class="btn${K.asked[pid+':'+o.do]?' done':''}" data-kop="${i}">${K.asked[pid+':'+o.do]?'✓ ':''}${o.t}</button>`).join('')}</div>
   <details class="tpres"><summary>Przedstaw dowód (${known.length})</summary><div class="tev">${known.map(e=>`<button class="evc" data-kpres="${e}">${K.ev[e].t}</button>`).join('')}</div></details>
@@ -1841,6 +1853,61 @@ function kVisit(){const V=K.P.wizyta;if(K.visitedDay!==K.day){kHours(V.h);K.visi
   if(S){c.font='14px VT323';const w=Math.ceil(c.measureText(S.n).width)+8,x=Math.max(2,Math.min(318-w,st.x-w/2)),y=st.y>44?st.y-24:st.y+16;pr(c,'#000000',x,y,w,14);pr(c,seen[z]?BK.gy2:BK.ye,x,y+13,w,1);ptxt(c,S.n,x+4,y+11,seen[z]?BK.gy3:BK.ye)}},
   (ev,st)=>{if(ev!=='down')return;const z=hitAt(V.hit,st.x,st.y),S=z&&V.strefy[z];if(!S)return;seen[z]=1;let t=S.t;if(S.daje&&kGive(S.daje))t+=` Nowy dowód w skrzynce: „${K.ev[S.daje].t}”.`;$('anT').textContent=t;SND.play('click')});
  function cv_cursor(S){const cv=$('anc');if(cv)cv.style.cursor=S?'pointer':'default'}}
+/* ---------- etap 15: przyjęcie, badanie przy łóżku, zlecenia, leczenie, operacja i epilog ---------- */
+/* poziom trudności w trybie detektywa: godziny dyżuru na dzień, podpowiedzi Kruka przy przypinaniu, ostrzeżenia przed szkodliwym leczeniem */
+const KDIFF={nauka:{h:10,hint:true,warn:true},rez:{h:8,hint:false,warn:false},spec:{h:6,hint:false,warn:false}};
+const KD=()=>KDIFF[(K&&K.diff)||diff]||KDIFF.rez;
+const kH=()=>{const m=Math.max(0,Math.round(K.h*60));return Math.floor(m/60)+' h'+(m%60?' '+m%60+' min':'')};
+/* kontekst badań przy łóżku: te same okienka co w izbie przyjęć, ale wynik trafia do skrzynki dowodów */
+let BCTX=null;
+const bG=()=>BCTX?BCTX.gcs:s.gcsF,bS=()=>BCTX?BCTX.st:s,bAdv=m=>BCTX?BCTX.adv(m):advance(m);
+function kBedDone(msg,key,val,bad){const P=K.P,map=(P.bedmap||{})[key],txt=String(val||msg||'');let ids=[];
+ if(typeof map==='string')ids=[map];else if(map)ids=Object.entries(map).filter(([sub])=>txt.includes(sub)).map(x=>x[1]);
+ if(!ids.length&&key){const id='b_'+key.toLowerCase().replace(/[^a-ząćęłńóśźż0-9]+/g,'_');if(!K.ev[id])K.ev[id]={t:cap1(key)+': '+(txt.length<70?txt:(msg||txt).split(/[.:]/)[0]),src:'badanie przy łóżku'};ids=[id]}
+ const got=ids.filter(id=>kGive(id));const e=$('anT');if(e)e.textContent=(msg||'')+(got.length?' Nowy dowód w skrzynce: '+got.map(id=>`„${K.ev[id].t}”`).join(', ')+'.':'')}
+const KREG=[['glowa','głowa'],['oczy','oczy'],['twarz','twarz'],['szyja','szyja'],['klatka','klatka piersiowa'],['dlonP','prawa dłoń'],['dlonL','lewa dłoń'],['kolanoP','prawe kolano'],['kolanoL','lewe kolano'],['stopaP','prawa stopa'],['stopaL','lewa stopa'],['plecy','plecy']];
+const KTOOLS=['glos','reka','latarka','mlotek','steto','palec','lod','igla','wziernik','lampa','punkcja'];
+let kTool='glos';
+function kBed(msg){const P=K.P;K.bst=K.bst||{flags:{},f:{},t:0};
+ BCTX={c:{bed:P.bed||{},exam:{}},gcs:15,st:K.bst,adv:m=>kHours(m/60),done:kBedDone};
+ $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>BADANIE PRZY ŁÓŻKU: ${P.pacjent.n.toUpperCase()}</span><span>dzień ${K.day}, zostało ${kH()}</span></div><div class="pb">
+  <div class="kbed"><canvas id="kbCv" width="320" height="200" aria-label="Pacjent na łóżku"></canvas><div><div class="lbl" style="margin-top:0">NARZĘDZIE</div><div class="kbt">${KTOOLS.map(k=>{const T=ERTOOLS.find(x=>x[0]===k);return `<button class="tb" data-kbt="${k}" aria-pressed="${kTool===k}" title="${T[1]}">${iconImg(k)}<span>${T[1]}</span></button>`}).join('')}</div>
+  <div class="lbl">GDZIE</div><div class="kbr">${KREG.map(r=>`<button class="btn" data-kbr="${r[0]}">${r[1]}</button>`).join('')}</div></div></div>
+  <p id="kbRes" aria-live="polite" style="min-height:2.4em;margin:8px 0">${msg||'Wybierz narzędzie, potem część ciała. Każde badanie to kwadrans dyżuru.'}</p>
+  <div class="row"><button class="btn pri" id="kbX">Wróć do gabinetu</button></div></div>`;openM();
+ const c=$('kbCv').getContext('2d');c.imageSmoothingEnabled=false;pr(c,BK.bg,0,0,320,200);if(ok(P.pacjent.img))c.drawImage(IMG[P.pacjent.img],0,0);
+ $('mbox').querySelectorAll('[data-kbt]').forEach(b=>b.onclick=()=>{kTool=b.dataset.kbt;SND.play('pick');$('mbox').querySelectorAll('[data-kbt]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+ $('mbox').querySelectorAll('[data-kbr]').forEach(b=>b.onclick=()=>kBedAct(b.dataset.kbr));
+ $('kbX').onclick=()=>{closeM();render()}}
+function kBedAct(reg){const P=K.P,k=kTool+':'+reg,tx=(P.exam||{})[k];SND.play('click');kHours(.25);K.bst.t=K.min;
+ if(tx){const o=typeof tx==='string'?{t:tx}:tx;let got='';[].concat(o.daje||[]).forEach(id=>{if(kGive(id))got+=` Nowy dowód w skrzynce: „${K.ev[id].t}”.`});kBed(o.t+got);return}
+ const h=BEDX[k]||BEDX[kTool+':*'];if(!h){kBed('Tym sposobem nic istotnego tu nie stwierdzasz.');return}
+ const r=h({E:4,V:5,M:6,g:15});if(typeof r==='string')kBed(r)}
+/* zlecenia: wynik od razu, ale kosztuje godziny; inwazyjne bez wskazań to szkoda */
+function kOrder(id){const Z=K.P.zlecenia[id];if(!Z||K.ordered[id])return;K.ordered[id]=1;kHours(Z.h||1);if(Z.szkoda){K.harm=(K.harm||0)+Z.szkoda}
+ let got='';[].concat(Z.daje||[]).forEach(e=>{if(kGive(e))got=` Nowy dowód: „${K.ev[e].t}”.`});K.say=`Wynik: ${Z.n}. ${Z.t}${got}`;render()}
+/* rozpoznanie postawione: w przypadku przechodzimy do leczenia, w ćwiczeniu od razu wynik */
+function kTreat(){const L=K.P.leczenie,sel=[...document.querySelectorAll('[data-kle]:checked')].map(x=>x.dataset.kle);
+ const bad=L.filter(x=>x.ok<0&&sel.includes(x.id));
+ if(bad.length&&KD().warn&&!K.warned){K.warned=1;warn(`Kruk zatrzymuje cię w drzwiach: „Na pewno? ${bad[0].wyj}”`,()=>kTreatGo(sel),'Leczę tak mimo to');return}
+ kTreatGo(sel)}
+function kTreatGo(sel){const P=K.P,L=P.leczenie,op=L.find(x=>x.op&&sel.includes(x.id));K.done.lecz=sel;
+ const need=L.filter(x=>x.ok>0),miss=need.filter(x=>!sel.includes(x.id)),bad=L.filter(x=>x.ok<0&&sel.includes(x.id)),req=(P.wymaga||[]).filter(e=>!kAllEv().includes(e));
+ K.done.tr={miss,bad,req,good:need.length-miss.length};
+ if(K.done.ok)K.done.pts=Math.max(0,K.done.pts+10*(need.length-miss.length)-15*miss.length-25*bad.length-20*req.length-5*(K.harm||0));
+ K.done.epi=K.done.ok&&!miss.length&&!bad.length?P.epilog.dobry:P.epilog.zly;K.done.stage='epilog';
+ if(K.done.ok){save.kd=save.kd||{};save.kd[K.cid]=Math.max(save.kd[K.cid]||0,K.done.pts);persist()}
+ if(op&&P.operacja){kOperation(P.operacja,0);return}render();scrollTo(0,0)}
+/* operacja: na razie opowiedziana krok po kroku; procedurę do wykonania rękami dodaje etap 16 */
+function kOperation(O,i){const st=O.kroki[i];$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${i+1}/${O.kroki.length}</span></div><div class="pb"><canvas id="opCv" width="320" height="120" aria-hidden="true"></canvas><p>${st}</p><div class="row"><button class="btn pri" id="opN">${i+1<O.kroki.length?'Dalej':'Zakończ'}</button></div></div>`;openM();
+ const c=$('opCv').getContext('2d');c.imageSmoothingEnabled=false;if(ok('scene_or'))c.drawImage(IMG.scene_or,0,40,320,120,0,0,320,120);else pr(c,'#0f3c3c',0,0,320,120);
+ pr(c,'#000000',0,104,320,16);ptxt(c,'krok '+(i+1)+' z '+O.kroki.length,6,116,BK.ye);
+ $('opN').onclick=()=>{SND.play('click');if(i+1<O.kroki.length)kOperation(O,i+1);else{closeM();render();scrollTo(0,0)}}}
+function kAdmission(){const P=K.P;$('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>PRZYJĘCIE</span><span>${P.pacjent.n}, ${P.pacjent.wiek} ${lat(P.pacjent.wiek)}</span></div><div class="pb">
+ <canvas id="adCv" width="320" height="200" style="width:100%;image-rendering:pixelated" aria-label="Pacjent w izbie przyjęć"></canvas><p>${P.intro}</p><p class="ksay"><b>Kruk:</b> ${P.kruk}</p>
+ <p class="mut">Poziom: ${DIFF[K.diff].n}. Dyżur ma ${KD().h} godzin dziennie.${KD().hint?' Kruk podpowie, gdy przypniesz dowód w złe miejsce.':''}</p><div class="row"><button class="btn pri" id="adGo">Do gabinetu</button></div></div>`;openM();
+ const c=$('adCv').getContext('2d');c.imageSmoothingEnabled=false;pr(c,BK.bg,0,0,320,200);if(ok(P.pacjent.img))c.drawImage(IMG[P.pacjent.img],0,0);
+ $('adGo').onclick=()=>{closeM();render()}}
 /* zdarzenia gabinetu: kliknięcia, przeciąganie wskaźnikiem (mysz, dotyk) i klawiatura */
 function kDropAt(eid,target){if(!target)return false;const z=target.closest('[data-dz]');if(!z)return false;const v=z.dataset.dz;if(v==='box')kToBox(eid);else{const [h,side]=v.split(':');kPin(eid,h,side)}return true}
 function kInit(){const el=$('kruk');
@@ -1849,7 +1916,7 @@ function kInit(){const el=$('kruk');
   if(!b){const z=t.closest('[data-dz]');if(z&&K.sel){kDropAt(K.sel,z);renderKruk()}return}
   if(d.khs){kStrike(d.khs);renderKruk();return}if(d.khd){kDelHyp(d.khd);renderKruk();return}if(d.khf){kFinal(d.khf);return}
   if(d.kprop){kAddHyp(d.kprop);if(d.kprop===K.dz)K.help=true;renderKruk();return}
-  if(b.id==='kAdd'){kAddHyp($('kHyp').value);renderKruk();return}if(b.id==='kBrief'){kBrief();return}if(d.ktalk){kTalk(d.ktalk);return}if(d.kvisit){kVisit();return}if(b.id==='kNew'){K.P?kruStart(K.cid):kruNew();return}if(b.id==='kMenu'){screen='menu';render()}});
+  if(b.id==='kTreat'){kTreat();return}if(d.kbed){kBed();return}if(d.kord){kOrder(d.kord);return}if(b.id==='kAdd'){kAddHyp($('kHyp').value);renderKruk();return}if(b.id==='kBrief'){kBrief();return}if(d.ktalk){kTalk(d.ktalk);return}if(d.kvisit){kVisit();return}if(b.id==='kNew'){K.P?kruStart(K.cid):kruNew();return}if(b.id==='kMenu'){screen='menu';BCTX=null;render()}});
  el.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-dz]')&&K&&K.sel){e.preventDefault();kDropAt(K.sel,e.target);renderKruk()}});
  el.addEventListener('pointerdown',e=>{const b=e.target.closest('.evc');if(!b||!K)return;kDrag={id:b.dataset.ev,x:e.clientX,y:e.clientY,moved:false,g:null,src:b}});
  addEventListener('pointermove',e=>{if(!kDrag)return;if(!kDrag.moved&&Math.hypot(e.clientX-kDrag.x,e.clientY-kDrag.y)>6){kDrag.moved=true;const g=kDrag.src.cloneNode(true);g.className='evc ghost';document.body.appendChild(g);kDrag.g=g;kDrag.src.style.opacity=.35}
