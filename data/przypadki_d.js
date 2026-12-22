@@ -1487,12 +1487,9 @@ window.PRZYPADKI_D = {
   "operacja": {
    "n": "Zastawka komorowo-otrzewnowa",
    "kroki": [
-    "Pan Stanisław podpisuje zgodę. Pani Halina trzyma go za rękę i mówi, że „jakby co, to ona go będzie woziła na wózku do końca świata”.",
-    "Neurochirurg wprowadza cewnik przez niewielki otwór w czaszce do komory bocznej mózgu.",
-    "Cewnik łączy z zastawką ukrytą pod skórą. Zastawka przepuszcza nadmiar płynu, ale nie za dużo.",
-    "Drugi koniec drenu, przeprowadzony pod skórą, trafia do jamy brzusznej, gdzie płyn się wchłania.",
-    "Pan Stanisław budzi się i pyta, czy może już iść do warsztatu. (Ręczne wykonanie tej operacji dojdzie w etapie 16.)"
-   ]
+    "Pan Stanisław podpisuje zgodę. Pani Halina trzyma go za rękę i mówi, że „jakby co, to ona go będzie woziła na wózku do końca świata”."
+   ],
+   "sala": "nph_op"
   },
   "dni": {
    "2": {
@@ -1510,6 +1507,13 @@ window.PRZYPADKI_D = {
     "aktualizacja": "2025-12",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "Congenital Hydrocephalus (A. Sakonju)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-10",
+    "url": "https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/hydrocephalus",
+    "dostep": "2026-12-23"
    }
   ]
  }

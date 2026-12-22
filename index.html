@@ -129,7 +129,8 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 #game{max-width:1760px;margin:0 auto;padding:8px clamp(8px,2vw,18px) 40px}
 .mon{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;background:#000;border:3px solid;border-color:var(--hi) var(--lo) var(--lo) var(--hi);padding:6px 8px;margin-bottom:10px}
 .mon canvas{width:100%;height:72px;display:block}
-.vit{display:flex;gap:6px}
+.vit{display:flex;gap:6px;flex-wrap:wrap}.vit .et b{color:#ffe070}.vit .tp b{color:#b8b8ff}.vit .ic b{color:#ff9cf0}
+.meds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.meds .tb{min-height:52px;font-size:12px}
 .vit div{background:#001008;border:2px solid #0c3a1a;padding:2px 8px;min-width:82px}
 .vit span{font:17px var(--vt);color:#6fa880;display:block;white-space:nowrap}
 .vit b{font:34px/1 var(--vt);display:block;white-space:nowrap}
@@ -279,7 +280,7 @@ function snap(ctx,w,h){let im;try{im=ctx.getImageData(0,0,w,h)}catch(e){return}c
 const IMG={};let artLeft=0;
 const ARTN=['scene_er','scene_hall','scene_or','scene_icu','scene_lecture','scene_lightbox','or_skin','or_skin_hair','or_tex_bone','or_tex_muscle','or_dura','or_flap','or_burrhole','or_burrhole_blood','or_plate','or_raney','or_staple','or_tack','or_clots',
  'anim_pupil_left','anim_pupil_right','anim_penlight','anim_arm_drop','anim_hammer','anim_babinski','anim_plantar_normal','anim_mma_bleed','char_mentor','char_professor','char_nurse','char_anesthetist','char_radiologist','char_vascular','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath'];
-const ICON={dren:'drain',marker:'marker',skalpel:'scalpel',raney:'raney',haki:'retractor',perf:'perforator',krani:'craniotome',elew:'elevator',ssak:'suction',irr:'irrigation',bip:'bipolar',mono:'monopolar',nici:'suture',plyt:'plates',zszyw:'stapler',glos:'voice',reka:'hand',latarka:'penlight',mlotek:'hammer',steto:'stethoscope',palec:'finger',lod:'ice',igla:'pin_fork',wziernik:'ophthalmoscope',lampa:'slitlamp',punkcja:'lp_needle'};
+const ICON={zastaw:'shunt_valve',tunel:'tunneler',dren:'drain',marker:'marker',skalpel:'scalpel',raney:'raney',haki:'retractor',perf:'perforator',krani:'craniotome',elew:'elevator',ssak:'suction',irr:'irrigation',bip:'bipolar',mono:'monopolar',nici:'suture',plyt:'plates',zszyw:'stapler',glos:'voice',reka:'hand',latarka:'penlight',mlotek:'hammer',steto:'stethoscope',palec:'finger',lod:'ice',igla:'pin_fork',wziernik:'ophthalmoscope',lampa:'slitlamp',punkcja:'lp_needle'};
 const ok=n=>IMG[n]&&IMG[n].complete&&IMG[n].naturalWidth>0;
 function loadArt(){ARTN.forEach(n=>{if(IMG[n])return;const im=new Image();artLeft++;im.onload=im.onerror=()=>{if(--artLeft===0)artReady()};im.src='assets/'+n+'.png';IMG[n]=im})}
 /* klatka atlasu (sheet.py: 8 kolumn) */
@@ -327,13 +328,30 @@ const SND=(()=>{let ac=null,master=null,nb=null,on=(()=>{try{return localStorage
   pen:()=>{tone(2600,.02,'square',.1);noise(.015,6000,.2,'highpass',1,.012)},
   win:()=>{[523,659,784,1047,784,1047].forEach((f,i)=>tone(f,.13,'square',.11,null,i*.12))},
   lose:()=>{[392,370,349,330].forEach((f,i)=>tone(f,.35,'triangle',.16,null,i*.32))}};
- return{play(k,a,ms){if(!on||!init())return;if(ac.state==='suspended')ac.resume();if(ms&&!lim(k,ms))return;P[k]&&P[k](a)},
+ let bedN=null;
+ /* podkład pod głos: 8-bitowy szum 8 kHz i klik „mikrofonu”, jak w próbkowanej mowie z lat 90. */
+ function bed(v){if(!on||!init())return;if(v&&!bedN){const sr=8000,b=ac.createBuffer(1,sr*2,sr),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.round((Math.random()*2-1)*3)/3*(.7+.3*Math.sin(i/700));
+   const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;s.loop=true;f.type='lowpass';f.frequency.value=3000;g.gain.setValueAtTime(0,T());g.gain.linearRampToValueAtTime(.016,T()+.08);s.connect(f).connect(g).connect(master);s.start();bedN={s,g};noise(.05,1800,.1,'bandpass',2);tone(1250,.02,'square',.04)}
+  else if(!v&&bedN){const n=bedN;bedN=null;n.g.gain.cancelScheduledValues(T());n.g.gain.setValueAtTime(n.g.gain.value,T());n.g.gain.linearRampToValueAtTime(0,T()+.1);n.s.stop(T()+.12);tone(900,.025,'square',.04,600)}}
+ return{bed,play(k,a,ms){if(!on||!init())return;if(ac.state==='suspended')ac.resume();if(ms&&!lim(k,ms))return;P[k]&&P[k](a)},
   get on(){return on},toggle(){on=!on;try{localStorage.setItem('neurosalaSnd',on?'1':'0')}catch(e){}if(on)init();return on}}})();
-/* głosy: synteza mowy przeglądarki po polsku (Windows: Adam, Paulina; Chrome: Google polski) */
-const VOICE=(()=>{const ss=window.speechSynthesis;let vs=[];const load=()=>{vs=ss?ss.getVoices().filter(v=>/^pl/i.test(v.lang)):[]};if(ss){load();ss.addEventListener?.('voiceschanged',load)}
- const pick=male=>(male?vs.find(v=>/adam|krzysztof|jacek|male\b|mężczy/i.test(v.name)):vs.find(v=>/paulina|zofia|ewa|agnieszka|google/i.test(v.name)))||vs[0];
- const P={patient:[1,.6,.78],patientF:[0,.85,.85],anest:[1,1.05,1.08],nurse:[0,1.1,1.08],doctor:[0,1,1]};
- return{say(t,who='doctor'){if(!t||!SND.on||!ss)return;if(!vs.length)load();if(!vs.length)return;ss.cancel();const u=new SpeechSynthesisUtterance(t),p=P[who];u.lang='pl-PL';u.voice=pick(p[0]);u.pitch=p[1];u.rate=p[2];u.volume=1;ss.speak(u)},stop(){ss&&ss.cancel()}}})();
+/* głosy: synteza mowy przeglądarki po polsku. Najlepsze są neuronowe głosy Edge (Marek, Zofia), potem Google polski,
+   na końcu Windows (Adam, Paulina). Mówimy zdanie po zdaniu, z lekką zmiennością tempa i tonu, a pod spodem cichy,
+   8-bitowy szum jak z próbkowanego dźwięku z lat 90. Dużych przesunięć tonu unikamy: to one brzmią najbardziej robotycznie. */
+const VOICE=(()=>{const ss=window.speechSynthesis;let vs=[],q=[],cur=null;const load=()=>{vs=ss?ss.getVoices().filter(v=>/^pl/i.test(v.lang)):[]};if(ss){load();ss.addEventListener?.('voiceschanged',load)}
+ const MALE=/marek|adam|krzysztof|jacek|male\b|mężczy/i,FEM=/zofia|paulina|ewa|agnieszka|maja|google/i;
+ const sc=(v,m)=>(/natural|online|neural/i.test(v.name)?20:0)+(/google/i.test(v.name)?4:0)+((m?MALE:FEM).test(v.name)?10:(m?FEM:MALE).test(v.name)?-10:0);
+ /* rola: [mężczyzna, ton, tempo, numer głosu, żeby dwie osoby tej samej płci brzmiały inaczej] */
+ const P={patient:[1,.94,.9,0],patientF:[0,.97,.92,0],anest:[1,1,1.05,1],nurse:[0,1.04,1.04,1],doctor:[0,1,1,0],kruk:[1,.9,.93,0],m:[1,.98,1,0],f:[0,1.02,1.02,0]};
+ const pick=(m,k)=>{const r=vs.slice().sort((a,b)=>sc(b,m)-sc(a,m)),top=r.filter(v=>sc(v,m)>=sc(r[0],m)-14&&sc(v,m)>-5);return top.length?top[k%top.length]:r[0]};
+ const chunks=t=>(t.replace(/\s+/g,' ').match(/[^.!?…]+[.!?…]*[”"]?\s*/g)||[t]).map(c=>c.trim()).filter(Boolean);
+ function next(){const c=q.shift();if(!c){cur=null;SND.bed(0);return}const u=new SpeechSynthesisUtterance(c.t);u.lang='pl-PL';u.voice=c.v;u.pitch=c.p;u.rate=c.r;u.volume=1;
+  u.onend=u.onerror=()=>{if(cur===u)setTimeout(()=>{if(cur===u)next()},c.g)};cur=u;ss.speak(u)}
+ return{say(t,who='doctor',k){if(!t||!SND.on||!ss)return;if(!vs.length)load();if(!vs.length)return;this.stop();const p=P[who]||P.doctor,v=pick(p[0],k==null?p[3]:k),
+   bp=p[1]*(p[0]&&!MALE.test(v.name)?.84:1),j=()=>1+(Math.random()-.5)*.07;
+  q=chunks(t).map(c=>({t:c,v,p:Math.max(.5,Math.min(1.5,bp*(/\?/.test(c)?1.05:1)*j())),r:Math.max(.6,Math.min(1.4,p[2]*(/!/.test(c)?1.07:/…/.test(c)?.92:1)*j())),g:/[!?…]/.test(c)?170:90}));
+  SND.bed(1);next()},
+  stop(){q=[];cur=null;ss&&ss.cancel();SND.bed(0)}}})();
 function quantGray(ctx,w,h,lv=12){const im=ctx.getImageData(0,0,w,h),d=im.data,st=255/(lv-1);for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4,o=BAY[(y&3)*4+(x&3)]*2.5;const v=Math.max(0,Math.min(255,Math.round((d[i]+o)/st)*st));d[i]=d[i+1]=d[i+2]=v}ctx.putImageData(im,0,0)}
 const SPR={
  zar:{p:{H:'#5a3a24',S:'#e2b496',G:'#14142a',E:'#3b2a1f',N:'#c08a70',M:'#9a1a1e',W:'#f2f2e4',C:'#2a7a92',T:'#9090a8'},m:["................","....HHHHHHHH....","...HHHHHHHHHH...","..HHSSSSSSSSHH..","..HSSSSSSSSSSH..","..HSGGGSSGGGSH..","..HSGESGGSEGSH..","..HSSSSSSSSSSH..","..HHSSSNNSSSHH..","...HSSSSSSSSH...","...HSSSMMSSSH...","....SSSSSSSS....","...WWWCCCCWWW...","..WWWWTCCTWWWW..","..WWWWWCCWWWWW..",".WWWWWWWWWWWWWW."]},
@@ -590,7 +608,7 @@ function drawScan(cv,slice=2,bone=false,small=false,sc){sc=sc||lbScan||{type:'no
 function newGame(cid){cid=cid||'edh';BCTX=null;const d=DIFF[diff],c=CASES[cid];
  s={cid,diff,scene:'er',t:0,v:{...c.v},base:{...c.v},gcsF:c.gcs,minGcs:c.gcs,harm:0,mistakes:0,undos:d.undos,lectures:0,lecUsed:{},
   f:{},ord:{},flags:{...(c.flags||{})},chart:{},log:[],lessons:[],snap:null,mentor:c.mentor0,say:null,dx:'',or:null,icu:{},res:null,dead:false};
- tool=null;lbSlice=2;lbBone=false;log(`Przyjęcie: ${c.pat.name}, ${c.pat.age} ${lat(c.pat.age)}`);screen='game';$('main').innerHTML='';render();scrollTo(0,0)}
+ tool=null;lbSlice=2;lbBone=false;log(`Przyjęcie: ${c.pat.name}, ${c.pat.age} ${lat(c.pat.age)}`);screen='game';$('main').innerHTML='';if(c.startOR){goOR();return}render();scrollTo(0,0)}
 function newOR(){return{anes:0,abx:0,to:0,prep:0,scrub:0,gloves:0,pos:null,checked:0,mark:null,path:[],cut:[],cutDone:0,bleed:[],holes:[],locked:0,sel:-1,edges:[],ret:0,free:0,boneOff:0,clots:[],evac:0,mma:null,tacks:[],boneBack:0,plates:[],close:[],closed:0,blood:0,loss:0,fluidT:0,dura:0,mono:0,off:0,cov:1,lowT:0}}
 function log(x,k){s.log.unshift({t:s.t,x,k:k||''});if(k==='bad')SND.play('bad');else if(k==='ok')SND.play('ok',0,250)}
 function snapshot(){const x=JSON.parse(JSON.stringify(s));x.snap=null;s.snap=x}
@@ -1263,6 +1281,16 @@ sah:{n:'Najgorszy ból głowy',sub:'Krwotok podpajęczynówkowy · tętniak · t
  enc:['Krwotok podpajęczynówkowy','Tętniak mózgu','Wodogłowie ostre','Drenaż komorowy zewnętrzny (EVD)','Nimodypina i skurcz naczyń','Ciśnienie tętnicze: uraz a tętniak','Koiling czy klipsowanie','Skale WFNS i Hunt-Hess']},
 
 /* ---------- 6. Guz płata czołowego: tu chcesz rezonansu i steroidów, a operacja nie jest dziś ---------- */
+nph_op:{hidden:1,startOR:1,n:'Zastawka komorowo-otrzewnowa',sub:'Wodogłowie normotensyjne · zabieg planowy',par:110,
+ pat:{name:'Stanisław W.',age:76,sex:'m',call:'Panie Stanisławie',scene:'er_old_m'},intro:'',mentor0:'',
+ v:{hr:72,sbp:142,dbp:80,spo2:97},gcs:14,det:0,enc:[],
+ proc:{side:'P',T:{x:470,y:176,rx:40,ry:34},layer:'epi',mode:'shunt',holes:1,what:'zastawka komorowo-otrzewnowa z prawego punktu Kochera',lec:'evd'},
+ icu:{title:'NEUROCHIRURGIA · SALA 3',img:'scene_icu',text:g=>`Stanisław W. dzień po założeniu zastawki komorowo-otrzewnowej. Przytomny, GCS ${g}. Rany na głowie i brzuchu suche.`,
+  q:[{k:'ocz',q:'Czego można się spodziewać po zastawce?',o:[['chod','Poprawy chodu, trzymania moczu i codziennego funkcjonowania; pamięć poprawia się rzadziej',1],['pam','Pełnego powrotu pamięci w ciągu tygodnia',0,'Po zastawce w wodogłowiu normotensyjnym najczęściej poprawiają się chód, trzymanie moczu i codzienne funkcjonowanie. Poprawa pamięci zdarza się rzadziej.'],['nic','Niczego: zastawka tylko zatrzymuje chorobę',0,'Zastawka może wyraźnie poprawić chód i trzymanie moczu. Dlatego warto ją założyć.']]},
+   {k:'awar',q:'Po miesiącu: ból głowy, wymioty i senność. Co robisz?',o:[['img','Pilnie obrazowanie głowy i zdjęcia całego drenu: możliwa niedrożność zastawki',1],['dom','Leki przeciwbólowe i obserwacja w domu',0,'Ból głowy, wymioty i senność u chorego z zastawką to objawy jej niedrożności, dopóki nie wykaże się inaczej. Ocenia się ją obrazowaniem głowy i zdjęciami drenu.'],['pomp','Ucisnąć zbiornik zastawki: jeśli się ugina, zastawka działa',0,'To, że zbiornik zastawki daje się ucisnąć, nie jest wiarygodnym dowodem, że zastawka działa.']]},
+   {k:'zak',q:'Gorączka i zaczerwienienie skóry wzdłuż drenu. Co podejrzewasz?',o:[['inf','Zakażenie zastawki: antybiotyk, zwykle usunięcie i wymiana układu',1],['plaster','Uczulenie na plaster',0,'Gorączka i zaczerwienienie wzdłuż drenu to objawy zakażenia zastawki. Leczy się je antybiotykiem i zwykle wymianą układu.']]}]},
+ out:['Pan Stanisław wychodzi o własnych siłach. Chód i trzymanie moczu poprawiają się z tygodnia na tydzień.','Chód lepszy, ale potrzebuje laski i rehabilitacji.','Powikłania po zabiegu: długa rehabilitacja.'],
+ zrodla:['https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus','https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/hydrocephalus','https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi']},
 tumor:{n:'Pierwszy napad',sub:'Guz mózgu · tryb planowy · średni',par:140,
  pat:{name:'Tomasz B.',age:45,sex:'m',call:'Panie Tomaszu',scene:'er_mid_m'},
  intro:'Tomasz B., 45 lat. Żona widziała pierwszy w życiu napad drgawek. Teraz senny, ale się wybudza. Wybierz narzędzie i kliknij w pacjenta.',
@@ -1407,20 +1435,22 @@ const TOOLS=[
  ['nici','Nici','<path d="M5 18a7 7 0 0114-6" fill="none" stroke="currentColor" stroke-width="2.2"/>'],
  ['plyt','Płytki','<rect x="3" y="9" width="18" height="6" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="8" cy="12" r="1.4" fill="currentColor"/><circle cx="16" cy="12" r="1.4" fill="currentColor"/>'],
  ['dren','Dren','<path d="M5 4c8 2 2 10 10 12" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17" cy="18" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/>'],
+ ['zastaw','Zastawka','<ellipse cx="12" cy="12" rx="6" ry="4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M2 12h4M18 12h4" stroke="currentColor" stroke-width="2.2"/>','shunt'],
+ ['tunel','Tunelizator','<path d="M4 20L20 4M17 4h3v3" fill="none" stroke="currentColor" stroke-width="2.2"/>','shunt'],
  ['zszyw','Zszywacz','<path d="M5 9h14v4H5zM7 13v5M17 13v5" fill="none" stroke="currentColor" stroke-width="2.2"/>']];
 const TN=Object.fromEntries(TOOLS.map(t=>[t[0],t[1]]));
 function buildPath(m){const md=MODE();if(md){const L=md==='burr'?110:56,out=[];for(let i=0;i<=10;i++)out.push({x:m.x+Math.sin(i/10*Math.PI)*4,y:m.y-L+i*L/5});return out}const P=[[m.x+60,m.y+150],[m.x+72,m.y+60],[m.x+52,m.y-60],[m.x-10,m.y-112],[m.x-90,m.y-100],[m.x-142,m.y-30],[m.x-136,m.y+52],[m.x-96,m.y+110]];
  const out=[];for(let i=0;i<P.length-1;i++){const p0=P[Math.max(0,i-1)],p1=P[i],p2=P[i+1],p3=P[Math.min(P.length-1,i+2)];
   for(let t=0;t<1;t+=.125){const t2=t*t,t3=t2*t,f=(a,b,c,d)=>.5*(2*b+(-a+c)*t+(2*a-5*b+4*c-d)*t2+(-a+3*b-3*c+d)*t3);out.push({x:f(p0[0],p1[0],p2[0],p3[0]),y:f(p0[1],p1[1],p2[1],p3[1])})}}
  out.push({x:P[P.length-1][0],y:P[P.length-1][1]});return out}
-const win=()=>{const m=s.or.mark,md=MODE();return md==='burr'?{x:m.x,y:m.y,rx:44,ry:96}:md==='evd'?{x:m.x,y:m.y,rx:34,ry:44}:{x:m.x-12,y:m.y+4,rx:126,ry:104}};
+const win=()=>{const m=s.or.mark,md=MODE();return md==='burr'?{x:m.x,y:m.y,rx:44,ry:96}:(md==='evd'||md==='shunt')?{x:m.x,y:m.y,rx:34,ry:44}:{x:m.x-12,y:m.y+4,rx:126,ry:104}};
 const inEll=(p,e,pad=0)=>((p.x-e.x)/(e.rx-pad))**2+((p.y-e.y)/(e.ry-pad))**2<=1;
 function orderedHoles(){const H=s.or.holes;if(H.length<3)return H.map((h,i)=>i);const c={x:H.reduce((a,h)=>a+h.x,0)/H.length,y:H.reduce((a,h)=>a+h.y,0)/H.length};return H.map((h,i)=>i).sort((a,b)=>Math.atan2(H[a].y-c.y,H[a].x-c.x)-Math.atan2(H[b].y-c.y,H[b].x-c.x))}
 const poly=()=>orderedHoles().map(i=>s.or.holes[i]);
 function inPoly(p,P){let c=false;for(let i=0,j=P.length-1;i<P.length;j=i++){if(((P[i].y>p.y)!==(P[j].y>p.y))&&(p.x<(P[j].x-P[i].x)*(p.y-P[i].y)/(P[j].y-P[i].y)+P[i].x))c=!c}return c}
 function edgeDist(p,P){let m=1e9;for(let i=0;i<P.length;i++){const a=P[i],b=P[(i+1)%P.length],dx=b.x-a.x,dy=b.y-a.y,t=Math.max(0,Math.min(1,((p.x-a.x)*dx+(p.y-a.y)*dy)/(dx*dx+dy*dy)));m=Math.min(m,Math.hypot(p.x-a.x-t*dx,p.y-a.y-t*dy))}return m}
 const rightSide=()=>s.or.pos===sideCode();
-function teamAct(k){const o=s.or;const L={scrub:'Chirurgiczne mycie rąk',gloves:'Jałowy fartuch i rękawice',posR:'Ułożenie: głowa w lewo, prawa strona do góry',posL:'Ułożenie: głowa w prawo, lewa strona do góry',prep:'Golenie i dezynfekcja pola',abx:'Antybiotyk przed cięciem',to:'Time-out',anes:'Znieczulenie ogólne i intubacja'};
+function teamAct(k){const o=s.or;if(k==='hyper'){hyperAct();return}if(k==='fluid'){medAct(s.flags.noblood?'nacl':'krew');return}const L={scrub:'Chirurgiczne mycie rąk',gloves:'Jałowy fartuch i rękawice',posR:'Ułożenie: głowa w lewo, prawa strona do góry',posL:'Ułożenie: głowa w prawo, lewa strona do góry',prep:'Golenie i dezynfekcja pola',abx:'Antybiotyk przed cięciem',to:'Time-out',anes:'Znieczulenie ogólne i intubacja'};
  if(k==='fluid'){if(o.fluidT>0){s.mentor='Anestezjolog: „Już przetaczam, daj mi chwilę.”';render();return}
   o.loss=Math.max(0,o.loss-(s.flags.noblood?14:30));o.fluidT=8;advance(1);log('Anestezjolog: płyny i krew','ok');s.mentor=s.flags.noblood?'Anestezjolog: „Krew dopiero się krzyżuje, daję na razie krystaloidy.”':'Anestezjolog: „Przetaczam krew, ciśnienie powinno wrócić.”';render();return}
  if(k==='posR'||k==='posL'){if(o.mark){s.mentor='Pacjent jest już obłożony. Teraz nie zmieniamy pozycji.';render();return}o.pos=k==='posR'?'R':'L';o.prep=0;o.to=0;advance(3);log(L[k],'ok');s.mentor=k==='posR'?'Prawa okolica skroniowo-ciemieniowa jest na górze.':'Lewa strona głowy jest na górze.';render();return}
@@ -1448,14 +1478,14 @@ function fDown(e){if(!s||s.scene!=='or'||paused)return;const p=fieldPt(e),o=s.or
  if(X==='marker'){if(!o.pos){s.mentor='Pacjent nie jest ułożony. Panel ZESPÓŁ: anestezjolog układa pacjenta.';render();return}
   if(o.cut.some(x=>x)){s.mentor='Cięcie już się zaczęło. Linii nie przesuwamy.';render();return}
   o.mark=MODE()?{x:Math.max(200,Math.min(620,p.x)),y:Math.max(130,Math.min(360,p.y))}:{x:Math.max(230,Math.min(560,p.x)),y:Math.max(150,Math.min(330,p.y))};o.path=buildPath(o.mark);o.cut=o.path.map(()=>0);o.close=o.path.map(()=>0);advance(1);
-  const d=rightSide()?dist(o.mark,T):999;s.mentor=MODE()==='evd'?(d<50?'Dobrze: punkt Kochera, przed szwem wieńcowym, w linii źrenicy. Skalpel: krótkie cięcie.':'To nie jest punkt Kochera. Szukaj wyżej i bardziej z przodu: około 11 cm od nasady nosa, 3 cm od linii środkowej.'):MODE()==='burr'?(d<90?'Dobrze: nad krwiakiem. Krótkie cięcie, pomieszczą się dwa otwory.':'Cięcie daleko od krwiaka widocznego na TK.'):d<60?'Dobre miejsce: nad krwiakiem, nad uchem i trochę przed nim. Teraz skalpel: przytrzymaj i prowadź wzdłuż linii.':d<120?'Linia trochę z boku krwiaka. Możesz ją jeszcze przesunąć markerem.':'Ta linia jest daleko od miejsca, które pokazuje TK. Krwiak jest nad uchem.';log('Linia cięcia zaznaczona');render();return}
+  const d=rightSide()?dist(o.mark,T):999;s.mentor=isV()?(d<50?'Dobrze: punkt Kochera, przed szwem wieńcowym, w linii źrenicy. Skalpel: krótkie cięcie.':'To nie jest punkt Kochera. Szukaj wyżej i bardziej z przodu: około 11 cm od nasady nosa, 3 cm od linii środkowej.'):MODE()==='burr'?(d<90?'Dobrze: nad krwiakiem. Krótkie cięcie, pomieszczą się dwa otwory.':'Cięcie daleko od krwiaka widocznego na TK.'):d<60?'Dobre miejsce: nad krwiakiem, nad uchem i trochę przed nim. Teraz skalpel: przytrzymaj i prowadź wzdłuż linii.':d<120?'Linia trochę z boku krwiaka. Możesz ją jeszcze przesunąć markerem.':'Ta linia jest daleko od miejsca, które pokazuje TK. Krwiak jest nad uchem.';log('Linia cięcia zaznaczona');render();return}
  if(X==='skalpel'){if(!o.mark){s.mentor='Najpierw marker.';render();return}
   if(MODE()&&o.holes.length){const hi=o.holes.findIndex(h=>dist(h,p)<30);if(hi>=0){if(o.holes.length<PR().holes){s.mentor='Najpierw wywierć wszystkie otwory ('+PR().holes+').';render();return}openHole(hi);render();return}}
   if(o.boneOff&&SUB()&&!o.dura&&inPoly(p,poly())){openDura();render();return}
   if(o.boneOff&&!o.clots.length&&inPoly(p,poly())){if(!o.dura){o.dura=1;mistake('Nacięcie opony twardej bez wskazań. Krwiak leżał nad oponą; otwiera się ją tylko przy podejrzeniu krwiaka pod oponą.',2,'Nacięcie opony')}render();return}
   if(o.cutDone){s.mentor='Skóra już przecięta. Dalej: klipsy na krwawiące brzegi, potem haki.';render();return}
   down=true;cutAt(p);return}
- if(X==='zszyw'&&MODE()){if(!o.drain){s.mentor='Najpierw dren.';render();return}down=true;stapleAt(p);return}
+ if(X==='zszyw'&&MODE()){if(!o.drain){s.mentor='Najpierw dren.';render();return}if(MODE()==='shunt'&&!o.perit){s.mentor='Najpierw cały układ: zastawka, tunel i dren do brzucha.';render();return}down=true;stapleAt(p);return}
  if(X==='zszyw'){if(o.plates.length<3){s.mentor='Zamykamy dopiero po umocowaniu płata trzema płytkami.';render();return}down=true;stapleAt(p);return}
  if(X==='ssak'){down=true;suck(p);return}
  if(X==='raney'||X==='bip'||X==='mono'){
@@ -1479,7 +1509,9 @@ function fDown(e){if(!s||s.scene!=='or'||paused)return;const p=fieldPt(e),o=s.or
   SND.play('drill');o.holes.push({x:p.x,y:p.y,b:rightSide()&&inEll(p,T)?1:0});advance(2);log('Otwór trepanacyjny '+o.holes.length,'ok');
   s.mentor=MODE()?(o.holes.length>=PR().holes?'Otwory gotowe. SKALPEL: kliknij w otwór, otworzysz oponę.':'Drugi otwór na drugim końcu cięcia.'):o.holes.length>=3?'Możesz dodać jeszcze otwór albo wziąć kraniotom: klikaj otwory po kolei dookoła.':'Kolejny otwór. Rozstaw je szeroko.';render();return}
  if(MODE()&&['krani','elew','plyt','nici'].includes(X)){s.mentor=MODE()==='burr'?'Przewlekły krwiak jest płynny: wystarczą otwory, płukanie i dren. Bez kraniotomii.':'Dren komorowy zakłada się przez jeden otwór. Bez kraniotomii.';render();return}
- if(X==='dren'){dren(p);render();return}
+ if(X==='zastaw'){shuntValve(p);render();return}
+ if(X==='tunel'){if(tunStart(p))down=true;render();return}
+ if(X==='dren'){if(MODE()==='shunt'&&o.drain)shuntPerit(p);else dren(p);render();return}
  if(X==='krani'){if(o.holes.length<3){s.mentor='Potrzebujesz co najmniej trzech otworów.';render();return}if(o.free){s.mentor='Płat jest już wolny. Elewator.';render();return}
   const hi=o.holes.findIndex(h=>dist(h,p)<30);if(hi<0){s.mentor='Kraniotom prowadzi się od otworu do otworu. Kliknij w otwór.';render();return}
   if(blocked()){render();return}
@@ -1512,8 +1544,8 @@ function fDown(e){if(!s||s.scene!=='or'||paused)return;const p=fieldPt(e),o=s.or
   if(o.plates.some(t=>dist(t,p)<40)){s.mentor='Rozstaw płytki szerzej.';render();return}
   o.plates.push(p);advance(2);SND.play('screw');log('Płytka '+o.plates.length,'ok');s.mentor=o.plates.length>=3?'Płat stabilny. Zszywacz: przytrzymaj i przeciągnij wzdłuż całego cięcia.':'Kolejna płytka ('+o.plates.length+' z 3).';render();return}
  s.mentor='Tym narzędziem nic tu nie zrobisz.';render()}
-function fMove(e){if(!down||!s||s.scene!=='or'||paused)return;const p=fieldPt(e);if(tool==='skalpel')cutAt(p);else if(tool==='ssak')suck(p);else if(tool==='zszyw')stapleAt(p);last=p}
-function fUp(){if(down){down=false;if(s&&s.or){s.or.off=0;const o=s.or;
+function fMove(e){if(!down||!s||s.scene!=='or'||paused)return;const p=fieldPt(e);if(tool==='skalpel')cutAt(p);else if(tool==='ssak')suck(p);else if(tool==='zszyw')stapleAt(p);else if(tool==='tunel')tunMove(p);last=p}
+function fUp(){if(down){down=false;if(s&&s.or){s.or.off=0;const o=s.or;if(tool==='tunel')tunEnd();
  if(!o.cutDone&&o.cut.length&&o.cut.filter(x=>x).length>=o.cut.length*.88)finishCut();
  if(!o.closed&&o.close.length&&o.plates.length>=3&&o.close.filter(x=>x).length>=o.close.length*.85)finishClose();
  render()}}}
@@ -1534,10 +1566,10 @@ function orTick(dt){const o=s.or;if(!o||o.closed)return;const gm=dt/6;s.t+=gm;
  const sc=o.bleed.filter(b=>b.on).length,mma=o.mma?1:0,det=D().det*(s.flags.coag?2.2:1);
  o.blood=Math.min(1,o.blood+((o.ret?sc*.003:0)+mma*.04*det+(o.boneOff&&o.clots.length?.003:0))*dt);
  o.loss+=(sc*.22+mma*3)*det*dt;o.fluidT=Math.max(0,o.fluidT-dt);
- const tg={sbp:Math.max(40,124-o.loss*.55),hr:Math.min(160,74+o.loss*.45)};
+ const tg={sbp:Math.max(40,124-o.loss*.55+(o.noraT>0?22:0)),hr:Math.min(160,74+o.loss*.45)};
  s.v.sbp+=(tg.sbp-s.v.sbp)*Math.min(1,dt*.5);s.v.hr+=(tg.hr-s.v.hr)*Math.min(1,dt*.5);s.v.dbp=s.v.sbp*.6;s.v.spo2+=((o.anes?99:96)-(s.v.sbp<70?6:0)-s.v.spo2)*Math.min(1,dt*.3);
  if(s.v.sbp<75){o.lowT+=dt;if(o.lowT>18){o.lowT=0;s.harm+=1;if(!s.lessons.includes(LOWBP))s.lessons.push(LOWBP);s.mistakes++;log('Hipotensja na sali','bad')}
-  if(!o.warnBP){o.warnBP=1;s.mentor='Ciśnienie leci! Panel ZESPÓŁ: płyny i krew. I zatamuj krwawienie.';render()}}else o.warnBP=0;checkDeath()}
+  if(!o.warnBP){o.warnBP=1;ANS('Ciśnienie '+Math.round(s.v.sbp)+'! Daj mi krew albo chociaż sól fizjologiczną. I zatamuj to krwawienie.');render()}}else o.warnBP=0;orTick2(dt);checkDeath()}
 
 /* rysowanie pola: współrzędne gry 800x520 (W,H), obraz 320x208 z warstw assets/ (skala SC), na końcu przyciąganie do palety */
 const SC=LW/W,BX=10,BY=24;   /* or_skin przesunięte tak, żeby ucho wypadło w (200,182), jak w logice gry */
@@ -1582,11 +1614,11 @@ function drawField(){const cv=$('field');if(!cv)return;if(cv.width!==LW){cv.widt
      if(o.sel===i||adj){c.strokeStyle=o.sel===i?'#ffd800':'#40e0ff';c.lineWidth=5;c.beginPath();c.arc(h.x,h.y,24,0,7);c.stroke()}})}
    if(o.blood>0){c.save();c.beginPath();E(0)(c);I();c.clip();c.fillStyle=bloodPat(c,Math.min(.9,o.blood*.95));c.fillRect(0,0,LW,LH);c.restore();G()}
    if(o.boneOff&&o.clots.length&&o.clots.length<=5){c.strokeStyle='#ffd800';c.lineWidth=4;o.clots.forEach(k=>{c.beginPath();c.arc(k.x,k.y,k.r+16,0,7);c.stroke()})}
-   if((o.plates.length>=3||(MODE()&&o.drain))&&!o.closed){c.setLineDash([12,10]);stroke(c,o.path,'#f2f2e4',4);c.setLineDash([]);
+   if((o.plates.length>=3||(MODE()&&o.drain&&(MODE()!=='shunt'||o.perit)))&&!o.closed){c.setLineDash([12,10]);stroke(c,o.path,'#f2f2e4',4);c.setLineDash([]);
     if(!down)o.path.forEach((q,i)=>{if(o.close[i]){if(i%3===0){I();spr(c,'or_staple',q.x,q.y);G()}}else if(o.close.some(x=>x)){c.fillStyle='#ffd800';c.fillRect(q.x-5,q.y-5,10,10)}})}}
-  if(o.drain){I();c.strokeStyle='#000';c.lineWidth=4;c.beginPath();c.moveTo(o.drain.x*SC,o.drain.y*SC);c.quadraticCurveTo(o.drain.x*SC+30,o.drain.y*SC-10,o.drain.x*SC+46,o.drain.y*SC+40);c.stroke();c.strokeStyle=MODE()==='evd'?'#e0a090':'#e8e8f0';c.lineWidth=2;c.stroke();G()}
+  if(o.drain&&MODE()!=='shunt'){I();c.strokeStyle='#000';c.lineWidth=4;c.beginPath();c.moveTo(o.drain.x*SC,o.drain.y*SC);c.quadraticCurveTo(o.drain.x*SC+30,o.drain.y*SC-10,o.drain.x*SC+46,o.drain.y*SC+40);c.stroke();c.strokeStyle=MODE()==='evd'?'#e0a090':'#e8e8f0';c.lineWidth=2;c.stroke();G()}
   o.bleed.forEach(b=>{if(b.on){c.fillStyle='#d4141a';const r=6+Math.abs(Math.sin(now*5+b.x))*5;c.fillRect(b.x-r,b.y-r,r*2,r*2)}else if(b.clip&&!o.closed){I();spr(c,'or_raney',b.x,b.y);G()}})}
- I();snap(c,LW,LH);
+ if(MODE()==='shunt')drawShunt(c);I();snap(c,LW,LH);
  c.font='16px VT323';const fx=o.pos==='L';L(fx?'← PRZÓD':'PRZÓD →',fx?8:262,30);L('ucho',fx?62:232,202);L(o.pos==='R'?'Strona PRAWA':'Strona LEWA',4,12,'#40e0ff');
  if(o.ret)L('krew w polu '+Math.round(o.blood*100)+'%',200,12,o.blood>.6?'#ff5a4e':'#f2f2e4');
  if(last&&tool){const x=last.x*SC,y=last.y*SC;c.fillStyle='#000';const tw=c.measureText(TN[tool]).width;c.fillRect(x+6,y+6,tw+6,13);c.fillStyle='#ffd800';c.fillText(TN[tool],x+9,y+17)}}
@@ -1599,7 +1631,8 @@ function dren(p){const o=s.or,hi=o.holes.findIndex(h=>dist(h,p)<30);if(!MODE()){
  if(!o.hd||!o.hd[hi]){s.mentor='Najpierw otwórz oponę skalpelem.';return}
  if(MODE()==='burr'&&!o.clean){s.mentor='Najpierw wypłucz krwiak irygacją.';return}
  o.drain={x:o.holes[hi].x,y:o.holes[hi].y};advance(3);SND.play('suck');
- if(MODE()==='evd'){const d=dist(o.holes[hi],T);s.flags.evac=1;s.gcsF=Math.min(C().gcs,s.gcsF+3);o.blood=Math.max(0,o.blood-.2);
+ if(MODE()==='shunt'){const d=dist(o.holes[hi],T);s.flags.evac=1;o.icp=9;if(d>70)mistake('Cewnik wprowadzony daleko od punktu Kochera: trzeba było kilku prób, by trafić do komory. Każda próba to ryzyko krwawienia w mózgu.',2,'Cewnik poza punktem Kochera');log('Cewnik w komorze bocznej','ok');s.mentor='Cewnik w rogu czołowym prawej komory bocznej. Płyn jasny, wypływa spokojnie: ciśnienie prawidłowe, jak w wodogłowiu normotensyjnym. Teraz ZASTAWKA: kliknij za uchem, nieco powyżej.';return}
+ if(MODE()==='evd'){o.icp=30;const d=dist(o.holes[hi],T);s.flags.evac=1;s.gcsF=Math.min(C().gcs,s.gcsF+3);o.blood=Math.max(0,o.blood-.2);
   if(d>70){mistake('Cewnik wprowadzony daleko od punktu Kochera: trzeba było kilku prób, by trafić do komory. Każda próba to ryzyko krwawienia w mózgu.',2,'Dren poza punktem Kochera')}
   log('Dren komorowy: płyn odpływa pod ciśnieniem','ok');s.mentor='Płyn mózgowo-rdzeniowy z krwią wypływa pod ciśnieniem. Ciśnienie śródczaszkowe spada. Dren tunelizujemy pod skórą. ZSZYWACZ wzdłuż cięcia.'}
  else{log('Dren podtwardówkowy założony','ok');s.mentor='Dren w przestrzeni podtwardówkowej, wyprowadzony przez osobne nacięcie. ZSZYWACZ wzdłuż cięcia.'}}
@@ -1608,15 +1641,83 @@ function openDura(){const o=s.or;o.dura=1;advance(3);SND.play('scalpel');o.clots
  s.mentor='Pod oponą galaretowaty skrzep na korze. Ssak: przytrzymaj i przesuwaj delikatnie, kora jest tuż pod spodem.';if(!o.clots.length){const P=poly();o.clots.push({x:P.reduce((a,q)=>a+q.x,0)/P.length,y:P.reduce((a,q)=>a+q.y,0)/P.length,r:18})}}
 function stroke(c,P,col,w){c.strokeStyle=col;c.lineWidth=w;c.lineCap='round';c.beginPath();P.forEach((q,i)=>i?c.lineTo(q.x,q.y):c.moveTo(q.x,q.y));c.stroke()}
 function smoothPath(c,P){const n=P.length;c.beginPath();for(let i=0;i<n;i++){const a=P[i],b=P[(i+1)%n],m={x:(a.x+b.x)/2,y:(a.y+b.y)/2};if(i===0)c.moveTo(m.x,m.y);else c.quadraticCurveTo(a.x,a.y,m.x,m.y)}const a=P[0],b=P[1];c.quadraticCurveTo(a.x,a.y,(a.x+b.x)/2,(a.y+b.y)/2);c.closePath()}
+/* ======================= SALA: LEKI I PŁYNY, MONITOR, ZASTAWKA (etap 16) ======================= */
+/* fakty: MSD Manual, Traumatic Brain Injury (przegląd 10.2026): 5% glukoza przeciwwskazana (wolna woda nasila obrzęk),
+   cel PaCO2 38–42, hiperwentylacja tylko krótko przy ICP opornym na inne leczenie, hipotensja: płyny, w razie potrzeby wazopresory,
+   sól hipertoniczna skuteczniejsza od mannitolu, przedłużony mannitol: odwodnienie i hipernatremia.
+   Zastawka: MSD, Congenital Hydrocephalus (10.2025): prawa komora boczna → jama otrzewnej, zawór jednokierunkowy; powikłania: zakażenie, niedrożność. */
+const isV=()=>MODE()==='evd'||MODE()==='shunt';
+const MASS=()=>!s.flags.evac&&((C().det||0)>0||MODE()==='evd');
+const MEDS=[['nacl','0,9% NaCl','bag_saline'],['krew','Krew (KKCz)','bag_blood'],['glu','5% glukoza','bag_glucose'],['mann','Mannitol','bottle_osmo'],['hts','Hipertoniczna sól','bottle_osmo'],['nora','Noradrenalina','syringe'],['aed','Lek przeciwpadaczkowy','ampoule']];
+const ANS=t=>{s.mentor='Anestezjolog: „'+t+'”'};
+const HYPOTONIC='5% glukoza po przemianie glukozy staje się wolną wodą: płyn hipotoniczny nasila obrzęk mózgu i podnosi ciśnienie śródczaszkowe. U chorego z uszkodzeniem mózgu jest przeciwwskazana; objętość uzupełnia się krwią i płynami izotonicznymi.';
+const HYPERV='Profilaktyczna hiperwentylacja nie jest zalecana: obkurcza naczynia mózgu, zmniejsza przepływ krwi i może nasilić niedokrwienie. Celem jest prawidłowe CO₂; krótka hiperwentylacja tylko jako pomost, gdy ciśnienie śródczaszkowe nie reaguje na inne leczenie.';
+const MANN2='Powtarzany mannitol odwadnia chorego i podnosi stężenie sodu. Jako pomost do odbarczenia wystarcza jedna dawka.';
+const NOOSMO='Leczenie osmotyczne bez wskazań: nic nie podnosi teraz ciśnienia śródczaszkowego.';
+function medAct(k,force){const o=s.or;if(!o)return;o.meds=o.meds||{};const n=o.meds[k]||0;
+ if(k==='nacl'||k==='krew'){if(o.fluidT>0){ANS('Już przetaczam, daj mi chwilę.');render();return}
+  if(k==='nacl'){o.loss=Math.max(0,o.loss-15);o.fluidT=6;advance(1);log('0,9% NaCl','ok');ANS(s.v.sbp<90?'Sól fizjologiczna leci szeroko. Kupi nam chwilę, ale on traci krew.':'Sól fizjologiczna, płyn izotoniczny. Podtrzymuję.')}
+  else if(s.flags.noblood){o.loss=Math.max(0,o.loss-6);o.fluidT=8;advance(2);log('Krew: jeszcze niegotowa','bad');ANS('Krew dopiero się krzyżuje, nikt jej nie zamówił na izbie. Na razie sól fizjologiczna.')}
+  else{o.loss=Math.max(0,o.loss-30);o.fluidT=8;advance(1);log('Przetoczenie krwi','ok');ANS(s.v.sbp<100?'Przetaczam krew. Ciśnienie powinno wrócić.':'Krew podłączona, choć ciśnienie było dobre. Oszczędzajmy ją.')}}
+ else if(k==='glu'){if(!force&&D().warn){warn('Anestezjolog unosi brwi: „5% glukoza? U chorego z chorym mózgiem? Na pewno?”',()=>medAct('glu',true),'Podaj mimo to');return}
+  advance(1);mistake(HYPOTONIC,1,'5% glukoza');if(o.icp!=null)o.icp+=7;if(!s.flags.evac)s.gcsF=Math.max(3,s.gcsF-1);ANS('Podłączam, ale zapisuję w karcie, że to twoje zlecenie.')}
+ else if(k==='mann'||k==='hts'){const nm=k==='mann'?'Mannitol':'Hipertoniczna sól';advance(1);
+  if(!MASS()){mistake(NOOSMO,0,nm+' bez wskazań');ANS('Podaję, ale ciśnienie w głowie nie jest teraz problemem.')}
+  else{s.flags.mann=1;if(o.icp!=null)o.icp=Math.max(10,o.icp-6);log(nm,'ok');ANS(nm+' poszedł. To tylko pomost: mózg trzeba odbarczyć.')}
+  if(k==='mann'&&n>=1)mistake(MANN2,0,'Kolejna dawka mannitolu')}
+ else if(k==='nora'){if(s.v.sbp>=100){if(s.cid==='sah')mistake('Przy niezabezpieczonym tętniaku nie podnosi się ciśnienia bez potrzeby: grozi ponownym krwawieniem.',1,'Wazopresor przy tętniaku');ANS('Ciśnienie jest dobre, wazopresor niepotrzebny.');o.meds[k]=n+1;render();return}
+  o.noraT=10;advance(1);log('Noradrenalina we wlewie','ok');ANS(o.loss>25?'Włączam noradrenalinę, ale on krwawi: bez krwi to tylko na chwilę.':'Noradrenalina we wlewie, podciągnę ciśnienie.')}
+ else if(k==='aed'){if(n){ANS('Lek przeciwpadaczkowy już podany.');render();return}advance(1);log('Lek przeciwpadaczkowy','ok');ANS('Lek przeciwpadaczkowy podany.')}
+ o.meds[k]=n+1;render()}
+function hyperAct(){const o=s.or;if(!o.anes){ANS('Najpierw muszę go zaintubować.');render();return}if(o.hypT>0){ANS('Już hiperwentyluję.');render();return}
+ o.hyp=(o.hyp||0)+1;advance(1);
+ if(!MASS()||o.hyp>2){mistake(HYPERV,1,'Hiperwentylacja bez wskazań');o.hypT=6;ANS('Zwiększam wentylację, EtCO₂ spada. Nie trzymałbym tego długo.')}
+ else{o.hypT=8;log('Krótka hiperwentylacja','ok');ANS('Hiperwentyluję, EtCO₂ około 31. To pomost do odbarczenia: dłużej grozi niedokrwieniem.')}
+ render()}
+function orTick2(dt){const o=s.or,v=s.v,gm=dt/6;if(v.temp==null){v.temp=36.6;v.etco2=0}
+ o.hypT=Math.max(0,(o.hypT||0)-gm);o.noraT=Math.max(0,(o.noraT||0)-gm);
+ const et=o.anes?(o.hypT>0?31:38):0;if(o.anes&&v.etco2<20)v.etco2=38;v.etco2+=(et-v.etco2)*Math.min(1,dt*.6);v.temp=Math.max(35.9,v.temp-dt*.0006);
+ if(o.hypT>0&&!s.flags.evac)s.gcsF+=gm*.02;
+ if(o.icp!=null){const tg=MODE()==='evd'?12:9;o.icp+=(tg-o.icp)*Math.min(1,dt*.12)}
+ if(o.hypT>0)o.hadHyp=1;else if(o.hadHyp){o.hadHyp=0;ANS('Wracam do normowentylacji, EtCO₂ 38.');render()}
+ if(v.hr>120&&!o.acHR){o.acHR=1;ANS(`Tętno ${Math.round(v.hr)}, tracimy objętość. Daj mi krew.`);render()}}
+function vEx(){if(!s||s.scene!=='or'||!s.or)return'';const v=s.v,o=s.or,op=o.anes,a=c=>c?' al':'';
+ return `<div class="et${a(op&&(v.etco2<29||v.etco2>46))}"><span>EtCO₂</span><b>${op?Math.round(v.etco2||0):'--'}</b></div><div class="tp"><span>Temp °C</span><b>${(v.temp||36.6).toFixed(1)}</b></div>`+(o.drain&&isV()&&o.icp!=null?`<div class="ic${a(o.icp>22)}"><span>ICP mmHg</span><b>${Math.round(o.icp)}</b></div>`:'')}
+/* zastawka komorowo-otrzewnowa: współrzędne gry 800×520 */
+const VALV={x:380,y:395},INSET={x:10,y:340,w:210,h:150};
+function shuntValve(p){const o=s.or;if(!o.drain){s.mentor='Najpierw cewnik komorowy: DREN w otwór.';return}if(o.valve){s.mentor='Zastawka już leży.';return}
+ if(dist(p,VALV)>80){s.mentor='Zastawkę układa się za uchem i nieco powyżej, pod skórą, na płaskiej kości. Szukaj za małżowiną.';return}
+ o.valve={x:p.x,y:p.y};advance(5);SND.play('click');log('Zastawka pod skórą za uchem','ok');s.mentor='Zastawka połączona z cewnikiem komorowym. To zawór jednokierunkowy: przepuszcza nadmiar płynu, ale go nie cofa. TUNELIZATOR: przytrzymaj na zastawce i prowadź w dół, do dolnej krawędzi pola.'}
+function tunStart(p){const o=s.or;if(!o.valve){s.mentor='Najpierw zastawka za uchem.';return false}if(o.tunDone){s.mentor='Tunel gotowy.';return false}if(dist(p,o.valve)>50){s.mentor='Tunelizator wkłada się przy zastawce. Zacznij na niej.';return false}o.tun=[{x:o.valve.x,y:o.valve.y}];return true}
+function tunMove(p){const o=s.or;if(!o.tun||o.tunDone)return;const q=o.tun[o.tun.length-1];if(dist(p,q)>8)o.tun.push({x:p.x,y:p.y})}
+function tunEnd(){const o=s.or;if(!o.tun||o.tunDone)return;const e=o.tun[o.tun.length-1];
+ if(e.y>470){o.tunDone=1;advance(8);SND.play('suck');log('Dren przeprowadzony pod skórą do brzucha','ok');s.mentor='Tunelizator przeszedł pod skórą za uchem, po szyi i klatce piersiowej aż do brzucha. Dren przeciągnięty. Teraz DREN: kliknij w okienko BRZUCH.'}
+ else{o.tun=null;s.mentor='Za krótko. Prowadź tunelizator w dół, aż do dolnej krawędzi pola: dren musi dojść pod skórą do brzucha.'}}
+function shuntPerit(p){const o=s.or;if(!o.tunDone){s.mentor='Najpierw tunel pod skórą (TUNELIZATOR).';return}if(o.perit){s.mentor='Dren już w jamie otrzewnej. ZSZYWACZ.';return}
+ if(p.x<INSET.x||p.x>INSET.x+INSET.w||p.y<INSET.y||p.y>INSET.y+INSET.h){s.mentor='Koniec drenu idzie do brzucha: kliknij w okienko BRZUCH w lewym dolnym rogu.';return}
+ o.perit=1;advance(6);SND.play('suck');log('Dren w jamie otrzewnej','ok');s.mentor='Drugi zespół otworzył otrzewną małym cięciem. Z końca drenu kapie płyn: zastawka przepuszcza. Koniec drenu w jamie otrzewnej. ZSZYWACZ wzdłuż cięcia na głowie.'}
+function drawShunt(c){const o=s.or,S=v=>Math.round(v*SC);if(!o.drain)return;c.setTransform(1,0,0,1,0,0);
+ const tube=pts=>{c.lineCap='round';c.strokeStyle='#000';c.lineWidth=4;c.beginPath();pts.forEach((q,i)=>i?c.lineTo(S(q.x),S(q.y)):c.moveTo(S(q.x),S(q.y)));c.stroke();c.strokeStyle='#e8e8f0';c.lineWidth=2;c.stroke()};
+ const x=S(INSET.x),y=S(INSET.y),w=S(INSET.w),h=S(INSET.h);c.fillStyle='#000';c.fillRect(x-1,y-1,w+2,h+2);c.fillStyle='#2f6f5f';c.fillRect(x,y,w,h);c.fillStyle='#d9a070';c.fillRect(x+12,y+14,w-24,h-22);c.fillStyle='#b07850';c.fillRect(x+12,y+h-10,w-24,2);
+ c.fillStyle=o.perit?'#7a1418':'#9a3a30';c.fillRect(x+w/2-8,y+h/2+4,16,2);c.font='16px VT323';c.fillStyle='#000';c.fillText('BRZUCH',x+4,y+12);c.fillStyle='#ffd800';c.fillText('BRZUCH',x+3,y+11);
+ if(o.tunDone){c.strokeStyle='#000';c.lineWidth=4;c.beginPath();c.moveTo(x+w/2-26,y+14);c.quadraticCurveTo(x+w/2-8,y+h/2-6,x+w/2,y+h/2+(o.perit?5:-2));c.stroke();c.strokeStyle='#e8e8f0';c.lineWidth=2;c.stroke()}
+ if(!o.valve){tube([o.drain,{x:o.drain.x-40,y:o.drain.y-14}]);if(tool==='zastaw'&&D().auto){c.strokeStyle='#ffd800';c.setLineDash([3,3]);c.lineWidth=1;c.beginPath();c.arc(S(VALV.x),S(VALV.y),S(80),0,7);c.stroke();c.setLineDash([])}return}
+ tube([o.drain,{x:(o.drain.x+o.valve.x)/2,y:Math.min(o.drain.y,o.valve.y)-30},o.valve]);if(o.tun&&o.tun.length>1)tube(o.tun);
+ const vx=S(o.valve.x),vy=S(o.valve.y);c.fillStyle='#000';c.fillRect(vx-7,vy-5,14,10);c.fillStyle='#9cc0d8';c.fillRect(vx-6,vy-4,12,8);c.fillStyle='#e8f4ff';c.fillRect(vx-4,vy-3,4,2)}
+/* z gabinetu Kruka na salę i z powrotem */
+function kToOR(O){$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${K.P.pacjent.n}</span></div><div class="pb"><p>${O.kroki[0]}</p><p class="mut">Operujesz sam: sala nr 7, dr Zaręba asystuje. Po zabiegu wrócisz do gabinetu Kruka.</p><div class="row"><button class="btn pri" id="kOR">Na salę operacyjną</button></div></div>`;openM();
+ $('kOR').onclick=()=>{closeM();diff=K.diff;newGame(O.sala);s.kret=K.cid}}
+function kOpDone(){if(!s.kret||!K||K.cid!==s.kret||!K.done)return;const d=K.done;d.op={sc:s.res.sc,t:s.res.t,dead:s.dead};
+ if(s.dead||s.res.sc<40)d.epi=K.P.epilog.zly;if(d.ok){d.pts=Math.max(0,d.pts+Math.round((s.res.sc-60)/2));save.kd=save.kd||{};save.kd[K.cid]=Math.max(save.kd[K.cid]||0,d.pts);persist()}}
 function renderOR(){const o=s.or,hint=nextHint(),gl=D().auto;
  if(!$('field')){$('main').innerHTML=`<div class="panel"><div class="ttl"><span>SALA OPERACYJNA NR 7 · POLE OPERACYJNE</span><span>${C().pat.name}</span></div><div class="orwrap"><canvas id="field" width="${LW}" height="${LH}" aria-label="Pole operacyjne. Wybierz narzędzie z tacki i działaj w polu."></canvas></div></div><div class="panel"><div class="ttl"><span>TACKA Z NARZĘDZIAMI</span><span id="curT"></span></div><div class="pb" style="padding:6px"><div class="tray" id="tray" role="toolbar" aria-label="Tacka z narzędziami"></div></div></div><div class="say" id="orsay" aria-live="polite"></div>`;
   const f=$('field');f.addEventListener('pointerdown',e=>{f.setPointerCapture(e.pointerId);fDown(e)});f.addEventListener('pointermove',e=>{last=fieldPt(e);fMove(e)});f.addEventListener('pointerup',fUp);f.addEventListener('pointercancel',fUp)}
- $('tray').innerHTML=TOOLS.map(t=>`<button class="btn tb ${gl&&hint.tool===t[0]&&tool!==t[0]?'glow':''}" data-tool="${t[0]}" aria-pressed="${tool===t[0]}">${iconImg(t[0])}${t[1]}</button>`).join('');
+ $('tray').innerHTML=TOOLS.filter(t=>!t[3]||MODE()===t[3]).map(t=>`<button class="btn tb ${gl&&hint.tool===t[0]&&tool!==t[0]?'glow':''}" data-tool="${t[0]}" aria-pressed="${tool===t[0]}">${iconImg(t[0])}${t[1]}</button>`).join('');
  $('curT').textContent=tool?'w ręku: '+TN[tool]:'';$('orsay').textContent=s.mentor;
  const B=(k,l,done)=>`<button class="btn ${done?'done':''} ${gl&&hint.team===k?'pri':''}" data-team="${k}">${l}</button>`;
  $('side').innerHTML=mentorCard(true)+`<div class="panel team"><div class="ttl"><span>ZESPÓŁ</span></div><div class="pb"><canvas id="teamc" width="104" height="64" style="width:208px;height:128px;display:block;margin:0 auto 4px" aria-label="Anestezjolog i pielęgniarka"></canvas><h4>Ty</h4><div class="grid2">${B('scrub','Mycie rąk',o.scrub)}${B('gloves','Fartuch i rękawice',o.gloves)}</div>
- <h4>Anestezjolog</h4><div class="grid2">${B('posR','Ułóż: głowa w lewo',o.pos==='R')}${B('posL','Ułóż: głowa w prawo',o.pos==='L')}${B('anes','Znieczulenie, intubacja',o.anes)}${B('fluid','Płyny i krew'+(o.fluidT>0?' (trwa)':''),0)}</div>
- <h4>Pielęgniarka</h4><div class="grid2">${B('prep','Golenie, dezynfekcja',o.prep)}${B('abx','Antybiotyk',o.abx)}${B('to','Time-out',o.to)}</div></div></div>`+logCard()}
+ <h4>Anestezjolog</h4><div class="grid2">${B('posR','Ułóż: głowa w lewo',o.pos==='R')}${B('posL','Ułóż: głowa w prawo',o.pos==='L')}${B('anes','Znieczulenie, intubacja',o.anes)}${B('hyper','Krótka hiperwentylacja'+(o.hypT>0?' (trwa)':''),0)}</div>
+ <h4>Pielęgniarka</h4><div class="grid2">${B('prep','Golenie, dezynfekcja',o.prep)}${B('abx','Antybiotyk',o.abx)}${B('to','Time-out',o.to)}</div><h4>Leki i płyny</h4><div class="meds">${MEDS.map(m=>`<button class="btn tb ${gl&&hint.med===m[0]?'glow':''}" data-med="${m[0]}"><img src="assets/icon_${m[2]}.png" alt="" width="32" height="32">${m[1]}${(o.meds||{})[m[0]]?' ✓':''}</button>`).join('')}</div></div></div>`+logCard()}
 
 /* ======================= OIOM i WYNIK ======================= */
 function icuAns(k,v){const Q=C().icu.q,q=Q.find(x=>x.k===k),a=q.o.find(x=>x[0]===v);if(s.icu[k])return;s.icu[k]=v;advance(10);if(a[2])log(a[1].slice(0,40),'ok');else{s.mistakes++;s.harm+=1;s.lessons.push(a[3]);log(a[1].slice(0,40),'bad')}
@@ -1633,20 +1734,20 @@ function outcome(){const c=C(),sev=s.harm+Math.max(0,Math.min(13,c.gcs)-s.minGcs
  return{t:'Stan wegetatywny',g:'GOS 2',c:'var(--rd)',d:'Ciężkie, trwałe uszkodzenie mózgu.'}}
 const PAR=()=>C().par||170;
 function finish(){setTimeout(()=>SND.play(s.dead?'lose':'win'),s.dead?2700:300);const o=outcome(),pen=s.lectures*D().lp,sc=s.dead?0:Math.round(Math.max(0,100-s.mistakes*4-s.harm*5-pen-Math.max(0,s.t-PAR())*.2));
- s.res={...o,sc,st:s.dead?0:sc>=85?3:sc>=60?2:1};s.scene='end';if(!s.dead){if(typeof save.best!=='object'||!save.best)save.best={edh:save.best};save.best[s.cid]=Math.max(save.best[s.cid]||0,sc);persist()}log(s.dead?'Zgon pacjenta':'Koniec przypadku',s.dead?'bad':'ok');tool=null;$('main').innerHTML='';render();scrollTo(0,0)}
+ s.res={...o,sc,st:s.dead?0:sc>=85?3:sc>=60?2:1};kOpDone();s.scene='end';if(!s.dead){if(typeof save.best!=='object'||!save.best)save.best={edh:save.best};save.best[s.cid]=Math.max(save.best[s.cid]||0,sc);persist()}log(s.dead?'Zgon pacjenta':'Koniec przypadku',s.dead?'bad':'ok');tool=null;$('main').innerHTML='';render();scrollTo(0,0)}
 function renderEnd(){const r=s.res,canU=s.dead&&s.snap&&s.undos>0;
  $('main').innerHTML=`<div class="panel"><div class="ttl"><span>WYNIK LECZENIA</span><span>poziom ${D().n}</span></div><div class="pb"><p class="mut">${C().n} · ${C().pat.name}, ${C().pat.age} ${lat(C().pat.age)}</p><h2 class="outc" style="color:${r.c}">${r.t}</h2><p>${r.d} <span class="mut">(${r.g} w Glasgowskiej Skali Wyników)</span></p>
  ${s.dead?'':`<div class="stars" aria-label="${r.st} z 3 gwiazdek">${'★'.repeat(r.st)}${'☆'.repeat(3-r.st)}</div>`}
  <div class="big"><div><b>${r.sc}</b><span>punkty</span></div><div><b>${fmt(s.t)}</b><span>czas (wzorcowo ${fmt(PAR())})</span></div><div><b>${s.mistakes}</b><span>błędy</span></div><div><b>${s.lectures}</b><span>podpowiedzi z wykładów</span></div><div><b>${Math.round(s.minGcs)}</b><span>najniższe GCS</span></div></div>
  ${s.lessons.length?`<h3 style="color:var(--ye)">Na co zwrócić uwagę</h3><ul>${s.lessons.map(l=>`<li>${l}</li>`).join('')}</ul>`:'<p>Bez jednego błędu. Doktor Zaręba kiwa głową z uznaniem.</p>'}
- <div class="row">${canU?'<button class="btn pri" data-x="undo">Cofnij ostatni błąd</button>':''}<button class="btn ${canU?'':'pri'}" data-x="retry">Zagraj ponownie</button><button class="btn" data-x="menu">Menu</button></div></div></div>`;
+ <div class="row">${s.kret?'<button class="btn pri" data-x="kret">Wróć do Kruka: epilog</button>':''}${canU?'<button class="btn pri" data-x="undo">Cofnij ostatni błąd</button>':''}<button class="btn ${canU?'':'pri'}" data-x="retry">Zagraj ponownie</button><button class="btn" data-x="menu">Menu</button></div></div></div>`;
  $('side').innerHTML=logCard()}
 
 /* ======================= PODPOWIEDZI ======================= */
 function nextHint(){if(!s)return{};
  if(s.scene==='er')return C().hint();
  if(s.scene==='or'){const o=s.or;
-  if(!o.pos&&MODE()==='evd')return{t:'ZESPÓŁ → Anestezjolog: „Ułóż: głowa w lewo”. Dren komorowy zakłada się zwykle po prawej, w półkuli niedominującej.',team:'posR'};
+  if(!o.pos&&isV())return{t:'ZESPÓŁ → Anestezjolog: „Ułóż: głowa w lewo”. Dren komorowy zakłada się zwykle po prawej, w półkuli niedominującej.',team:'posR'};
   if(!o.pos)return PR().side==='L'?{t:'ZESPÓŁ → Anestezjolog: „Ułóż: głowa w prawo”. Krwiak jest po lewej, więc lewa strona musi być u góry.',team:'posL'}:{t:'ZESPÓŁ → Anestezjolog: „Ułóż: głowa w lewo”. Krwiak jest po prawej, więc prawa strona musi być u góry.',team:'posR'};
   if(!o.anes)return{t:'ZESPÓŁ → Anestezjolog: „Znieczulenie, intubacja”.',team:'anes'};
   if(!o.prep)return{t:'ZESPÓŁ → Pielęgniarka: „Golenie, dezynfekcja”.',team:'prep'};
@@ -1654,18 +1755,19 @@ function nextHint(){if(!s)return{};
   if(!o.scrub)return{t:'ZESPÓŁ → Ty: „Mycie rąk”.',team:'scrub'};
   if(!o.gloves)return{t:'ZESPÓŁ → Ty: „Fartuch i rękawice”.',team:'gloves'};
   if(!o.to)return{t:'ZESPÓŁ → Pielęgniarka: „Time-out”.',team:'to'};
-  if(!o.mark)return{t:MODE()==='evd'?'Weź MARKER i kliknij w punkt Kochera: wysoko na czole, z przodu głowy (u góry po prawej stronie obrazu).':MODE()==='burr'?'Weź MARKER i kliknij nad krwiakiem, w okolicy ciemieniowej: krótkie cięcie.':'Weź MARKER i kliknij nad uchem, trochę w górę i do przodu: tam leży krwiak.',tool:'marker'};
+  if(!o.mark)return{t:isV()?'Weź MARKER i kliknij w punkt Kochera: wysoko na czole, z przodu głowy (u góry po prawej stronie obrazu).':MODE()==='burr'?'Weź MARKER i kliknij nad krwiakiem, w okolicy ciemieniowej: krótkie cięcie.':'Weź MARKER i kliknij nad uchem, trochę w górę i do przodu: tam leży krwiak.',tool:'marker'};
   if(!o.cutDone){const n=o.cut.filter(x=>!x).length;return{t:o.cut.some(x=>x)?`Skalpel: przeciągnij jeszcze po żółtych kwadratach (${n} brakujących punktów).`:'Weź SKALPEL, przytrzymaj przycisk i prowadź wzdłuż fioletowej przerywanej linii od jednego końca do drugiego.',tool:'skalpel'}}
-  if(s.v.sbp<85&&o.fluidT<=0)return{t:'Ciśnienie spada! ZESPÓŁ → Anestezjolog: „Płyny i krew”.',team:'fluid'};
+  if(s.v.sbp<85&&o.fluidT<=0)return{t:'Ciśnienie spada! LEKI I PŁYNY: '+(s.flags.noblood?'0,9% NaCl (krwi jeszcze nie ma)':'krew')+'.',med:s.flags.noblood?'nacl':'krew'};
   if(o.bleed.some(b=>b.on)&&!o.ret)return{t:`Weź KLIPSY i klikaj w czerwone, migające punkty na brzegach cięcia (${o.bleed.filter(b=>b.on).length} zostało).`,tool:'raney'};
   if(!o.ret)return{t:'Weź HAKI i kliknij w środek obszaru otoczonego cięciem.',tool:'haki'};
   if(o.blood>.5)return{t:'Za dużo krwi w polu. SSAK (przytrzymaj i przesuwaj) albo IRYGACJA.',tool:'ssak'};
   if(o.bleed.some(b=>b.on))return{t:'Brzegi skóry wciąż krwawią: KLIPSY na czerwone punkty.',tool:'raney'};
   if(MODE()){const n=PR().holes;
-   if(o.holes.length<n)return{t:MODE()==='evd'?'Weź PERFORATOR i kliknij w środek odsłoniętej kości (punkt Kochera).':`Weź PERFORATOR: dwa otwory, na obu końcach cięcia (${o.holes.length} z ${n}).`,tool:'perf'};
+   if(o.holes.length<n)return{t:isV()?'Weź PERFORATOR i kliknij w środek odsłoniętej kości (punkt Kochera).':`Weź PERFORATOR: dwa otwory, na obu końcach cięcia (${o.holes.length} z ${n}).`,tool:'perf'};
    const hd=o.hd||[];if(o.holes.some((h,i)=>!hd[i]))return{t:'Weź SKALPEL i kliknij w otwór: otworzysz oponę.',tool:'skalpel'};
    if(MODE()==='burr'&&!o.clean)return{t:`Weź IRYGACJĘ i klikaj w pole: płucz, aż płyn będzie czysty (${o.wash||0} z 4).`,tool:'irr'};
-   if(!o.drain)return{t:'Weź DREN i kliknij w otwór.',tool:'dren'};
+   if(!o.drain)return{t:MODE()==='shunt'?'Weź DREN i kliknij w otwór: cewnik komorowy trafi do rogu czołowego prawej komory bocznej.':'Weź DREN i kliknij w otwór.',tool:'dren'};
+   if(MODE()==='shunt'){if(!o.valve)return{t:'Weź ZASTAWKĘ i kliknij za uchem, nieco powyżej: tam pod skórą leży zastawka.',tool:'zastaw'};if(!o.tunDone)return{t:'Weź TUNELIZATOR: przytrzymaj na zastawce i prowadź w dół, do dolnej krawędzi pola. Dren przejdzie pod skórą szyi i klatki piersiowej do brzucha.',tool:'tunel'};if(!o.perit)return{t:'Weź DREN i kliknij w okienko BRZUCH: koniec drenu trafi do jamy otrzewnej.',tool:'dren'}}
    const m=o.close.filter(x=>!x).length;return{t:o.close.some(x=>x)?`Zszywacz: przeciągnij jeszcze po żółtych kwadratach (${m}).`:'Weź ZSZYWACZ, przytrzymaj i przeciągnij wzdłuż linii cięcia.',tool:'zszyw'}}
   if(o.holes.length<3||(!o.locked&&o.holes.length<4))return{t:`Weź PERFORATOR i klikaj na jasnej kości, blisko jej brzegu, dookoła: góra, prawo, dół, lewo (${o.holes.length} z 4).`,tool:'perf'};
   if(!o.free)return{t:o.sel<0?'Weź KRANIOTOM i kliknij dowolny otwór.':'Kliknij sąsiedni otwór w niebieskiej obwódce. Tak dookoła, aż połączysz wszystkie.',tool:'krani'};
@@ -1709,7 +1811,7 @@ function logCard(){return `<div class="panel"><div class="ttl"><span>DZIENNIK</s
 function vitals(){if(!s)return;const v=s.v,op=s.scene==='or'&&s.or&&s.or.anes,gk=s.f.E&&s.f.M;const g=s.scene==='icu'||s.scene==='end'?gNow():Math.round(s.gcsF);const a=c=>c?' al':'';
  const html=s.dead?`<div class="hr al"><span>HR</span><b>0</b></div><div class="bp al"><span>RR</span><b>---</b></div><div class="sp al"><span>SpO₂</span><b>--</b></div><div class="gc al"><span>GCS</span><b>3</b></div>`:
  `<div class="hr${a(v.hr>115||v.hr<50)}"><span>HR /min</span><b>${Math.round(v.hr)}</b></div><div class="bp${a(v.sbp<90||v.sbp>175)}"><span>RR mmHg</span><b>${Math.round(v.sbp)}/${Math.round(v.dbp)}</b></div><div class="sp${a(v.spo2<92)}"><span>SpO₂ %</span><b>${Math.round(v.spo2)}</b></div><div class="gc${a(!op&&gk&&g<=8)}"><span>GCS</span><b>${op?'SED':gk||s.scene!=='er'?g:'?'}</b></div>`;
- if($('vit').innerHTML!==html)$('vit').innerHTML=html;
+ const H2=s.dead?html:html+vEx();if($('vit').innerHTML!==H2)$('vit').innerHTML=H2;
  const sc={er:'IZBA PRZYJĘĆ',or:'SALA OPERACYJNA 7',icu:C().icu.title.split(' · ')[0],end:'PODSUMOWANIE'}[s.scene];const mf=`<span>${sc} · ${C().pat.name}, ${C().pat.age} ${lat(C().pat.age)}</span><span>czas od przyjęcia ${fmt(s.t)}</span>`;if($('monfoot').innerHTML!==mf)$('monfoot').innerHTML=mf}
 function render(){$('menu').hidden=screen!=='menu';$('game').hidden=screen!=='game';$('kruk').hidden=screen!=='kruk';$('bSide').hidden=screen!=='game';
  if(screen==='menu'){renderMenu();return}
@@ -1717,7 +1819,7 @@ function render(){$('menu').hidden=screen!=='menu';$('game').hidden=screen!=='ga
  if(s.scene==='er')renderER();else if(s.scene==='or')renderOR();else if(s.scene==='icu')renderICU();else renderEnd();if(s.scene==='end')mentorCard();vitals();sideUI()}
 function renderMenu(){sceneCv('heroArt','scene_hall');if($('kcases'))$('kcases').innerHTML=Object.values(window.PRZYPADKI_D||{}).map((P,i)=>`<button class="btn case" data-kcase="${P.id}"><span class="num">D${i+1}</span><span><b>${P.tytul}</b><span>${P.sub||'przypadek detektywistyczny'}</span></span><em>${(save.kd||{})[P.id]!=null?'rekord: '+save.kd[P.id]+' pkt':'nowy'}</em></button>`).join('');if($('kBest'))$('kBest').textContent=save.kruk?'rekord: '+save.kruk+' pkt':'nowy';$('diffs').innerHTML=Object.entries(DIFF).map(([k,d])=>`<button class="btn diff" data-diff="${k}" aria-pressed="${k===diff}"><b>${d.n}</b><span>${d.d}</span></button>`).join('');
  const B=save.best,bst=k=>typeof B==='object'&&B?B[k]:k==='edh'?B:null;
- $('cases').innerHTML=Object.entries(CASES).map(([k,c],i)=>`<button class="btn case" data-case="${k}"><span class="num">${i+1}</span><span><b>${c.n}</b><span>${c.sub}</span></span><em>${bst(k)!=null?'rekord: '+bst(k)+' pkt':'nowy'}</em></button>`).join('')+CASE_SOON.map((c,i)=>`<button class="btn case" disabled><span class="num">${Object.keys(CASES).length+i+1}</span><span><b>${c[0]}</b><span>w przygotowaniu: ${c[1]}</span></span><em></em></button>`).join('');}
+ $('cases').innerHTML=Object.entries(CASES).filter(([k,c])=>!c.hidden).map(([k,c],i)=>`<button class="btn case" data-case="${k}"><span class="num">${i+1}</span><span><b>${c.n}</b><span>${c.sub}</span></span><em>${bst(k)!=null?'rekord: '+bst(k)+' pkt':'nowy'}</em></button>`).join('')+CASE_SOON.map((c,i)=>`<button class="btn case" disabled><span class="num">${Object.keys(CASES).length+i+1}</span><span><b>${c[0]}</b><span>w przygotowaniu: ${c[1]}</span></span><em></em></button>`).join('');}
 
 /* ======================= TRYB DETEKTYWA: GABINET KRUKA (etap 13) ======================= */
 /* Tablica różnicowa: hipotezy (choroby z bazy), dowody przeciągane pod hipotezę (za / przeciw), skreślanie,
@@ -1800,7 +1902,7 @@ function renderKruk(){const el=$('kruk');if(!K){kruNew();return}
   <div class="row"><button class="btn pri" id="kTreat">Zatwierdź leczenie</button></div></div></div></div>`;return}
  if(K.done){const D=CHB[K.dz],d=K.done,tr=d.tr;el.innerHTML=`<div class="kk1"><div class="panel"><div class="ttl" style="background:${d.ok?'var(--gr)':'var(--ye)'}"><span>${d.ok?'ROZPOZNANIE TRAFNE':'ROZPOZNANIE CHYBIONE'}</span><span>${d.ok?d.pts+' pkt':'0 pkt'}</span></div><div class="pb">
   <p>${d.ok?`Postawiłeś rozpoznanie: <b>${D.nazwa}</b>.`:`Postawiłeś: <b>${hypName(d.id)}</b>. Chory miał: <b>${D.nazwa}</b>.`} Dni: ${K.day}. Odprawy: ${K.briefs}. Błędnie przypięte dowody: ${d.bad}.${K.olsn?' Olśnienie: tak (+50).':''}${K.struckDz?' Skreśliłeś po drodze właściwą hipotezę (−30).':''}${K.help?' Rozpoznanie podsunął zespół (−25).':''}</p>
-  ${d.epi?`<h4>Epilog</h4><p>${d.epi}</p>`:''}${tr?`<h4>Twoje leczenie</h4><ul>${K.P.leczenie.filter(x=>d.lecz.includes(x.id)||x.ok>0).map(x=>`<li class="${x.ok<0?'lbad':d.lecz.includes(x.id)?(x.ok>0?'lok':''):'lbad'}">${d.lecz.includes(x.id)?'✓':'✗ brak:'} ${x.t}${x.ok<0||!d.lecz.includes(x.id)?' — '+x.wyj:''}</li>`).join('')}</ul>${tr.req.length?`<p class="lbad">Zabrakło przed decyzją: ${tr.req.map(e=>'„'+K.ev[e].t+'”').join(', ')}.</p>`:''}${K.harm?`<p class="lbad">Zbędne badania inwazyjne albo szkodliwe: −${5*K.harm} pkt.</p>`:''}`:''}
+  ${d.op?`<p><b>Operacja:</b> ${d.op.t.toLowerCase()}, ${d.op.sc} pkt za zabieg.</p>`:''}${d.epi?`<h4>Epilog</h4><p>${d.epi}</p>`:''}${tr?`<h4>Twoje leczenie</h4><ul>${K.P.leczenie.filter(x=>d.lecz.includes(x.id)||x.ok>0).map(x=>`<li class="${x.ok<0?'lbad':d.lecz.includes(x.id)?(x.ok>0?'lok':''):'lbad'}">${d.lecz.includes(x.id)?'✓':'✗ brak:'} ${x.t}${x.ok<0||!d.lecz.includes(x.id)?' — '+x.wyj:''}</li>`).join('')}</ul>${tr.req.length?`<p class="lbad">Zabrakło przed decyzją: ${tr.req.map(e=>'„'+K.ev[e].t+'”').join(', ')}.</p>`:''}${K.harm?`<p class="lbad">Zbędne badania inwazyjne albo szkodliwe: −${5*K.harm} pkt.</p>`:''}`:''}
   <p>${D.skrot}</p><h4>Leczenie</h4><ul>${D.leczenie.dobre.map(x=>`<li>${x}</li>`).join('')}</ul><h4>Pułapki</h4><ul>${D.pulapki.map(x=>`<li>${x}</li>`).join('')}</ul>
   ${kBad().length?`<h4>Błędy na tablicy</h4><ul>${kBad().map(b=>`<li>„${K.ev[b[0]].t}” ${b[2]==='za'?'za hipotezą':'przeciw hipotezie'} „${hypName(b[1])}”${K.ev[b[0]].pul?': '+K.ev[b[0]].pul:''}</li>`).join('')}</ul>`:''}<h4>Źródła</h4><ul>${[...D.zrodla,...((K.P&&K.P.zrodla)||[])].filter((z,i,a)=>a.findIndex(y=>y.url===z.url)===i).map(z=>`<li><a href="${z.url}" target="_blank" rel="noopener">${z.tytul}</a> (${z.wydawca})</li>`).join('')}</ul>
   <div class="row"><button class="btn" data-encn="${D.nazwa}">Hasło w encyklopedii</button><button class="btn pri" id="kNew">${K.P?'Jeszcze raz':'Nowe ćwiczenie'}</button><button class="btn" id="kMenu">Menu</button></div></div></div></div>`;return}
@@ -1830,6 +1932,7 @@ function kruStart(cid){const P=PD[cid];if(!P)return;const ev={};for(const [k,e] 
 /* nowy dowód trafia do skrzynki (raz); zwraca true, gdy był nowy */
 function kGive(id){if(!id||!K.ev[id]||kAllEv().includes(id))return false;K.ev[id].nowy=true;K.box.push(id);return true}
 function kTalkView(pid,N,extra){const O=K.P.osoby[pid],known=kAllEv();
+ setTimeout(()=>VOICE.say(N.t,/a$/i.test(O.n.split(' ')[0])?'f':'m',O.n.length),0);
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>ROZMOWA: ${O.n.toUpperCase()}</span><span>${O.rola} · dzień ${K.day}, zostało ${kH()}</span></div><div class="pb">
   <p class="tsay"><b>${O.n}:</b> „${N.t}”</p>${extra?`<p class="tgot">${extra}</p>`:''}
   <div class="topt">${(N.op||[]).filter(o=>!o.wym||K.flags[o.wym]||known.includes(o.wym)).map((o,i)=>`<button class="btn${K.asked[pid+':'+o.do]?' done':''}" data-kop="${i}">${K.asked[pid+':'+o.do]?'✓ ':''}${o.t}</button>`).join('')}</div>
@@ -1897,7 +2000,7 @@ function kTreatGo(sel){const P=K.P,L=P.leczenie,op=L.find(x=>x.op&&sel.includes(
  if(K.done.ok)K.done.pts=Math.max(0,K.done.pts+10*(need.length-miss.length)-15*miss.length-25*bad.length-20*req.length-5*(K.harm||0));
  K.done.epi=K.done.ok&&!miss.length&&!bad.length?P.epilog.dobry:P.epilog.zly;K.done.stage='epilog';
  if(K.done.ok){save.kd=save.kd||{};save.kd[K.cid]=Math.max(save.kd[K.cid]||0,K.done.pts);persist()}
- if(op&&P.operacja){kOperation(P.operacja,0);return}render();scrollTo(0,0)}
+ if(op&&P.operacja){if(P.operacja.sala&&CASES[P.operacja.sala]){render();kToOR(P.operacja);return}kOperation(P.operacja,0);return}render();scrollTo(0,0)}
 /* operacja: na razie opowiedziana krok po kroku; procedurę do wykonania rękami dodaje etap 16 */
 function kOperation(O,i){const st=O.kroki[i];$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${i+1}/${O.kroki.length}</span></div><div class="pb"><canvas id="opCv" width="320" height="120" aria-hidden="true"></canvas><p>${st}</p><div class="row"><button class="btn pri" id="opN">${i+1<O.kroki.length?'Dalej':'Zakończ'}</button></div></div>`;openM();
  const c=$('opCv').getContext('2d');c.imageSmoothingEnabled=false;if(ok('scene_or'))c.drawImage(IMG.scene_or,0,40,320,120,0,0,320,120);else pr(c,'#0f3c3c',0,0,320,120);
@@ -1935,7 +2038,7 @@ function enc(){const inG=s&&screen==='game',cs=inG?C().enc.map(t=>ENC.findIndex(
  if(tab==='case')list=cs.map(i=>[ENC[i],i]);else list.sort((a,b)=>a[0][0].localeCompare(b[0][0],'pl')||a[0][1].localeCompare(b[0][1],'pl'));
  if(encI<0||encI>=ENC.length)encI=0;if(tab==='case'&&!cs.includes(encI)&&cs.length)encI=cs[0];
  const E=ENC[encI],low=E[2].toLowerCase(),see=ENC.map((e,i)=>[e,i]).filter(([e,i])=>i!==encI&&(low.includes(e[1].toLowerCase().split(/[:(]/)[0].trim().slice(0,14))||e[0]===E[0]||E[1].toLowerCase().includes(e[1].toLowerCase().split(/[:(]/)[0].trim().slice(0,14)))).slice(0,6);
- const lecs=LEC.filter(l=>l.enc.includes(E[1])),inCases=Object.entries(CASES).filter(([k,c])=>c.enc.includes(E[1]));let cat='';
+ const lecs=LEC.filter(l=>l.enc.includes(E[1])),inCases=Object.entries(CASES).filter(([k,c])=>!c.hidden&&c.enc.includes(E[1]));let cat='';
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>ENCYKLOPEDIA NEUROCHIRURGA</span><span>${ENC.length} haseł</span></div><div class="pb">
  <div class="row" style="justify-content:flex-start;margin:0 0 8px">${inG?`<button class="btn ${tab==='case'?'pri':''}" id="eTc">Ten przypadek (${cs.length})</button>`:''}<button class="btn ${tab==='all'?'pri':''}" id="eTa">Wszystkie hasła</button></div>
  <div class="enc"><div><input id="encS" placeholder="Szukaj hasła…" value="${encQ.replace(/"/g,'&quot;')}" aria-label="Szukaj w encyklopedii"><nav>${list.map(([e,i])=>{const h=tab==='all'&&e[0]!==cat?`<div class="cat">${(cat=e[0]).toUpperCase()}</div>`:'';return h+`<button data-enc="${i}" aria-current="${i===encI}">${e[1]}</button>`}).join('')||'<p class="mut">Brak wyników.</p>'}</nav></div>
@@ -1985,9 +2088,10 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,[data-reg
  if(d.ord){order(d.ord);return}
  if(d.dec){decide(d.dec);return}
  if(d.tool){tool=tool===d.tool?null:d.tool;render();return}
- if(d.team){teamAct(d.team);return}
+ if(d.med){medAct(d.med);return}if(d.team){teamAct(d.team);return}
  if(d.icu){const [k,v]=d.icu.split(':');icuAns(k,v);return}
  if(b.id==='bUndo'||d.x==='undo'){if(!s.snap||s.undos<=0)return;const u=D().undos<99?s.undos-1:s.undos,lec=s.lectures;s=s.snap;s.undos=u;s.lectures=lec;s.dead=false;s.mentor='Cofamy. Pomyśl jeszcze raz.';log('Cofnięto ostatni błąd');$('main').innerHTML='';render();return}
+ if(d.x==='kret'){VOICE.stop();screen='kruk';BCTX=null;render();scrollTo(0,0);return}
  if(d.x==='retry'){diff=s.diff;$('main').innerHTML='';newGame(s.cid);return}
  if(d.x==='menu'){screen='menu';render()}});
 $('modal').addEventListener('click',e=>{if(e.target.id==='modal'){closeM();if((s&&screen==='game')||screen==='kruk')render()}});
