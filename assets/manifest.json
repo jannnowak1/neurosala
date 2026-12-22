@@ -678,6 +678,62 @@
       "source": "retrodiffusion rd_pro__default seed 14001 (wariant 0 z 2)",
       "hit": "scene_home_bath.hit.js",
       "notes": "Wizyta domowa, przypadek detektywistyczny „Zima w bloku”: łazienka z termą gazową i zaklejoną kratką. Maska art/masks/scene_home_bath.png."
+    },
+    "icon_ampoule": {
+      "file": "icon_ampoule.png",
+      "w": 32,
+      "h": 32,
+      "stage": 16,
+      "tool": "retrodiffusion rd_core__default"
+    },
+    "icon_bag_blood": {
+      "file": "icon_bag_blood.png",
+      "w": 32,
+      "h": 32,
+      "stage": 16,
+      "tool": "retrodiffusion rd_core__default"
+    },
+    "icon_bag_glucose": {
+      "file": "icon_bag_glucose.png",
+      "w": 32,
+      "h": 32,
+      "stage": 16,
+      "tool": "retrodiffusion rd_core__default"
+    },
+    "icon_bag_saline": {
+      "file": "icon_bag_saline.png",
+      "w": 32,
+      "h": 32,
+      "stage": 16,
+      "tool": "retrodiffusion rd_core__default"
+    },
+    "icon_bottle_osmo": {
+      "file": "icon_bottle_osmo.png",
+      "w": 32,
+      "h": 32,
+      "stage": 16,
+      "tool": "retrodiffusion rd_core__default"
+    },
+    "icon_shunt_valve": {
+      "file": "icon_shunt_valve.png",
+      "w": 32,
+      "h": 32,
+      "stage": 16,
+      "tool": "retrodiffusion rd_core__default"
+    },
+    "icon_syringe": {
+      "file": "icon_syringe.png",
+      "w": 32,
+      "h": 32,
+      "stage": 16,
+      "tool": "retrodiffusion rd_core__default"
+    },
+    "icon_tunneler": {
+      "file": "icon_tunneler.png",
+      "w": 32,
+      "h": 32,
+      "stage": 16,
+      "tool": "retrodiffusion rd_core__default"
     }
   }
 }
