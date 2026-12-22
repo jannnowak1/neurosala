@@ -673,7 +673,7 @@
    ],
    "frames": 1,
    "prompt": "retina fundus photograph, orange-red background, sharp pale yellow optic disc on the right, branching red vessels, macula darker spot",
-   "notes": "Dno oka prawidłowe."
+   "notes": "Dno oka prawidłowe. Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina()."
   },
   {
    "id": "fundus_papilledema",
@@ -685,7 +685,7 @@
    ],
    "frames": 1,
    "prompt": "retina fundus view, swollen optic disc with blurred margins, vessels disappearing at disc edge, small flame hemorrhages",
-   "notes": "Tarcza zastoinowa (ten sam kadr co fundus_normal: inpainting tarczy)."
+   "notes": "Tarcza zastoinowa (ten sam kadr co fundus_normal: inpainting tarczy). Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina()."
   },
   {
    "id": "fundus_atrophy",
@@ -697,7 +697,7 @@
    ],
    "frames": 1,
    "prompt": "retina fundus view, very pale white sharply outlined optic disc, thin vessels",
-   "notes": "Zanik nerwu wzrokowego (inpainting tarczy)."
+   "notes": "Zanik nerwu wzrokowego (inpainting tarczy). Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina()."
   },
   {
    "id": "back_lp",
@@ -710,6 +710,54 @@
    "frames": 1,
    "prompt": "patient lying on the left side seen from behind, curved lower back, spinous processes and iliac crests visible, schematic atlas style, no blood",
    "notes": "Tło punkcji lędźwiowej; poziomy i igła rysuje kod."
+  },
+  {
+   "id": "char_kruk",
+   "stage": 13,
+   "tool": "pixellab",
+   "size": [
+    64,
+    96
+   ],
+   "frames": 12,
+   "prompt": "tall lean bald neurologist, round wire glasses, bottle-green cardigan and tie under open white coat, dented thermos",
+   "notes": "Etap 13; gotowe."
+  },
+  {
+   "id": "char_nowicka",
+   "stage": 13,
+   "tool": "pixellab",
+   "size": [
+    48,
+    64
+   ],
+   "frames": 5,
+   "prompt": "female neurology resident, blonde bun, rectangular glasses, navy scrubs, clipboard",
+   "notes": "Etap 13; gotowe."
+  },
+  {
+   "id": "char_zielinski",
+   "stage": 13,
+   "tool": "pixellab",
+   "size": [
+    48,
+    64
+   ],
+   "frames": 5,
+   "prompt": "male neurosurgery resident, teal scrubs and cap, arms crossed",
+   "notes": "Etap 13; gotowe."
+  },
+  {
+   "id": "char_lis",
+   "stage": 13,
+   "tool": "pixellab",
+   "size": [
+    48,
+    64
+   ],
+   "frames": 5,
+   "prompt": "female infectious diseases resident, curly red hair, mustard sweater, backpack, hand raised",
+   "notes": "Etap 13; gotowe."
   }
  ]
 }

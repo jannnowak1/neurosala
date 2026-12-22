@@ -553,6 +553,120 @@
       "source": "pixellab create_image_pro seed 8006 (kand. 2) + animate_image seed 8016",
       "notes": "Pulsujące krwawienie z gałęzi tętnicy oponowej środkowej.",
       "transparent": true
+    },
+    "icon_finger": {
+      "file": "icon_finger.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 1201",
+      "notes": "Etap 12, ikona narzędzia: Palec"
+    },
+    "icon_ice": {
+      "file": "icon_ice.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 1202",
+      "notes": "Etap 12, ikona narzędzia: Lód"
+    },
+    "icon_pin_fork": {
+      "file": "icon_pin_fork.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 1203",
+      "notes": "Etap 12, ikona narzędzia: Igła i kamerton (kamerton)"
+    },
+    "icon_ophthalmoscope": {
+      "file": "icon_ophthalmoscope.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 1204",
+      "notes": "Etap 12, ikona narzędzia: Oftalmoskop"
+    },
+    "icon_slitlamp": {
+      "file": "icon_slitlamp.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 1205",
+      "notes": "Etap 12, ikona narzędzia: Lampa szczelinowa"
+    },
+    "icon_lp_needle": {
+      "file": "icon_lp_needle.png",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "transparent": true,
+      "source": "retrodiffusion rd_core__default seed 1206",
+      "notes": "Etap 12, ikona narzędzia: Punkcja"
+    },
+    "char_kruk": {
+      "file": "char_kruk.png",
+      "atlas": "char_kruk.json",
+      "size": [
+        64,
+        96
+      ],
+      "frames": 12,
+      "fps": 6,
+      "source": "pixellab create_image_pro seed 13001 (kandydat 8) + animate_image seed 13101",
+      "notes": "Doc. Ignacy Kruk, popija z termosu (klatki 0–6–1). Zwrócony w prawo, do tablicy; olśnienie = odbicie w poziomie w kodzie."
+    },
+    "char_nowicka": {
+      "file": "char_nowicka.png",
+      "atlas": "char_nowicka.json",
+      "size": [
+        48,
+        64
+      ],
+      "frames": 5,
+      "fps": 6,
+      "source": "pixellab create_image_pro seed 13002 (kandydat 2) + animate_image seed 13102",
+      "notes": "Dr Barbara Nowicka, mówi. Klatka 0 = spoczynek."
+    },
+    "char_zielinski": {
+      "file": "char_zielinski.png",
+      "atlas": "char_zielinski.json",
+      "size": [
+        48,
+        64
+      ],
+      "frames": 5,
+      "fps": 6,
+      "source": "pixellab create_image_pro seed 13003 (kandydat 4) + animate_image seed 13103",
+      "notes": "Dr Tomasz Zieliński, mówi niecierpliwie."
+    },
+    "char_lis": {
+      "file": "char_lis.png",
+      "atlas": "char_lis.json",
+      "size": [
+        48,
+        64
+      ],
+      "frames": 5,
+      "fps": 6,
+      "source": "pixellab create_image_pro seed 13004 (kandydat 3) + animate_image seed 13104",
+      "notes": "Dr Zuzanna Lis, mówi z uniesioną ręką."
     }
   }
 }
