@@ -31,6 +31,23 @@ Dr Halina Zaręba zostaje mentorką w przypadkach ostrych. Prof. Krajewski i poz
 | prawdziwe choroby i prawdziwe opisy przypadków z literatury | odtwarzanie fabuły konkretnych odcinków scena po scenie |
 | nawiązanie w opisie projektu: „w duchu seriali o lekarzach-detektywach” | zestaw znaków rozpoznawczych postaci (laska + leki przeciwbólowe + motocykl + gitara), wygląd aktora, muzyka z serialu |
 
+### Nawiązania do seriali medycznych
+Chcemy, żeby gracz z uśmiechem rozpoznał **gatunek** (polskie i zagraniczne seriale szpitalne), ale nie konkretną postać. Repozytorium i strona są publiczne, więc trzymamy się zasad:
+
+- **Nawiązujemy sytuacją, rekwizytem albo klimatem, nie postacią.** Jeden rozpoznawalny szczegół na raz, nigdy zestaw cech jednej postaci.
+- **Nie używamy:** imion, nazwisk, przezwisk, nazw szpitali i miejscowości z seriali, cytatów i powiedzonek (także przetłumaczonych), czołówek, muzyki, twarzy i sylwetek aktorów, gier słów, które jednoznacznie wskazują konkretną postać.
+- **Seriale z nazwy mogą paść tylko w tym dokumencie**, nie w grze.
+
+Pomysły (do wykorzystania w scenkach, dialogach i tle):
+- telewizor w pokoju lekarskim z fikcyjnym serialem „Dyżur do świtu”; Kruk wytyka mu błędy medyczne, rezydenci się kłócą, czy to realistyczne;
+- lądowanie śmigłowca na dachu szpitala przy przyjęciu pilnego pacjenta;
+- szpital „gdzieś pod lasem”, do którego karetka jedzie leśną drogą (bez nazwy, która przypomina serialową);
+- pielęgniarka oddziałowa, która wie wszystko przed ordynatorem i ma szufladę z ciastkami;
+- plotka o romansie na dyżurze, która obiega oddział szybciej niż wyniki badań;
+- stary ordynator chirurgii, który „za jego czasów operował przy lampie” (spina się z prof. Krajewskim);
+- rezydent, który przy każdym trudnym przypadku mówi, że „w serialu już by wiedzieli”;
+- automat z kawą na korytarzu, który zawsze się psuje w kluczowym momencie.
+
 To nie jest porada prawna, tylko bezpieczny zdrowy rozsądek dla projektu hobbystycznego. Gdyby gra miała kiedyś trafić do sprzedaży, trzeba to sprawdzić u prawnika.
 
 ## 2. Przebieg przypadku detektywistycznego
