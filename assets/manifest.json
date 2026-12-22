@@ -667,6 +667,17 @@
       "fps": 6,
       "source": "pixellab create_image_pro seed 13004 (kandydat 3) + animate_image seed 13104",
       "notes": "Dr Zuzanna Lis, mówi z uniesioną ręką."
+    },
+    "scene_home_bath": {
+      "file": "scene_home_bath.png",
+      "size": [
+        320,
+        200
+      ],
+      "frames": 1,
+      "source": "retrodiffusion rd_pro__default seed 14001 (wariant 0 z 2)",
+      "hit": "scene_home_bath.hit.js",
+      "notes": "Wizyta domowa, przypadek detektywistyczny „Zima w bloku”: łazienka z termą gazową i zaklejoną kratką. Maska art/masks/scene_home_bath.png."
     }
   }
 }

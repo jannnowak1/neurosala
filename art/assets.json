@@ -758,6 +758,18 @@
    "frames": 5,
    "prompt": "female infectious diseases resident, curly red hair, mustard sweater, backpack, hand raised",
    "notes": "Etap 13; gotowe."
+  },
+  {
+   "id": "scene_home_bath",
+   "stage": 14,
+   "tool": "retrodiffusion",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "prompt": "small cramped bathroom of an old 1970s apartment block flat in winter evening, gas water heater on the left wall, ventilation grille covered with grey duct tape and plastic foil, sleeping brown dog on a bath mat, washing machine with a cardboard box, window sealed with foam strips",
+   "notes": "Etap 14; gotowe, maska stref w art/masks/."
   }
  ]
 }

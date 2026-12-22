@@ -54,6 +54,29 @@ def main(path):
     (ROOT / "assets").mkdir(exist_ok=True)
     im.save(ROOT / "assets" / f"{path.stem}.hit.png")
     (ROOT / "assets" / f"{path.stem}.hit.json").write_text(json.dumps({"size": [w, h], "zones": zones}, indent=1), encoding="utf-8")
+    # Wersja dla gry bez serwera: przeglądarka nie pozwala odczytać pikseli obrazka z file://,
+    # więc maska idzie też jako JS z wierszami zakodowanymi długościami serii (indeks strefy, długość).
+    names = sorted(zones)
+    idx = {zones[n]["color"]: i + 1 for i, n in enumerate(names)}
+    rows = []
+    for y in range(h):
+        runs, cur, n = [], None, 0
+        for x in range(w):
+            r, g, b, a = px[x, y]
+            k = 0 if a < 128 or (r, g, b) == (0, 0, 0) else idx.get(f"#{r:02x}{g:02x}{b:02x}", 0)
+            if k == cur:
+                n += 1
+            else:
+                if cur is not None:
+                    runs.append(f"{cur}.{n}")
+                cur, n = k, 1
+        runs.append(f"{cur}.{n}")
+        rows.append(" ".join(runs))
+    js = {"w": w, "h": h, "z": [""] + names, "r": rows}
+    (ROOT / "assets" / f"{path.stem}.hit.js").write_text(
+        "/* wygenerowane przez tools/hitmask.py z art/masks/" + path.name + " */\n"
+        f"window.HIT=window.HIT||{{}};window.HIT[{json.dumps(path.stem)}]=" + json.dumps(js, ensure_ascii=False, separators=(",", ":")) + ";\n",
+        encoding="utf-8")
     for n, z in zones.items():
         print(f"{n:12s} {z['px']:6d} px  bbox {z['bbox']}")
     return 1 if bad or missing else 0
