@@ -92,3 +92,30 @@ Trzech wykładowców (prof. Wiesław Krajewski: stara sala, lampa naftowa, kreda
 
 ### Etap 10: encyklopedia i wykłady
 Encyklopedia z tagami przypadków: zakładka „Ten przypadek”, linki z karty pacjenta i wykładów, „zobacz też”, wyszukiwarka. Wykłady do każdego przypadku, wykładowca dobrany do tematu.
+
+## Trzecia faza: tryb detektywa (od 2026-12-22)
+
+Pełny projekt: **`docs/TRYB-DETEKTYWA.md`**. Przeczytaj go przed każdym etapem z tej fazy. Zakres: neurologia i neurochirurgia. Mechanika przygodowa (rozmowy, przedmioty, tablica hipotez), nie symulacja laboratorium. Grafika dalej pixel art z Retro Diffusion i PixelLab.
+
+Dodatkowe zasady tej fazy:
+- **Postacie własne.** Doc. Ignacy Kruk i jego zespół to nasze postacie. Nie używamy imion, nazw, powiedzonek, wyglądu ani fabuł odcinków z seriali (tabela „Granice” w `docs/TRYB-DETEKTYWA.md`).
+- **Źródła medyczne obowiązkowe.** Każdy rekord w `data/choroby.js` i każdy przypadek ma pole `zrodla` z linkami, które naprawdę otworzyłeś. Bez źródła nie dodajesz. Nie wymyślasz wartości laboratoryjnych. Dawek leków nie podajesz.
+- **Gra działa bez serwera.** Dane jako pliki `.js` ustawiające zmienne globalne (`window.CHOROBY`, `window.PRZYPADKI_D`), ładowane zwykłym `<script src>`.
+
+### Etap 11: baza chorób
+`data/choroby.js` z rekordami według schematu z punktu 5 projektu, najpierw dla chorób z przypadków 1–12 z listy. Encyklopedia czyta z bazy (zachowaj dotychczasowe hasła). Arkusz kontrolny: tabela choroba → liczba źródeł → data dostępu.
+
+### Etap 12: nowe badania przy łóżku
+Mechaniki z punktu 3 projektu: nerwy czaszkowe, rozszerzona latarka (reakcja na zbliżanie, zespół Hornera), próba z lodem, męczliwość, móżdżek i chód, mapa czucia, lampa szczelinowa, dno oka, punkcja lędźwiowa z ryzykiem. Każda mechanika „fizyczna” (przeciąganie, przytrzymanie), jak latarka i próba opadania ręki. Grafiki i animacje według `art/assets.json` (dopisz nowe pozycje).
+
+### Etap 13: tablica różnicowa i zespół
+Ekran gabinetu Kruka: tablica z hipotezami i dowodami (przeciąganie dowodów pod hipotezy, skreślanie), skrzynka dowodów, odprawa z trzema rezydentami (każdy proponuje hipotezę zgodnie ze swoim charakterem), mechanika „olśnienia”. Postacie: Kruk i trójka rezydentów jako sprite'y z kilkoma klatkami (PixelLab).
+
+### Etap 14: rozmowy i wizyty domowe
+Drzewka dialogowe, ukrywane informacje i przedstawianie dowodu w rozmowie. Scena wizyty domowej point-and-click z maską stref (`hitmask.py`). Dni i godziny dyżuru, rozwój choroby między dniami.
+
+### Etap 15: pierwsze trzy przypadki detektywistyczne
+Z tabeli w projekcie: 1 (tlenek węgla), 9 (miastenia) i 12 (wodogłowie normotensyjne, z operacją: zastawka). Każdy grywalny od przyjęcia do epilogu na wszystkich poziomach trudności; przejście sprawdzone w przeglądarce.
+
+### Etap 16: sala operacyjna, więcej realizmu
+Panel kroplówek i leków z własnymi ikonami, reakcje anestezjologa, EtCO₂ i ciśnienie śródczaszkowe na monitorze, błędy płynowe (np. 5% glukoza w urazie mózgu). Nowe procedury dla przypadków z tabeli (zastawka, mikrodekompresja, odbarczenie przysadki, odbarczenie kanału kręgowego).
