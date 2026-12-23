@@ -1,0 +1,156 @@
+"""Weryfikacja danych medycznych trybu detektywa.
+
+Sprawdza spójność data/choroby.js i data/przypadki_d.js:
+- każda choroba ma źródła z adresem, datą aktualizacji i datą dostępu;
+- źródła nie są starsze niż MAX_LAT lat (ostrzeżenie: czas sprawdzić aktualność);
+- objawy, choroby w polach za/pr/zle_pr i lokalizacje (GDZIE) istnieją;
+- każdy przypadek ma rozpoznanie z bazy, źródła, metodę Kruka i przebłyski z istniejącymi dowodami;
+- leczenie zawiera co najmniej jedną dobrą opcję, dowody z `wymaga` da się zdobyć;
+- w opcjach leczenia nie ma dawek leków (zasada projektu: dawek nie podajemy;
+  wartości laboratoryjne ze źródeł są dozwolone).
+
+Uruchom: python tools/check_data.py   (kod wyjścia 1, gdy są błędy)
+Opcja --tabela wypisuje arkusz kontrolny: choroba -> liczba źródeł -> data dostępu.
+"""
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+MAX_LAT = 3
+REG = {'mozg', 'komory', 'przysadka', 'pien', 'nerwy', 'rdzen', 'ogon', 'obwod', 'zlacze', 'uklad'}
+CO = {'naczyniowe', 'guz', 'zapalenie', 'toksyna', 'autoimmun', 'ucisk', 'plyn'}
+PIL = {'natychmiast', 'dzis', 'planowo'}
+DAWKA = re.compile(r'\b\d+([.,]\d+)?\s?(mg|mcg|µg|j\.m\.|IU)(?!\s?/\s?(dl|l|ml)\b)(/kg|/h|/d(ob)?ę)?\b', re.I)
+
+
+def js_var(text, name):
+    i = text.index(f'window.{name} = ') + len(f'window.{name} = ')
+    return json.JSONDecoder().raw_decode(text[i:])[0]
+
+
+def main():
+    ch_txt = (ROOT / 'data/choroby.js').read_text(encoding='utf-8')
+    pd_txt = (ROOT / 'data/przypadki_d.js').read_text(encoding='utf-8')
+    CH = {r['id']: r for r in js_var(ch_txt, 'CHOROBY')}
+    OBJ = js_var(ch_txt, 'OBJAWY')
+    INNE = js_var(ch_txt, 'CHOROBY_INNE')
+    GDZ = js_var(ch_txt, 'GDZIE')
+    PD = js_var(pd_txt, 'PRZYPADKI_D')
+    err, warn = [], []
+    wszystkie = set(CH) | set(INNE)
+    rok = date.today().year
+
+    for cid, r in CH.items():
+        zr = r.get('zrodla') or []
+        if not zr:
+            err.append(f'{cid}: brak źródeł')
+        for z in zr:
+            if not str(z.get('url', '')).startswith('https://'):
+                err.append(f'{cid}: źródło bez adresu https: {z.get("tytul")}')
+            if not z.get('dostep'):
+                err.append(f'{cid}: źródło bez daty dostępu: {z.get("tytul")}')
+            a = str(z.get('aktualizacja', ''))[:4]
+            if a.isdigit() and rok - int(a) > MAX_LAT:
+                warn.append(f'{cid}: źródło z {a} r., sprawdź aktualność: {z.get("tytul")}')
+        for o in r.get('objawy', []):
+            if o['id'] not in OBJ:
+                err.append(f'{cid}: nieznany objaw {o["id"]}')
+        for m in r.get('mylona_z', []):
+            if m not in wszystkie:
+                err.append(f'{cid}: mylona_z wskazuje nieznaną chorobę {m}')
+        lecz = json.dumps(r.get('leczenie', {}), ensure_ascii=False)
+        if DAWKA.search(lecz):
+            err.append(f'{cid}: dawka leku w leczeniu: {DAWKA.search(lecz).group(0)}')
+
+    for d in wszystkie:
+        g = GDZ.get(d)
+        if not g:
+            err.append(f'GDZIE: brak lokalizacji dla {d}')
+        elif set(g) - REG:
+            err.append(f'GDZIE: {d} ma nieznaną strefę {set(g) - REG}')
+
+    for cid, P in PD.items():
+        if P.get('dz') not in CH:
+            err.append(f'przypadek {cid}: rozpoznanie {P.get("dz")} nie ma rekordu w bazie')
+        if not P.get('zrodla'):
+            err.append(f'przypadek {cid}: brak źródeł')
+        ev = P.get('dowody', {})
+        dostepne = {k for k, e in ev.items() if e.get('start')}
+        for k, e in ev.items():
+            for pole in ('za', 'pr', 'zle_pr'):
+                for d in e.get(pole, []):
+                    if d not in wszystkie:
+                        err.append(f'{cid}.{k}: {pole} wskazuje nieznaną chorobę {d}')
+            if e.get('obj') and e['obj'] not in OBJ:
+                err.append(f'{cid}.{k}: nieznany objaw {e["obj"]}')
+        # skąd można zdobyć dowody
+        def daje(x):
+            return [x] if isinstance(x, str) else list(x or [])
+        for o in P.get('osoby', {}).values():
+            for n in o.get('w', {}).values():
+                dostepne.update(daje(n.get('daje')))
+            for r in o.get('przedstaw', {}).values():
+                dostepne.update(daje(r.get('daje')))
+        for z in P.get('zlecenia', {}).values():
+            dostepne.update(daje(z.get('daje')))
+        for x in P.get('exam', {}).values():
+            if isinstance(x, dict):
+                dostepne.update(daje(x.get('daje')))
+        for m in P.get('bedmap', {}).values():
+            dostepne.update(m.values() if isinstance(m, dict) else daje(m))
+        for s in (P.get('wizyta') or {}).get('strefy', {}).values():
+            dostepne.update(daje(s.get('daje')))
+        for dz in P.get('dni', {}).values():
+            dostepne.update(daje(dz.get('daje')))
+        for w in P.get('wymaga', []):
+            if w not in ev:
+                err.append(f'{cid}: wymaga nieistniejącego dowodu {w}')
+            elif w not in dostepne:
+                err.append(f'{cid}: dowodu {w} z „wymaga” nie da się zdobyć')
+        nieosiagalne = sorted(set(ev) - dostepne)
+        if nieosiagalne:
+            warn.append(f'{cid}: dowody bez źródła w grze (sprawdź ręcznie): {", ".join(nieosiagalne)}')
+        if not any(x.get('ok', 0) > 0 for x in P.get('leczenie', [])):
+            err.append(f'{cid}: brak dobrej opcji leczenia')
+        L = P.get('lok')
+        if not L:
+            err.append(f'{cid}: brak metody Kruka (lok)')
+        else:
+            for k, dozw in (('gdzie', REG), ('co', CO), ('pilne', PIL)):
+                if not L.get(k) or set(L[k]) - dozw:
+                    err.append(f'{cid}: lok.{k} niepoprawne: {L.get(k)}')
+                if not L.get('wsk', {}).get(k):
+                    err.append(f'{cid}: brak wskazówki lok.wsk.{k}')
+            g = GDZ.get(P.get('dz'), [])
+            if g and not set(L.get('gdzie', [])) & set(g):
+                err.append(f'{cid}: lok.gdzie {L.get("gdzie")} nie zgadza się z GDZIE[{P.get("dz")}]={g}')
+        for i, pb in enumerate(P.get('przeblyski', [])):
+            for e in pb.get('wym', []):
+                if e not in ev:
+                    err.append(f'{cid}: przebłysk {i + 1} wymaga nieznanego dowodu {e}')
+        if not P.get('przeblyski'):
+            warn.append(f'{cid}: brak przebłysków')
+        lecz = json.dumps(P.get('leczenie', []), ensure_ascii=False)
+        if DAWKA.search(lecz):
+            err.append(f'{cid}: dawka leku w leczeniu: {DAWKA.search(lecz).group(0)}')
+
+    if '--tabela' in sys.argv:
+        print('| choroba | źródeł | dostęp | aktualizacja |')
+        print('| --- | --- | --- | --- |')
+        for cid, r in CH.items():
+            zr = r.get('zrodla', [])
+            print(f'| {r["nazwa"]} | {len(zr)} | {", ".join(sorted({z.get("dostep", "?") for z in zr}))} | {", ".join(z.get("aktualizacja", "?") for z in zr)} |')
+        print()
+    for w in warn:
+        print('UWAGA ', w)
+    for e in err:
+        print('BŁĄD  ', e)
+    print(f'{len(CH)} chorób, {len(PD)} przypadków: {len(err)} błędów, {len(warn)} uwag')
+    return 1 if err else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -71,6 +71,15 @@ Przypadek trwa kilka **dni**. Każdy dzień ma limit godzin dyżuru: każda czyn
 
 **Ocena:** trafność rozpoznania, liczba dni, szkody (złe leczenie, niepotrzebne inwazyjne badania), koszt badań i to, ile gracz odgadł sam, a ile podpowiedział zespół.
 
+### 2a. Podpowiedzi w formie neurochirurgicznej (od 2026-12-23)
+- **Metoda Kruka: GDZIE → CO → JAK PILNE.** Neurolog i neurochirurg najpierw lokalizują uszkodzenie, potem ustalają proces, na końcu pilność. Gracz klika miejsce na schemacie układu nerwowego (półkule, komory, przysadka, pień, nerwy czaszkowe, rdzeń, ogon koński, nerwy obwodowe, złącze nerwowo-mięśniowe, cały organizm), potem wybiera proces (naczyniowe, guz, zakażenie, toksyna, autoimmunologiczne, ucisk, krążenie płynu) i pilność. Trafienie +10 pkt, pomyłka −5 pkt i kwadrans, a Kruk podaje wskazówkę z przypadku (`lok.wsk`). Lokalizacja przyciemnia w kartotece choroby z innych miejsc (`window.GDZIE` w `data/choroby.js`).
+- **Kartoteka chorób** zamiast listy rozwijanej: karty z miniaturą schematu i lokalizacją, filtr według miejsca.
+- **Przebłysk:** przerwa na kawę z Krukiem. Codzienna scenka na korytarzu (automat z kawą, wózek blokujący windy, telewizor z fikcyjnym serialem „Dyżur do świtu”) podsuwa analogię, która łączy dwa zdobyte dowody; dowody świecą w skrzynce. Dane: `przeblyski: [{wym, t, m}]`. To nawiązanie **sytuacją** (gatunek: olśnienie przy błahej rozmowie), bez scen, kwestii i rekwizytów konkretnego serialu. Przebłyski nie wprowadzają nowych faktów medycznych: tylko łączą dowody z przypadku.
+- **Sprawdź w bazie:** przy każdej hipotezie porównanie z rekordem bazy (typowe objawy z zaznaczeniem zebranych, ślady, pułapki, badania) i źródła z datą aktualizacji i dostępu.
+- **Poziomy nauki metody:** 1 GDZIE? (ogon koński), 2 KTO COŚ UKRYWA? (neuralgia), 3 PRZEBŁYSK (tlenek węgla), 4 SAMODZIELNIE (pozostałe).
+- **Na sali:** „Instrukcja narzędzi”: kolejność narzędzi dla danego zabiegu i sposób użycia (kliknij / przytrzymaj i prowadź); kosztuje tyle co wykład z podpowiedzią.
+- **Weryfikacja danych:** `python tools/check_data.py` (`--tabela` drukuje arkusz źródeł). Uruchamiać przed każdym commitem z danymi.
+
 ## 3. Nowe badania przy łóżku (mechaniki „fizyczne”)
 - **Nerwy czaszkowe:** wodzenie wzrokiem za palcem (oczopląs, podwójne widzenie, porażenia mięśni oka), pokazywanie zębów, zamykanie oczu (porażenie obwodowe a ośrodkowe nerwu twarzowego), wysuwanie języka.
 - **Źrenice, rozszerzenie dotychczasowej latarki:** reakcja na światło i na zbliżanie (źrenica Argylla Robertsona), zespół Hornera (opadnięta powieka i wąska źrenica).
