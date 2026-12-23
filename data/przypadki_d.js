@@ -603,7 +603,788 @@ window.PRZYPADKI_D = {
   "epilog": {
    "dobry": "Pani Teresa wychodzi po trzech dniach. Terma przeszła przegląd, kratkę odklejono, w łazience i przy sypialni wiszą czujniki. Henryk co tydzień przynosi Krukowi ciasto drożdżowe. Kruk twierdzi, że nie lubi ciasta drożdżowego, i zjada wszystko. Kropka znowu wyje po nocach; sąsiad jest zachwycony.",
    "zly": "Rodzina wraca do mieszkania, w którym nic się nie zmieniło. Po tygodniu karetka przywozi całą trójkę i psa w kocu. Kruk długo stoi przy oknie z termosem i nic nie mówi."
-  }
+  },
+  "poziom": 1
+ },
+ "ces": {
+  "id": "ces",
+  "tytul": "Zwykły korzonek",
+  "sub": "„tylko kręgosłup”, ale nie czuje papieru toaletowego",
+  "dz": "zespol_ogona_konskiego",
+  "pilne": 1,
+  "pacjent": {
+   "n": "Tomasz Michalak",
+   "wiek": 44,
+   "img": "er_mid_m"
+  },
+  "intro": "Niedziela rano. Tomasza Michalaka (44 lata), magazyniera, przywiózł brat. Od tygodni boli go krzyż, ma znaną przepuklinę krążka; lekarz rodzinny dał leki przeciwbólowe. Od piątku bolą i drętwieją obie nogi. Pan Tomasz chce tylko silniejszego zastrzyku i do domu.",
+  "kruk": "Kruk patrzy, jak pan Tomasz siada: bokiem, sztywno, jakby siedzenie było nie jego. Brat co pół godziny pyta o toaletę. Pan Tomasz ani razu. Kruk: „Zastrzyk? Najpierw porozmawiajmy o rzeczach, o których się nie rozmawia.”",
+  "dowody": {
+   "krzyz": {
+    "t": "Ból krzyża od tygodni",
+    "src": "objaw",
+    "obj": "bol_krzyza",
+    "start": true
+   },
+   "obie": {
+    "t": "Od piątku ból i drętwienie obu nóg",
+    "src": "objaw",
+    "obj": "bole_korzeniowe",
+    "za": [
+     "zespol_ogona_konskiego"
+    ],
+    "start": true
+   },
+   "dysk": {
+    "t": "Znana przepuklina krążka L4/L5 w rezonansie sprzed pół roku",
+    "src": "dokumentacja",
+    "za": [
+     "zespol_ogona_konskiego",
+     "rwa_kulszowa"
+    ],
+    "start": true
+   },
+   "paleta": {
+    "t": "W piątek dźwigał paletę, „coś strzeliło”, od tego czasu obie nogi",
+    "src": "rozmowa: pacjent",
+    "za": [
+     "zespol_ogona_konskiego"
+    ]
+   },
+   "toaleta": {
+    "t": "Od wczoraj co chwilę idzie do łazienki i wraca po sekundzie",
+    "src": "rozmowa: brat"
+   },
+   "stopy": {
+    "t": "Potknął się na schodach: „stopy jak z waty”",
+    "src": "rozmowa: brat",
+    "za": [
+     "zespol_ogona_konskiego"
+    ]
+   },
+   "mocz": {
+    "t": "Od wczoraj nie może zacząć oddawać moczu; nie boli",
+    "src": "rozmowa: pacjent",
+    "obj": "zatrzymanie_moczu",
+    "za": [
+     "zespol_ogona_konskiego"
+    ],
+    "pr": [
+     "rwa_kulszowa"
+    ]
+   },
+   "papier": {
+    "t": "Żona: mówił, że nie czuje papieru toaletowego",
+    "src": "rozmowa: żona"
+   },
+   "krocze": {
+    "t": "Przyznaje: nie czuje krocza ani pośladków",
+    "src": "rozmowa: pacjent",
+    "obj": "znieczulenie_siodlowe",
+    "za": [
+     "zespol_ogona_konskiego"
+    ],
+    "pr": [
+     "rwa_kulszowa"
+    ]
+   },
+   "siodlo": {
+    "t": "Czucie zniesione w okolicy krocza i po wewnętrznej stronie ud",
+    "src": "badanie przy łóżku",
+    "obj": "znieczulenie_siodlowe",
+    "za": [
+     "zespol_ogona_konskiego"
+    ],
+    "pr": [
+     "rwa_kulszowa",
+     "neuropatia_obwodowa"
+    ]
+   },
+   "skokowe": {
+    "t": "Odruchy skokowe zniesione obustronnie, bez objawu Babińskiego",
+    "src": "badanie przy łóżku",
+    "za": [
+     "zespol_ogona_konskiego"
+    ]
+   },
+   "zwieracz": {
+    "t": "Per rectum: obniżone napięcie zwieracza i czucie wokół odbytu",
+    "src": "badanie przy łóżku",
+    "za": [
+     "zespol_ogona_konskiego"
+    ]
+   },
+   "retencja": {
+    "t": "Z cewnika wypływa duża ilość moczu; nie czuł, że pęcherz jest pełny",
+    "src": "cewnikowanie",
+    "obj": "zatrzymanie_moczu",
+    "za": [
+     "zespol_ogona_konskiego"
+    ]
+   },
+   "mr": {
+    "t": "MR: duży centralny wypadnięty krążek L4/L5 wypełnia kanał i uciska korzenie ogona końskiego",
+    "src": "obrazowanie",
+    "za": [
+     "zespol_ogona_konskiego"
+    ],
+    "pr": [
+     "guz_kregoslupa"
+    ]
+   },
+   "rtg": {
+    "t": "RTG: obniżona przestrzeń L4/L5; krążka i korzeni na zdjęciu nie widać",
+    "src": "obrazowanie",
+    "zle_pr": [
+     "zespol_ogona_konskiego"
+    ],
+    "pul": "Zwykłe zdjęcie nie pokazuje krążka ani korzeni. Zespół ogona końskiego wyklucza tylko rezonans."
+   },
+   "gorsze": {
+    "t": "Poniedziałek: nie czuje obu pośladków, stopy słabsze",
+    "src": "dyżur",
+    "za": [
+     "zespol_ogona_konskiego"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjent": {
+    "n": "Tomasz Michalak",
+    "rola": "pacjent, 44 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Panie doktorze, to tylko korzonki. Dajcie mi coś mocniejszego, jutro mam zmianę.",
+      "op": [
+       {
+        "t": "Kiedy się pogorszyło?",
+        "do": "kiedy"
+       },
+       {
+        "t": "Jak pan oddaje mocz?",
+        "do": "mocz"
+       },
+       {
+        "t": "Czy coś pan czuje inaczej niż zwykle?",
+        "do": "czucie"
+       }
+      ]
+     },
+     "kiedy": {
+      "t": "W piątek dźwigałem paletę, coś strzeliło. Od tamtej pory obie nogi.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "paleta"
+     },
+     "mocz": {
+      "t": "Normalnie. Wszystko normalnie.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ]
+     },
+     "czucie": {
+      "t": "Nie. Nogi bolą, i tyle.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "toaleta": {
+      "t": "…No dobrze. Od wczoraj wieczór nie mogę zacząć. Stoję i nic. Nie boli, tylko nic.",
+      "daje": "mocz"
+     },
+     "papier": {
+      "t": "Powiedziała panu? Cholera. Tak. Nie czuję papieru. Ani tam, ani pośladków. Jakbym siedział na cudzym ciele.",
+      "daje": "krocze"
+     }
+    },
+    "domysl": "Nie wiem, o co panu chodzi. Ja chcę tylko zastrzyk."
+   },
+   "brat": {
+    "n": "Krzysztof Michalak",
+    "rola": "brat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Tomek nigdy nie narzeka. Jak dał się przywieźć, to jest źle.",
+      "op": [
+       {
+        "t": "Co pan zauważył?",
+        "do": "co"
+       },
+       {
+        "t": "Jak chodził wczoraj?",
+        "do": "chod"
+       }
+      ]
+     },
+     "co": {
+      "t": "Od wczoraj co chwilę idzie do łazienki i wraca po sekundzie. Mówi, że nie musi.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "toaleta"
+     },
+     "chod": {
+      "t": "Potknął się na schodach. Mówił, że stopy ma jak z waty.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "stopy"
+     }
+    },
+    "przedstaw": {},
+    "domysl": "Nie wiem, panie doktorze."
+   },
+   "zona": {
+    "n": "Beata Michalak",
+    "rola": "żona (telefon)",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Jestem na delegacji, ale wracam. Co z nim?",
+      "op": [
+       {
+        "t": "Czy mówił coś dziwnego?",
+        "do": "dziw"
+       }
+      ]
+     },
+     "dziw": {
+      "t": "W sobotę powiedział, że nie czuje papieru toaletowego. Śmiał się. Ja się nie śmiałam.",
+      "op": [
+       {
+        "t": "Dziękuję.",
+        "do": "s"
+       }
+      ],
+      "daje": "papier"
+     }
+    },
+    "przedstaw": {},
+    "domysl": "Nie wiem, ja jestem w Gdańsku."
+   }
+  },
+  "bed": {
+   "czucie": {
+    "wzor": "siodlo",
+    "mod": "oba"
+   }
+  },
+  "exam": {
+   "mlotek:kolanoP": {
+    "t": "Kolanowe prawidłowe, skokowe zniesione po obu stronach. Odruch podeszwowy prawidłowy, bez objawu Babińskiego.",
+    "daje": "skokowe"
+   },
+   "mlotek:kolanoL": {
+    "t": "Kolanowe prawidłowe, skokowe zniesione po obu stronach. Odruch podeszwowy prawidłowy, bez objawu Babińskiego.",
+    "daje": "skokowe"
+   },
+   "palec:plecy": {
+    "t": "Badanie per rectum: obniżone napięcie zwieracza odbytu i osłabione czucie wokół odbytu.",
+    "daje": "zwieracz"
+   },
+   "reka:plecy": "Bolesność w dole krzyża, mięśnie przykręgosłupowe napięte.",
+   "steto:klatka": "Płuca czyste, bez gorączki."
+  },
+  "bedmap": {
+   "Czucie": {
+    "siodłowe": "siodlo"
+   }
+  },
+  "zlecenia": {
+   "mr": {
+    "n": "Pilny MR odcinka lędźwiowego",
+    "h": 2,
+    "t": "Duży centralny wypadnięty krążek L4/L5 wypełnia kanał kręgowy i uciska korzenie ogona końskiego.",
+    "daje": "mr"
+   },
+   "cewnik": {
+    "n": "Cewnikowanie pęcherza",
+    "h": 0.5,
+    "t": "Z cewnika wypływa duża ilość moczu. Pan Tomasz nie czuł, że pęcherz jest pełny.",
+    "daje": "retencja"
+   },
+   "rtg": {
+    "n": "RTG kręgosłupa lędźwiowego",
+    "h": 0.5,
+    "t": "Obniżona przestrzeń L4/L5. Krążka ani korzeni na zdjęciu nie widać.",
+    "daje": "rtg"
+   },
+   "lab": {
+    "n": "Morfologia, CRP",
+    "h": 1,
+    "t": "Bez cech zakażenia."
+   }
+  },
+  "leczenie": [
+   {
+    "id": "op",
+    "t": "Pilne odbarczenie kanału: usunięcie wypadniętego krążka",
+    "ok": 1,
+    "op": true,
+    "wyj": "Wczesne odbarczenie chirurgiczne decyduje o wyniku; opóźnienie zwiększa ryzyko trwałych zaburzeń."
+   },
+   {
+    "id": "neuro",
+    "t": "Natychmiastowa konsultacja neurochirurgiczna, nie w poniedziałek",
+    "ok": 1,
+    "wyj": "Chorego kieruje się do neurochirurga od razu."
+   },
+   {
+    "id": "cewnik",
+    "t": "Cewnik w pęcherzu do czasu operacji",
+    "ok": 0,
+    "wyj": "Rozsądne zabezpieczenie przy zatrzymaniu moczu."
+   },
+   {
+    "id": "dom",
+    "t": "Silniejszy lek przeciwbólowy, rehabilitacja, MR planowo",
+    "ok": -1,
+    "wyj": "To nie jest zwykła rwa kulszowa: znieczulenie siodłowe i zatrzymanie moczu wymagają pilnego rezonansu i operacji."
+   },
+   {
+    "id": "pon",
+    "t": "Obserwacja do poniedziałku, operacja planowa",
+    "ok": -1,
+    "wyj": "Późne rozpoznanie i opóźnione leczenie zwiększają ryzyko trwałych zaburzeń pęcherza, jelita i funkcji seksualnych."
+   }
+  ],
+  "wymaga": [
+   "mr"
+  ],
+  "dni": {
+   "2": {
+    "t": "Poniedziałek. W nocy pan Tomasz przestał czuć oba pośladki, rano stopy są słabsze.",
+    "daje": [
+     "gorsze"
+    ]
+   }
+  },
+  "operacja": {
+   "n": "Odbarczenie kanału kręgowego",
+   "sala": "ces_op",
+   "kroki": [
+    "Pan Tomasz podpisuje zgodę. Pyta, czy po operacji wróci do magazynu. Brat odpowiada za niego: „Wróci, tylko już nie będzie sam dźwigał palet”."
+   ]
+  },
+  "epilog": {
+   "dobry": "Odbarczony tego samego dnia, pan Tomasz po kilku tygodniach znowu sam oddaje mocz i czuje krocze. Wraca do magazynu, na wózek widłowy. Kruk dostaje od niego paletę. Całą, drewnianą, pod drzwi gabinetu. Nikt nie wie, co z nią zrobić.",
+   "zly": "Operacja przyszła za późno. Pan Tomasz chodzi, ale zaburzenia pęcherza zostają na długo. Kruk wpisuje jego nazwisko na listę, którą trzyma w szufladzie pod termosem."
+  },
+  "zrodla": [
+   {
+    "tytul": "Cauda equina syndrome (C. Tidy)",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2025-01",
+    "url": "https://patient.info/doctor/history-examination/cauda-equina-syndrome-pro",
+    "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "Lumbosacral Radiculopathy (Sciatica) (P.J. Moley)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-10",
+    "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbosacral-radiculopathy",
+    "dostep": "2026-12-23"
+   }
+  ],
+  "poziom": 1
+ },
+ "tn": {
+  "id": "tn",
+  "tytul": "Szczoteczka",
+  "sub": "ból jak prąd przy myciu zębów; dwa zęby już usunięte",
+  "dz": "neuralgia_trojdzielna",
+  "pacjent": {
+   "n": "Alicja Wróbel",
+   "wiek": 63,
+   "img": "er_old_f"
+  },
+  "intro": "Wtorek rano. Alicję Wróbel (63 lata), emerytowaną nauczycielkę fizyki, przywiozła córka: od czterech dni prawie nie je i nie pije. Prawa strona twarzy „strzela prądem”. Dentysta usunął już dwa zęby po prawej, bez skutku.",
+  "kruk": "Kruk przygląda się pani Alicji. Lewy policzek umalowany, prawy nie; szal owinięty na twarzy, choć w gabinecie jest ciepło. Kruk: „Pani nie dotyka prawej strony twarzy. Nawet szminką. I boi się pani przeciągu.”",
+  "dowody": {
+   "prad": {
+    "t": "Napady bólu jak porażenie prądem w prawym policzku i żuchwie",
+    "src": "objaw",
+    "obj": "bol_napadowy_twarzy",
+    "start": true
+   },
+   "nie_je": {
+    "t": "Od czterech dni prawie nie je i nie pije",
+    "src": "skierowanie",
+    "start": true
+   },
+   "szal": {
+    "t": "Nie dotyka prawej strony twarzy, osłania ją szalem przed przeciągiem",
+    "src": "obserwacja Kruka",
+    "za": [
+     "neuralgia_trojdzielna"
+    ],
+    "start": true
+   },
+   "sekundy": {
+    "t": "Napad trwa kilka sekund, najwyżej dwie minuty",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "neuralgia_trojdzielna"
+    ]
+   },
+   "wyzwalacze": {
+    "t": "Ból wyzwala mycie zębów, jedzenie, zimny wiatr, pocałunek w policzek",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "neuralgia_trojdzielna"
+    ]
+   },
+   "zeby": {
+    "t": "Dentysta usunął dwa zęby po prawej; bez poprawy",
+    "src": "rozmowa: pacjentka",
+    "pr": [
+     "choroba_zeba"
+    ]
+   },
+   "przeciwbolowe": {
+    "t": "Paracetamol i tramadol nie działają",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "neuralgia_trojdzielna"
+    ]
+   },
+   "remisje": {
+    "t": "Pierwszy raz trzy lata temu, potem miesiące bez bólu, teraz wróciło",
+    "src": "rozmowa: córka",
+    "za": [
+     "neuralgia_trojdzielna"
+    ]
+   },
+   "tabletki": {
+    "t": "W szufladzie pełne opakowanie tabletek od neurologa",
+    "src": "rozmowa: córka"
+   },
+   "karba": {
+    "t": "Karbamazepina pomagała, ale po niej chwiała się, upadła i złamała nadgarstek; odstawiła ją po kryjomu",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "neuralgia_trojdzielna"
+    ]
+   },
+   "zeby_zdrowe": {
+    "t": "Dentysta: zęby były zdrowe, usunął je na prośbę pacjentki",
+    "src": "rozmowa: dentysta",
+    "pr": [
+     "choroba_zeba"
+    ]
+   },
+   "trigger": {
+    "t": "Lekki dotyk prawego policzka wywołuje napad, który po kilkunastu sekundach mija",
+    "src": "badanie przy łóżku",
+    "za": [
+     "neuralgia_trojdzielna"
+    ]
+   },
+   "czucie_ok": {
+    "t": "Czucie twarzy i ciała prawidłowe",
+    "src": "badanie przy łóżku",
+    "pr": [
+     "guz_mozgu",
+     "stwardnienie_rozsiane"
+    ]
+   },
+   "sluch": {
+    "t": "Słyszy dobrze po obu stronach",
+    "src": "badanie przy łóżku",
+    "pr": [
+     "guz_mozgu"
+    ]
+   },
+   "mr": {
+    "t": "MR: pętla tętnicy dotyka korzenia prawego nerwu trójdzielnego przy pniu; bez guza i bez ognisk demielinizacyjnych",
+    "src": "obrazowanie",
+    "za": [
+     "neuralgia_trojdzielna"
+    ],
+    "pr": [
+     "guz_mozgu",
+     "stwardnienie_rozsiane"
+    ]
+   },
+   "pantomo": {
+    "t": "Zdjęcie zębów bez zmian zapalnych",
+    "src": "obrazowanie",
+    "pr": [
+     "choroba_zeba"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjentka": {
+    "n": "Alicja Wróbel",
+    "rola": "pacjentka, 63 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Proszę mnie nie dotykać. I proszę mówić cicho, każde słowo… nie, przepraszam, to nie od słów.",
+      "op": [
+       {
+        "t": "Jak długo trwa jeden napad?",
+        "do": "ile"
+       },
+       {
+        "t": "Co wywołuje ból?",
+        "do": "co"
+       },
+       {
+        "t": "Leczyła się pani u dentysty?",
+        "do": "dent"
+       },
+       {
+        "t": "Jakie leki pani bierze?",
+        "do": "leki"
+       }
+      ]
+     },
+     "ile": {
+      "t": "Kilka sekund. Czasem dwie minuty. Potem nic, aż do następnego.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "sekundy"
+     },
+     "co": {
+      "t": "Mycie zębów. Jedzenie. Zimny wiatr. Wnuczka pocałowała mnie w policzek i krzyczałam.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "wyzwalacze"
+     },
+     "dent": {
+      "t": "Usunął mi dwa zęby po prawej. Nie pomogło ani trochę.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "zeby"
+     },
+     "leki": {
+      "t": "Paracetamol, tramadol. Nic nie działa. Nic innego nie biorę.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "przeciwbolowe"
+     }
+    },
+    "przedstaw": {
+     "tabletki": {
+      "t": "…Neurolog dał mi to rok temu. Pomagało. Ale chodziłam po tym jak pijana, przewróciłam się na schodach i złamałam nadgarstek. Odstawiłam i nikomu nie powiedziałam.",
+      "daje": "karba"
+     }
+    },
+    "domysl": "Nie wiem. Proszę mówić ciszej."
+   },
+   "corka": {
+    "n": "Marta Wróbel",
+    "rola": "córka",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Mama nie je, chudnie w oczach. Fizyczka, wszystko umie wytłumaczyć, a tego nie umie.",
+      "op": [
+       {
+        "t": "Od kiedy to trwa?",
+        "do": "od"
+       },
+       {
+        "t": "Czy mama coś ukrywa?",
+        "do": "ukr"
+       }
+      ]
+     },
+     "od": {
+      "t": "Pierwszy raz trzy lata temu. Potem miała kilka miesięcy spokoju, myśleliśmy, że przeszło. Teraz wróciło.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "remisje"
+     },
+     "ukr": {
+      "t": "Znalazłam w szufladzie pełne opakowanie tabletek od neurologa. Nie wiem, czemu ich nie bierze.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "tabletki"
+     }
+    },
+    "przedstaw": {
+     "karba": {
+      "t": "Złamany nadgarstek? Mówiła, że poślizgnęła się na lodzie!"
+     }
+    },
+    "domysl": "Nie wiem, panie doktorze."
+   },
+   "dentysta": {
+    "n": "Piotr Grabowski",
+    "rola": "dentysta (telefon)",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Pani Wróbel? Pamiętam. Trudna pacjentka, bardzo cierpiała.",
+      "op": [
+       {
+        "t": "Dlaczego usunął pan zęby?",
+        "do": "czemu"
+       }
+      ]
+     },
+     "czemu": {
+      "t": "Nalegała. Zdjęcia były czyste, zęby zdrowe, ale ból był w szczęce i nie chciała słyszeć o niczym innym.",
+      "op": [
+       {
+        "t": "Dziękuję.",
+        "do": "s"
+       }
+      ],
+      "daje": "zeby_zdrowe"
+     }
+    },
+    "przedstaw": {},
+    "domysl": "To już nie moja działka."
+   }
+  },
+  "bed": {},
+  "exam": {
+   "reka:twarz": {
+    "t": "Dotykasz lekko prawego policzka przy nosie. Pani Alicja krzyczy, twarz wykrzywia skurcz; po kilkunastu sekundach ból mija.",
+    "daje": "trigger"
+   },
+   "glos:glowa": {
+    "t": "Szept słyszy dobrze z obu stron.",
+    "daje": "sluch"
+   },
+   "mlotek:kolanoP": "Odruchy kolanowe prawidłowe.",
+   "mlotek:kolanoL": "Odruchy kolanowe prawidłowe."
+  },
+  "bedmap": {
+   "Czucie": {
+    "prawidłowe": "czucie_ok"
+   }
+  },
+  "zlecenia": {
+   "mr": {
+    "n": "MR głowy z oceną nerwów czaszkowych",
+    "h": 2,
+    "t": "Pętla tętnicy dotyka korzenia prawego nerwu trójdzielnego przy pniu mózgu. Bez guza, bez ognisk demielinizacyjnych.",
+    "daje": "mr"
+   },
+   "pantomo": {
+    "n": "Zdjęcie pantomograficzne zębów",
+    "h": 1,
+    "t": "Bez zmian zapalnych.",
+    "daje": "pantomo"
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa",
+    "h": 2,
+    "t": "Płyn prawidłowy. Badanie bez wskazań.",
+    "szkoda": 2
+   }
+  },
+  "leczenie": [
+   {
+    "id": "mvd",
+    "t": "Mikrodekompresja naczyniowa: odsunięcie naczynia od nerwu",
+    "ok": 1,
+    "op": true,
+    "wyj": "Leki pomagały, ale dawały nieakceptowalne objawy uboczne: to wskazanie do operacji. Po mikrodekompresji ponad 90% chorych ma ulgę."
+   },
+   {
+    "id": "jedz",
+    "t": "Nawodnienie i pomoc w jedzeniu do czasu zabiegu",
+    "ok": 1,
+    "wyj": "Od czterech dni prawie nie je i nie pije."
+   },
+   {
+    "id": "radio",
+    "t": "Radiochirurgia zamiast operacji",
+    "ok": 0,
+    "wyj": "To możliwa alternatywa, ale częściej daje drętwienie twarzy niż mikrodekompresja."
+   },
+   {
+    "id": "opio",
+    "t": "Większa dawka opioidu",
+    "ok": -1,
+    "wyj": "Zwykłe leki przeciwbólowe i opioidy w tej chorobie nie działają."
+   },
+   {
+    "id": "zab",
+    "t": "Usunąć kolejny ząb",
+    "ok": -1,
+    "wyj": "Zęby były zdrowe. Ból pochodzi z nerwu, nie z zęba."
+   }
+  ],
+  "wymaga": [
+   "mr"
+  ],
+  "dni": {
+   "2": {
+    "t": "Nowy dzień. W nocy pięć napadów. Pani Alicja nie wypiła nawet herbaty."
+   }
+  },
+  "operacja": {
+   "n": "Mikrodekompresja naczyniowa",
+   "sala": "tn_op",
+   "kroki": [
+    "Pani Alicja podpisuje zgodę i prosi o jedno: żeby po operacji mogła umyć zęby."
+   ]
+  },
+  "epilog": {
+   "dobry": "Tydzień po operacji pani Alicja myje zęby, je zupę i całuje wnuczkę w oba policzki. Kruk dostaje od niej zeszyt z zadaniami z fizyki „dla rezydentów, żeby myśleli”. Rezydenci udają, że go nie widzą.",
+   "zly": "Napady wracają co kilka godzin. Pani Alicja waży coraz mniej i znów prosi dentystę o usunięcie zęba."
+  },
+  "zrodla": [
+   {
+    "tytul": "Trigeminal neuralgia (C. Tidy)",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2024-11",
+    "url": "https://patient.info/doctor/trigeminal-neuralgia-pro",
+    "dostep": "2026-12-23"
+   }
+  ],
+  "poziom": 2
  },
  "mg": {
   "id": "mg",
@@ -1116,7 +1897,8 @@ window.PRZYPADKI_D = {
     "url": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism",
     "dostep": "2026-12-22"
    }
-  ]
+  ],
+  "poziom": 2
  },
  "nph": {
   "id": "nph",
@@ -1515,6 +2297,466 @@ window.PRZYPADKI_D = {
     "url": "https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/hydrocephalus",
     "dostep": "2026-12-23"
    }
-  ]
+  ],
+  "poziom": 2
+ },
+ "pit": {
+  "id": "pit",
+  "tytul": "Grom z jasnego nieba",
+  "sub": "nagły ból głowy i krew w płynie, a tętniaka nie ma",
+  "dz": "apopleksja_przysadki",
+  "pilne": 2,
+  "pacjent": {
+   "n": "Jerzy Baran",
+   "wiek": 58,
+   "img": "er_mid_m"
+  },
+  "intro": "Czwartek wieczorem. Jerzego Barana (58 lat), stroiciela fortepianów, przywiozło pogotowie z sali koncertowej: w trakcie strojenia chwycił się za głowę, zwymiotował, teraz widzi podwójnie. Dyżurny rezydent na korytarzu mówi „pęknięty tętniak” i dzwoni po angio-TK.",
+  "kruk": "Kruk staje z boku łóżka i czeka. Pan Jerzy zauważa go dopiero, gdy Kruk się odzywa. Kruk: „Słyszy pan ćwierć tonu fałszu, a nie widzi pan człowieka metr obok. To nie zaczęło się dzisiaj.”",
+  "dowody": {
+   "bol": {
+    "t": "Nagły, najsilniejszy w życiu ból głowy przy pracy",
+    "src": "pogotowie",
+    "obj": "bol_glowy",
+    "start": true
+   },
+   "dipl": {
+    "t": "Podwójne widzenie od kilku godzin",
+    "src": "objaw",
+    "obj": "podwojne_widzenie",
+    "start": true
+   },
+   "boki": {
+    "t": "Nie zauważa osób stojących z boku",
+    "src": "obserwacja Kruka",
+    "obj": "ubytki_pola_widzenia",
+    "start": true
+   },
+   "piorun": {
+    "t": "Upadł przy fortepianie, „jakby go piorun trafił”, zwymiotował",
+    "src": "rozmowa: kierowniczka sali",
+    "za": [
+     "krwotok_podpajeczynowkowy",
+     "apopleksja_przysadki"
+    ]
+   },
+   "niskie": {
+    "t": "Ciśnienie bardzo niskie mimo silnego bólu",
+    "src": "rozmowa: kierowniczka sali",
+    "za": [
+     "apopleksja_przysadki"
+    ]
+   },
+   "lusterko": {
+    "t": "Dwa razy otarł lusterko o bramę garażu",
+    "src": "rozmowa: żona",
+    "obj": "ubytki_pola_widzenia"
+   },
+   "zmeczenie": {
+    "t": "Od roku senny, zmarznięty, bez ochoty na nic",
+    "src": "rozmowa: żona",
+    "za": [
+     "apopleksja_przysadki"
+    ]
+   },
+   "pol_roku": {
+    "t": "Przyznaje: od pół roku nie widzi rzeczy z boku, na skrzyżowaniach kręci głową",
+    "src": "rozmowa: pacjent",
+    "za": [
+     "apopleksja_przysadki"
+    ],
+    "pr": [
+     "krwotok_podpajeczynowkowy",
+     "migrena"
+    ]
+   },
+   "bez_lekow": {
+    "t": "Nie bierze leków przeciwkrzepliwych",
+    "src": "rozmowa: pacjent"
+   },
+   "kark": {
+    "t": "Kark sztywny",
+    "src": "badanie przy łóżku",
+    "obj": "sztywnosc_karku"
+   },
+   "goraczka": {
+    "t": "Stan podgorączkowy",
+    "src": "badanie przy łóżku",
+    "obj": "goraczka"
+   },
+   "pole": {
+    "t": "Nie widzi palców w zewnętrznych (skroniowych) częściach pola widzenia obu oczu",
+    "src": "badanie przy łóżku",
+    "obj": "ubytki_pola_widzenia",
+    "za": [
+     "apopleksja_przysadki"
+    ],
+    "pr": [
+     "krwotok_podpajeczynowkowy",
+     "zapalenie_opon"
+    ]
+   },
+   "galki": {
+    "t": "Prawe oko nie odwodzi się do końca; prawa powieka lekko opadnięta",
+    "src": "badanie przy łóżku",
+    "obj": "porazenie_galek"
+   },
+   "tk": {
+    "t": "TK: zmiana w okolicy siodła tureckiego, do oceny w rezonansie",
+    "src": "obrazowanie",
+    "za": [
+     "apopleksja_przysadki"
+    ]
+   },
+   "lp": {
+    "t": "Płyn mózgowo-rdzeniowy podbarwiony krwią",
+    "src": "punkcja lędźwiowa",
+    "za": [
+     "krwotok_podpajeczynowkowy",
+     "apopleksja_przysadki"
+    ]
+   },
+   "angio": {
+    "t": "Angio-TK: bez tętniaka",
+    "src": "obrazowanie",
+    "pr": [
+     "krwotok_podpajeczynowkowy"
+    ]
+   },
+   "mr": {
+    "t": "MR: krwotok do guza przysadki, guz unosi i uciska skrzyżowanie wzrokowe",
+    "src": "obrazowanie",
+    "za": [
+     "apopleksja_przysadki"
+    ]
+   },
+   "kortyzol": {
+    "t": "Kortyzol bardzo niski, hormony tarczycy obniżone przy niskim TSH",
+    "src": "badanie krwi",
+    "za": [
+     "apopleksja_przysadki"
+    ]
+   },
+   "posiew": {
+    "t": "Posiew płynu jałowy",
+    "src": "badanie płynu",
+    "pr": [
+     "zapalenie_opon"
+    ]
+   },
+   "zapasc": {
+    "t": "W nocy ciśnienie 80/50, trudny do dobudzenia",
+    "src": "dyżur nocny",
+    "za": [
+     "apopleksja_przysadki"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjent": {
+    "n": "Jerzy Baran",
+    "rola": "pacjent, 58 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Panie doktorze, w głowie mi huknęło jak pęknięta struna basowa. A teraz widzę dwa pana.",
+      "op": [
+       {
+        "t": "Jak pan widział przed dzisiejszym dniem?",
+        "do": "wzrok"
+       },
+       {
+        "t": "Bierze pan leki rozrzedzające krew?",
+        "do": "leki"
+       },
+       {
+        "t": "Czy ostatnio czuł się pan inaczej?",
+        "do": "samop"
+       }
+      ]
+     },
+     "wzrok": {
+      "t": "Normalnie. Mam okulary do czytania nut, to wszystko.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ]
+     },
+     "leki": {
+      "t": "Nie, żadnych. Nawet aspiryny.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "bez_lekow"
+     },
+     "samop": {
+      "t": "Starzeję się, panie doktorze. Śpię więcej, marznę. Ale kto nie marznie w filharmonii?",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "lusterko": {
+      "t": "…Żona panu powiedziała. No tak. Od pół roku nie widzę, co jest z boku. Na skrzyżowaniach kręcę głową jak sowa. Myślałem, że to oczy, a na okulistę nie miałem czasu.",
+      "daje": "pol_roku"
+     },
+     "pole": {
+      "t": "Z boku nic? To dlatego potykam się o pulpity w orkiestrze."
+     }
+    },
+    "domysl": "Nie wiem, panie doktorze. Głowa mi pęka."
+   },
+   "zona": {
+    "n": "Krystyna Baran",
+    "rola": "żona",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "On ma słuch absolutny, a ostatnio jakby gorzej widział. Śmialiśmy się z tego.",
+      "op": [
+       {
+        "t": "Co pani zauważyła?",
+        "do": "co"
+       },
+       {
+        "t": "Czy zmienił się ostatnio?",
+        "do": "zmiana"
+       }
+      ]
+     },
+     "co": {
+      "t": "Dwa razy otarł lusterko o bramę garażu. On, który słyszy, że struna jest o ćwierć tonu za nisko!",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "lusterko"
+     },
+     "zmiana": {
+      "t": "Od roku jest senny, ciągle zmarznięty, na nic nie ma ochoty. Myślałam, że to depresja.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "zmeczenie"
+     }
+    },
+    "przedstaw": {
+     "mr": {
+      "t": "Guz? W głowie? I on z tym stroił fortepiany przez rok?"
+     }
+    },
+    "domysl": "Nie wiem, panie doktorze."
+   },
+   "kierowniczka": {
+    "n": "Iwona Sadowska",
+    "rola": "kierowniczka sali koncertowej",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Byłam przy nim, kiedy to się stało. Strasznie się przestraszyłam.",
+      "op": [
+       {
+        "t": "Jak to wyglądało?",
+        "do": "jak"
+       },
+       {
+        "t": "Co mówił ratownik?",
+        "do": "rat"
+       }
+      ]
+     },
+     "jak": {
+      "t": "Stroił. Nagle chwycił się za głowę, krzyknął, że jakby go piorun trafił, i zwymiotował na pedały.",
+      "op": [
+       {
+        "t": "Dziękuję.",
+        "do": "s"
+       }
+      ],
+      "daje": "piorun"
+     },
+     "rat": {
+      "t": "Ratownik mierzył ciśnienie dwa razy. Mówił, że bardzo niskie, i że przy takim bólu to dziwne.",
+      "op": [
+       {
+        "t": "Dziękuję.",
+        "do": "s"
+       }
+      ],
+      "daje": "niskie"
+     }
+    },
+    "przedstaw": {},
+    "domysl": "Ja się zajmuję salą, nie medycyną."
+   }
+  },
+  "bed": {
+   "oczy": {
+    "porazenie": {
+     "oko": "P",
+     "kier": "bok"
+    },
+    "opad": {
+     "P": 0.25,
+     "L": 0
+    }
+   }
+  },
+  "exam": {
+   "reka:szyja": {
+    "t": "Kark sztywny: przy przyginaniu głowy do klatki pan Jerzy jęczy z bólu.",
+    "daje": "kark"
+   },
+   "reka:glowa": {
+    "t": "Czoło ciepłe; termometr pokazuje stan podgorączkowy.",
+    "daje": "goraczka"
+   },
+   "reka:oczy": {
+    "t": "Badanie pola widzenia metodą konfrontacji: z każdym okiem osobno nie widzi palców w zewnętrznej, skroniowej części pola widzenia.",
+    "daje": "pole"
+   },
+   "steto:klatka": {
+    "t": "Tętno szybkie, ciśnienie 92/58, choć pacjent krzyczy z bólu.",
+    "daje": "niskie"
+   },
+   "glos:glowa": "Przytomny, zorientowany, mówi z trudem z powodu bólu.",
+   "mlotek:kolanoP": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "mlotek:kolanoL": "Odruchy kolanowe prawidłowe, symetryczne."
+  },
+  "bedmap": {
+   "Ruchy gałek": {
+    "nie odwodzi": "galki"
+   }
+  },
+  "zlecenia": {
+   "tk": {
+    "n": "TK głowy",
+    "h": 1,
+    "t": "Zmiana w okolicy siodła tureckiego. Radiolożka prosi o rezonans.",
+    "daje": "tk"
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa",
+    "h": 1,
+    "t": "Płyn podbarwiony krwią. Rezydent triumfuje: „Krwotok podpajęczynówkowy!”.",
+    "daje": "lp"
+   },
+   "angio": {
+    "n": "Angio-TK",
+    "h": 1,
+    "t": "Tętnice mózgu bez tętniaka.",
+    "daje": "angio"
+   },
+   "mr": {
+    "n": "MR przysadki",
+    "h": 2,
+    "t": "Krwotok do guza przysadki. Guz unosi i uciska skrzyżowanie wzrokowe.",
+    "daje": "mr"
+   },
+   "hormony": {
+    "n": "Kortyzol, TSH, hormony tarczycy",
+    "h": 1,
+    "t": "Kortyzol bardzo niski. Hormony tarczycy obniżone przy niskim TSH. Niedobory ACTH i TSH mogą zagrażać życiu.",
+    "daje": "kortyzol"
+   },
+   "posiew": {
+    "n": "Posiew płynu",
+    "h": 2,
+    "t": "Jałowy.",
+    "daje": "posiew"
+   }
+  },
+  "leczenie": [
+   {
+    "id": "ster",
+    "t": "Glikokortykosteroid dożylnie od razu",
+    "ok": 1,
+    "wyj": "Niedobór ACTH i kortyzolu grozi zapaścią krążeniową. W urazie mózgu steroidy szkodzą; tutaj ratują życie."
+   },
+   {
+    "id": "op",
+    "t": "Pilne odbarczenie przezklinowe guza",
+    "ok": 1,
+    "op": true,
+    "wyj": "Nagłe ubytki pola widzenia i porażenia gałek to wskazanie do szybkiej operacji."
+   },
+   {
+    "id": "horm",
+    "t": "Ocenić i uzupełniać niedobory hormonów, kontrola przysadki po 3 i 6 miesiącach",
+    "ok": 1,
+    "wyj": "Niedoczynność przysadki może rozwinąć się nagle i utrzymywać po operacji."
+   },
+   {
+    "id": "plyny",
+    "t": "Płyny dożylne i monitorowanie ciśnienia",
+    "ok": 0,
+    "wyj": "Rozsądne leczenie podtrzymujące."
+   },
+   {
+    "id": "koil",
+    "t": "Angiografia i koiling tętniaka",
+    "ok": -1,
+    "wyj": "Angio-TK nie pokazała tętniaka. Krew w płynie dało krwawienie do guza przysadki."
+   },
+   {
+    "id": "abx",
+    "t": "Tylko antybiotyk, jak w zapaleniu opon, i obserwacja",
+    "ok": -1,
+    "wyj": "Posiew jest jałowy, a obraz wyjaśnia rezonans. Sam antybiotyk nie odbarczy skrzyżowania wzrokowego."
+   },
+   {
+    "id": "czekaj",
+    "t": "Odczekać tydzień, aż krwiak się wchłonie, operować planowo",
+    "ok": -1,
+    "wyj": "Przy nagłych zaburzeniach widzenia operuje się szybko; czekanie grozi trwałą utratą wzroku."
+   }
+  ],
+  "wymaga": [
+   "mr",
+   "kortyzol"
+  ],
+  "dni": {
+   "2": {
+    "t": "Nowy dzień. W nocy ciśnienie spadło do 80/50, a pan Jerzy był trudny do dobudzenia. Dyżurny podał płyny.",
+    "daje": [
+     "zapasc"
+    ]
+   }
+  },
+  "operacja": {
+   "n": "Odbarczenie przezklinowe",
+   "sala": "pit_op",
+   "kroki": [
+    "Pan Jerzy podpisuje zgodę drżącą ręką. Pyta tylko, czy będzie widział klawisze."
+   ]
+  },
+  "epilog": {
+   "dobry": "Po operacji pole widzenia wraca prawie w całości. Pan Jerzy codziennie bierze hormony i co pół roku przychodzi na kontrolę. Kruk dostaje od niego nastrojony kamerton z wygrawerowanym „a = 440”. Odtąd stuka nim w termos, kiedy rezydenci się mylą.",
+   "zly": "Pan Jerzy przeżywa, ale skrzyżowanie wzrokowe było uciskane za długo. Fortepiany stroi dalej, na słuch. Na skrzyżowania prowadzi go żona."
+  },
+  "zrodla": [
+   {
+    "tytul": "Generalized Hypopituitarism (J.D. Carmichael)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/generalized-hypopituitarism",
+    "dostep": "2026-12-23"
+   }
+  ],
+  "poziom": 3
  }
 };
