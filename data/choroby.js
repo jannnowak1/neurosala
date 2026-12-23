@@ -78,7 +78,8 @@ window.OBJAWY = {
  "bol_napadowy_twarzy": "napadowy ból twarzy jak porażenie prądem",
  "znieczulenie_siodlowe": "znieczulenie siodłowe (krocze, pośladki)",
  "zatrzymanie_moczu": "zatrzymanie moczu",
- "bol_krzyza": "ból krzyża"
+ "bol_krzyza": "ból krzyża",
+ "niedowlad_czterokonczynowy": "niedowład czterech kończyn"
 };
 
 /* Rozpoznania, z którymi mylone są choroby z bazy, a które nie mają (jeszcze) własnego rekordu. */
@@ -110,7 +111,9 @@ window.CHOROBY_INNE = {
  "rwa_kulszowa": "Zwykła rwa kulszowa",
  "guz_kregoslupa": "Guz kręgosłupa",
  "neuropatia_obwodowa": "Neuropatia obwodowa",
- "stwardnienie_rozsiane": "Stwardnienie rozsiane"
+ "stwardnienie_rozsiane": "Stwardnienie rozsiane",
+ "neurocysticerkoza_solium": "Neurocysticerkoza wywołana Taenia solium (tasiemiec uzbrojony)",
+ "bakteryjne_zapalenie_opon": "Bakteryjne zapalenie opon"
 };
 
 window.CHOROBY = [
@@ -1613,7 +1616,100 @@ window.CHOROBY = [
     "dostep": "2026-12-23"
    }
   ]
+ },
+ {
+  "id": "neurocysticerkoza_crassiceps",
+  "nazwa": "Neurocysticerkoza wywołana Taenia crassiceps",
+  "kategoria": "zakazenia",
+  "skrot": "Bardzo rzadkie zakażenie larwami tasiemca Taenia crassiceps. Dorosły tasiemiec żyje w jelicie drapieżników, głównie lisów; żywicielami pośrednimi są małe ssaki, np. gryzonie. Człowiek zaraża się przypadkowo, połykając jaja z kału żywiciela ostatecznego. W postaci podpajęczynówkowej daje przewlekłe zapalenie opon z eozynofilami w płynie i poszerzenie komór; torbieli może nie być widać w rezonansie.",
+  "objawy": [
+   {
+    "id": "ataksja",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "nietrzymanie_moczu",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "otepienie",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "niedowlad_czterokonczynowy",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "mr": "Poszerzony układ komorowy bez zmian w miąższu; po kontraście wzmocnienie typowe dla postaci podpajęczynówkowej. Torbieli może nie być widać.",
+   "punkcja_ledzwiowa": "Jałowe zapalenie opon: podwyższone białko, prawidłowa glukoza, zwiększona liczba komórek z eozynofilami.",
+   "serologia": "Odczyn na T. solium może być wątpliwy: to powód do dalszej diagnostyki. Badania serologiczne bywają ujemne mimo zmian w obrazowaniu (CDC).",
+   "pcr_plynu": "PCR swoisty dla tasiemców z płynu i sekwencjonowanie potwierdza gatunek, gdy nie ma materiału tkankowego."
+  },
+  "slady": [
+   "przewlekłe objawy jak w wodogłowiu: chód, pęcherz, pamięć",
+   "eozynofile w płynie mózgowo-rdzeniowym",
+   "wątpliwa serologia w kierunku innych tasiemców",
+   "pies w domu"
+  ],
+  "mylona_z": [
+   "wodoglowie_normotensyjne",
+   "neurokila",
+   "anty_nmdar",
+   "guz_mozgu"
+  ],
+  "pulapki": [
+   "prawidłowa morfologia krwi z rozmazem nie wyklucza zakażenia",
+   "torbieli może nie być widać w rezonansie",
+   "po zakończeniu leczenia zakażenie może nawrócić; kontroluje się płyn"
+  ],
+  "leczenie": {
+   "dobre": [
+    "leki przeciwpasożytnicze (albendazol, prazykwantel) z deksametazonem, który łagodzi odczyn zapalny",
+    "długie leczenie i kontrola płynu po jego zakończeniu",
+    "regularne odrobaczanie psów"
+   ],
+   "zle": [
+    "sama zastawka bez leczenia przyczyny",
+    "antybiotyk jak w bakteryjnym zapaleniu opon"
+   ]
+  },
+  "przebieg": "Opisano niewiele przypadków u ludzi, częściej u osób z obniżoną odpornością, ale także u zdrowych. W opisie ze Słowenii poprawiły się funkcje poznawcze, niedowład spastyczny nie; po odstawieniu leków był nawrót.",
+  "zrodla": [
+   {
+    "tytul": "Subarachnoid Neurocysticercosis Caused by Larval-Stage Taenia crassiceps Tapeworm, Slovenia (B. Šoba i wsp.)",
+    "wydawca": "Emerging Infectious Diseases 2025;31(9):1865-1868, CDC",
+    "aktualizacja": "2025-08",
+    "url": "https://wwwnc.cdc.gov/eid/article/31/9/25-0014",
+    "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "Clinical Overview of Cysticercosis",
+    "wydawca": "CDC, NCEZID",
+    "aktualizacja": "2026-12",
+    "url": "https://www.cdc.gov/cysticercosis/hcp/clinical-overview/index.html",
+    "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "Clinical Care of Cysticercosis",
+    "wydawca": "CDC, NCEZID",
+    "aktualizacja": "2026-12",
+    "url": "https://www.cdc.gov/cysticercosis/hcp/clinical-care/index.html",
+    "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "Clinical Testing and Diagnosis for Cysticercosis",
+    "wydawca": "CDC, NCEZID",
+    "aktualizacja": "2026-11",
+    "url": "https://www.cdc.gov/cysticercosis/hcp/diagnosis-testing/index.html",
+    "dostep": "2026-12-23"
+   }
+  ]
  }
 ];
 /* gdzie leży uszkodzenie: do mapy układu nerwowego i kartoteki hipotez */
-window.GDZIE = {"tlenek_wegla": ["uklad"], "neuroborelioza": ["nerwy", "ogon", "mozg"], "kleszczowe_zapalenie_mozgu": ["mozg"], "anty_nmdar": ["mozg"], "wernicke": ["mozg", "pien"], "wilson": ["mozg"], "zakrzepica_zatok": ["mozg"], "rozwarstwienie_szyjnej": ["mozg", "nerwy"], "miastenia": ["zlacze"], "botulizm": ["zlacze"], "neurokila": ["mozg"], "wodoglowie_normotensyjne": ["komory"], "apopleksja_przysadki": ["przysadka"], "neuralgia_trojdzielna": ["nerwy"], "zespol_ogona_konskiego": ["ogon"], "infekcja_wirusowa": ["uklad"], "porazenie_bella": ["nerwy"], "wirusowe_zapalenie_opon": ["mozg"], "opryszczkowe_zapalenie_mozgu": ["mozg"], "psychoza": ["mozg"], "upojenie_alkoholowe": ["uklad"], "udar_pnia": ["pien"], "udar_tetniczy": ["mozg"], "guz_mozgu": ["mozg"], "idiopatyczne_nadcisnienie": ["komory"], "zapalenie_opon": ["mozg"], "migrena": ["mozg"], "klasterowy_bol_glowy": ["mozg"], "guz_pancoasta": ["obwod"], "guillain_barre": ["obwod"], "porazenie_kleszczowe": ["obwod", "zlacze"], "kryza_cholinergiczna": ["zlacze"], "otepienie_naczyniowe": ["mozg"], "otepienie": ["mozg"], "majaczenie": ["uklad"], "drzenie_samoistne": ["mozg"], "zapalenie_watroby": ["uklad"], "krwotok_podpajeczynowkowy": ["mozg"], "choroba_zeba": ["uklad"], "rwa_kulszowa": ["ogon"], "guz_kregoslupa": ["rdzen", "ogon"], "neuropatia_obwodowa": ["obwod"], "stwardnienie_rozsiane": ["mozg", "rdzen", "nerwy"]};
+window.GDZIE = {"tlenek_wegla": ["uklad"], "neuroborelioza": ["nerwy", "ogon", "mozg"], "kleszczowe_zapalenie_mozgu": ["mozg"], "anty_nmdar": ["mozg"], "wernicke": ["mozg", "pien"], "wilson": ["mozg"], "zakrzepica_zatok": ["mozg"], "rozwarstwienie_szyjnej": ["mozg", "nerwy"], "miastenia": ["zlacze"], "botulizm": ["zlacze"], "neurokila": ["mozg"], "wodoglowie_normotensyjne": ["komory"], "apopleksja_przysadki": ["przysadka"], "neuralgia_trojdzielna": ["nerwy"], "zespol_ogona_konskiego": ["ogon"], "infekcja_wirusowa": ["uklad"], "porazenie_bella": ["nerwy"], "wirusowe_zapalenie_opon": ["mozg"], "opryszczkowe_zapalenie_mozgu": ["mozg"], "psychoza": ["mozg"], "upojenie_alkoholowe": ["uklad"], "udar_pnia": ["pien"], "udar_tetniczy": ["mozg"], "guz_mozgu": ["mozg"], "idiopatyczne_nadcisnienie": ["komory"], "zapalenie_opon": ["mozg"], "migrena": ["mozg"], "klasterowy_bol_glowy": ["mozg"], "guz_pancoasta": ["obwod"], "guillain_barre": ["obwod"], "porazenie_kleszczowe": ["obwod", "zlacze"], "kryza_cholinergiczna": ["zlacze"], "otepienie_naczyniowe": ["mozg"], "otepienie": ["mozg"], "majaczenie": ["uklad"], "drzenie_samoistne": ["mozg"], "zapalenie_watroby": ["uklad"], "krwotok_podpajeczynowkowy": ["mozg"], "choroba_zeba": ["uklad"], "rwa_kulszowa": ["ogon"], "guz_kregoslupa": ["rdzen", "ogon"], "neuropatia_obwodowa": ["obwod"], "stwardnienie_rozsiane": ["mozg", "rdzen", "nerwy"], "neurocysticerkoza_crassiceps": ["komory", "mozg"], "neurocysticerkoza_solium": ["mozg", "komory"], "bakteryjne_zapalenie_opon": ["mozg"]};

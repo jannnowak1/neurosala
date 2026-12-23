@@ -141,7 +141,7 @@ Każdy z jednym zwrotem akcji. Gwiazdka oznacza przypadek oparty na opisie z ost
 | 15 | Zespół ogona końskiego | „zwykły lumbago”, ale znieczulenie siodłowe; operacja w ciągu godzin | neurochirurgia |
 | 16 | Hipoglikemia z insulinoma | „napady padaczkowe” rano przed śniadaniem; leki przeciwpadaczkowe nie pomagają | neurologia |
 | 17* | Neurocysticerkoza z omamami | omamy i napady po podróży; torbiele na rezonansie | neurologia |
-| 18* | Neurocysticerkoza wywołana *Taenia crassiceps* | starsza kobieta z wodogłowiem, lisy w ogrodzie (opis ze Słowenii, *Emerging Infectious Diseases* 2025) | neurochirurgia |
+| 18* | Neurocysticerkoza wywołana *Taenia crassiceps* | starsza kobieta z „wodogłowiem normotensyjnym” i eozynofilami w płynie, pies w domu (opis ze Słowenii, *Emerging Infectious Diseases* 2025;31(9); źródło nie podaje lisów jako drogi zakażenia, tylko psa) | neurologia (gotowy: `tc`) |
 | 19* | Larwy *Ophidascaris robertsi* | pierwsze opisane zakażenie człowieka nicieniem pytona; trawa zbierana w miejscu bytowania węży (*Emerging Infectious Diseases* 2023) | bonus „z zagranicy” |
 
 ## 7. Zasady treści medycznej

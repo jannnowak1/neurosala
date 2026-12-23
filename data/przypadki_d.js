@@ -2957,5 +2957,601 @@ window.PRZYPADKI_D = {
     "m": "Widzi środek, nie widzi boków, w obu oczach. Co leży tuż pod skrzyżowaniem dróg wzrokowych? Zbadaj pole widzenia."
    }
   ]
+ },
+ "tc": {
+  "id": "tc",
+  "tytul": "Pies, który poluje",
+  "sub": "chód, pęcherz i pamięć jak w wodogłowiu, ale płyn mówi co innego",
+  "dz": "neurocysticerkoza_crassiceps",
+  "poziom": 4,
+  "pacjent": {
+   "n": "Zofia Kmiecik",
+   "wiek": 74,
+   "img": "er_old_f"
+  },
+  "intro": "Poniedziałek. Zofię Kmiecik (74 lata), emerytowaną listonoszkę ze wsi pod lasem, przywiozła córka ze skierowaniem z przychodni: „wodogłowie normotensyjne, do zastawki”. Od ponad roku coraz gorzej chodzi, nie trzyma moczu i zapomina. Rezydent Zieliński już szuka terminu na sali.",
+  "kruk": "Kruk zdejmuje z płaszcza pani Zofii długi, rudy kłak sierści i ogląda go pod lampą. Kruk: „Pani nie mieszka sama. A my jeszcze nie wiemy, z kim.”",
+  "dowody": {
+   "chod": {
+    "t": "Od ponad roku coraz gorzej chodzi, chwieje się",
+    "src": "objaw",
+    "obj": "ataksja",
+    "start": true
+   },
+   "mocz": {
+    "t": "Nie trzyma moczu",
+    "src": "objaw",
+    "obj": "nietrzymanie_moczu",
+    "start": true
+   },
+   "pamiec": {
+    "t": "Zapomina, myli daty",
+    "src": "objaw",
+    "obj": "otepienie",
+    "start": true
+   },
+   "skierowanie": {
+    "t": "Skierowanie z przychodni: „wodogłowie normotensyjne, do zastawki”",
+    "src": "dokumentacja",
+    "za": [
+     "wodoglowie_normotensyjne"
+    ],
+    "start": true
+   },
+   "rece": {
+    "t": "Od kilku miesięcy słabną też ręce, bardziej lewa",
+    "src": "rozmowa: pacjentka",
+    "obj": "niedowlad_czterokonczynowy",
+    "pr": [
+     "wodoglowie_normotensyjne"
+    ]
+   },
+   "zima": {
+    "t": "Zaczęło się zimą, ponad rok temu, i z miesiąca na miesiąc jest gorzej",
+    "src": "rozmowa: córka"
+   },
+   "odpornosc": {
+    "t": "Nie choruje przewlekle, nie bierze leków obniżających odporność",
+    "src": "rozmowa: pacjentka"
+   },
+   "pies": {
+    "t": "W domu pies Burek, który biega wolno po polach i pod lasem",
+    "src": "rozmowa: córka"
+   },
+   "myszy": {
+    "t": "Burek łapie myszy i przynosi je pod drzwi",
+    "src": "rozmowa: weterynarz",
+    "za": [
+     "neurocysticerkoza_crassiceps"
+    ]
+   },
+   "odrobacz": {
+    "t": "Burek od lat nie był odrobaczany",
+    "src": "rozmowa: weterynarz",
+    "za": [
+     "neurocysticerkoza_crassiceps"
+    ]
+   },
+   "lisy": {
+    "t": "Pod wsią często widać lisy",
+    "src": "rozmowa: weterynarz"
+   },
+   "rece_pies": {
+    "t": "Przyznaje: sprząta po psie gołymi rękami i nie zawsze myje ręce przed jedzeniem",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "neurocysticerkoza_crassiceps"
+    ]
+   },
+   "tylko_tk": {
+    "t": "Neurolog z przychodni widział tylko TK z dużymi komorami; punkcji nie robiono",
+    "src": "rozmowa: neurolog"
+   },
+   "niedowlad": {
+    "t": "Niedowład czterech kończyn, wyraźniejszy po lewej, napięcie mięśni wzmożone",
+    "src": "badanie przy łóżku",
+    "obj": "niedowlad_czterokonczynowy",
+    "pr": [
+     "wodoglowie_normotensyjne"
+    ]
+   },
+   "poznawcze": {
+    "t": "Nie pamięta śniadania, myli daty, ale rozumie polecenia",
+    "src": "badanie przy łóżku",
+    "obj": "zaburzenia_pamieci"
+   },
+   "tk": {
+    "t": "TK: komory poszerzone, bardziej po prawej; bez zmian w miąższu mózgu",
+    "src": "obrazowanie",
+    "za": [
+     "wodoglowie_normotensyjne",
+     "neurocysticerkoza_crassiceps"
+    ],
+    "pr": [
+     "guz_mozgu"
+    ]
+   },
+   "mr": {
+    "t": "MR z kontrastem: wzmocnienie jak w postaci podpajęczynówkowej; torbieli nie widać; rdzeń bez zmian",
+    "src": "obrazowanie",
+    "za": [
+     "neurocysticerkoza_crassiceps"
+    ],
+    "pr": [
+     "guz_mozgu"
+    ]
+   },
+   "plyn_eo": {
+    "t": "Płyn: jałowe zapalenie opon. Białko podwyższone, glukoza prawidłowa, komórek więcej, 12% eozynofilów",
+    "src": "punkcja lędźwiowa",
+    "za": [
+     "neurocysticerkoza_crassiceps"
+    ],
+    "pr": [
+     "wodoglowie_normotensyjne"
+    ]
+   },
+   "mikro": {
+    "t": "Rozszerzone badania mikrobiologiczne płynu i krwi ujemne",
+    "src": "badanie płynu",
+    "pr": [
+     "bakteryjne_zapalenie_opon"
+    ]
+   },
+   "autoimm": {
+    "t": "Panele przeciwciał autoimmunologicznych i paranowotworowych ujemne",
+    "src": "badanie krwi i płynu",
+    "pr": [
+     "anty_nmdar"
+    ]
+   },
+   "krew": {
+    "t": "Morfologia krwi z rozmazem prawidłowa",
+    "src": "badanie krwi",
+    "zle_pr": [
+     "neurocysticerkoza_crassiceps"
+    ],
+    "pul": "Prawidłowa morfologia z rozmazem nie wyklucza zakażenia: w opisanym przypadku krew była bez zmian, a eozynofile były w płynie."
+   },
+   "serologia": {
+    "t": "Serologia na Taenia solium (Western blot) w surowicy i płynie: wynik wątpliwy",
+    "src": "badanie krwi i płynu",
+    "za": [
+     "neurocysticerkoza_crassiceps",
+     "neurocysticerkoza_solium"
+    ]
+   },
+   "pcr": {
+    "t": "PCR płynu (gen 12S rRNA tasiemców) dodatni; sekwencja w 100% zgodna z Taenia crassiceps",
+    "src": "badanie płynu",
+    "za": [
+     "neurocysticerkoza_crassiceps"
+    ],
+    "pr": [
+     "neurocysticerkoza_solium"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjentka": {
+    "n": "Zofia Kmiecik",
+    "rola": "pacjentka, 74 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Nogi mnie nie słuchają, panie doktorze. I głowa już nie ta. Czterdzieści lat roznosiłam listy, każdy adres pamiętałam.",
+      "op": [
+       {
+        "t": "Czy coś jeszcze osłabło?",
+        "do": "rece"
+       },
+       {
+        "t": "Choruje pani przewlekle, bierze leki?",
+        "do": "leki"
+       },
+       {
+        "t": "Kto z panią mieszka?",
+        "do": "kto"
+       }
+      ]
+     },
+     "rece": {
+      "t": "Ręce. Lewa bardziej. Szklanki nie utrzymam.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "rece"
+     },
+     "leki": {
+      "t": "Nic nie biorę. Zdrowa byłam jak ryba, dopóki to się nie zaczęło.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "odpornosc"
+     },
+     "kto": {
+      "t": "Sama. No, z Burkiem. Ale pies to pies, czysty jest, ja o niego dbam.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "myszy": {
+      "t": "…No przynosi te myszy. I sprzątam po nim, jak każdy. Gołymi rękami, rękawiczek nie będę zakładać we własnym ogródku. A myć… nie zawsze, przyznaję.",
+      "daje": "rece_pies"
+     },
+     "odrobacz": {
+      "t": "Odrobaczać? Przecież on zdrowy jak koń."
+     }
+    },
+    "domysl": "Nie wiem, panie doktorze. Ja się na tym nie znam."
+   },
+   "corka": {
+    "n": "Ewa Kmiecik",
+    "rola": "córka",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "W przychodni powiedzieli: wodogłowie, zastawka i będzie dobrze. Chcę tylko, żeby mama znowu chodziła.",
+      "op": [
+       {
+        "t": "Kiedy to się zaczęło?",
+        "do": "kiedy"
+       },
+       {
+        "t": "Czy mama ma zwierzęta?",
+        "do": "pies"
+       }
+      ]
+     },
+     "kiedy": {
+      "t": "Zimą, ponad rok temu. Najpierw nogi, potem pęcherz, potem pamięć. Z miesiąca na miesiąc gorzej.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "zima"
+     },
+     "pies": {
+      "t": "Burka. Kundel, biega luzem po polach, pod sam las. Mama go karmi z ręki i śpi z nim na kanapie.",
+      "op": [
+       {
+        "t": "Rozumiem.",
+        "do": "s"
+       }
+      ],
+      "daje": "pies"
+     }
+    },
+    "przedstaw": {
+     "plyn_eo": {
+      "t": "Zapalenie? Przecież mówili, że to tylko za dużo płynu w głowie."
+     }
+    },
+    "domysl": "Nie wiem, panie doktorze."
+   },
+   "weterynarz": {
+    "n": "Lek. wet. Marek Sowa",
+    "rola": "weterynarz z gminy (telefon)",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Burek Kmiecików? Znam. Wesoły pies, niczego się nie boi.",
+      "op": [
+       {
+        "t": "Czym się zajmuje na co dzień?",
+        "do": "mysz"
+       },
+       {
+        "t": "Kiedy był odrobaczany?",
+        "do": "odr"
+       },
+       {
+        "t": "Jakie dzikie zwierzęta są pod wsią?",
+        "do": "lis"
+       }
+      ]
+     },
+     "mysz": {
+      "t": "Poluje. Myszy łapie lepiej niż kot i przynosi je pani Zofii pod drzwi, jak prezenty.",
+      "op": [
+       {
+        "t": "Dziękuję.",
+        "do": "s"
+       }
+      ],
+      "daje": "myszy"
+     },
+     "odr": {
+      "t": "Sprawdzam kartę… Nigdy. Szczepiony na wściekliznę i tyle.",
+      "op": [
+       {
+        "t": "Dziękuję.",
+        "do": "s"
+       }
+      ],
+      "daje": "odrobacz"
+     },
+     "lis": {
+      "t": "Lisy. Podchodzą pod zabudowania, zwłaszcza zimą.",
+      "op": [
+       {
+        "t": "Dziękuję.",
+        "do": "s"
+       }
+      ],
+      "daje": "lisy"
+     }
+    },
+    "przedstaw": {},
+    "domysl": "To pytanie do lekarza od ludzi."
+   },
+   "neurolog": {
+    "n": "Dr Adam Lipski",
+    "rola": "neurolog z przychodni (telefon)",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Pani Kmiecik? Typowa triada: chód, pęcherz, pamięć. Duże komory w TK. Dałem skierowanie.",
+      "op": [
+       {
+        "t": "Czy robiono punkcję lędźwiową?",
+        "do": "lp"
+       }
+      ]
+     },
+     "lp": {
+      "t": "Nie. Widziałem tylko tomografię. Kolejka na rezonans była na pół roku.",
+      "op": [
+       {
+        "t": "Dziękuję.",
+        "do": "s"
+       }
+      ],
+      "daje": "tylko_tk"
+     }
+    },
+    "przedstaw": {
+     "plyn_eo": {
+      "t": "Eozynofile w płynie? Tego się nie spodziewałem. Dobrze, że ktoś zrobił punkcję."
+     },
+     "rece": {
+      "t": "Ręce też? O tym mi nie mówiła."
+     }
+    },
+    "domysl": "Proszę pytać o konkrety."
+   }
+  },
+  "bed": {
+   "mozdzek": {
+    "chod": "ataktyczny",
+    "romberg": false
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "przejrzysty; próbki do badań",
+    "upust": false
+   }
+  },
+  "exam": {
+   "reka:dlonL": {
+    "t": "Lewa ręka wyraźnie słabsza, opada szybko; napięcie mięśni wzmożone.",
+    "daje": "niedowlad"
+   },
+   "reka:dlonP": {
+    "t": "Prawa ręka też słabsza i opada, choć mniej niż lewa.",
+    "daje": "niedowlad"
+   },
+   "mlotek:kolanoL": "Napięcie mięśni nóg wzmożone, sprężyste; lewa noga słabsza.",
+   "mlotek:kolanoP": "Napięcie mięśni nóg wzmożone, sprężyste; prawa noga nieco silniejsza od lewej.",
+   "glos:glowa": {
+    "t": "Nie pamięta, co jadła na śniadanie, myli daty, ale rozumie polecenia.",
+    "daje": "poznawcze"
+   }
+  },
+  "bedmap": {
+   "Chód": {
+    "ataktyczny": "chod"
+   },
+   "Punkcja lędźwiowa": "plyn_eo"
+  },
+  "zlecenia": {
+   "tk": {
+    "n": "TK głowy",
+    "h": 1,
+    "t": "Komory poszerzone, bardziej po prawej. Miąższ mózgu bez zmian.",
+    "daje": "tk"
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa z badaniem płynu",
+    "h": 2,
+    "t": "Jałowe zapalenie opon: białko podwyższone, glukoza prawidłowa, więcej komórek, wśród nich 12% eozynofilów.",
+    "daje": "plyn_eo"
+   },
+   "krew": {
+    "n": "Morfologia z rozmazem",
+    "h": 1,
+    "t": "Prawidłowa.",
+    "daje": "krew"
+   },
+   "mr": {
+    "n": "MR głowy i rdzenia z kontrastem",
+    "h": 2,
+    "t": "Poszerzone komory, wzmocnienie po kontraście jak w postaci podpajęczynówkowej. Torbieli nie widać. Rdzeń bez zmian.",
+    "daje": "mr"
+   },
+   "mikro": {
+    "n": "Badania mikrobiologiczne płynu i krwi",
+    "h": 2,
+    "t": "Ujemne.",
+    "daje": "mikro",
+    "wym": [
+     "plyn_eo"
+    ]
+   },
+   "autoimm": {
+    "n": "Panele przeciwciał autoimmunologicznych",
+    "h": 2,
+    "t": "Ujemne.",
+    "daje": "autoimm",
+    "wym": [
+     "plyn_eo"
+    ]
+   },
+   "serologia": {
+    "n": "Serologia w kierunku wągrzycy (Taenia solium)",
+    "h": 2,
+    "t": "Wynik wątpliwy w surowicy i płynie. Laboratorium proponuje badanie molekularne płynu.",
+    "daje": "serologia",
+    "wym": [
+     "plyn_eo"
+    ]
+   },
+   "pcr": {
+    "n": "PCR płynu na tasiemce z sekwencjonowaniem",
+    "h": 3,
+    "t": "Dodatni. Sekwencja w 100% zgodna z Taenia crassiceps, tasiemcem, którego dorosła postać żyje głównie u lisów.",
+    "daje": "pcr",
+    "wym": [
+     "serologia"
+    ]
+   }
+  },
+  "leczenie": [
+   {
+    "id": "leki",
+    "t": "Albendazol z prazykwantelem i deksametazonem",
+    "ok": 1,
+    "wyj": "Leki przeciwpasożytnicze niszczą larwy; deksametazon łagodzi odczyn zapalny, który wywołuje ich obumieranie."
+   },
+   {
+    "id": "dlugo",
+    "t": "Długie leczenie i kontrola płynu (PCR) także po jego zakończeniu",
+    "ok": 1,
+    "wyj": "W opisanym przypadku po odstawieniu leków zakażenie wróciło: płyn trzeba kontrolować."
+   },
+   {
+    "id": "pies",
+    "t": "Odrobaczyć Burka i odrobaczać go regularnie",
+    "ok": 1,
+    "wyj": "Autorzy opisu zalecają regularne odrobaczanie psów."
+   },
+   {
+    "id": "zast_r",
+    "t": "Zastawka, jeśli wodogłowie mimo leczenia będzie narastać",
+    "ok": 0,
+    "wyj": "W postaci podpajęczynówkowej zastawka bywa potrzebna (CDC). W opisanym przypadku jej nie zakładano."
+   },
+   {
+    "id": "zast",
+    "t": "Sama zastawka, jak w wodogłowiu normotensyjnym",
+    "ok": -1,
+    "wyj": "Zastawka nie usuwa pasożyta. Zapalenie w płynie wskazuje zakażenie, które trzeba leczyć."
+   },
+   {
+    "id": "abx",
+    "t": "Antybiotyk jak w bakteryjnym zapaleniu opon",
+    "ok": -1,
+    "wyj": "Zapalenie jest jałowe: glukoza prawidłowa, badania mikrobiologiczne ujemne."
+   },
+   {
+    "id": "stop",
+    "t": "Zakończyć leczenie po pierwszym ujemnym PCR",
+    "ok": -1,
+    "wyj": "W opisanym przypadku zakażenie wróciło miesiąc po odstawieniu leków."
+   }
+  ],
+  "wymaga": [
+   "plyn_eo",
+   "pcr"
+  ],
+  "dni": {
+   "2": {
+    "t": "Nowy dzień. W nocy pani Zofia na chwilę nie poznała córki. Burek czeka w samochodzie na parkingu."
+   }
+  },
+  "lok": {
+   "gdzie": [
+    "mozg",
+    "komory"
+   ],
+   "co": [
+    "zapalenie"
+   ],
+   "pilne": [
+    "dzis",
+    "planowo"
+   ],
+   "wsk": {
+    "gdzie": "Komory są duże, ale płyn krąży także wokół mózgu, pod oponami. Gdzie płyn się zapala?",
+    "co": "Białko w górę, glukoza prawidłowa, więcej komórek, eozynofile. To nie jest tylko za dużo płynu.",
+    "pilne": "Choroba narasta od ponad roku. Najpierw opanuj objawy, leczenie przeciwpasożytnicze rzadko bywa nagłe."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "skierowanie",
+     "plyn_eo"
+    ],
+    "t": "Dwie salowe pchają identyczne wózki z pościelą. Na jednym czysta, na drugim brudna. Z daleka nie do odróżnienia.",
+    "m": "Z daleka to wodogłowie normotensyjne: chód, pęcherz, pamięć, duże komory. Z bliska w płynie jest zapalenie. Zapytaj, kto albo co mieszka z panią Zofią."
+   },
+   {
+    "wym": [
+     "pies",
+     "serologia"
+    ],
+    "t": "Kot oddziałowej przynosi mysz pod drzwi dyżurki i dumnie siada obok.",
+    "m": "Mysz, pies, człowiek. Wątpliwy wynik na jednego tasiemca to wskazówka, że chodzi o tasiemca, tylko może nie tego. Zleć badanie, które odczyta gatunek."
+   }
+  ],
+  "epilog": {
+   "dobry": "Po leczeniu pani Zofia znowu rozwiązuje krzyżówki i poznaje wnuki. Niedowład nie ustępuje: przeprowadza się do domu opieki, a Burek do córki, regularnie odrobaczany. Kruk przypina na tablicy zdjęcie psa z podpisem „żywiciel?”. Zieliński oddaje termin na sali.",
+   "zly": "Pani Zofia wraca po miesiącu, bardziej splątana. Zapalenie w płynie trwa, a Burek dalej przynosi myszy pod drzwi."
+  },
+  "zrodla": [
+   {
+    "tytul": "Subarachnoid Neurocysticercosis Caused by Larval-Stage Taenia crassiceps Tapeworm, Slovenia (B. Šoba i wsp.)",
+    "wydawca": "Emerging Infectious Diseases 2025;31(9):1865-1868, CDC",
+    "aktualizacja": "2025-08",
+    "url": "https://wwwnc.cdc.gov/eid/article/31/9/25-0014",
+    "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "Clinical Overview of Cysticercosis",
+    "wydawca": "CDC, NCEZID",
+    "aktualizacja": "2026-12",
+    "url": "https://www.cdc.gov/cysticercosis/hcp/clinical-overview/index.html",
+    "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "Clinical Care of Cysticercosis",
+    "wydawca": "CDC, NCEZID",
+    "aktualizacja": "2026-12",
+    "url": "https://www.cdc.gov/cysticercosis/hcp/clinical-care/index.html",
+    "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "Clinical Testing and Diagnosis for Cysticercosis",
+    "wydawca": "CDC, NCEZID",
+    "aktualizacja": "2026-11",
+    "url": "https://www.cdc.gov/cysticercosis/hcp/diagnosis-testing/index.html",
+    "dostep": "2026-12-23"
+   }
+  ]
  }
 };
