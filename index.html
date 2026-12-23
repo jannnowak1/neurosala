@@ -79,6 +79,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
       <div class="lbl">TRYB DETEKTYWA</div>
       <div id="kcases"></div>
       <button class="btn case" id="bKruk"><span class="num">?</span><span><b>Gabinet doc. Kruka</b><span>ćwiczenie przy tablicy różnicowej: choroba z bazy, dowody, odprawa z zespołem</span></span><em id="kBest"></em></button>
+      <p class="mut" style="font-size:18px"><a href="klasyczna.html" style="color:var(--cy)">Wersja klasyczna (bez trybu detektywa)</a></p>
       <p class="mut" style="font-size:18px">Gra edukacyjna. Pacjent jest fikcyjny, a procedura uproszczona; gra nie służy do podejmowania decyzji medycznych.</p>
     </div>
   </div>
@@ -440,7 +441,7 @@ const ENC=[
 /* hasła z bazy chorób (data/choroby.js) dopisywane do ENC jako [kategoria, nazwa, tekst do szukania, html, id];
    dotychczasowe hasła mają tylko trzy pola i zostają bez zmian */
 {const CH=window.CHOROBY||[],OB=window.OBJAWY||{},IN=window.CHOROBY_INNE||{},
- KAT={toksyny:'Zatrucia',zakazenia:'Zakażenia',autoimmunologiczne:'Autoimmunologiczne',metaboliczne:'Metaboliczne',naczyniowe:'Naczynia',nerwowo_miesniowe:'Nerwowo-mięśniowe',plyn:'Płyn'},
+ KAT={toksyny:'Zatrucia',zakazenia:'Zakażenia',autoimmunologiczne:'Autoimmunologiczne',metaboliczne:'Metaboliczne',naczyniowe:'Naczynia',nerwowo_miesniowe:'Nerwowo-mięśniowe',plyn:'Płyn',guzy:'Guzy',nerwy:'Nerwy czaszkowe',kregoslup:'Kręgosłup'},
  CZ={zawsze:'zawsze',czesto:'często',czasem:'czasem',rzadko:'rzadko'},OD={godziny:'w ciągu godzin',dni:'w ciągu dni',tygodnie:'po tygodniach',miesiace:'po miesiącach',lata:'po latach'},
  BN={karboksyhemoglobina:'Karboksyhemoglobina',pulsoksymetr:'Pulsoksymetr',gazometria:'Gazometria',ekg:'EKG',tk_mr:'TK / MR',serologia:'Serologia',plyn:'Płyn mózgowo-rdzeniowy',posiewy:'Posiewy',przeciwciala:'Przeciwciała',pcr:'PCR',obrazowanie_miednicy:'Obrazowanie miednicy',mr_plyn:'MR i płyn',krew:'Krew',mr:'MR',plyn_eeg:'Płyn i EEG',lampa_szczelinowa:'Lampa szczelinowa',ceruloplazmina:'Ceruloplazmina',miedz_w_moczu:'Miedź w moczu',biopsja_watroby:'Biopsja wątroby',genetyka:'Genetyka',d_dimer:'D-dimer',naczynia:'Badanie naczyń',zrenice:'Źrenice',krople_do_oczu:'Krople do oczu',proba_z_lodem:'Próba z lodem',proba_odpoczynku:'Próba odpoczynku',emg:'EMG',tk_klatki:'TK klatki piersiowej',spirometria:'Pojemność życiowa',toksyna:'Toksyna',parametry:'Parametry życiowe',hiv:'HIV',punkcja:'Punkcja lędźwiowa',test_upustowy:'Test upustowy',testy_poznawcze:'Testy poznawcze'},
  esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),li=a=>a&&a.length?'<ul>'+a.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':'';
