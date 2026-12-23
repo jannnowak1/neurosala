@@ -1,739 +1,761 @@
 {
-  "_info": "Grafiki gotowe do użycia w grze. Wszystkie w palecie art/palette.hex, rozmiar natywny (bez skalowania).",
-  "assets": {
-    "scene_er": {
-      "file": "scene_er.png",
-      "size": [
-        320,
-        200
-      ],
-      "frames": 1,
-      "source": "retrodiffusion rd_pro__default seed 1001"
-    },
-    "close_eye": {
-      "file": "close_eye.png",
-      "size": [
-        160,
-        96
-      ],
-      "frames": 1,
-      "source": "retrodiffusion rd_core__default seed 2001"
-    },
-    "or_skin": {
-      "file": "or_skin.png",
-      "size": [
-        320,
-        208
-      ],
-      "frames": 1,
-      "source": "retrodiffusion rd_pro__default seed 3001",
-      "notes": "Baza warstw pola operacyjnego (etap 4)."
-    },
-    "scene_hall": {
-      "file": "scene_hall.png",
-      "size": [
-        320,
-        200
-      ],
-      "frames": 1,
-      "source": "retrodiffusion rd_pro__default seed 4001",
-      "notes": "6 drzwi (2 lewe, 1 na końcu, 3 prawe); maska wybierze 5 aktywnych."
-    },
-    "scene_or": {
-      "file": "scene_or.png",
-      "size": [
-        320,
-        200
-      ],
-      "frames": 1,
-      "source": "retrodiffusion rd_pro__default seed 4012 (próba 2)",
-      "notes": "Głowa w klamrze Mayfielda, ciało pod obłożeniami."
-    },
-    "scene_icu": {
-      "file": "scene_icu.png",
-      "size": [
-        320,
-        200
-      ],
-      "frames": 1,
-      "source": "retrodiffusion rd_pro__default seed 4003"
-    },
-    "scene_lecture": {
-      "file": "scene_lecture.png",
-      "size": [
-        320,
-        200
-      ],
-      "frames": 1,
-      "source": "retrodiffusion rd_pro__default seed 4004",
-      "notes": "Tablica pusta, na środku zasłania ją dolną krawędzią mównica."
-    },
-    "scene_lightbox": {
-      "file": "scene_lightbox.png",
-      "size": [
-        320,
-        200
-      ],
-      "frames": 1,
-      "source": "retrodiffusion rd_pro__default seed 4015 (próba 2)",
-      "panel": [
-        61,
-        40,
-        258,
-        106
-      ],
-      "notes": "panel = świecący prostokąt [x1,y1,x2,y2] na klisze TK."
-    },
-    "icon_marker": {
-      "file": "icon_marker.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5003"
-    },
-    "icon_scalpel": {
-      "file": "icon_scalpel.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5001"
-    },
-    "icon_raney": {
-      "file": "icon_raney.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5004"
-    },
-    "icon_retractor": {
-      "file": "icon_retractor.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5005"
-    },
-    "icon_perforator": {
-      "file": "icon_perforator.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5006"
-    },
-    "icon_craniotome": {
-      "file": "icon_craniotome.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5007"
-    },
-    "icon_elevator": {
-      "file": "icon_elevator.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5008"
-    },
-    "icon_suction": {
-      "file": "icon_suction.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5029 (próba 2)"
-    },
-    "icon_irrigation": {
-      "file": "icon_irrigation.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5010"
-    },
-    "icon_bipolar": {
-      "file": "icon_bipolar.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5011"
-    },
-    "icon_monopolar": {
-      "file": "icon_monopolar.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5012"
-    },
-    "icon_suture": {
-      "file": "icon_suture.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5013"
-    },
-    "icon_plates": {
-      "file": "icon_plates.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5014"
-    },
-    "icon_stapler": {
-      "file": "icon_stapler.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5025 (próba 2)"
-    },
-    "icon_voice": {
-      "file": "icon_voice.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5016"
-    },
-    "icon_hand": {
-      "file": "icon_hand.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5017"
-    },
-    "icon_penlight": {
-      "file": "icon_penlight.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5018"
-    },
-    "icon_hammer": {
-      "file": "icon_hammer.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_craft__item seed 5002"
-    },
-    "icon_stethoscope": {
-      "file": "icon_stethoscope.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 5019"
-    },
-    "anim_pupil_left": {
-      "file": "anim_pupil_left.png",
-      "atlas": "anim_pupil_left.json",
-      "size": [
-        160,
-        96
-      ],
-      "frames": 10,
-      "fps": 12,
-      "source": "tools/pupil.py z close_eye.png",
-      "notes": "Lewe oko: 5 → 2 mm, żywa reakcja (latencja 1 klatka)."
-    },
-    "anim_pupil_right": {
-      "file": "anim_pupil_right.png",
-      "atlas": "anim_pupil_right.json",
-      "size": [
-        160,
-        96
-      ],
-      "frames": 10,
-      "fps": 8,
-      "source": "tools/pupil.py z close_eye.png",
-      "notes": "Prawe oko: 6 → 4 mm, leniwa reakcja (latencja 2 klatki)."
-    },
-    "anim_penlight": {
-      "file": "anim_penlight.png",
-      "atlas": "anim_penlight.json",
-      "size": [
-        48,
-        48
-      ],
-      "frames": 2,
-      "fps": 2,
-      "source": "pixellab create_image_pro seed 6008 (kandydat 13)",
-      "notes": "Klatka 0 zgaszona, 1 zapalona. Kursor: środek światła ok. (9,8)."
-    },
-    "anim_arm_drop": {
-      "file": "anim_arm_drop.png",
-      "atlas": "anim_arm_drop.json",
-      "size": [
-        160,
-        120
-      ],
-      "frames": 9,
-      "fps": 12,
-      "source": "pixellab create_image_pro seed 6005 + animate_image seed 7001",
-      "notes": "Klatka 0 = ręka uniesiona, 8 = leży. Ta sama animacja dla ręki zdrowej i z niedowładem: gra steruje tempem (zdrowa wolno, z niedowładem szybko). Unoszenie = klatki od końca."
-    },
-    "anim_arm_drop_normal": {
-      "alias": "anim_arm_drop",
-      "fps": 6
-    },
-    "anim_arm_drop_weak": {
-      "alias": "anim_arm_drop",
-      "fps": 18
-    },
-    "anim_hammer": {
-      "file": "anim_hammer.png",
-      "atlas": "anim_hammer.json",
-      "size": [
-        96,
-        96
-      ],
-      "frames": 7,
-      "fps": 10,
-      "source": "pixellab create_image_pro seed 6006 (kandydat 2) + animate_image seed 7002",
-      "notes": "Odruch kolanowy: wykop podudzia w klatkach 3–5."
-    },
-    "anim_babinski": {
-      "file": "anim_babinski.png",
-      "atlas": "anim_babinski.json",
-      "size": [
-        128,
-        96
-      ],
-      "frames": 7,
-      "fps": 8,
-      "source": "pixellab create_image_pro seed 6017 (kandydat 2) + animate_image seed 7023",
-      "notes": "Objaw Babińskiego (lewa stopa): paluch w górę, palce rozchodzą się."
-    },
-    "anim_plantar_normal": {
-      "file": "anim_plantar_normal.png",
-      "atlas": "anim_plantar_normal.json",
-      "size": [
-        128,
-        96
-      ],
-      "frames": 7,
-      "fps": 8,
-      "source": "pixellab create_image_pro seed 6017 (kandydat 2) + animate_image seed 7024",
-      "notes": "Prawidłowy odruch podeszwowy: palce zginają się w dół. Ta sama baza co anim_babinski."
-    },
-    "char_mentor": {
-      "file": "char_mentor.png",
-      "atlas": "char_mentor.json",
-      "size": [
-        64,
-        64
-      ],
-      "frames": 5,
-      "fps": 8,
-      "source": "pixellab create_image_pro seed 6001 (kandydat 5) + animate_image seed 7005",
-      "notes": "Dr Halina Zaręba, mówienie. Klatka 0 = usta zamknięte."
-    },
-    "char_professor": {
-      "file": "char_professor.png",
-      "atlas": "char_professor.json",
-      "size": [
-        64,
-        96
-      ],
-      "frames": 7,
-      "fps": 6,
-      "source": "pixellab create_image_pro seed 6002 (kandydat 0) + animate_image seed 7006",
-      "notes": "Prof. Wiesław Krajewski, pisze kredą; zwrócony w prawo (stoi przy lewej krawędzi tablicy)."
-    },
-    "char_nurse": {
-      "file": "char_nurse.png",
-      "atlas": "char_nurse.json",
-      "size": [
-        48,
-        64
-      ],
-      "frames": 2,
-      "fps": 2,
-      "source": "pixellab create_image_pro seed 6013 (kandydat 2) + animate_image seed 7013"
-    },
-    "char_anesthetist": {
-      "file": "char_anesthetist.png",
-      "atlas": "char_anesthetist.json",
-      "size": [
-        48,
-        64
-      ],
-      "frames": 2,
-      "fps": 2,
-      "source": "pixellab create_image_pro seed 6014 (kandydat 2) + animate_image seed 7014"
-    },
-    "or_skin_bare": {
-      "file": "or_skin_bare.png",
-      "size": [
-        320,
-        208
-      ],
-      "source": "or_skin + zamiana barw jodyny na skórę (python)",
-      "notes": "Pole przed dezynfekcją (ogolone)."
-    },
-    "or_skin_hair": {
-      "file": "or_skin_hair.png",
-      "size": [
-        320,
-        208
-      ],
-      "source": "or_skin_bare + włosy (python)",
-      "notes": "Pole przed goleniem i dezynfekcją. Geometria 1:1 z or_skin."
-    },
-    "or_tex_bone": {
-      "file": "or_tex_bone.png",
-      "size": [
-        32,
-        32
-      ],
-      "source": "tools/or_sprites.py",
-      "notes": "Bezszwowa tekstura kości, wklejana w kształt okna kostnego.",
-      "tile": true
-    },
-    "or_tex_muscle": {
-      "file": "or_tex_muscle.png",
-      "size": [
-        32,
-        32
-      ],
-      "source": "retrodiffusion rd_craft__texture seed 8102",
-      "notes": "Bezszwowa tekstura mięśnia skroniowego na brzegu okna.",
-      "tile": true
-    },
-    "or_dura": {
-      "file": "or_dura.png",
-      "size": [
-        128,
-        112
-      ],
-      "source": "pixellab create_image_pro seed 8004 (kand. 0) + inpaint_image_pro_flash seed 8014",
-      "notes": "Opona twarda z tętnicą oponową środkową; centrować w oknie kostnym i przyciąć do wielokąta płata."
-    },
-    "or_flap": {
-      "file": "or_flap.png",
-      "size": [
-        96,
-        48
-      ],
-      "source": "pixellab create_image_pro seed 8005 (kand. 5)",
-      "notes": "Płat skórny odchylony w stronę ucha, z hakami; dolny brzeg okna.",
-      "transparent": true
-    },
-    "or_burrhole": {
-      "file": "or_burrhole.png",
-      "size": [
-        16,
-        16
-      ],
-      "source": "pixellab create_image_pro seed 8002 (kand. 15)",
-      "notes": "Otwór trepanacyjny.",
-      "transparent": true
-    },
-    "or_burrhole_blood": {
-      "file": "or_burrhole_blood.png",
-      "size": [
-        16,
-        16
-      ],
-      "source": "tools/or_sprites.py z or_burrhole",
-      "notes": "Otwór nad krwiakiem (krew na dnie).",
-      "transparent": true
-    },
-    "or_plate": {
-      "file": "or_plate.png",
-      "size": [
-        12,
-        6
-      ],
-      "source": "tools/or_sprites.py",
-      "notes": "Płytka tytanowa.",
-      "transparent": true
-    },
-    "or_raney": {
-      "file": "or_raney.png",
-      "size": [
-        5,
-        9
-      ],
-      "source": "tools/or_sprites.py",
-      "notes": "Klips Raneya na brzegu skóry.",
-      "transparent": true
-    },
-    "or_staple": {
-      "file": "or_staple.png",
-      "size": [
-        8,
-        3
-      ],
-      "source": "tools/or_sprites.py",
-      "notes": "Zszywka skórna, poprzecznie do cięcia.",
-      "transparent": true
-    },
-    "or_tack": {
-      "file": "or_tack.png",
-      "size": [
-        5,
-        5
-      ],
-      "source": "tools/or_sprites.py",
-      "notes": "Szew podwieszający oponę.",
-      "transparent": true
-    },
-    "or_clots": {
-      "file": "or_clots.png",
-      "atlas": "or_clots.json",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 4,
-      "source": "pixellab create_image_pro seed 8001 (kand. 0,3,14,26), przyciemnione",
-      "notes": "4 warianty skrzepu (to warianty, nie animacja).",
-      "transparent": true
-    },
-    "anim_mma_bleed": {
-      "file": "anim_mma_bleed.png",
-      "atlas": "anim_mma_bleed.json",
-      "size": [
-        16,
-        16
-      ],
-      "frames": 7,
-      "fps": 10,
-      "source": "pixellab create_image_pro seed 8006 (kand. 2) + animate_image seed 8016",
-      "notes": "Pulsujące krwawienie z gałęzi tętnicy oponowej środkowej.",
-      "transparent": true
-    },
-    "icon_finger": {
-      "file": "icon_finger.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 1201",
-      "notes": "Etap 12, ikona narzędzia: Palec"
-    },
-    "icon_ice": {
-      "file": "icon_ice.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 1202",
-      "notes": "Etap 12, ikona narzędzia: Lód"
-    },
-    "icon_pin_fork": {
-      "file": "icon_pin_fork.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 1203",
-      "notes": "Etap 12, ikona narzędzia: Igła i kamerton (kamerton)"
-    },
-    "icon_ophthalmoscope": {
-      "file": "icon_ophthalmoscope.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 1204",
-      "notes": "Etap 12, ikona narzędzia: Oftalmoskop"
-    },
-    "icon_slitlamp": {
-      "file": "icon_slitlamp.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 1205",
-      "notes": "Etap 12, ikona narzędzia: Lampa szczelinowa"
-    },
-    "icon_lp_needle": {
-      "file": "icon_lp_needle.png",
-      "size": [
-        32,
-        32
-      ],
-      "frames": 1,
-      "transparent": true,
-      "source": "retrodiffusion rd_core__default seed 1206",
-      "notes": "Etap 12, ikona narzędzia: Punkcja"
-    },
-    "char_kruk": {
-      "file": "char_kruk.png",
-      "atlas": "char_kruk.json",
-      "size": [
-        64,
-        96
-      ],
-      "frames": 12,
-      "fps": 6,
-      "source": "pixellab create_image_pro seed 13001 (kandydat 8) + animate_image seed 13101",
-      "notes": "Doc. Ignacy Kruk, popija z termosu (klatki 0–6–1). Zwrócony w prawo, do tablicy; olśnienie = odbicie w poziomie w kodzie."
-    },
-    "char_nowicka": {
-      "file": "char_nowicka.png",
-      "atlas": "char_nowicka.json",
-      "size": [
-        48,
-        64
-      ],
-      "frames": 5,
-      "fps": 6,
-      "source": "pixellab create_image_pro seed 13002 (kandydat 2) + animate_image seed 13102",
-      "notes": "Dr Barbara Nowicka, mówi. Klatka 0 = spoczynek."
-    },
-    "char_zielinski": {
-      "file": "char_zielinski.png",
-      "atlas": "char_zielinski.json",
-      "size": [
-        48,
-        64
-      ],
-      "frames": 5,
-      "fps": 6,
-      "source": "pixellab create_image_pro seed 13003 (kandydat 4) + animate_image seed 13103",
-      "notes": "Dr Tomasz Zieliński, mówi niecierpliwie."
-    },
-    "char_lis": {
-      "file": "char_lis.png",
-      "atlas": "char_lis.json",
-      "size": [
-        48,
-        64
-      ],
-      "frames": 5,
-      "fps": 6,
-      "source": "pixellab create_image_pro seed 13004 (kandydat 3) + animate_image seed 13104",
-      "notes": "Dr Zuzanna Lis, mówi z uniesioną ręką."
-    },
-    "scene_home_bath": {
-      "file": "scene_home_bath.png",
-      "size": [
-        320,
-        200
-      ],
-      "frames": 1,
-      "source": "retrodiffusion rd_pro__default seed 14001 (wariant 0 z 2)",
-      "hit": "scene_home_bath.hit.js",
-      "notes": "Wizyta domowa, przypadek detektywistyczny „Zima w bloku”: łazienka z termą gazową i zaklejoną kratką. Maska art/masks/scene_home_bath.png."
-    },
-    "icon_ampoule": {
-      "file": "icon_ampoule.png",
-      "w": 32,
-      "h": 32,
-      "stage": 16,
-      "tool": "retrodiffusion rd_core__default"
-    },
-    "icon_bag_blood": {
-      "file": "icon_bag_blood.png",
-      "w": 32,
-      "h": 32,
-      "stage": 16,
-      "tool": "retrodiffusion rd_core__default"
-    },
-    "icon_bag_glucose": {
-      "file": "icon_bag_glucose.png",
-      "w": 32,
-      "h": 32,
-      "stage": 16,
-      "tool": "retrodiffusion rd_core__default"
-    },
-    "icon_bag_saline": {
-      "file": "icon_bag_saline.png",
-      "w": 32,
-      "h": 32,
-      "stage": 16,
-      "tool": "retrodiffusion rd_core__default"
-    },
-    "icon_bottle_osmo": {
-      "file": "icon_bottle_osmo.png",
-      "w": 32,
-      "h": 32,
-      "stage": 16,
-      "tool": "retrodiffusion rd_core__default"
-    },
-    "icon_shunt_valve": {
-      "file": "icon_shunt_valve.png",
-      "w": 32,
-      "h": 32,
-      "stage": 16,
-      "tool": "retrodiffusion rd_core__default"
-    },
-    "icon_syringe": {
-      "file": "icon_syringe.png",
-      "w": 32,
-      "h": 32,
-      "stage": 16,
-      "tool": "retrodiffusion rd_core__default"
-    },
-    "icon_tunneler": {
-      "file": "icon_tunneler.png",
-      "w": 32,
-      "h": 32,
-      "stage": 16,
-      "tool": "retrodiffusion rd_core__default"
-    }
+ "_info": "Grafiki gotowe do użycia w grze. Wszystkie w palecie art/palette.hex, rozmiar natywny (bez skalowania).",
+ "assets": {
+  "scene_er": {
+   "file": "scene_er.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 1001"
+  },
+  "close_eye": {
+   "file": "close_eye.png",
+   "size": [
+    160,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_core__default seed 2001"
+  },
+  "or_skin": {
+   "file": "or_skin.png",
+   "size": [
+    320,
+    208
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 3001",
+   "notes": "Baza warstw pola operacyjnego (etap 4)."
+  },
+  "scene_hall": {
+   "file": "scene_hall.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 4001",
+   "notes": "6 drzwi (2 lewe, 1 na końcu, 3 prawe); maska wybierze 5 aktywnych."
+  },
+  "scene_or": {
+   "file": "scene_or.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 4012 (próba 2)",
+   "notes": "Głowa w klamrze Mayfielda, ciało pod obłożeniami."
+  },
+  "scene_icu": {
+   "file": "scene_icu.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 4003"
+  },
+  "scene_lecture": {
+   "file": "scene_lecture.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 4004",
+   "notes": "Tablica pusta, na środku zasłania ją dolną krawędzią mównica."
+  },
+  "scene_lightbox": {
+   "file": "scene_lightbox.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 4015 (próba 2)",
+   "panel": [
+    61,
+    40,
+    258,
+    106
+   ],
+   "notes": "panel = świecący prostokąt [x1,y1,x2,y2] na klisze TK."
+  },
+  "icon_marker": {
+   "file": "icon_marker.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5003"
+  },
+  "icon_scalpel": {
+   "file": "icon_scalpel.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5001"
+  },
+  "icon_raney": {
+   "file": "icon_raney.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5004"
+  },
+  "icon_retractor": {
+   "file": "icon_retractor.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5005"
+  },
+  "icon_perforator": {
+   "file": "icon_perforator.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5006"
+  },
+  "icon_craniotome": {
+   "file": "icon_craniotome.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5007"
+  },
+  "icon_elevator": {
+   "file": "icon_elevator.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5008"
+  },
+  "icon_suction": {
+   "file": "icon_suction.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5029 (próba 2)"
+  },
+  "icon_irrigation": {
+   "file": "icon_irrigation.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5010"
+  },
+  "icon_bipolar": {
+   "file": "icon_bipolar.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5011"
+  },
+  "icon_monopolar": {
+   "file": "icon_monopolar.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5012"
+  },
+  "icon_suture": {
+   "file": "icon_suture.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5013"
+  },
+  "icon_plates": {
+   "file": "icon_plates.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5014"
+  },
+  "icon_stapler": {
+   "file": "icon_stapler.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5025 (próba 2)"
+  },
+  "icon_voice": {
+   "file": "icon_voice.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5016"
+  },
+  "icon_hand": {
+   "file": "icon_hand.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5017"
+  },
+  "icon_penlight": {
+   "file": "icon_penlight.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5018"
+  },
+  "icon_hammer": {
+   "file": "icon_hammer.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_craft__item seed 5002"
+  },
+  "icon_stethoscope": {
+   "file": "icon_stethoscope.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 5019"
+  },
+  "anim_pupil_left": {
+   "file": "anim_pupil_left.png",
+   "atlas": "anim_pupil_left.json",
+   "size": [
+    160,
+    96
+   ],
+   "frames": 10,
+   "fps": 12,
+   "source": "tools/pupil.py z close_eye.png",
+   "notes": "Lewe oko: 5 → 2 mm, żywa reakcja (latencja 1 klatka)."
+  },
+  "anim_pupil_right": {
+   "file": "anim_pupil_right.png",
+   "atlas": "anim_pupil_right.json",
+   "size": [
+    160,
+    96
+   ],
+   "frames": 10,
+   "fps": 8,
+   "source": "tools/pupil.py z close_eye.png",
+   "notes": "Prawe oko: 6 → 4 mm, leniwa reakcja (latencja 2 klatki)."
+  },
+  "anim_penlight": {
+   "file": "anim_penlight.png",
+   "atlas": "anim_penlight.json",
+   "size": [
+    48,
+    48
+   ],
+   "frames": 2,
+   "fps": 2,
+   "source": "pixellab create_image_pro seed 6008 (kandydat 13)",
+   "notes": "Klatka 0 zgaszona, 1 zapalona. Kursor: środek światła ok. (9,8)."
+  },
+  "anim_arm_drop": {
+   "file": "anim_arm_drop.png",
+   "atlas": "anim_arm_drop.json",
+   "size": [
+    160,
+    120
+   ],
+   "frames": 9,
+   "fps": 12,
+   "source": "pixellab create_image_pro seed 6005 + animate_image seed 7001",
+   "notes": "Klatka 0 = ręka uniesiona, 8 = leży. Ta sama animacja dla ręki zdrowej i z niedowładem: gra steruje tempem (zdrowa wolno, z niedowładem szybko). Unoszenie = klatki od końca."
+  },
+  "anim_arm_drop_normal": {
+   "alias": "anim_arm_drop",
+   "fps": 6
+  },
+  "anim_arm_drop_weak": {
+   "alias": "anim_arm_drop",
+   "fps": 18
+  },
+  "anim_hammer": {
+   "file": "anim_hammer.png",
+   "atlas": "anim_hammer.json",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 7,
+   "fps": 10,
+   "source": "pixellab create_image_pro seed 6006 (kandydat 2) + animate_image seed 7002",
+   "notes": "Odruch kolanowy: wykop podudzia w klatkach 3–5."
+  },
+  "anim_babinski": {
+   "file": "anim_babinski.png",
+   "atlas": "anim_babinski.json",
+   "size": [
+    128,
+    96
+   ],
+   "frames": 7,
+   "fps": 8,
+   "source": "pixellab create_image_pro seed 6017 (kandydat 2) + animate_image seed 7023",
+   "notes": "Objaw Babińskiego (lewa stopa): paluch w górę, palce rozchodzą się."
+  },
+  "anim_plantar_normal": {
+   "file": "anim_plantar_normal.png",
+   "atlas": "anim_plantar_normal.json",
+   "size": [
+    128,
+    96
+   ],
+   "frames": 7,
+   "fps": 8,
+   "source": "pixellab create_image_pro seed 6017 (kandydat 2) + animate_image seed 7024",
+   "notes": "Prawidłowy odruch podeszwowy: palce zginają się w dół. Ta sama baza co anim_babinski."
+  },
+  "char_mentor": {
+   "file": "char_mentor.png",
+   "atlas": "char_mentor.json",
+   "size": [
+    64,
+    64
+   ],
+   "frames": 5,
+   "fps": 8,
+   "source": "pixellab create_image_pro seed 6001 (kandydat 5) + animate_image seed 7005",
+   "notes": "Dr Halina Zaręba, mówienie. Klatka 0 = usta zamknięte."
+  },
+  "char_professor": {
+   "file": "char_professor.png",
+   "atlas": "char_professor.json",
+   "size": [
+    64,
+    96
+   ],
+   "frames": 7,
+   "fps": 6,
+   "source": "pixellab create_image_pro seed 6002 (kandydat 0) + animate_image seed 7006",
+   "notes": "Prof. Wiesław Krajewski, pisze kredą; zwrócony w prawo (stoi przy lewej krawędzi tablicy)."
+  },
+  "char_nurse": {
+   "file": "char_nurse.png",
+   "atlas": "char_nurse.json",
+   "size": [
+    48,
+    64
+   ],
+   "frames": 2,
+   "fps": 2,
+   "source": "pixellab create_image_pro seed 6013 (kandydat 2) + animate_image seed 7013"
+  },
+  "char_anesthetist": {
+   "file": "char_anesthetist.png",
+   "atlas": "char_anesthetist.json",
+   "size": [
+    48,
+    64
+   ],
+   "frames": 2,
+   "fps": 2,
+   "source": "pixellab create_image_pro seed 6014 (kandydat 2) + animate_image seed 7014"
+  },
+  "or_skin_bare": {
+   "file": "or_skin_bare.png",
+   "size": [
+    320,
+    208
+   ],
+   "source": "or_skin + zamiana barw jodyny na skórę (python)",
+   "notes": "Pole przed dezynfekcją (ogolone)."
+  },
+  "or_skin_hair": {
+   "file": "or_skin_hair.png",
+   "size": [
+    320,
+    208
+   ],
+   "source": "or_skin_bare + włosy (python)",
+   "notes": "Pole przed goleniem i dezynfekcją. Geometria 1:1 z or_skin."
+  },
+  "or_tex_bone": {
+   "file": "or_tex_bone.png",
+   "size": [
+    32,
+    32
+   ],
+   "source": "tools/or_sprites.py",
+   "notes": "Bezszwowa tekstura kości, wklejana w kształt okna kostnego.",
+   "tile": true
+  },
+  "or_tex_muscle": {
+   "file": "or_tex_muscle.png",
+   "size": [
+    32,
+    32
+   ],
+   "source": "retrodiffusion rd_craft__texture seed 8102",
+   "notes": "Bezszwowa tekstura mięśnia skroniowego na brzegu okna.",
+   "tile": true
+  },
+  "or_dura": {
+   "file": "or_dura.png",
+   "size": [
+    128,
+    112
+   ],
+   "source": "pixellab create_image_pro seed 8004 (kand. 0) + inpaint_image_pro_flash seed 8014",
+   "notes": "Opona twarda z tętnicą oponową środkową; centrować w oknie kostnym i przyciąć do wielokąta płata."
+  },
+  "or_flap": {
+   "file": "or_flap.png",
+   "size": [
+    96,
+    48
+   ],
+   "source": "pixellab create_image_pro seed 8005 (kand. 5)",
+   "notes": "Płat skórny odchylony w stronę ucha, z hakami; dolny brzeg okna.",
+   "transparent": true
+  },
+  "or_burrhole": {
+   "file": "or_burrhole.png",
+   "size": [
+    16,
+    16
+   ],
+   "source": "pixellab create_image_pro seed 8002 (kand. 15)",
+   "notes": "Otwór trepanacyjny.",
+   "transparent": true
+  },
+  "or_burrhole_blood": {
+   "file": "or_burrhole_blood.png",
+   "size": [
+    16,
+    16
+   ],
+   "source": "tools/or_sprites.py z or_burrhole",
+   "notes": "Otwór nad krwiakiem (krew na dnie).",
+   "transparent": true
+  },
+  "or_plate": {
+   "file": "or_plate.png",
+   "size": [
+    12,
+    6
+   ],
+   "source": "tools/or_sprites.py",
+   "notes": "Płytka tytanowa.",
+   "transparent": true
+  },
+  "or_raney": {
+   "file": "or_raney.png",
+   "size": [
+    5,
+    9
+   ],
+   "source": "tools/or_sprites.py",
+   "notes": "Klips Raneya na brzegu skóry.",
+   "transparent": true
+  },
+  "or_staple": {
+   "file": "or_staple.png",
+   "size": [
+    8,
+    3
+   ],
+   "source": "tools/or_sprites.py",
+   "notes": "Zszywka skórna, poprzecznie do cięcia.",
+   "transparent": true
+  },
+  "or_tack": {
+   "file": "or_tack.png",
+   "size": [
+    5,
+    5
+   ],
+   "source": "tools/or_sprites.py",
+   "notes": "Szew podwieszający oponę.",
+   "transparent": true
+  },
+  "or_clots": {
+   "file": "or_clots.png",
+   "atlas": "or_clots.json",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 4,
+   "source": "pixellab create_image_pro seed 8001 (kand. 0,3,14,26), przyciemnione",
+   "notes": "4 warianty skrzepu (to warianty, nie animacja).",
+   "transparent": true
+  },
+  "anim_mma_bleed": {
+   "file": "anim_mma_bleed.png",
+   "atlas": "anim_mma_bleed.json",
+   "size": [
+    16,
+    16
+   ],
+   "frames": 7,
+   "fps": 10,
+   "source": "pixellab create_image_pro seed 8006 (kand. 2) + animate_image seed 8016",
+   "notes": "Pulsujące krwawienie z gałęzi tętnicy oponowej środkowej.",
+   "transparent": true
+  },
+  "icon_finger": {
+   "file": "icon_finger.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 1201",
+   "notes": "Etap 12, ikona narzędzia: Palec"
+  },
+  "icon_ice": {
+   "file": "icon_ice.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 1202",
+   "notes": "Etap 12, ikona narzędzia: Lód"
+  },
+  "icon_pin_fork": {
+   "file": "icon_pin_fork.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 1203",
+   "notes": "Etap 12, ikona narzędzia: Igła i kamerton (kamerton)"
+  },
+  "icon_ophthalmoscope": {
+   "file": "icon_ophthalmoscope.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 1204",
+   "notes": "Etap 12, ikona narzędzia: Oftalmoskop"
+  },
+  "icon_slitlamp": {
+   "file": "icon_slitlamp.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 1205",
+   "notes": "Etap 12, ikona narzędzia: Lampa szczelinowa"
+  },
+  "icon_lp_needle": {
+   "file": "icon_lp_needle.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "transparent": true,
+   "source": "retrodiffusion rd_core__default seed 1206",
+   "notes": "Etap 12, ikona narzędzia: Punkcja"
+  },
+  "char_kruk": {
+   "file": "char_kruk.png",
+   "atlas": "char_kruk.json",
+   "size": [
+    64,
+    96
+   ],
+   "frames": 12,
+   "fps": 6,
+   "source": "pixellab create_image_pro seed 13001 (kandydat 8) + animate_image seed 13101",
+   "notes": "Doc. Ignacy Kruk, popija z termosu (klatki 0–6–1). Zwrócony w prawo, do tablicy; olśnienie = odbicie w poziomie w kodzie."
+  },
+  "char_nowicka": {
+   "file": "char_nowicka.png",
+   "atlas": "char_nowicka.json",
+   "size": [
+    48,
+    64
+   ],
+   "frames": 5,
+   "fps": 6,
+   "source": "pixellab create_image_pro seed 13002 (kandydat 2) + animate_image seed 13102",
+   "notes": "Dr Barbara Nowicka, mówi. Klatka 0 = spoczynek."
+  },
+  "char_zielinski": {
+   "file": "char_zielinski.png",
+   "atlas": "char_zielinski.json",
+   "size": [
+    48,
+    64
+   ],
+   "frames": 5,
+   "fps": 6,
+   "source": "pixellab create_image_pro seed 13003 (kandydat 4) + animate_image seed 13103",
+   "notes": "Dr Tomasz Zieliński, mówi niecierpliwie."
+  },
+  "char_lis": {
+   "file": "char_lis.png",
+   "atlas": "char_lis.json",
+   "size": [
+    48,
+    64
+   ],
+   "frames": 5,
+   "fps": 6,
+   "source": "pixellab create_image_pro seed 13004 (kandydat 3) + animate_image seed 13104",
+   "notes": "Dr Zuzanna Lis, mówi z uniesioną ręką."
+  },
+  "scene_home_bath": {
+   "file": "scene_home_bath.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 14001 (wariant 0 z 2)",
+   "hit": "scene_home_bath.hit.js",
+   "notes": "Wizyta domowa, przypadek detektywistyczny „Zima w bloku”: łazienka z termą gazową i zaklejoną kratką. Maska art/masks/scene_home_bath.png."
+  },
+  "icon_ampoule": {
+   "file": "icon_ampoule.png",
+   "w": 32,
+   "h": 32,
+   "stage": 16,
+   "tool": "retrodiffusion rd_core__default"
+  },
+  "icon_bag_blood": {
+   "file": "icon_bag_blood.png",
+   "w": 32,
+   "h": 32,
+   "stage": 16,
+   "tool": "retrodiffusion rd_core__default"
+  },
+  "icon_bag_glucose": {
+   "file": "icon_bag_glucose.png",
+   "w": 32,
+   "h": 32,
+   "stage": 16,
+   "tool": "retrodiffusion rd_core__default"
+  },
+  "icon_bag_saline": {
+   "file": "icon_bag_saline.png",
+   "w": 32,
+   "h": 32,
+   "stage": 16,
+   "tool": "retrodiffusion rd_core__default"
+  },
+  "icon_bottle_osmo": {
+   "file": "icon_bottle_osmo.png",
+   "w": 32,
+   "h": 32,
+   "stage": 16,
+   "tool": "retrodiffusion rd_core__default"
+  },
+  "icon_shunt_valve": {
+   "file": "icon_shunt_valve.png",
+   "w": 32,
+   "h": 32,
+   "stage": 16,
+   "tool": "retrodiffusion rd_core__default"
+  },
+  "icon_syringe": {
+   "file": "icon_syringe.png",
+   "w": 32,
+   "h": 32,
+   "stage": 16,
+   "tool": "retrodiffusion rd_core__default"
+  },
+  "icon_tunneler": {
+   "file": "icon_tunneler.png",
+   "w": 32,
+   "h": 32,
+   "stage": 16,
+   "tool": "retrodiffusion rd_core__default"
+  },
+  "or_back": {
+   "file": "or_back.png",
+   "w": 320,
+   "h": 208,
+   "model": "rd_pro__default",
+   "stage": 16,
+   "note": "plecy na stole, pole operacyjne lędźwiowe"
+  },
+  "icon_teflon": {
+   "file": "icon_teflon.png",
+   "w": 32,
+   "h": 32,
+   "model": "rd_core__default",
+   "stage": 16
+  },
+  "icon_rongeur": {
+   "file": "icon_rongeur.png",
+   "w": 32,
+   "h": 32,
+   "model": "rd_core__default",
+   "stage": 16
   }
+ }
 }
