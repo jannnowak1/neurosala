@@ -800,7 +800,8 @@
     150
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17204 (wariant 0)",
+   "notes": "Tarcza w (142,74)."
   },
   "fn_patient": {
    "file": "fn_patient.png",
@@ -818,7 +819,8 @@
     150
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17204 (wariant 0)",
+   "notes": "Tarcza uniesiona, brzegi zatarte, naczynia giną na brzegu."
   },
   "fundus_atrophy": {
    "file": "fundus_atrophy.png",
@@ -827,7 +829,8 @@
     150
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17204 (wariant 0)",
+   "notes": "Tarcza blada, ostro odgraniczona."
   },
   "gait_floor_top": {
    "file": "gait_floor_top.png",
@@ -846,7 +849,8 @@
     100
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17207 (wariant 0)",
+   "notes": "Tło punkcji lędźwiowej, wycinek ×2."
   },
   "anim_face_commands": {
    "file": "anim_face_commands.png",
@@ -1008,7 +1012,8 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17202 (wariant 0)",
+   "notes": "Piecyk i reflektory zgaszone, ślad po taśmie dorysowany w tools/grafiki_rd.py."
   },
   "scene_emg": {
    "file": "scene_emg.png",
@@ -1289,6 +1294,246 @@
    "frames": 1,
    "source": "retrodiffusion rd_pro__default seed 17113 (wariant 1)",
    "notes": "Przysadka 171,100; dno siodła 177,109; nozdrze 288,149."
+  },
+  "scene_title": {
+   "file": "scene_title.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17201 (wariant 0)",
+   "notes": "Ilustracja w menu głównym."
+  },
+  "or_spine": {
+   "file": "or_spine.png",
+   "size": [
+    120,
+    80
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17205 (wariant 1)",
+   "notes": "Okienko mikroskopu w operacji kręgosłupa, worek w (60,43)."
+  },
+  "port_ces_pacjent": {
+   "file": "port_ces_pacjent.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17301 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_ces_brat": {
+   "file": "port_ces_brat.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17302 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_ces_zona": {
+   "file": "port_ces_zona.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17303 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tn_pacjentka": {
+   "file": "port_tn_pacjentka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17304 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tn_corka": {
+   "file": "port_tn_corka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17305 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tn_dentysta": {
+   "file": "port_tn_dentysta.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17306 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_co_maz": {
+   "file": "port_co_maz.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17307 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_co_corka": {
+   "file": "port_co_corka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17308 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_co_sasiad": {
+   "file": "port_co_sasiad.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17309 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_mg_pacjent": {
+   "file": "port_mg_pacjent.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17310 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_mg_zona": {
+   "file": "port_mg_zona.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17311 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_mg_kierownik": {
+   "file": "port_mg_kierownik.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17312 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_nph_corka": {
+   "file": "port_nph_corka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17313 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_nph_zona": {
+   "file": "port_nph_zona.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17314 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_nph_siostra": {
+   "file": "port_nph_siostra.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17315 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_pit_pacjent": {
+   "file": "port_pit_pacjent.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17316 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_pit_zona": {
+   "file": "port_pit_zona.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17317 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_pit_kierowniczka": {
+   "file": "port_pit_kierowniczka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17318 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tc_pacjentka": {
+   "file": "port_tc_pacjentka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17319 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tc_corka": {
+   "file": "port_tc_corka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17320 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tc_weterynarz": {
+   "file": "port_tc_weterynarz.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17321 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tc_neurolog": {
+   "file": "port_tc_neurolog.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17322 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
   }
  }
 }

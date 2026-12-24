@@ -76,7 +76,7 @@ if (P / "rd_kitchen_v0.png").exists():
 if (P / "rd_kruk_v0.png").exists():
     one("close_kruk", op("rd_kruk_v0"), "seed 17104 (wariant 0)", "Doc. Kruk, chwila przebłysku przy automacie z kawą.")
 
-# pozostałe: bez masek. Garaż, paznokcie i buty zostały z PixelLab (nowe gubiły dowody ze sprawy).
+# pozostałe: bez masek. Paznokcie i buty zostały z PixelLab (nowe gubiły dowody ze sprawy).
 for name, raw, src, note in (
         ("scene_coffee", "rd_coffee_v0", "seed 17103 (wariant 0)", "Korytarz z automatem, tło przerwy na kawę."),
         ("scene_emg", "rd_emg_v0", "seed 17107 (wariant 0)", None),
@@ -89,5 +89,91 @@ for name, raw, src, note in (
         ("or_mvd", "rd_mvd_v1", "seed 17114 (wariant 1)", "Okienko MIKROSKOP; tętnicę i łatkę rysuje gra, żeby tętniła.")):
     if (P / f"{raw}.png").exists():
         one(name, op(raw), src, note)
+
+# ---- druga tura: ekran tytułowy, garaż, kręgosłup, dno oka, plecy do punkcji, portrety rozmówców ----
+def swap(im, box, a, b):
+    a = [hx(x) for x in a.split()]
+    for y in range(box[1], box[3]):
+        for x in range(box[0], box[2]):
+            if im.getpixel((x, y)) in a:
+                im.putpixel((x, y), hx(b))
+
+
+if (P / "rd_garage2_v0.png").exists():
+    g = op("rd_garage2_v0")
+    swap(g, (262, 118, 277, 146), "c4803e bd6b38 9c5a2a e0a85e", "2a2a2a")   # piecyk jest zimny
+    swap(g, (262, 118, 277, 146), "8a5a48 6b4a32 5a3a24", "404850")
+    for bx in ((88, 138, 104, 154), (142, 134, 153, 148)):                       # reflektory zgaszone
+        swap(g, bx, "e0a85e c4803e f4cc8c bd6b38", "c7d4da")
+    ImageDraw.Draw(g).ellipse((184, 94, 191, 101), outline=hx("d9c39a"))         # jasny ślad po rolce taśmy
+    one("scene_garage", g, "seed 17202 (wariant 0)", "Piecyk i reflektory zgaszone, ślad po taśmie dorysowany w tools/grafiki_rd.py.")
+    mask("scene_garage", [
+        ("okno", [[(180, 39), (235, 66)]]),
+        ("narzedzia", [[(172, 69), (243, 116)]]),
+        ("rura", [[(274, 34), (304, 34), (304, 54), (288, 54), (288, 112), (274, 112)]]),
+        ("piecyk", [[(256, 110), (298, 166)]]),
+        ("auto", [[(14, 144), (30, 96), (108, 94), (124, 122), (150, 134), (153, 160), (142, 176), (70, 184), (20, 164)]]),
+        ("drewno", [[(278, 166), (292, 140), (319, 136), (319, 190)]]),
+        ("krzeslo", [[(198, 148), (216, 118), (242, 118), (242, 176), (198, 182)]])])
+
+if (P / "rd_fundus_v0.png").exists():
+    VES = [hx(x) for x in ("9a1a1e", "d4141a", "661014", "8a5a48", "5a3a24", "9c5a2a")]
+
+    def disc(rx, ry, cols, soft, cover):
+        """tarcza nerwu w (142,74): cols od środka na zewnątrz; soft = rozmyty brzeg, cover = naczynia giną w obrzęku"""
+        f = op("rd_fundus_v0")
+        for y in range(74 - 26, 74 + 27):
+            for x in range(142 - 26, 142 + 27):
+                r = (((x - 142) / rx) ** 2 + ((y - 74) / ry) ** 2) ** .5
+                if soft:
+                    r += .16 if (x + y) % 2 else -.08
+                old = f.getpixel((x, y))
+                if r <= 1 and not (old in VES and (not cover or r < .35)):
+                    f.putpixel((x, y), hx(cols[min(len(cols) - 1, int(r * len(cols)))]))
+                elif 1 < r and old in (hx("f4cc8c"), hx("e0a85e")):
+                    f.putpixel((x, y), hx("c4803e"))
+        return f
+    one("fundus_normal", disc(8, 9.5, ("f2d4bc", "f4cc8c", "f4cc8c", "e0a85e"), False, False), "seed 17204 (wariant 0)", "Tarcza w (142,74).")
+    one("fundus_papilledema", disc(16, 17, ("f4cc8c", "f4cc8c", "e0a85e", "e0a85e", "c4803e"), True, True), "seed 17204 (wariant 0)", "Tarcza uniesiona, brzegi zatarte, naczynia giną na brzegu.")
+    one("fundus_atrophy", disc(8, 9.5, ("ffffff", "f2f2e4", "f2f2e4"), False, False), "seed 17204 (wariant 0)", "Tarcza blada, ostro odgraniczona.")
+
+for name, raw, src, note in (
+        ("scene_title", "rd_title_v0", "seed 17201 (wariant 0)", "Ilustracja w menu głównym."),
+        ("or_back", "rd_or_back2_v0", "seed 17208 (wariant 0)", "Pole operacji kręgosłupa; cel L4/L5 w (161,112)."),
+        ("or_spine", "rd_spine_v1", "seed 17205 (wariant 1)", "Okienko mikroskopu w operacji kręgosłupa, worek w (60,43).")):
+    if (P / f"{raw}.png").exists():
+        one(name, op(raw), src, note)
+
+# plecy: wycinek okolicy lędźwiowej (L4 na linii grzebieni, x=100), powiększony ×2 algorytmem Scale2x (bez nowych kolorów)
+if (P / "rd_back_lp2_v0.png").exists():
+    s = op("rd_back_lp2_v0").crop((90, 25, 190, 75))
+    w, h = s.size
+    b = Image.new("RGBA", (w * 2, h * 2))
+    for y in range(h):
+        for x in range(w):
+            e = s.getpixel((x, y))
+            u, d_, l, r_ = (s.getpixel((min(w - 1, max(0, x + i)), min(h - 1, max(0, y + j)))) for i, j in ((0, -1), (0, 1), (-1, 0), (1, 0)))
+            q = (l if l == u else e, r_ if u == r_ else e, l if l == d_ else e, r_ if d_ == r_ else e) if u != d_ and l != r_ else (e,) * 4
+            for k in range(4):
+                b.putpixel((x * 2 + k % 2, y * 2 + k // 2), q[k])
+    f = op("rd_back_lp2_v0")                                 # obłożenie u góry i u dołu z pełnego kadru
+    for x in range(200):
+        for ys in (range(0, 22), range(99, 78, -1)):
+            ys = list(ys)
+            last = max((i for i, y in enumerate(ys) if f.getpixel((x, y))[2] > f.getpixel((x, y))[0] + 8), default=-1)
+            for y in ys[:last + 4]:
+                b.putpixel((x, y), f.getpixel((x, y)))
+    d = ImageDraw.Draw(b)
+    for x in (14, 58, 100, 143, 186):                         # wyrostki kolczyste L2-S1 pod skórą
+        d.arc((x - 9, 42, x + 9, 57), 20, 160, fill=hx("c08a70"))
+        d.ellipse((x - 7, 45, x + 7, 54), fill=hx("e2b496"))
+        d.ellipse((x - 5, 45, x + 3, 49), fill=hx("f4cc8c"))
+    one("back_lp", b, "seed 17207 (wariant 0)", "Tło punkcji lędźwiowej, wycinek ×2.")
+
+PORT = """ces_pacjent ces_brat ces_zona tn_pacjentka tn_corka tn_dentysta co_maz co_corka co_sasiad mg_pacjent mg_zona mg_kierownik
+nph_corka nph_zona nph_siostra pit_pacjent pit_zona pit_kierowniczka tc_pacjentka tc_corka tc_weterynarz tc_neurolog""".split()
+for i, n in enumerate(PORT):
+    if (P / f"rd_port_{n}_v0.png").exists():
+        one("port_" + n, op(f"rd_port_{n}_v0"), f"seed {17301 + i} (wariant 0)", "Portret w oknie rozmowy.")
 
 mf.write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")

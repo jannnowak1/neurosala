@@ -1621,7 +1621,7 @@ window.PRZYPADKI_D = {
      },
      "okno": {
       "n": "okienko",
-      "t": "Śnieg na szybie i pod drzwiami: wieje tu ze wszystkich stron."
+      "t": "Śnieg na szybie, a wrota mają szpary na palec: wieje tu ze wszystkich stron."
      },
      "krzeslo": {
       "n": "krzesło z kocem",
