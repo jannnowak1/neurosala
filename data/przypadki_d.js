@@ -12116,7 +12116,7 @@ window.PRZYPADKI_D = {
     "id": "hep",
     "t": "Leczenie przeciwkrzepliwe od razu, po ocenie obrazu przez neurologa",
     "ok": 1,
-    "wyj": "To podstawa leczenia. Sama drobna krwotoczna zmiana żylna nie musi go wykluczać: decyduje zespół."
+    "wyj": "To podstawa leczenia. Trwa co najmniej trzy miesiące, chyba że inna choroba na to nie pozwala."
    },
    {
     "id": "napady",
