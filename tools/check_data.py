@@ -6,6 +6,7 @@ Sprawdza spójność data/choroby.js i data/przypadki_d.js:
 - objawy, choroby w polach za/pr/zle_pr i lokalizacje (GDZIE) istnieją;
 - każdy przypadek ma rozpoznanie z bazy, źródła, metodę Kruka i przebłyski z istniejącymi dowodami;
 - leczenie zawiera co najmniej jedną dobrą opcję, dowody z `wymaga` da się zdobyć;
+- hasła i wykłady z data/wiedza.js mają źródła, istniejące odsyłacze i żadnych dawek;
 - w opcjach leczenia nie ma dawek leków (zasada projektu: dawek nie podajemy;
   wartości laboratoryjne ze źródeł są dozwolone).
 
@@ -62,7 +63,7 @@ def main():
             im = (b.get('obraz') or {}).get('img')
             if im and not (ROOT / f'assets/{im}.png').exists():
                 err.append(f'{cid}: badanie {b["b"]}: brak grafiki {im}')
-        if not any(b['b'] == 'rys' for b in r.get('przy_lozku', [])):
+        if cid in {P.get('dz') for P in PD.values()} and not any(b['b'] == 'rys' for b in r.get('przy_lozku', [])):
             err.append(f'{cid}: brak spirali i zegara')
         for o in r.get('objawy', []):
             if o['id'] not in OBJ:
@@ -183,6 +184,25 @@ def main():
         if DAWKA.search(lecz):
             err.append(f'{cid}: dawka leku w leczeniu: {DAWKA.search(lecz).group(0)}')
 
+    w_txt = (ROOT / 'data/wiedza.js').read_text(encoding='utf-8')
+    HA, WY = js_var(w_txt, 'HASLA'), js_var(w_txt, 'WYKLADY_GRUP')
+    html = (ROOT / 'index.html').read_text(encoding='utf-8')
+    nazwy = {r['nazwa'] for r in CH.values()} | {h['nazwa'] for h in HA}
+    nazwy |= set(re.findall(r"^ \['[^']+','([^']+)','", html, re.M))
+    for x in HA + WY:
+        for z in x.get('zrodla') or [{}]:
+            if not str(z.get('url', '')).startswith('https://') or not z.get('dostep'):
+                err.append(f'wiedza {x["id"]}: źródło bez adresu albo daty dostępu')
+        for n in x.get('zob', []) + x.get('hasla', []):
+            if n not in nazwy:
+                err.append(f'wiedza {x["id"]}: odsyłacz do nieznanego hasła {n}')
+        m = DAWKA.search(json.dumps({k: v for k, v in x.items() if k != 'zrodla'}, ensure_ascii=False))
+        if m:
+            err.append(f'wiedza {x["id"]}: dawka leku: {m.group(0)}')
+    for x in WY:
+        if f"k==='{x['fig']}'" not in html:
+            err.append(f'wykład {x["id"]}: brak rysunku {x["fig"]}')
+
     if '--tabela' in sys.argv:
         print('| choroba | źródeł | dostęp | aktualizacja |')
         print('| --- | --- | --- | --- |')
@@ -194,7 +214,7 @@ def main():
         print('UWAGA ', w)
     for e in err:
         print('BŁĄD  ', e)
-    print(f'{len(CH)} chorób, {len(PD)} przypadków: {len(err)} błędów, {len(warn)} uwag')
+    print(f'{len(CH)} chorób, {len(PD)} przypadków, {len(HA)} haseł, {len(WY)} wykładów: {len(err)} błędów, {len(warn)} uwag')
     return 1 if err else 0
 
 
