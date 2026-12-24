@@ -106,6 +106,9 @@ window.PRZYPADKI_D = {
     "src": "badanie przy łóżku",
     "za": [
      "zespol_ogona_konskiego"
+    ],
+    "pr": [
+     "stwardnienie_rozsiane"
     ]
    },
    "zwieracz": {
@@ -130,7 +133,8 @@ window.PRZYPADKI_D = {
      "zespol_ogona_konskiego"
     ],
     "pr": [
-     "guz_kregoslupa"
+     "guz_kregoslupa",
+     "neuroborelioza"
     ]
    },
    "rtg": {
@@ -466,6 +470,50 @@ window.PRZYPADKI_D = {
    }
   ],
   "poziom": 1,
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "rwa_kulszowa",
+    "t": "Znany krążek L4/L5 i ból schodzący do nóg. Zacznijmy od najprostszego: rwa kulszowa.",
+    "spr": "Zapytaj wprost o oddawanie moczu i czucie w kroczu. Zwykła rwa ich nie zabiera.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "guz_kregoslupa",
+    "t": "Krzyż boli od tygodni i jest coraz gorzej. Nie zakładałbym z góry, że winny jest ten sam krążek co pół roku temu.",
+    "spr": "Rezonans odcinka lędźwiowego pokaże, co naprawdę uciska.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "neuropatia_obwodowa",
+    "t": "Drętwieją obie nogi. A jeśli to w ogóle nie kręgosłup, tylko nerwy obwodowe?",
+    "spr": "Sprawdź igłą, gdzie dokładnie brakuje czucia: w stopach czy w kroczu.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "zespol_ogona_konskiego",
+    "t": "Coś mi się nie podoba: to są obie nogi naraz. Jeśli krążek uciska cały ogon koński, liczymy godziny, nie dni.",
+    "spr": "Zbadaj czucie w kroczu i po wewnętrznej stronie ud, zwieracz i odruchy skokowe. Sprawdź, czy pęcherz się opróżnia.",
+    "etap": 2
+   },
+   {
+    "kto": "nowicka",
+    "h": "stwardnienie_rozsiane",
+    "t": "Drętwienie nóg może też przyjść z rdzenia. Stwardnienie rozsiane bym sprawdziła, zanim je skreślimy.",
+    "spr": "Odruchy skokowe i objaw Babińskiego: rdzeń je wzmaga, korzenie gaszą.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "neuroborelioza",
+    "t": "Bóle korzeniowe po obu stronach? Kleszcz też tak potrafi, nie tylko krążek.",
+    "spr": "Zapytaj, co robił w piątek, zanim się zaczęło. Rezonans pokaże, czy korzenie coś uciska.",
+    "etap": 2
+   }
+  ],
   "lok": {
    "gdzie": [
     "ogon"
@@ -537,6 +585,10 @@ window.PRZYPADKI_D = {
     "src": "rozmowa: pacjentka",
     "za": [
      "neuralgia_trojdzielna"
+    ],
+    "pr": [
+     "klasterowy_bol_glowy",
+     "migrena"
     ]
    },
    "wyzwalacze": {
@@ -896,6 +948,50 @@ window.PRZYPADKI_D = {
    }
   ],
   "poziom": 2,
+  "odprawa": [
+   {
+    "kto": "lis",
+    "h": "choroba_zeba",
+    "t": "Boli policzek i żuchwa, a dentysta wyrwał już dwa zęby. Ktoś sprawdził, czy były chore?",
+    "spr": "Zadzwoń do dentysty i obejrzyj zdjęcie zębów.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "neuralgia_trojdzielna",
+    "t": "Ból strzela jak prąd i trzyma się jednej strony twarzy. Tak może boleć nerw trójdzielny.",
+    "spr": "Zapytaj, ile trwa napad i co go wywołuje. Potem sprawdź, czy budzi go lekki dotyk policzka.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "guz_mozgu",
+    "t": "Coś może uciskać nerw przy pniu. Guza nie wolno przegapić.",
+    "spr": "Czucie twarzy i słuch po obu stronach, a potem rezonans.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "klasterowy_bol_glowy",
+    "t": "Jednostronny i bardzo silny. Klasterowy ból głowy też bywa tak opisywany.",
+    "spr": "Zapytaj o czas trwania napadu i o to, czy wywołuje go dotyk, jedzenie, wiatr.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "stwardnienie_rozsiane",
+    "t": "Nerw trójdzielny może boleć także od ogniska demielinizacji w pniu. Zanim cokolwiek zoperuję, chcę to wiedzieć.",
+    "spr": "Czucie na twarzy i rezonans: szukaj ognisk.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "migrena",
+    "t": "Ból jednostronny, wraca falami, wiatr go budzi. A gdyby to była nietypowa migrena?",
+    "spr": "Zmierz czas napadu: sekundy czy godziny?",
+    "etap": 2
+   }
+  ],
   "lok": {
    "gdzie": [
     "nerwy"
@@ -1115,7 +1211,8 @@ window.PRZYPADKI_D = {
      "tlenek_wegla"
     ],
     "pr": [
-     "infekcja_wirusowa"
+     "infekcja_wirusowa",
+     "migrena"
     ]
    }
   },
@@ -1566,6 +1663,50 @@ window.PRZYPADKI_D = {
    "zly": "Rodzina wraca do mieszkania, w którym nic się nie zmieniło. Po tygodniu karetka przywozi całą trójkę i psa w kocu. Kruk długo stoi przy oknie z termosem i nic nie mówi."
   },
   "poziom": 3,
+  "odprawa": [
+   {
+    "kto": "lis",
+    "h": "infekcja_wirusowa",
+    "t": "Styczeń, boli głowa, wymioty, mąż też się źle czuje. Pół miasta tak ma.",
+    "spr": "Zapytaj, kto jeszcze choruje: tylko rodzina czy także sąsiedzi. Osłuchaj płuca.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "wirusowe_zapalenie_opon",
+    "t": "Ból głowy, wymioty i splątanie. Opony mózgowe trzeba mieć na liście.",
+    "spr": "Zmierz temperaturę i sprawdź sztywność karku.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "guz_mozgu",
+    "t": "Ból głowy, wymioty, splątanie. Zanim powiemy „grypa”, chcę wiedzieć, czy w głowie coś nie rośnie.",
+    "spr": "TK głowy i badanie, czy są objawy ogniskowe.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "tlenek_wegla",
+    "t": "Dwoje domowników z tym samym bólem głowy w środku zimy. Zapytałabym, czym oddychają.",
+    "spr": "Karboksyhemoglobina we krwi, nie pulsoksymetr. I obejrzyj mieszkanie.",
+    "etap": 2
+   },
+   {
+    "kto": "nowicka",
+    "h": "migrena",
+    "t": "Ból głowy i wymioty. Migrena pasuje do obu, choć do splątania już gorzej.",
+    "spr": "Sprawdź, czy domownicy mają to samo i czy da się to zmierzyć we krwi.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "udar_tetniczy",
+    "t": "Nagle nie wie, jaki jest dzień. Udaru nie skreślam bez obrazu.",
+    "spr": "Badanie neurologiczne i TK głowy.",
+    "etap": 2
+   }
+  ],
   "lok": {
    "gdzie": [
     "uklad"
@@ -1707,7 +1848,8 @@ window.PRZYPADKI_D = {
     "pr": [
      "botulizm",
      "udar_pnia",
-     "rozwarstwienie_szyjnej"
+     "rozwarstwienie_szyjnej",
+     "porazenie_kleszczowe"
     ]
    },
    "po_grypie": {
@@ -2215,6 +2357,50 @@ window.PRZYPADKI_D = {
    }
   ],
   "poziom": 4,
+  "odprawa": [
+   {
+    "kto": "lis",
+    "h": "botulizm",
+    "t": "Opadają powieki, dwoi się w oczach. Co on ostatnio jadł? Domowe przetwory?",
+    "spr": "Obejrzyj źrenice i zapytaj, czy ktoś, kto jadł to samo, też choruje.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "udar_pnia",
+    "t": "Podwójne widzenie u kierowcy po pięćdziesiątce. Pień mózgu, dopóki ktoś nie udowodni, że nie.",
+    "spr": "Ustal, od kiedy to trwa, i zrób rezonans głowy.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "miastenia",
+    "t": "Rano prawie nic, wieczorem gorzej. Chciałabym wiedzieć, czy mięśnie się męczą.",
+    "spr": "Każ mu przez minutę patrzeć w górę. Potem próba z lodem, przeciwciała, EMG.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "guillain_barre",
+    "t": "Są odmiany zespołu Guillaina-Barrégo, które zaczynają się od oczu.",
+    "spr": "Zbadaj odruchy i czucie.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "rozwarstwienie_szyjnej",
+    "t": "Opadająca powieka może przyjść z szyi, od rozwarstwionej tętnicy.",
+    "spr": "Zapytaj o ból szyi i głowy oraz o początek: nagły czy powolny.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "porazenie_kleszczowe",
+    "t": "Kleszcz też potrafi porazić mięśnie. Rzadkie, ale czy ktoś obejrzał mu skórę?",
+    "spr": "Zapytaj, od kiedy to trwa. Porażenie kleszczowe rozwija się w dniach, nie w miesiącach.",
+    "etap": 2
+   }
+  ],
   "lok": {
    "gdzie": [
     "zlacze"
@@ -2396,7 +2582,9 @@ window.PRZYPADKI_D = {
      "wodoglowie_normotensyjne"
     ],
     "pr": [
-     "otepienie"
+     "otepienie",
+     "otepienie_naczyniowe",
+     "neurokila"
     ]
    },
    "tk": {
@@ -2404,6 +2592,9 @@ window.PRZYPADKI_D = {
     "src": "obrazowanie",
     "za": [
      "wodoglowie_normotensyjne"
+    ],
+    "pr": [
+     "guz_mozgu"
     ]
    },
    "krwiak_nie": {
@@ -2729,6 +2920,50 @@ window.PRZYPADKI_D = {
    }
   ],
   "poziom": 4,
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "otepienie",
+    "t": "W karcie stoi „Alzheimer”, wiek się zgadza, pamięć szwankuje.",
+    "spr": "Zapytaj rodzinę, co zepsuło się najpierw: pamięć czy chód.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "majaczenie",
+    "t": "Starszy człowiek, który gubi wątek? Najpierw szukałabym infekcji albo leku, który mu miesza w głowie.",
+    "spr": "Zapytaj, czy jego stan waha się w ciągu dnia i od kiedy to trwa.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "wodoglowie_normotensyjne",
+    "t": "Nogi jak przyklejone do podłogi i pamięć naraz. Chcę zobaczyć komory.",
+    "spr": "TK głowy, pytanie o pęcherz, a potem test upustowy. Chód oceń ponownie po kilku godzinach.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "otepienie_naczyniowe",
+    "t": "Jeśli to nie Alzheimer, zostaje jeszcze otępienie naczyniowe. Też trzeba je mieć na tablicy.",
+    "spr": "Obejrzyj TK głowy i sprawdź, czy chód poprawia się po upuście płynu.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "neurokila",
+    "t": "Otępienie i zły chód u starszego człowieka. O kiłę nikt nie pyta, bo wszystkim głupio.",
+    "spr": "Skoro i tak robisz punkcję, zbadaj płyn i zobacz, co się stanie z chodem po upuście.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "guz_mozgu",
+    "t": "Chód i myślenie psują się razem. Guz potrafi to zrobić po cichu.",
+    "spr": "TK głowy.",
+    "etap": 2
+   }
+  ],
   "lok": {
    "gdzie": [
     "komory"
@@ -2867,7 +3102,9 @@ window.PRZYPADKI_D = {
     ],
     "pr": [
      "krwotok_podpajeczynowkowy",
-     "zapalenie_opon"
+     "zapalenie_opon",
+     "udar_pnia",
+     "wirusowe_zapalenie_opon"
     ]
    },
    "galki": {
@@ -3298,6 +3535,50 @@ window.PRZYPADKI_D = {
    }
   ],
   "poziom": 4,
+  "odprawa": [
+   {
+    "kto": "zielinski",
+    "h": "krwotok_podpajeczynowkowy",
+    "t": "Najsilniejszy ból głowy w życiu, nagle. Pęknięty tętniak, dopóki angio-TK nie powie inaczej.",
+    "spr": "Angio-TK. I zapytaj, czy ze wzrokiem było coś nie tak już wcześniej.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "zapalenie_opon",
+    "t": "Ból głowy i wymioty. Zanim wszyscy pobiegną na salę, sprawdziłabym, czy to nie zakażenie.",
+    "spr": "Temperatura, kark, a z płynu posiew.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "migrena",
+    "t": "Silny ból głowy z wymiotami i zaburzeniami widzenia. Migrena też musi trafić na tablicę, choćby po to, żeby ją skreślić.",
+    "spr": "Zapytaj, od jak dawna źle widzi i czy zaburzenia mijają.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "apopleksja_przysadki",
+    "t": "Nie widzi ludzi z boku i dwoi mu się w oczach. Szukałabym w okolicy siodła, pod skrzyżowaniem wzrokowym.",
+    "spr": "Pole widzenia każdego oka osobno, kortyzol i rezonans przysadki.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "udar_pnia",
+    "t": "Nagle, wymioty, podwójne widzenie. Pień mózgu też tak krzyczy.",
+    "spr": "Zbadaj pole widzenia: ubytek po bokach w obu oczach nie pochodzi z pnia.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "wirusowe_zapalenie_opon",
+    "t": "Kark, ból głowy, może gorączka. Jeśli nie bakteria, to może wirus.",
+    "spr": "Pole widzenia i płyn. Zapalenie opon nie zabiera widzenia z boków.",
+    "etap": 2
+   }
+  ],
   "lok": {
    "gdzie": [
     "przysadka"
@@ -3462,7 +3743,8 @@ window.PRZYPADKI_D = {
      "neurocysticerkoza_crassiceps"
     ],
     "pr": [
-     "guz_mozgu"
+     "guz_mozgu",
+     "guz_kregoslupa"
     ]
    },
    "plyn_eo": {
@@ -3479,7 +3761,8 @@ window.PRZYPADKI_D = {
     "t": "Rozszerzone badania mikrobiologiczne płynu i krwi ujemne",
     "src": "badanie płynu",
     "pr": [
-     "bakteryjne_zapalenie_opon"
+     "bakteryjne_zapalenie_opon",
+     "neurokila"
     ]
    },
    "autoimm": {
@@ -3931,6 +4214,63 @@ window.PRZYPADKI_D = {
     "t": "Nowy dzień. W nocy pani Zofia na chwilę nie poznała córki. Burek czeka w samochodzie na parkingu."
    }
   },
+  "odprawa": [
+   {
+    "kto": "zielinski",
+    "h": "wodoglowie_normotensyjne",
+    "t": "Chód, mocz, pamięć. Triada jak z podręcznika, komory duże, termin na zastawkę już mam.",
+    "spr": "Sprawdź, czy słabną tylko nogi. I zbadaj płyn, zanim ktokolwiek założy zastawkę.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "guz_mozgu",
+    "t": "Pogarsza się od ponad roku, z miesiąca na miesiąc. Guz trzeba wykluczyć.",
+    "spr": "Rezonans z kontrastem.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "neurokila",
+    "t": "Otępienie i chwiejny chód? Kiłę układu nerwowego łatwo przeoczyć, bo nikt o nią nie pyta. A tak w ogóle: czy ona ma zwierzęta?",
+    "spr": "Punkcja lędźwiowa i badania mikrobiologiczne płynu.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "neurocysticerkoza_solium",
+    "t": "Wieś, grządki, zwierzęta. Tasiemiec uzbrojony potrafi zająć mózg i płyn wokół niego.",
+    "spr": "Serologia, a gdy wynik będzie wątpliwy, PCR z sekwencją.",
+    "etap": 2
+   },
+   {
+    "kto": "nowicka",
+    "h": "anty_nmdar",
+    "t": "Zapalenie autoimmunologiczne też zabiera pamięć. Rzadko w tym wieku, ale da się to sprawdzić.",
+    "spr": "Panel przeciwciał w płynie i surowicy.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "guz_kregoslupa",
+    "t": "Jeśli słabną i nogi, i ręce, to może winna jest szyja, a nie komory.",
+    "spr": "Siła i napięcie rąk, potem rezonans także rdzenia.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "neurocysticerkoza_crassiceps",
+    "t": "Pies, który łapie myszy, i praca w ziemi gołymi rękami. Jest taki tasiemiec lisów i psów. Rzadki, ale ktoś musi go powiesić na tablicy.",
+    "spr": "Płyn: szukaj eozynofilów. Potem PCR w kierunku tasiemców.",
+    "wym": [
+     "myszy",
+     "odrobacz",
+     "plyn_eo",
+     "rece_pies"
+    ],
+    "etap": 3
+   }
+  ],
   "lok": {
    "gdzie": [
     "mozg",

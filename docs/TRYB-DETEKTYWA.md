@@ -62,7 +62,7 @@ Przypadek trwa kilka **dni**. Każdy dzień ma limit godzin dyżuru: każda czyn
    - pod każdą układa dowody: zielone za, czerwone przeciw;
    - nowy wynik albo zeznanie samo pojawia się w skrzynce dowodów do przypięcia;
    - gracz może skreślić hipotezę, gdy dowód ją wyklucza;
-   - na odprawie rezydenci proponują własne hipotezy i komentują tablicę.
+   - rezydenci proponują hipotezy etapami: na starcie po jednej, po zebraniu dowodów każdy dokłada nową, po wynikach wycofują obalone; odprawa to przegląd tablicy;
 5. **Rozmowy:** drzewka dialogowe z pacjentem, rodziną, sąsiadem, pracodawcą. Pacjent albo rodzina czasem ukrywają prawdę (wstyd, strach, ochrona kogoś). Gdy gracz ma dowód sprzeczny z zeznaniem, może go **przedstawić** w rozmowie. Wtedy pada prawda i odblokowuje się nowy wątek.
 6. **Wizyta domowa / w pracy:** scena point-and-click (kuchnia, łazienka, garaż, ogród, szatnia). Kliknięcie przedmiotu daje dowód: słoik domowych przetworów, piecyk gazowy z zaklejoną kratką, kleszcz w psiej budzie, obierki farby w starym domu, butelka niepasteryzowanego koziego mleka, bilety lotnicze.
 7. **Leczenie próbne:** podanie leku i obserwacja reakcji to też dowód, ale ryzykowny. Złe leczenie pogarsza stan i dodaje powikłania.
