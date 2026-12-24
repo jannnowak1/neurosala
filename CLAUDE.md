@@ -161,6 +161,11 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 3. Larwę rysuje kod (`larWorm`), bo musi się ruszać i wysuwać za kleszczykami. Kwestie z głosem na sali: `larMow('kto','tekst')`, zbiera je `tools/glosy.py`.
 4. Nowy zabieg najlepiej budować tak samo: malowane widoki i tabela kroków zamiast dokładania wyjątków do silnika kraniotomii.
 
+### Etap 24: operacja przysadki i mikrodekompresja (od 2026-12-25)
+1. Wspólny silnik kroków `SEQ[tryb]`: krok to `[narzędzie, widok, podpowiedź, {r, ...}]`, rodzaje `klik`, `razy`, `punkty`, `slad`, `plyn`, `wyjmij`, `unies`. Obsługa `opDown`/`opMove`/`opTick`, pomyłki zależne od miejsca w `opBad`, rysunek w `drawOp`, tacka w `TRAY`. Tryb `lar` korzysta z tych samych pomocników, ale ma własną obsługę.
+2. Kolejność kroków według stron Mayfield Brain & Spine (źródła w `pit_op` i `tn_op`).
+3. Grafiki: `tools/grafiki_op2.py`. Różowa śluzówka i guz mają zawężoną paletę (`wezsza`), bo zwykła paletyzacja dawała fiolet i pomarańcz w cieniach.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
