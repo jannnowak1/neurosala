@@ -2029,6 +2029,141 @@
     320
    ],
    "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
+  },
+  "epi_szy": {
+   "file": "epi_szy.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "epi_wer": {
+   "file": "epi_wer.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "epi_wil": {
+   "file": "epi_wil.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "er_young_m": {
+   "file": "er_young_m.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_szy_masazysta": {
+   "file": "port_szy_masazysta.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_szy_maz": {
+   "file": "port_szy_maz.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_szy_pacjentka": {
+   "file": "port_szy_pacjentka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_wer_chirurg": {
+   "file": "port_wer_chirurg.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_wer_pacjent": {
+   "file": "port_wer_pacjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_wer_zona": {
+   "file": "port_wer_zona.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_wil_majster": {
+   "file": "port_wil_majster.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_wil_matka": {
+   "file": "port_wil_matka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_wil_pacjent": {
+   "file": "port_wil_pacjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "scan_mr_wernicke": {
+   "file": "scan_mr_wernicke.png",
+   "frames": 1,
+   "size": [
+    128,
+    128
+   ],
+   "source": "kod: tools/grafiki_e22.py"
+  },
+  "scan_angio_szyja": {
+   "file": "scan_angio_szyja.png",
+   "frames": 1,
+   "size": [
+    128,
+    128
+   ],
+   "source": "kod: tools/grafiki_e22.py"
   }
  }
 }
