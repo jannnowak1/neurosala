@@ -161,7 +161,6 @@ window.OBJAWY = {
 
 /* Rozpoznania, z którymi mylone są choroby z bazy, a które nie mają (jeszcze) własnego rekordu. */
 window.CHOROBY_INNE = {
- "guz_pancoasta": "Guz szczytu płuca (Pancoasta)",
  "zapalenie_watroby": "Wirusowe, polekowe lub alkoholowe zapalenie wątroby"
 };
 
@@ -970,6 +969,27 @@ window.CHOROBY = [
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Thiamine Deficiency",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Metabolic and Bariatric Surgery",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/nutritional-disorders/obesity-and-the-metabolic-syndrome/metabolic-and-bariatric-surgery",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Syncope",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2024-08",
+    "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/syncope",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -1001,6 +1021,22 @@ window.CHOROBY = [
       "chod": "ataktyczny"
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "glukoza_przed",
+    "b": "Długi wlew glukozy przed podaniem tiaminy",
+    "t": "Tiamina jest potrzebna do spalania glukozy. Przedłużony wlew glukozy u niedożywionego może wywołać albo nasilić objawy; po jednorazowym podaniu zdarza się to rzadko.",
+    "zrodlo": "https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/wernicke-encephalopathy"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Omdlenie przy wstawaniu",
+    "t": "Choroba uszkadza układ autonomiczny: zdarzają się spadki ciśnienia po wstaniu, omdlenia i hipotermia.",
+    "rob": "Położyć płasko, unieść nogi, sprawdzić tętno i cukier. Nie sadzać i nie stawiać zbyt szybko.",
+    "zrodlo": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/syncope"
    }
   ]
  },
@@ -1131,6 +1167,20 @@ window.CHOROBY = [
     "aktualizacja": "2026-11",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/tremor",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Antipsychotic Medications",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-06",
+    "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/antipsychotic-medications",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "How To Do Abdominal Thrusts and Back Blows in the Conscious Adult or Child Who Is Choking",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/critical-care-medicine/how-to-do-basic-airway-procedures/how-to-do-abdominal-thrusts-and-back-blows-in-the-conscious-adult-or-child-who-is-choking",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -1161,6 +1211,22 @@ window.CHOROBY = [
       "typ": "kaszel"
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "neuroleptyk_ruch",
+    "b": "Lek przeciwpsychotyczny na zmianę zachowania",
+    "t": "Leki przeciwpsychotyczne mogą same wywołać dystonię, sztywność i drżenie, czyli nasilić to, co już robi choroba.",
+    "zrodlo": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/antipsychotic-medications"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Zadławienie",
+    "t": "Zaburzenia połykania należą do obrazu neurologicznej postaci choroby. Zadławiony nie mówi, nie kaszle i łapie się za gardło.",
+    "rob": "Uderzenia między łopatki i uciśnięcia nadbrzusza. Gdy chory może kaszleć i mówić, nie przeszkadzać mu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/critical-care-medicine/how-to-do-basic-airway-procedures/how-to-do-abdominal-thrusts-and-back-blows-in-the-conscious-adult-or-child-who-is-choking"
    }
   ]
  },
@@ -1429,6 +1495,13 @@ window.CHOROBY = [
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Ischemic Stroke",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -1448,6 +1521,22 @@ window.CHOROBY = [
       "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "manipulacja",
+    "b": "Manipulacja szyi przy bólu szyi i zespole Hornera",
+    "t": "Uraz szyi jest jedną z przyczyn rozwarstwienia. Uszkodzonej tętnicy nie wolno narażać na kolejny.",
+    "zrodlo": "https://patient.info/doctor/history-examination/horners-syndrome"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Udar niedokrwienny",
+    "t": "Ból szyi i twarzy często wyprzedza udar po stronie rozwarstwienia.",
+    "rob": "Ustalić godzinę początku, zmierzyć cukier, od razu TK i zespół udarowy. Nic doustnie, żadnych leków przeciwpłytkowych przed wykluczeniem krwotoku.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke"
    }
   ]
  },
@@ -12179,6 +12268,61 @@ window.CHOROBY = [
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2025-10",
     "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "guz_pancoasta",
+  "nazwa": "Guz szczytu płuca (Pancoasta)",
+  "kategoria": "nasladowcy",
+  "grupa": "nasladowcy",
+  "skrot": "Nowotwór szczytu płuca, który nacieka splot ramienny i nerwy współczulne. Zaczyna się bólem barku i ręki, często bez kaszlu, a potrafi dać zespół Hornera.",
+  "objawy": [
+   {
+    "id": "zwezona_zrenica",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   },
+   {
+    "id": "opadanie_powiek",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   }
+  ],
+  "badania": {
+   "obrazowanie": "RTG i TK klatki piersiowej; rezonans pokazuje struktury górnego otworu klatki przed operacją."
+  },
+  "slady": [
+   "ból barku leczony miesiącami jak zwyrodnienie",
+   "słabnący chwyt i zanik drobnych mięśni dłoni",
+   "mrowienie po wewnętrznej stronie ramienia",
+   "chrypka"
+  ],
+  "mylona_z": [
+   "rozwarstwienie_szyjnej"
+  ],
+  "pulapki": [
+   "brak kaszlu i duszności opóźnia rozpoznanie",
+   "ból barku i ręki bywa leczony jako choroba stawu albo kręgosłupa szyjnego"
+  ],
+  "leczenie": {
+   "dobre": [
+    "zależnie od zaawansowania: chemioterapia z napromienianiem przed operacją, potem resekcja"
+   ],
+   "zle": [
+    "długie leczenie „barku” bez zdjęcia klatki piersiowej"
+   ]
+  },
+  "przebieg": "Rośnie miejscowo i nacieka splot ramienny, żebra i naczynia. Rokowanie poprawiło się, odkąd łączy się leczenie przedoperacyjne z operacją.",
+  "ciekawostka": "Oko, dłoń i bark mogą chorować z powodu jednego miejsca: szczytu płuca, tuż pod obojczykiem.",
+  "zrodla": [
+   {
+    "tytul": "Pancoast's Syndrome (C. Tidy)",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2023-04-21",
+    "url": "https://patient.info/doctor/history-examination/pancoasts-syndrome",
     "dostep": "2026-12-24"
    }
   ],
