@@ -7764,5 +7764,2372 @@ window.PRZYPADKI_D = {
     ]
    }
   }
+ },
+ "wil": {
+  "id": "wil",
+  "tytul": "Wskazówka sekundowa",
+  "sub": "uczeń zegarmistrza bełkocze i drżą mu ręce, a wszyscy czują alkohol, którego nie ma",
+  "dz": "wilson",
+  "poziom": 3,
+  "pacjent": {
+   "n": "Kacper Dudek",
+   "wiek": 19,
+   "img": "er_young_m"
+  },
+  "intro": "Wtorek, południe. Kacpra Dudka (19 lat), ucznia zegarmistrza, przywiozła matka. Od roku drżą mu ręce, od wiosny mówi niewyraźnie i wybucha złością. W szkole dostał naganę za przychodzenie na zajęcia po alkoholu.",
+  "kruk": "Kruk podaje Kacprowi kubek z wodą i patrzy nie na ręce, tylko na kącik ust. Kruk: „Rok temu ustawiał pan włos w zegarku. Od piwa ręka drży rano. Panu drży od roku.”",
+  "dowody": {
+   "drzenie": {
+    "t": "Od roku drżą mu ręce, coraz mocniej",
+    "src": "objaw",
+    "obj": "drzenie",
+    "start": true,
+    "za": [
+     "wilson",
+     "drzenie_samoistne"
+    ]
+   },
+   "mowa": {
+    "t": "Mówi niewyraźnie, jakby miał kluski w ustach",
+    "src": "objaw",
+    "obj": "dyzartria",
+    "start": true,
+    "za": [
+     "wilson"
+    ],
+    "pr": [
+     "drzenie_samoistne"
+    ]
+   },
+   "zlosc": {
+    "t": "Od wiosny wybuchy złości, oceny poleciały w dół",
+    "src": "objaw",
+    "obj": "zmiana_osobowosci",
+    "start": true,
+    "za": [
+     "wilson"
+    ]
+   },
+   "slina": {
+    "t": "Ślina zbiera się w kąciku ust, ociera ją rękawem",
+    "src": "badanie przy łóżku",
+    "obj": "slinienie",
+    "za": [
+     "wilson"
+    ],
+    "pr": [
+     "drzenie_samoistne"
+    ]
+   },
+   "rok": {
+    "t": "W zeszycie majstra: pierwsze pomyłki rok temu, potem co miesiąc więcej",
+    "src": "rozmowa: majster",
+    "za": [
+     "wilson"
+    ],
+    "pr": [
+     "guz_mozgu"
+    ]
+   },
+   "trzezwy": {
+    "t": "Majster codziennie z nim pracuje: Kacper nigdy nie pachniał alkoholem",
+    "src": "rozmowa: majster",
+    "pr": [
+     "upojenie_alkoholowe"
+    ]
+   },
+   "alko": {
+    "t": "Alkoholu we krwi nie wykryto",
+    "src": "badanie krwi",
+    "pr": [
+     "upojenie_alkoholowe"
+    ]
+   },
+   "krztusi": {
+    "t": "Krztusi się przy jedzeniu, więc je sam, żeby nikt nie widział",
+    "src": "rozmowa: pacjent",
+    "obj": "dysfagia",
+    "za": [
+     "wilson"
+    ]
+   },
+   "polyk": {
+    "t": "Kaszel po pierwszych łykach wody",
+    "src": "badanie przy łóżku",
+    "obj": "dysfagia",
+    "za": [
+     "wilson"
+    ],
+    "pr": [
+     "drzenie_samoistne"
+    ]
+   },
+   "rodzice": {
+    "t": "Rodzice i dziadkowie nie mieli drżenia, ruchów mimowolnych ani otępienia",
+    "src": "rozmowa: matka",
+    "pr": [
+     "huntington",
+     "drzenie_samoistne"
+    ]
+   },
+   "brat": {
+    "t": "Starszy brat zmarł w wieku 17 lat na niewydolność wątroby, przyczyny nie ustalono",
+    "src": "rozmowa: matka",
+    "za": [
+     "wilson"
+    ]
+   },
+   "siostra": {
+    "t": "Kacper ma młodszą siostrę, Hanię, 14 lat. Zdrowa, nigdy niebadana",
+    "src": "rozmowa: matka"
+   },
+   "spirala": {
+    "t": "Spirala w regularnych ząbkach, zegar rozplanowany dobrze",
+    "src": "badanie przy łóżku",
+    "obj": "drzenie"
+   },
+   "proby": {
+    "t": "Aminotransferazy podwyższone, w starych wynikach też",
+    "src": "badanie krwi",
+    "obj": "objawy_watrobowe",
+    "za": [
+     "wilson"
+    ],
+    "pr": [
+     "drzenie_samoistne",
+     "huntington"
+    ]
+   },
+   "wirusy": {
+    "t": "Wirusowe zapalenie wątroby wykluczone",
+    "src": "badanie krwi"
+   },
+   "kf": {
+    "t": "Pierścień Kaysera-Fleischera w obu oczach",
+    "src": "badanie przy łóżku",
+    "obj": "pierscien_kf",
+    "za": [
+     "wilson"
+    ],
+    "pr": [
+     "huntington",
+     "stwardnienie_rozsiane"
+    ]
+   },
+   "cerulo": {
+    "t": "Ceruloplazmina we krwi niska",
+    "src": "badanie krwi",
+    "za": [
+     "wilson"
+    ]
+   },
+   "miedz": {
+    "t": "Dobowe wydalanie miedzi z moczem wyraźnie zwiększone",
+    "src": "badanie moczu",
+    "za": [
+     "wilson"
+    ]
+   },
+   "mr": {
+    "t": "MR głowy: bez guza i bez ognisk demielinizacji",
+    "src": "obrazowanie",
+    "pr": [
+     "guz_mozgu",
+     "stwardnienie_rozsiane"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjent": {
+    "n": "Kacper Dudek",
+    "rola": "pacjent, 19 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Nie piłem. Od tego zacznijmy, bo wszyscy od tego zaczynają. Nie piłem.",
+      "op": [
+       {
+        "t": "Wierzę panu. Od kiedy drżą ręce?",
+        "do": "rece"
+       },
+       {
+        "t": "Jak idzie jedzenie i picie?",
+        "do": "jedzenie"
+       },
+       {
+        "t": "Skąd ta złość?",
+        "do": "zlosc"
+       },
+       {
+        "t": "Co jest najtrudniejsze w warsztacie?",
+        "do": "warsztat"
+       }
+      ]
+     },
+     "rece": {
+      "t": "Od zeszłej zimy. Najpierw tylko przy włosie, wie pan, taka sprężynka cieńsza od rzęsy. Teraz nie umiem zapiąć guzika.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "jedzenie": {
+      "t": "Normalnie. Jem u siebie w pokoju.",
+      "op": [
+       {
+        "t": "Dlaczego sam?",
+        "do": "sam"
+       },
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "sam": {
+      "t": "Bo się krztuszę. Zupą, chlebem, własną śliną. Mama by zaraz płakała, a ja nie mam siły na płakanie.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "krztusi"
+     },
+     "zlosc": {
+      "t": "Nie wiem. Rzuciłem budzikiem w ścianę. Dobrym budzikiem. Potem godzinę zbierałem sprężynki i nie mogłem ich złapać.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "warsztat": {
+      "t": "Wskazówka sekundowa. Trzeba ją nasadzić jednym ruchem. Majster mówi: nie oddychaj. Ja nie oddycham, a ona i tak tańczy.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "kf": {
+      "t": "Pierścień? W oku? Mama mówiła, że mam ładne oczy, takie ze złotem."
+     },
+     "alko": {
+      "t": "No proszę. Niech pan to wydrukuje. Dwa razy, jedno dla szkoły."
+     },
+     "brat": {
+      "t": "Bartek. Miał siedemnaście lat. U nas się o nim nie rozmawia, bo mama wychodzi z pokoju."
+     }
+    },
+    "domysl": "Nie wiem. Ja znam się na zegarkach. Tam, jak coś drży, to czegoś jest za dużo albo za mało."
+   },
+   "matka": {
+    "n": "Renata Dudek",
+    "rola": "matka, 46 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Panie doktorze, on się zmienił. Szkoła mówi, że pije. Ja sprawdzam plecaki i nic nie znajduję, a on na mnie krzyczy.",
+      "op": [
+       {
+        "t": "Czy ktoś w rodzinie miał drżenie albo otępienie?",
+        "do": "rodzina"
+       },
+       {
+        "t": "Czy Kacper miał kiedyś badaną wątrobę?",
+        "do": "watroba"
+       },
+       {
+        "t": "Czy Kacper ma rodzeństwo?",
+        "do": "rodzenstwo"
+       }
+      ]
+     },
+     "rodzina": {
+      "t": "Nikt. Rodzice zdrowi, mąż zdrowy, dziadek męża w wieku dziewięćdziesięciu lat nawlekał igłę.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "rodzice"
+     },
+     "watroba": {
+      "t": "(odwraca wzrok) Coś mu tam wychodziło w szkole podstawowej. Podwyższone. Pani doktor mówiła, że to po wirusie i że przejdzie.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "rodzenstwo": {
+      "t": "Hania, czternaście lat. Zdrowa jak ryba.",
+      "op": [
+       {
+        "t": "Tylko Hania?",
+        "do": "tylko"
+       },
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "siostra"
+     },
+     "tylko": {
+      "t": "Tylko Hania. Teraz tylko Hania.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "proby": {
+      "t": "Znowu wątroba? Nie. Proszę, tylko nie wątroba. Bartek też miał wątrobę. Mój starszy syn. Siedemnaście lat, dwa tygodnie i koniec. Nikt nam nie powiedział, od czego.",
+      "daje": "brat"
+     },
+     "kf": {
+      "t": "Miedź? To się dziedziczy? To Bartek… Mój starszy syn umarł na wątrobę. Miał siedemnaście lat.",
+      "daje": "brat"
+     },
+     "alko": {
+      "t": "Czyli mówił prawdę. A ja mu wąchałam kurtkę."
+     },
+     "siostra": {
+      "t": "Hania też? Przywiozę ją dzisiaj. Teraz. Powiedzcie tylko, na które piętro."
+     }
+    },
+    "domysl": "Myślałam, że to dorastanie. Potem, że złe towarzystwo. Teraz to już boję się myśleć."
+   },
+   "majster": {
+    "n": "Edward Pilch",
+    "rola": "zegarmistrz, 68 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Czterdzieści lat uczę chłopaków. Kacper miał najlepszą rękę ze wszystkich. Miał, panie doktorze. I nikt mi nie wmówi, że to wódka.",
+      "op": [
+       {
+        "t": "Skąd ta pewność?",
+        "do": "pewnosc"
+       },
+       {
+        "t": "Kiedy zaczęły się pomyłki?",
+        "do": "pomylki"
+       },
+       {
+        "t": "Co pan jeszcze zauważył?",
+        "do": "inne"
+       }
+      ]
+     },
+     "pewnosc": {
+      "t": "Siedzimy ramię w ramię, przy jednej lampie. Czuję, co jadł na śniadanie. Alkoholu nie czułem ani razu.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "trzezwy"
+     },
+     "pomylki": {
+      "t": "Prowadzę zeszyt. Każda naprawa, każda pomyłka. Pierwsza w zeszłym roku w listopadzie. Potem dwie w miesiącu, potem dziesięć. Równo jak zegar, tylko w złą stronę.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "rok"
+     },
+     "inne": {
+      "t": "Zaczął się garbić nad stołem i trzymać łokieć przy ciele, żeby uciszyć rękę. I wyciera usta. Ciągle wyciera usta.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "slina"
+     }
+    },
+    "przedstaw": {
+     "mr": {
+      "t": "Czyli nie guz. To już coś. Mogę mu powiedzieć, że stołek na niego czeka?"
+     },
+     "spirala": {
+      "t": "Niech pan patrzy, jakie równe ząbki. Jak kółko wychwytowe. To nie jest pijana ręka."
+     }
+    },
+    "domysl": "Zegarek, który się spieszy, też nie jest pijany. Coś mu się dostało do mechanizmu."
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Środa. Kacper nie zjadł śniadania i mówi, że nie jest głodny. Na poduszce mokra plama.",
+    "daje": [
+     "slina"
+    ]
+   },
+   "3": {
+    "t": "Czwartek. Matka siedzi na korytarzu z młodszą córką. Dziewczynka rysuje zegary."
+   }
+  },
+  "zlecenia": {
+   "alko": {
+    "n": "Alkohol i badania toksykologiczne",
+    "h": 1,
+    "t": "Alkoholu i innych substancji nie wykryto.",
+    "daje": "alko"
+   },
+   "proby": {
+    "n": "Próby wątrobowe",
+    "h": 1,
+    "t": "Aminotransferazy podwyższone. W dokumentacji z podstawówki ten sam wynik, bez wyjaśnienia.",
+    "daje": "proby"
+   },
+   "wirusy": {
+    "n": "Badania w kierunku wirusowego zapalenia wątroby",
+    "h": 2,
+    "t": "Ujemne.",
+    "daje": "wirusy",
+    "wym": [
+     "proby"
+    ]
+   },
+   "cerulo": {
+    "n": "Ceruloplazmina we krwi",
+    "h": 2,
+    "t": "Niska. Sam wynik nie przesądza: bywa niski także u nosicieli i w innych chorobach wątroby. Obejrzyj rogówki.",
+    "daje": "cerulo"
+   },
+   "miedz": {
+    "n": "Dobowa zbiórka moczu na miedź",
+    "h": 3,
+    "t": "Wydalanie miedzi wyraźnie zwiększone.",
+    "daje": "miedz"
+   },
+   "mr": {
+    "n": "MR głowy",
+    "h": 2,
+    "t": "Bez guza i bez ognisk demielinizacji.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_brain"
+    }
+   },
+   "miedz_krew": {
+    "n": "Miedź w surowicy",
+    "h": 1,
+    "t": "W granicach normy. W tej chorobie bywa wysoka, prawidłowa albo niska, więc niewiele mówi."
+   },
+   "neuroleptyk": {
+    "n": "Lek przeciwpsychotyczny na wybuchy złości",
+    "h": 1,
+    "t": "Pielęgniarka pyta, czy na pewno.",
+    "szkoda": 2,
+    "ryz": {
+     "id": "neuroleptyk_ruch",
+     "fx": "drgawki",
+     "t": "Po leku Kacper jest spokojny i sztywny jak deska. Drżenie i połykanie są gorsze niż rano: do objawów choroby doszły objawy polekowe."
+    }
+   }
+  },
+  "leczenie": [
+   {
+    "id": "chelat",
+    "t": "Leczenie wiążące miedź (penicylamina albo trientyna), do końca życia",
+    "ok": 1,
+    "wyj": "Leczenie jest dożywotnie, także gdy objawy ustąpią. Penicylamina może na początku nasilić objawy neurologiczne, więc potrzebna jest ścisła kontrola."
+   },
+   {
+    "id": "dieta",
+    "t": "Dieta uboga w miedź i sprawdzenie wody pitnej",
+    "ok": 1,
+    "wyj": "Bez wątróbki, orzechów nerkowca, skorupiaków, grzybów i kakao. Bez suplementów z miedzią."
+   },
+   {
+    "id": "rodzina",
+    "t": "Zbadać młodszą siostrę, rodziców i kuzynów",
+    "ok": 1,
+    "wyj": "Wczesne leczenie działa najlepiej. Siostra może chorować i nie mieć żadnych objawów."
+   },
+   {
+    "id": "cynk",
+    "t": "Cynk razem z penicylaminą, w tej samej porze",
+    "ok": -1,
+    "wyj": "Lek zwiąże cynk i żaden z nich nie zadziała. Nie wolno przyjmować ich jednocześnie."
+   },
+   {
+    "id": "samoistne",
+    "t": "Lek na drżenie samoistne i kontrola za rok",
+    "ok": -1,
+    "wyj": "Drżenie samoistne nie daje bełkotu, śliny i chorej wątroby.",
+    "smierc": "Kacper dostał lek na drżenie i termin za rok. Wątroba nie czekała tak długo. Miał dwadzieścia lat, o trzy więcej niż brat."
+   },
+   {
+    "id": "odwyk",
+    "t": "Skierowanie na terapię uzależnień",
+    "ok": -1,
+    "wyj": "Alkoholu nie było ani we krwi, ani w wywiadzie. Był tylko w opinii szkoły."
+   }
+  ],
+  "wymaga": [
+   "kf",
+   "cerulo"
+  ],
+  "bed": {
+   "lampa": {
+    "kf": true
+   },
+   "rys": {
+    "sp": {
+     "seed": 31,
+     "drz": 0.95
+    },
+    "zg": {
+     "drz": 0.9,
+     "kolo": 0.3
+    },
+    "op": "Spirala cała w regularnych ząbkach: wyraźne drżenie. Zegar rozplanowany dobrze, ale kreska drży."
+   },
+   "polyk": {
+    "typ": "kaszel"
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Odpowiada rzeczowo, wie, gdzie jest i jaki jest dzień. Słowa zlewają się, jakby język był za duży.",
+    "daje": "mowa"
+   },
+   "glos:twarz": {
+    "t": "Usta lekko otwarte, w kąciku zbiera się ślina. Kacper wyciera ją, zanim ktoś zauważy.",
+    "daje": "slina"
+   },
+   "reka:twarz": {
+    "t": "Usta lekko otwarte, w kąciku zbiera się ślina. Kacper wyciera ją, zanim ktoś zauważy.",
+    "daje": "slina"
+   },
+   "reka:dlonP": "Wyciągnięta ręka drży, przy sięganiu po kubek mocniej. Siła prawidłowa.",
+   "reka:dlonL": "Drżenie takie jak po prawej, trochę mniejsze. Siła prawidłowa.",
+   "mlotek:kolanoP": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "mlotek:kolanoL": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "steto:klatka": "Serce i płuca bez zmian."
+  },
+  "bedmap": {
+   "Lampa szczelinowa": {
+    "pierścień": "kf"
+   },
+   "Spirala i zegar": "spirala",
+   "Połykanie wody": {
+    "kaszel": "polyk"
+   }
+  },
+  "odprawa": [
+   {
+    "kto": "zielinski",
+    "h": "guz_mozgu",
+    "t": "Zmiana zachowania i mowy u młodego człowieka. Zróbmy rezonans, zanim zaczniemy filozofować.",
+    "spr": "MR głowy.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "drzenie_samoistne",
+    "t": "Drży przy precyzyjnych ruchach. Drżenie samoistne zaczyna się także u młodych.",
+    "spr": "Zapytaj o rodzinę i sprawdź, czy jest coś poza drżeniem.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "wilson",
+    "t": "Młody, drży, bełkocze i zmienił charakter. Zanim ktoś powie „alkohol”, zajrzałabym mu w rogówki.",
+    "spr": "Lampa szczelinowa i ceruloplazmina.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "upojenie_alkoholowe",
+    "t": "Szkoła nie wzięła tego z powietrza. Bełkocze, zatacza literki.",
+    "spr": "Alkohol we krwi i rozmowa z kimś, kto widuje go codziennie.",
+    "etap": 2
+   },
+   {
+    "kto": "nowicka",
+    "h": "stwardnienie_rozsiane",
+    "t": "Dyzartria i drżenie w tym wieku. Demielinizacji nie pomijam.",
+    "spr": "MR głowy.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "huntington",
+    "t": "Zmiana osobowości i ruchy. Zapytałabym o dziadków.",
+    "spr": "Wywiad rodzinny.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg"
+   ],
+   "co": [
+    "toksyna"
+   ],
+   "pilne": [
+    "dzis",
+    "planowo"
+   ],
+   "wsk": {
+    "gdzie": "Drżenie, mowa, połykanie i zachowanie naraz: to struktury głębokie mózgu, nie nerw i nie mięsień.",
+    "co": "Wątroba, rogówka i mózg chorują razem. Coś się odkłada we wszystkich trzech.",
+    "pilne": "Rozwijało się rok, nie minuty. Ale leczenia nie odkłada się na później, bo zniszczonego nie zawsze da się odzyskać."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "drzenie",
+     "proby"
+    ],
+    "t": "Kruk próbuje oczyścić ekspres w dyżurce. Rurka jest zielona od nalotu, a kawa smakuje jak moneta.",
+    "m": "Ręce i wątroba. Dwa różne oddziały, dwa różne skierowania. A gdyby to była jedna rura, w której coś się odkłada?"
+   },
+   {
+    "wym": [
+     "brat"
+    ],
+    "t": "Na tablicy ogłoszeń wisi drzewo genealogiczne z konkursu dla dzieci personelu. Jedna gałąź jest ucięta w pół.",
+    "m": "Dwóch synów i dwie chore wątroby. Zdrowi rodzice niczego tu nie wykluczają. Kto jeszcze wisi na tym drzewie?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Wilson Disease (L.E. Johnson)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-05",
+    "url": "https://www.msdmanuals.com/professional/nutritional-disorders/mineral-deficiency-and-toxicity/wilson-disease",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Antipsychotic Medications",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-06",
+    "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/antipsychotic-medications",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "How To Do Abdominal Thrusts and Back Blows in the Conscious Adult or Child Who Is Choking",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/critical-care-medicine/how-to-do-basic-airway-procedures/how-to-do-abdominal-thrusts-and-back-blows-in-the-conscious-adult-or-child-who-is-choking",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "zadławienie",
+   "po": 4,
+   "fx": "oddech",
+   "mon": {
+    "hr": 132,
+    "spo2": 84
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/critical-care-medicine/how-to-do-basic-airway-procedures/how-to-do-abdominal-thrusts-and-back-blows-in-the-conscious-adult-or-child-who-is-choking",
+   "t": "Matka przyniosła pierogi. Kacper wstaje, łapie się obiema rękami za gardło i nie wydaje żadnego dźwięku. Nie kaszle. Nie może.",
+   "op": [
+    {
+     "t": "Uderzenia między łopatki i uciśnięcia nadbrzusza, wezwać pomoc",
+     "ok": 1,
+     "wyj": "Po trzecim uciśnięciu kęs wypada na podłogę. Kacper bierze oddech, który słychać na całym korytarzu."
+    },
+    {
+     "t": "Podać wodę do popicia",
+     "ok": -1,
+     "wyj": "Woda nie ma którędy spłynąć. Twarz robi się sina."
+    },
+    {
+     "t": "Zachęcać do kaszlu i czekać",
+     "ok": 0,
+     "wyj": "Kaszel pomaga temu, kto może kaszleć. Kacper nie może."
+    },
+    {
+     "t": "Położyć i podać tlen przez maskę",
+     "ok": -1,
+     "wyj": "Tlen dochodzi do ust i tam się kończy."
+    }
+   ],
+   "dalej": "Usta sinieją, kolana się uginają.",
+   "dobrze": "Oddycha sam. Od teraz nic doustnie, dopóki ktoś nie oceni połykania.",
+   "zle": "Kęs usunięto dopiero laryngoskopem. Za późno."
+  },
+  "epilog": {
+   "dobry": "Leczenie zaczyna się tego samego tygodnia, a po nim lista rzeczy, których już się nie je. Drżenie ustępuje miesiącami. U Hani badania też wychodzą nieprawidłowe: nie ma żadnych objawów i dzięki leczeniu ma szansę nigdy ich nie mieć.",
+   "zly": "Rozpoznanie pada pół roku później, na innym oddziale. Kacper mówi już tylko krótkimi zdaniami. Do warsztatu przychodzi, żeby posłuchać zegarów.",
+   "smierc": "W warsztacie jeden zegarek leży rozłożony pod kloszem. Majster nie składa go i nie oddaje."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_wil",
+    "fx": "lampa",
+    "d": [
+     [
+      "tekst",
+      "Dziesięć miesięcy później. Warsztat zegarmistrza, wieczór."
+     ],
+     [
+      "majster",
+      "Nie oddychaj."
+     ],
+     [
+      "pacjent",
+      "Nie oddycham."
+     ],
+     [
+      "majster",
+      "Siedzi. Za pierwszym razem. Panie docencie, niech pan spojrzy."
+     ],
+     [
+      "kruk",
+      "Spóźnia się o cztery minuty."
+     ],
+     [
+      "pacjent",
+      "To pański zegarek, panie docencie. Spóźniał się, zanim go dotknąłem."
+     ],
+     [
+      "matka",
+      "Hania bierze leki od lutego. Nic jej nie jest. Pierwszy raz mam dziecko, któremu nic nie jest, i wiem dlaczego."
+     ],
+     [
+      "kruk",
+      "Bartka nikt nie zapytał o oczy. Kacpra zapytano. O jednego za późno, o dwoje w porę."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Osiem miesięcy później. Korytarz poradni."
+     ],
+     [
+      "majster",
+      "Stołek trzymam. Powiedziałem mu, że stołek trzymam."
+     ],
+     [
+      "pacjent",
+      "Zegary… słyszę. Dobrze słyszę."
+     ],
+     [
+      "kruk",
+      "Patrzyliśmy na ręce. Trzeba było spojrzeć w oczy."
+     ],
+     [
+      "majster",
+      "A teraz?"
+     ],
+     [
+      "kruk",
+      "A teraz się leczy. I siostra się leczy. To mniej, niż powinno być, i więcej, niż miał jego brat."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_noc",
+    "fx": "noc",
+    "d": [
+     [
+      "tekst",
+      "Noc. Na biurku Kruka tyka cudzy zegarek."
+     ],
+     [
+      "lis",
+      "Miał dziewiętnaście lat. Jego brat siedemnaście."
+     ],
+     [
+      "kruk",
+      "I dwa razy ta sama odpowiedź: nie wiadomo, od czego."
+     ],
+     [
+      "lis",
+      "Teraz wiadomo."
+     ],
+     [
+      "kruk",
+      "Więc proszę zadzwonić do matki i umówić dziewczynkę. Dzisiaj. Jeszcze zanim pani zacznie płakać."
+     ]
+    ]
+   }
+  }
+ },
+ "szy": {
+  "id": "szy",
+  "tytul": "Coś chrupnęło",
+  "sub": "znana migrena, nowy ból i powieka, która opadła tylko trochę",
+  "dz": "rozwarstwienie_szyjnej",
+  "pilne": 1,
+  "poziom": 3,
+  "pacjent": {
+   "n": "Dorota Sawicka",
+   "wiek": 38,
+   "img": "er_mid_f"
+  },
+  "intro": "Sobota, wieczór. Dorota Sawicka (38 lat), fryzjerka, przyjechała z mężem. Od trzech dni boli ją lewa strona szyi, twarzy i głowy. Od lat leczy się na migrenę. Lekarz w nocnej pomocy zapisał jej silniejsze tabletki i kazał spać w ciemności.",
+  "kruk": "Kruk gasi światło w gabinecie, liczy do pięciu i zapala. Patrzy tylko na oczy pacjentki. Kruk: „Migrenę zna pani od dwudziestu lat. Proszę mi ją przedstawić. Bo ta, z którą pani dziś przyszła, wygląda mi na kogoś obcego.”",
+  "dowody": {
+   "szyja": {
+    "t": "Od trzech dni ból lewej strony szyi i twarzy",
+    "src": "objaw",
+    "obj": "bol_szyi_twarzy",
+    "start": true,
+    "za": [
+     "rozwarstwienie_szyjnej"
+    ]
+   },
+   "glowa": {
+    "t": "Ból głowy po lewej stronie",
+    "src": "objaw",
+    "obj": "bol_glowy",
+    "start": true,
+    "za": [
+     "migrena",
+     "rozwarstwienie_szyjnej"
+    ]
+   },
+   "migreny": {
+    "t": "Od lat leczona na migrenę",
+    "src": "dokumentacja",
+    "start": true,
+    "za": [
+     "migrena",
+     "rozwarstwienie_szyjnej"
+    ]
+   },
+   "inny": {
+    "t": "Ten ból nie przypomina jej migren: jest w szyi, bez mdłości i nie mija po śnie",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "rozwarstwienie_szyjnej"
+    ],
+    "pr": [
+     "migrena"
+    ]
+   },
+   "ciagly": {
+    "t": "Ból trwa bez przerwy trzy dni, narastał godzinami; bez napadów i łzawienia",
+    "src": "rozmowa: pacjentka",
+    "pr": [
+     "klasterowy_bol_glowy",
+     "krwotok_podpajeczynowkowy"
+    ]
+   },
+   "oko": {
+    "t": "Wczoraj na kilka minut przestała widzieć na lewe oko",
+    "src": "rozmowa: pacjentka",
+    "obj": "przemijajace_zaniewidzenie",
+    "za": [
+     "rozwarstwienie_szyjnej"
+    ]
+   },
+   "szum": {
+    "t": "W lewym uchu słyszy szum w rytm tętna",
+    "src": "rozmowa: mąż",
+    "obj": "szum_pulsacyjny",
+    "za": [
+     "rozwarstwienie_szyjnej"
+    ],
+    "pr": [
+     "migrena"
+    ]
+   },
+   "masaz": {
+    "t": "Dzień przed bólem była na masażu karku",
+    "src": "rozmowa: mąż",
+    "za": [
+     "rozwarstwienie_szyjnej"
+    ]
+   },
+   "nastawil": {
+    "t": "Masażysta gwałtownie skręcił jej głowę; chrupnęło, a ona zbladła",
+    "src": "rozmowa: masażysta",
+    "za": [
+     "rozwarstwienie_szyjnej"
+    ]
+   },
+   "hormony": {
+    "t": "Przyjmuje antykoncepcję hormonalną",
+    "src": "rozmowa: mąż",
+    "za": [
+     "rozwarstwienie_szyjnej"
+    ]
+   },
+   "horner": {
+    "t": "Lewa źrenica węższa, powieka lekko opadnięta: zespół Hornera",
+    "src": "badanie przy łóżku",
+    "obj": "zwezona_zrenica",
+    "za": [
+     "rozwarstwienie_szyjnej"
+    ],
+    "pr": [
+     "migrena"
+    ]
+   },
+   "krople": {
+    "t": "Po kroplach z apraklonidyną lewa źrenica się rozszerzyła",
+    "src": "badanie przy łóżku",
+    "za": [
+     "rozwarstwienie_szyjnej"
+    ]
+   },
+   "reka": {
+    "t": "Barki i ręce nie bolą, siła i czucie prawidłowe",
+    "src": "badanie przy łóżku",
+    "pr": [
+     "guz_pancoasta"
+    ]
+   },
+   "kark": {
+    "t": "Kark miękki, nie ma sztywności",
+    "src": "badanie przy łóżku",
+    "pr": [
+     "krwotok_podpajeczynowkowy",
+     "neuroborelioza"
+    ]
+   },
+   "tk": {
+    "t": "TK głowy: bez krwawienia i bez świeżego zawału",
+    "src": "obrazowanie",
+    "pr": [
+     "krwotok_podpajeczynowkowy"
+    ]
+   },
+   "angio": {
+    "t": "Angio-TK szyi: rozwarstwienie lewej tętnicy szyjnej wewnętrznej",
+    "src": "obrazowanie",
+    "za": [
+     "rozwarstwienie_szyjnej"
+    ],
+    "pr": [
+     "migrena"
+    ]
+   },
+   "rtg": {
+    "t": "RTG klatki: szczyty płuc czyste",
+    "src": "obrazowanie",
+    "pr": [
+     "guz_pancoasta"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjentka": {
+    "n": "Dorota Sawicka",
+    "rola": "pacjentka, 38 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Mam migrenę od liceum, panie doktorze. Proszę mi dać zastrzyk i pojadę do domu. Jutro mam trzy panny młode od siódmej.",
+      "op": [
+       {
+        "t": "Czy ten ból jest taki jak zawsze?",
+        "do": "taki"
+       },
+       {
+        "t": "Jak się zaczął i czy ma przerwy?",
+        "do": "przerwy"
+       },
+       {
+        "t": "Czy działo się coś z oczami?",
+        "do": "oczy"
+       },
+       {
+        "t": "Robiła pani coś z karkiem?",
+        "do": "karkiem"
+       }
+      ]
+     },
+     "taki": {
+      "t": "Nie… Zwykle mnie mdli i muszę spać. A tu ani mdłości, ani sen nie pomaga. I ciągnie od szyi, o tędy, pod szczęką.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "inny"
+     },
+     "przerwy": {
+      "t": "Bez przerwy. Zaczęło się w środę, przez parę godzin rosło i tak stoi. Oko mi nie łzawi, nos czysty.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "ciagly"
+     },
+     "oczy": {
+      "t": "Klientka mi powiedziała, że mam jedno oko mniejsze. Myślałam, że ze zmęczenia.",
+      "op": [
+       {
+        "t": "Widziała pani przez cały czas dobrze?",
+        "do": "ciemno"
+       },
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "ciemno": {
+      "t": "Wczoraj przy suszarce lewe oko zgasło. Jak zasłona. Parę minut i wróciło. Nie mówiłam mężowi, bo by mnie tu przywiózł wczoraj.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "oko"
+     },
+     "karkiem": {
+      "t": "Nic takiego. (zerka na męża) Byłam się rozluźnić. Fryzjerki mają kark z betonu.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "horner": {
+      "t": "Czyli klientka miała rację. Cały dzień stoję przed lustrem i widzę wszystkich, tylko nie siebie."
+     },
+     "nastawil": {
+      "t": "Igor to dobry chłopak. Chciał pomóc. Chrupnęło, zakręciło mi się w głowie i śmialiśmy się z tego."
+     },
+     "angio": {
+      "t": "W tętnicy? Od masażu? A ja jutro miałam czesać panny młode."
+     }
+    },
+    "domysl": "Że to migrena. Zawsze to jest migrena."
+   },
+   "maz": {
+    "n": "Adam Sawicki",
+    "rola": "mąż, 41 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Ona zawsze mówi, że to nic. Tym razem przywiozłem ją prawie siłą. Trzymała się za szyję całą drogę.",
+      "op": [
+       {
+        "t": "Co robiła w dniu, kiedy zaczęło boleć, i dzień wcześniej?",
+        "do": "dzien"
+       },
+       {
+        "t": "Czy skarżyła się na coś jeszcze?",
+        "do": "jeszcze"
+       },
+       {
+        "t": "Jakie leki przyjmuje żona?",
+        "do": "leki"
+       }
+      ]
+     },
+     "dzien": {
+      "t": "We wtorek była na masażu karku. Dostała karnet na urodziny. Ode mnie. W środę rano już ją bolało.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "masaz"
+     },
+     "jeszcze": {
+      "t": "W nocy mnie budzi i pyta, czy słyszę. Szumi jej w lewym uchu, w rytm serca. Ja nic nie słyszę.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "szum"
+     },
+     "leki": {
+      "t": "Te na migrenę, jak boli. I tabletki antykoncepcyjne, od dawna.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "hormony"
+     }
+    },
+    "przedstaw": {
+     "oko": {
+      "t": "Straciła wzrok w jednym oku i nic mi nie powiedziała? Dorota!"
+     },
+     "angio": {
+      "t": "To ja jej kupiłem ten karnet. Panie doktorze, to ja go kupiłem."
+     }
+    },
+    "domysl": "Że się przepracowała. Stoi dziesięć godzin z rękami w górze."
+   },
+   "masazysta": {
+    "n": "Igor Kos",
+    "rola": "masażysta, 33 lata (telefon)",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Pani Dorota? Tak, była we wtorek. Zwykły masaż relaksacyjny. Wyszła zadowolona.",
+      "op": [
+       {
+        "t": "Czy ruszał pan jej głową?",
+        "do": "glowa"
+       },
+       {
+        "t": "Jak się czuła zaraz po?",
+        "do": "po"
+       }
+      ]
+     },
+     "glowa": {
+      "t": "Lekko. To znaczy normalnie. Wszystko było normalnie.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "po": {
+      "t": "Dobrze. Może trochę blada. Dałem jej wody.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "horner": {
+      "t": "Oko? Od karku? (długo milczy) Skręciłem jej głowę. Tak mocniej, na raz, widziałem to w internecie. Chrupnęło i zrobiła się biała jak ściana. Nie jestem fizjoterapeutą, skończyłem kurs weekendowy.",
+      "daje": "nastawil"
+     },
+     "masaz": {
+      "t": "Dobrze, powiem. Nastawiłem jej kark. Jednym ruchem. Chrupnęło, zbladła, usiadła. Myślałem, że tak ma być.",
+      "daje": "nastawil"
+     },
+     "angio": {
+      "t": "Boże. Czy ona będzie żyła? Ja już nikogo nie dotknę."
+     }
+    },
+    "domysl": "Napięcie mięśni. U fryzjerek to klasyka."
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Niedziela. Dorota nie spała. Mąż mówi, że rano przez chwilę szukała słowa „grzebień”.",
+    "daje": [
+     "szum"
+    ]
+   }
+  },
+  "zlecenia": {
+   "tk": {
+    "n": "TK głowy",
+    "h": 1,
+    "t": "Bez krwawienia i bez świeżego zawału. Szyi na tym badaniu nie widać.",
+    "daje": "tk",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ax_normal",
+     "tk": 1
+    }
+   },
+   "angio": {
+    "n": "Angio-TK tętnic szyi i głowy",
+    "h": 1,
+    "t": "Krew weszła w ścianę lewej tętnicy szyjnej wewnętrznej i zwęziła jej światło: rozwarstwienie.",
+    "daje": "angio",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_angio_szyja",
+     "w": [
+      86,
+      50,
+      14
+     ],
+     "tk": 1
+    }
+   },
+   "krople": {
+    "n": "Krople z apraklonidyną",
+    "h": 1,
+    "t": "Lewa źrenica się rozszerzyła, prawa prawie się nie zmieniła. To potwierdza zespół Hornera, ale nie mówi, skąd się wziął.",
+    "daje": "krople",
+    "wym": [
+     "horner"
+    ]
+   },
+   "rtg": {
+    "n": "RTG klatki piersiowej",
+    "h": 1,
+    "t": "Szczyty płuc bez zmian.",
+    "daje": "rtg"
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa",
+    "h": 2,
+    "t": "Płyn prawidłowy. Badanie niczego nie wniosło, a czas minął.",
+    "szkoda": 1,
+    "wym": [
+     "tk"
+    ],
+    "obraz": {
+     "typ": "plyn",
+     "k": "przejrzysty"
+    }
+   },
+   "masaz": {
+    "n": "Rozluźnienie karku przez fizjoterapeutę",
+    "h": 1,
+    "t": "Fizjoterapeuta pyta, czy na pewno wolno ruszać tą szyją.",
+    "szkoda": 2,
+    "ryz": {
+     "id": "manipulacja",
+     "fx": "nogi",
+     "t": "Przy skręcie głowy Dorota milknie w pół zdania, a prawa ręka zsuwa się z kozetki. Uraz szyi jest jedną z przyczyn rozwarstwienia, a tu tętnica była już uszkodzona."
+    }
+   }
+  },
+  "leczenie": [
+   {
+    "id": "przeciw",
+    "t": "Leczenie przeciwpłytkowe albo przeciwkrzepliwe, wybór z zespołem udarowym",
+    "ok": 1,
+    "wyj": "Żadne z nich nie ma udowodnionej przewagi. Cel jest jeden: żeby z uszkodzonej ściany nic nie popłynęło do mózgu."
+   },
+   {
+    "id": "udarowy",
+    "t": "Oddział udarowy i częsta ocena neurologiczna",
+    "ok": 1,
+    "wyj": "Ból często wyprzedza udar. Te dni trzeba spędzić tam, gdzie ktoś zauważy pierwszą minutę."
+   },
+   {
+    "id": "szyjazakaz",
+    "t": "Żadnych manipulacji szyi, kontrola naczyń",
+    "ok": 1,
+    "wyj": "Zapisz to w wypisie dużymi literami."
+   },
+   {
+    "id": "stent",
+    "t": "Od razu stent w tętnicy szyjnej",
+    "ok": 0,
+    "wyj": "Stent rozważa się u wybranych chorych, u których niedokrwienie utrzymuje się mimo leczenia."
+   },
+   {
+    "id": "dom",
+    "t": "Silniejszy lek na migrenę i wypis do domu",
+    "ok": -1,
+    "wyj": "Bolesny zespół Hornera zawsze wymaga diagnostyki.",
+    "smierc": "Dorota wróciła do domu z receptą. W niedzielę rano mąż znalazł ją na podłodze łazienki. Lewa półkula nie dostała krwi od wielu godzin."
+   },
+   {
+    "id": "tromboliza",
+    "t": "Tromboliza, zanim dojdzie do udaru",
+    "ok": -1,
+    "wyj": "Leczenie trombolityczne stosuje się w ostrym udarze z objawami, a nie na zapas. Grozi krwotokiem do mózgu."
+   }
+  ],
+  "wymaga": [
+   "horner",
+   "angio"
+  ],
+  "bed": {
+   "oczy": {
+    "horner": "L"
+   },
+   "rys": {
+    "sp": {
+     "seed": 41,
+     "drz": 0.04
+    },
+    "zg": {
+     "kolo": 0.25
+    },
+    "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
+   }
+  },
+  "exam": {
+   "glos:glowa": "Mówi płynnie, wie, gdzie jest. Lewą dłoń cały czas trzyma na szyi, pod kątem żuchwy.",
+   "reka:szyja": "Dotyk lewej strony szyi boli. Nie uciskasz i nie skręcasz głowy.",
+   "reka:glowa": {
+    "t": "Broda dotyka mostka, kark miękki. Boli z boku, nie z tyłu.",
+    "daje": "kark"
+   },
+   "reka:dlonP": {
+    "t": "Uścisk mocny i równy, barki i ramiona nie bolą.",
+    "daje": "reka"
+   },
+   "reka:dlonL": {
+    "t": "Uścisk mocny i równy, barki i ramiona nie bolą.",
+    "daje": "reka"
+   },
+   "mlotek:kolanoP": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "mlotek:kolanoL": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "steto:klatka": "Serce miarowe, płuca czyste."
+  },
+  "bedmap": {
+   "Źrenice": {
+    "Hornera": "horner"
+   },
+   "Objawy oponowe": {
+    "bez sztywn": "kark"
+   }
+  },
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "migrena",
+    "t": "Dwadzieścia lat migreny w papierach. Częste rzeczy zdarzają się często.",
+    "spr": "Zapytaj, czy ten ból jest taki jak zawsze.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "krwotok_podpajeczynowkowy",
+    "t": "Nowy, silny ból głowy. Krwotok wykluczamy pierwszy, potem się rozmawia.",
+    "spr": "TK głowy, sztywność karku i pytanie, jak szybko narastał ból.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "klasterowy_bol_glowy",
+    "t": "Ból po jednej stronie i oko po tej samej. Klaster też tak potrafi.",
+    "spr": "Zapytaj o napady, przerwy i łzawienie.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "rozwarstwienie_szyjnej",
+    "t": "Jeśli źrenice nie są równe, to nie jest już migrena. W ścianie tętnicy szyjnej biegną włókna do oka.",
+    "spr": "Obejrzyj źrenice w półmroku i zleć angio-TK szyi.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "guz_pancoasta",
+    "t": "Zespół Hornera daje też guz szczytu płuca.",
+    "spr": "RTG klatki. Zapytaj o ból barku i ręki.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "neuroborelioza",
+    "t": "Ból szyi i nerwy czaszkowe. Kleszcza mogła nie zauważyć.",
+    "spr": "Zbadaj kark i zapytaj o inne objawy.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "nerwy"
+   ],
+   "co": [
+    "naczyniowe"
+   ],
+   "pilne": [
+    "natychmiast",
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Źrenica i powieka bez niedowładu. Mózg jeszcze działa, zawodzi cienki nerw po drodze do oka.",
+    "co": "Ten nerw biegnie w ścianie tętnicy. Szum w rytm serca podpowiada resztę.",
+    "pilne": "Ból wyprzedza udar o godziny albo dni. Nie wiesz, które to godziny."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "horner"
+    ],
+    "t": "W dyżurce miga jedna z dwóch lampek nad lustrem. Elektryk mówi, że żarówka jest dobra, tylko kabel przetarł się w ścianie, za rurą.",
+    "m": "Oko jest zdrowe. Powieka jest zdrowa. Przetarł się kabel. Którędy idzie kabel do źrenicy i wzdłuż jakiej rury?"
+   },
+   {
+    "wym": [
+     "masaz",
+     "inny"
+    ],
+    "t": "Kruk odkręca termos jednym szarpnięciem. Coś chrupie, a kawa cieknie między ściankami, choć z zewnątrz termos jest cały.",
+    "m": "Z zewnątrz nic nie widać, a w środku ściana się rozeszła. Co jej szarpnięto dzień przed bólem?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Aneurysms and dissection of arteries (C. Tidy)",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2023-05-10",
+    "url": "https://patient.info/doctor/general-surgery/aneurysms-and-dissection-of-arteries",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Horner's syndrome (T. Hazell)",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2026-03-31",
+    "url": "https://patient.info/doctor/history-examination/horners-syndrome",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Ischemic Stroke",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "udar niedokrwienny",
+   "po": 3,
+   "fx": "nogi",
+   "mon": {
+    "hr": 96,
+    "spo2": 96
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke",
+   "t": "Dorota urywa w pół słowa. Prawy kącik ust opada, prawa ręka leży na kocu jak cudza. Mąż patrzy na ciebie.",
+   "op": [
+    {
+     "t": "Zapisać godzinę, wezwać zespół udarowy, zbadać cukier i od razu na TK z angio",
+     "ok": 1,
+     "wyj": "Osiem minut później Dorota jest na stole tomografu. Zespół zna godzinę początku co do minuty, a od niej zależy całe leczenie."
+    },
+    {
+     "t": "Podać aspirynę, a potem zrobić TK",
+     "ok": -1,
+     "wyj": "Bez TK nie wiesz, czy to nie krwotok. A po aspirynie rozmowa o trombolizie robi się trudniejsza."
+    },
+    {
+     "t": "Poczekać kwadrans, poprzednio samo minęło",
+     "ok": -1,
+     "wyj": "Kwadrans mija. Ręka nie wraca."
+    },
+    {
+     "t": "Posadzić ją i podać coś słodkiego",
+     "ok": 0,
+     "wyj": "Cukier trzeba zmierzyć, a nie zgadywać. Do ust teraz nic."
+    }
+   ],
+   "dalej": "Dorota próbuje coś powiedzieć. Wychodzi jedna sylaba, ciągle ta sama.",
+   "dobrze": "Po leczeniu wraca mowa, potem palce. Teraz trzeba leczyć tętnicę.",
+   "zle": "Zawał objął prawie całą lewą półkulę.",
+   "skutek": "trwale"
+  },
+  "zwloka": {
+   "od": 2,
+   "t": "Lewe oko gaśnie coraz częściej, a Dorota myli słowa.",
+   "smierc": "Skrzeplina z uszkodzonej ściany zamknęła tętnicę. Obrzęku mózgu nie udało się opanować."
+  },
+  "epilog": {
+   "dobry": "Dorota spędza tydzień na oddziale udarowym i ani razu nie traci słowa. Po kilku miesiącach kontrola naczyń wypada dobrze. Powieka zostaje odrobinę niżej. Dorota mówi, że to jej asymetryczna grzywka.",
+   "zly": "Udar zabrał Dorocie sprawną prawą rękę. Uczy się strzyc lewą. Mąż siada na fotelu pierwszy.",
+   "smierc": "Karnet na masaż leży w szufladzie. Zostało w nim dziewięć zabiegów."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_szy",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Pół roku później. Salon fryzjerski, sobota rano."
+     ],
+     [
+      "pacjentka",
+      "Proszę nie ruszać głową, panie docencie. Ja panu nic nie nastawiam, tylko przycinam."
+     ],
+     [
+      "kruk",
+      "Doceniam. Znam panią od tej strony, od której boli."
+     ],
+     [
+      "maz",
+      "Oddałem karnet. Kupiłem jej za to krzesło na kółkach."
+     ],
+     [
+      "pacjentka",
+      "Klientka znowu patrzy mi w oko. Mówię jej, że to pamiątka."
+     ],
+     [
+      "kruk",
+      "Niech pani jej podziękuje. Zauważyła to przed dwoma lekarzami."
+     ],
+     [
+      "pacjentka",
+      "A grzywkę zostawiamy?"
+     ],
+     [
+      "kruk",
+      "Grzywkę zostawiamy. Rezydenci muszą się czegoś bać."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Cztery miesiące później. Korytarz rehabilitacji."
+     ],
+     [
+      "pacjentka",
+      "Lewą… też… się da. Krzywo, ale się da."
+     ],
+     [
+      "maz",
+      "Strzyże mnie co tydzień. Nie mam już z czego."
+     ],
+     [
+      "kruk",
+      "Miała pani jedno oko mniejsze od środy. W papierach było napisane „migrena” i nikt nie podniósł wzroku znad papierów."
+     ],
+     [
+      "maz",
+      "A pan?"
+     ],
+     [
+      "kruk",
+      "Ja podniosłem za późno. Proszę przyjść w sobotę. Mnie też trzeba ostrzyc."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_noc",
+    "fx": "noc",
+    "d": [
+     [
+      "tekst",
+      "Noc. Telefon w gabinecie dzwoni drugi raz."
+     ],
+     [
+      "nowicka",
+      "To ja napisałam „migrena”. Na samej górze, drukowanymi."
+     ],
+     [
+      "kruk",
+      "Przepisała pani. To co innego. Tak się rodzą rozpoznania: ktoś kiedyś napisał, a reszta przepisuje."
+     ],
+     [
+      "nowicka",
+      "Kto dzwoni?"
+     ],
+     [
+      "kruk",
+      "Masażysta. Dzwoni co godzinę i pyta, czy ona się obudziła. Ja odbiorę."
+     ]
+    ]
+   }
+  }
+ },
+ "wer": {
+  "id": "wer",
+  "tytul": "Danie dnia",
+  "sub": "kucharz zatacza się na przystanku, ale w wydechu ma same zera",
+  "dz": "wernicke",
+  "pilne": 1,
+  "poziom": 2,
+  "pacjent": {
+   "n": "Robert Mazurek",
+   "wiek": 45,
+   "img": "er_mid_m"
+  },
+  "intro": "Piątek, noc. Roberta Mazurka (45 lat), kucharza, przywiozła straż miejska. Zataczał się na przystanku i nie umiał powiedzieć, dokąd jedzie. W karcie ktoś wpisał ołówkiem: „pijany, do wytrzeźwienia”.",
+  "kruk": "Kruk nie pochyla się, żeby powąchać. Podnosi pasek od spodni pacjenta i liczy dziurki. Kruk: „Trzy nowe dziurki, zrobione nożem. Ten człowiek nie pije, proszę państwa. Ten człowiek znika.”",
+  "dowody": {
+   "chwieje": {
+    "t": "Zatacza się, nie utrzymuje kierunku",
+    "src": "objaw",
+    "obj": "ataksja",
+    "start": true,
+    "za": [
+     "wernicke",
+     "upojenie_alkoholowe"
+    ]
+   },
+   "splatany": {
+    "t": "Nie wie, dokąd jechał i jaki jest dzień",
+    "src": "objaw",
+    "obj": "splatanie",
+    "start": true,
+    "za": [
+     "wernicke"
+    ],
+    "pr": [
+     "guillain_barre"
+    ]
+   },
+   "pasek": {
+    "t": "W pasku trzy nowe dziurki: szybko schudł",
+    "src": "obserwacja Kruka",
+    "start": true,
+    "za": [
+     "wernicke"
+    ]
+   },
+   "alko": {
+    "t": "Alkoholu w wydechu i we krwi nie wykryto",
+    "src": "badanie krwi",
+    "pr": [
+     "upojenie_alkoholowe"
+    ]
+   },
+   "cukier": {
+    "t": "Cukier we krwi prawidłowy",
+    "src": "badanie krwi",
+    "pr": [
+     "hipoglikemia"
+    ]
+   },
+   "oczoplas": {
+    "t": "Oczopląs przy patrzeniu w bok",
+    "src": "badanie przy łóżku",
+    "obj": "oczoplas",
+    "za": [
+     "wernicke"
+    ],
+    "pr": [
+     "botulizm"
+    ]
+   },
+   "galki": {
+    "t": "Lewe oko nie odwodzi się na zewnątrz, chory widzi podwójnie",
+    "src": "badanie przy łóżku",
+    "obj": "porazenie_galek",
+    "za": [
+     "wernicke"
+    ],
+    "pr": [
+     "upojenie_alkoholowe",
+     "hipoglikemia"
+    ]
+   },
+   "chod": {
+    "t": "Chód powolny, na szerokiej podstawie",
+    "src": "badanie przy łóżku",
+    "obj": "ataksja",
+    "za": [
+     "wernicke"
+    ]
+   },
+   "blizny": {
+    "t": "Na brzuchu pięć małych, świeżych blizn",
+    "src": "badanie przy łóżku",
+    "za": [
+     "wernicke"
+    ]
+   },
+   "operacja": {
+    "t": "Siedem tygodni temu miał operację zmniejszenia żołądka i ukrywał ją przed kolegami",
+    "src": "rozmowa: żona",
+    "za": [
+     "wernicke"
+    ]
+   },
+   "wymioty": {
+    "t": "Od miesiąca wymiotuje prawie po każdym posiłku",
+    "src": "rozmowa: żona",
+    "obj": "objawy_zoladkowe",
+    "za": [
+     "wernicke"
+    ]
+   },
+   "niepije": {
+    "t": "Nie pije alkoholu od lat",
+    "src": "rozmowa: żona",
+    "pr": [
+     "upojenie_alkoholowe",
+     "odstawienie_alkoholu"
+    ]
+   },
+   "witaminy": {
+    "t": "Nie zgłosił się na kontrolę po operacji i nie bierze zaleconych witamin",
+    "src": "rozmowa: chirurg",
+    "za": [
+     "wernicke"
+    ]
+   },
+   "narasta": {
+    "t": "Objawy narastały przez kilka dni, nie nagle",
+    "src": "rozmowa: żona",
+    "za": [
+     "wernicke"
+    ],
+    "pr": [
+     "udar_pnia"
+    ]
+   },
+   "rys": {
+    "t": "Spirala faluje, cyfry zegara ściśnięte, brak wskazówek",
+    "src": "badanie przy łóżku",
+    "obj": "splatanie"
+   },
+   "tk": {
+    "t": "TK głowy: bez krwawienia",
+    "src": "obrazowanie",
+    "pr": [
+     "krwotok_srodmozgowy"
+    ]
+   },
+   "mr": {
+    "t": "MR głowy: symetryczne zmiany w przyśrodkowej części wzgórz",
+    "src": "obrazowanie",
+    "za": [
+     "wernicke"
+    ],
+    "pr": [
+     "udar_pnia"
+    ]
+   },
+   "probka": {
+    "t": "Krew na tiaminę pobrana przed leczeniem, wynik za kilka dni",
+    "src": "badanie krwi"
+   }
+  },
+  "osoby": {
+   "pacjent": {
+    "n": "Robert Mazurek",
+    "rola": "pacjent, 45 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Stolik czwarty czeka. Kto wziął moje noże? Proszę pana, tu nie wolno wchodzić, tu jest kuchnia.",
+      "op": [
+       {
+        "t": "Panie Robercie, gdzie pan jest?",
+        "do": "gdzie"
+       },
+       {
+        "t": "Co pan dziś jadł?",
+        "do": "jadl"
+       },
+       {
+        "t": "Czy coś pana boli albo przeszkadza?",
+        "do": "widzi"
+       }
+      ]
+     },
+     "gdzie": {
+      "t": "Na zmianie. Jest wtorek, danie dnia. Nie. Przystanek. Ja jechałem na przystanek.",
+      "op": [
+       {
+        "t": "Dobrze. Jeszcze jedno pytanie.",
+        "do": "s"
+       }
+      ]
+     },
+     "jadl": {
+      "t": "Próbowałem sosu. Kucharz zawsze próbuje. Potem… potem idę na zaplecze. Nikomu nie mówić.",
+      "op": [
+       {
+        "t": "Dobrze. Jeszcze jedno pytanie.",
+        "do": "s"
+       }
+      ]
+     },
+     "widzi": {
+      "t": "Pan jest dwa razy. Jak zamknę jedno oko, to pan jest raz. Tak jest lepiej.",
+      "op": [
+       {
+        "t": "Dobrze. Jeszcze jedno pytanie.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "blizny": {
+      "t": "To? To od kuchni. Od kuchni człowiek ma różne blizny."
+     },
+     "pasek": {
+      "t": "Schudłem. Wreszcie schudłem. Wszyscy mówią, że świetnie wyglądam."
+     }
+    },
+    "domysl": "Trzeba dosolić. Zawsze trzeba dosolić."
+   },
+   "zona": {
+    "n": "Izabela Mazurek",
+    "rola": "żona, 43 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Pijany? Kto to napisał? Proszę to skreślić. Teraz, przy mnie.",
+      "op": [
+       {
+        "t": "Czy mąż pije alkohol?",
+        "do": "pije"
+       },
+       {
+        "t": "Od kiedy jest taki chwiejny?",
+        "do": "kiedy"
+       },
+       {
+        "t": "Czy chorował ostatnio albo miał operację?",
+        "do": "operacja"
+       },
+       {
+        "t": "Jak je w ostatnich tygodniach?",
+        "do": "je"
+       }
+      ]
+     },
+     "pije": {
+      "t": "Jego ojciec pił. Robert od dwudziestu lat nie wziął do ust nawet wina do sosu. Każe próbować innym.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "niepije"
+     },
+     "kiedy": {
+      "t": "Od wtorku. Najpierw mówił, że mu się dwoi, potem zaczął się obijać o futryny. Z dnia na dzień gorzej.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "narasta"
+     },
+     "operacja": {
+      "t": "Nie. To znaczy… był w sanatorium. Dwa tygodnie. Proszę o to nie pytać, obiecałam mu.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "je": {
+      "t": "Mało. Schudł, wszyscy go chwalą. (ciszej) Ale ja słyszę, co się dzieje w łazience po każdym obiedzie. Od miesiąca.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "wymioty"
+     }
+    },
+    "przedstaw": {
+     "blizny": {
+      "t": "No dobrze. Nie było sanatorium. Miał operację żołądka, siedem tygodni temu, prywatnie. Wstydził się. Kucharz, który nie może jeść. Kazał mi przysiąc, że nikomu nie powiem.",
+      "daje": "operacja"
+     },
+     "pasek": {
+      "t": "On był z tych dziurek taki dumny. Miał operację, panie doktorze. Zmniejszenie żołądka. Nie mówcie w restauracji.",
+      "daje": "operacja"
+     },
+     "alko": {
+      "t": "Zero. Oprawię to sobie i zaniosę na komendę."
+     }
+    },
+    "domysl": "Na pewno nie wódka. Wszystko, tylko nie wódka."
+   },
+   "chirurg": {
+    "n": "dr Lena Orłowska",
+    "rola": "chirurg bariatryczny (telefon)",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Orłowska, słucham. Mazurek? Tak, pamiętam. Zabieg bez powikłań. Dlaczego pan dzwoni w nocy?",
+      "op": [
+       {
+        "t": "Czy był na kontroli?",
+        "do": "kontrola"
+       },
+       {
+        "t": "Czego się pani boi po takiej operacji, gdy chory wymiotuje?",
+        "do": "boi"
+       }
+      ]
+     },
+     "kontrola": {
+      "t": "Nie przyszedł. Dzwoniliśmy dwa razy, mówił, że świetnie się czuje i nie ma czasu. Witaminy miał brać codziennie. Rozumiem, że nie bierze.",
+      "op": [
+       {
+        "t": "Jeszcze jedno pytanie.",
+        "do": "s"
+       }
+      ],
+      "daje": "witaminy"
+     },
+     "boi": {
+      "t": "Zwężenia zespolenia. I niedoborów. Przy długich wymiotach tiamina kończy się pierwsza, a mózg bez niej nie umie spalać cukru.",
+      "op": [
+       {
+        "t": "Jeszcze jedno pytanie.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "wymioty": {
+      "t": "Od miesiąca? I nikt do mnie nie zadzwonił? Podajcie mu tiaminę, zanim odłożę słuchawkę. Nie po badaniach. Teraz."
+     },
+     "galki": {
+      "t": "Oczy, chód i splątanie po operacji żołądka. Doktorze, pan już wie. Niech pan nie czeka na mnie."
+     },
+     "operacja": {
+      "t": "Tak, to moja operacja. Na kontrolę nie przyszedł, a witaminy, jak widać, zostały w szufladzie.",
+      "daje": "witaminy"
+     }
+    },
+    "domysl": "Bez zbadania chorego nie zgaduję. Ale proszę zapytać, czy wymiotuje."
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Sobota. Robert śpi coraz głębiej i trudniej go dobudzić. Żona pyta, na co czekamy.",
+    "daje": [
+     "narasta"
+    ]
+   }
+  },
+  "zlecenia": {
+   "alko": {
+    "n": "Alkohol we krwi i badania toksykologiczne",
+    "h": 1,
+    "t": "Alkoholu i innych substancji nie wykryto.",
+    "daje": "alko"
+   },
+   "cukier": {
+    "n": "Cukier we krwi z palca",
+    "h": 1,
+    "t": "Prawidłowy.",
+    "daje": "cukier"
+   },
+   "probka": {
+    "n": "Tiamina w pełnej krwi",
+    "h": 1,
+    "t": "Próbka pobrana. Wynik będzie za kilka dni i nie wolno na niego czekać z leczeniem.",
+    "daje": "probka"
+   },
+   "tk": {
+    "n": "TK głowy",
+    "h": 1,
+    "t": "Bez krwawienia. Prawidłowe TK nie wyklucza choroby.",
+    "daje": "tk",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ax_normal",
+     "tk": 1
+    }
+   },
+   "mr": {
+    "n": "MR głowy",
+    "h": 3,
+    "t": "Symetryczne zmiany w przyśrodkowej części wzgórz, przy trzeciej komorze. Pasuje, ale rozpoznanie i tak jest kliniczne.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_wernicke",
+     "w": [
+      64,
+      66,
+      13
+     ]
+    }
+   },
+   "glukoza": {
+    "n": "Całonocna kroplówka z glukozą na wzmocnienie",
+    "h": 2,
+    "t": "Pielęgniarka pyta, czy najpierw nie podać tiaminy.",
+    "szkoda": 2,
+    "ryz": {
+     "id": "glukoza_przed",
+     "fx": "zapasc",
+     "t": "Rano Robert już nie odpowiada na pytania. Długi wlew glukozy zużył resztkę tiaminy, której i tak prawie nie miał."
+    }
+   }
+  },
+  "leczenie": [
+   {
+    "id": "tiamina",
+    "t": "Tiamina dożylnie natychmiast, bez czekania na wyniki",
+    "ok": 1,
+    "wyj": "Objawy oczne zwykle zaczynają ustępować w ciągu doby. To jednocześnie leczenie i najlepszy test."
+   },
+   {
+    "id": "magnez",
+    "t": "Pozostałe witaminy z grupy B, magnez, nawodnienie i elektrolity",
+    "ok": 1,
+    "wyj": "Bez magnezu tiamina nie działa jak trzeba."
+   },
+   {
+    "id": "chirurgia",
+    "t": "Kontrola u chirurga i tiamina także po wypisie",
+    "ok": 1,
+    "wyj": "Trzeba znaleźć przyczynę wymiotów. Po operacji żołądka tiaminę podaje się jeszcze przez pół roku."
+   },
+   {
+    "id": "glukoza1",
+    "t": "Najpierw glukoza dożylnie, tiamina jutro",
+    "ok": -1,
+    "wyj": "U niedożywionego tiamina idzie przed glukozą. Przedłużony wlew glukozy może wywołać albo pogorszyć chorobę."
+   },
+   {
+    "id": "czekac",
+    "t": "Zaczekać na wynik tiaminy i opis rezonansu",
+    "ok": -1,
+    "wyj": "Nie ma badania, które rozstrzyga. Rozpoznanie jest kliniczne, a czas kosztuje pamięć.",
+    "smierc": "Wynik przyszedł w środę. Tiamina była niska, tak jak wszyscy podejrzewali. Robert nie obudził się od poniedziałku."
+   },
+   {
+    "id": "izba",
+    "t": "Wypisać do izby wytrzeźwień",
+    "ok": -1,
+    "wyj": "W wydechu zero, a oko się nie odwodzi. To nie jest pijany człowiek.",
+    "smierc": "W izbie wytrzeźwień pozwolono mu się wyspać. Nikt nie próbował go obudzić aż do południa."
+   }
+  ],
+  "wymaga": [
+   "galki",
+   "wymioty"
+  ],
+  "bed": {
+   "oczy": {
+    "oczoplas": "poziomy",
+    "porazenie": {
+     "oko": "L",
+     "kier": "bok"
+    }
+   },
+   "mozdzek": {
+    "chod": "ataktyczny"
+   },
+   "rys": {
+    "sp": {
+     "seed": 29,
+     "atak": 0.8
+    },
+    "zg": {
+     "uklad": "sciesk",
+     "wsk": "brak",
+     "kolo": 0.8
+    },
+    "op": "Spirala faluje szeroko, zwoje się krzyżują. Zegar z krzywą tarczą, cyfry ściśnięte, bez wskazówek."
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Myśli, że jest w kuchni. Dnia nie zna, po chwili pyta o to samo. Oddech bez zapachu alkoholu.",
+    "daje": "splatany"
+   },
+   "reka:brzuch": {
+    "t": "Brzuch miękki. Pięć małych, różowych blizn, jeszcze świeżych. Skóra wisi, jakby była uszyta na kogoś większego.",
+    "daje": "blizny"
+   },
+   "reka:dlonP": "Siła prawidłowa, ręka lekko drży.",
+   "reka:dlonL": "Siła prawidłowa, ręka lekko drży.",
+   "mlotek:kolanoP": "Odruchy kolanowe osłabione, symetryczne.",
+   "mlotek:kolanoL": "Odruchy kolanowe osłabione, symetryczne.",
+   "steto:klatka": "Serce miarowe, przyspieszone. Płuca czyste."
+  },
+  "bedmap": {
+   "Ruchy gałek": {
+    "oczopląs poziomy": "oczoplas",
+    "nie odwodzi": "galki"
+   },
+   "Chód": {
+    "szerokiej podstawie": "chod",
+    "ataktyczny": "chod"
+   },
+   "Spirala i zegar": "rys"
+  },
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "hipoglikemia",
+    "t": "Splątany i chwiejny. Cukier z palca, zanim zdejmę kurtkę.",
+    "spr": "Cukier we krwi.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "upojenie_alkoholowe",
+    "t": "Straż miejska widziała, jak się zatacza. Dajmy mu się wyspać.",
+    "spr": "Alkohol we krwi. I spójrz mu w oczy, zanim go odeślesz.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "guillain_barre",
+    "t": "Podwójne widzenie i chwiejny chód. Odmiana zespołu Guillaina-Barrégo tak się zaczyna.",
+    "spr": "Sprawdź, czy przytomność jest naprawdę prawidłowa.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "wernicke",
+    "t": "Splątanie, oczy i chód. Zapytałabym, co je i czy to w nim zostaje.",
+    "spr": "Zbadaj ruchy gałek ocznych i zapytaj o wymioty.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "udar_pnia",
+    "t": "Oczy i chód to także pień mózgu.",
+    "spr": "Zapytaj, czy przyszło nagle.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "botulizm",
+    "t": "Kucharz, który próbuje wszystkiego. Konserwy też.",
+    "spr": "Oczopląs i splątanie do tego nie pasują. Sprawdź.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg",
+    "pien"
+   ],
+   "co": [
+    "toksyna"
+   ],
+   "pilne": [
+    "natychmiast"
+   ],
+   "wsk": {
+    "gdzie": "Oczopląs, porażone oko i splątanie: okolica trzeciej komory i pień.",
+    "co": "Nie zakażenie i nie zator. Komórkom czegoś brakuje do spalania cukru.",
+    "pilne": "Lek jest w każdej apteczce oddziału, a każda godzina kosztuje pamięć."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "blizny"
+    ],
+    "t": "Kruk wkłada monetę do automatu z batonikami. Baton się zawiesza za szybą: widać go, ale nie spada.",
+    "m": "On je. Tylko że nic nie dochodzi. Człowiek może głodować przy pełnym talerzu, jeśli zmieniono mu drogę."
+   },
+   {
+    "wym": [
+     "galki",
+     "chwieje"
+    ],
+    "t": "Salowa podgrzewa zupę na kuchence w dyżurce. Gaz odkręcony na pełno, płomień i tak gaśnie.",
+    "m": "Paliwo jest, a ogień gaśnie. Dołożenie paliwa nic nie da. Czego brakuje w palniku?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Wernicke Encephalopathy (M. Khan, A. Semaan)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/wernicke-encephalopathy",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Thiamine Deficiency",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/thiamin-deficiency",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Metabolic and Bariatric Surgery",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/nutritional-disorders/obesity-and-the-metabolic-syndrome/metabolic-and-bariatric-surgery",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Syncope",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2024-08",
+    "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/syncope",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "omdlenie przy wstawaniu",
+   "po": 3,
+   "fx": "zapasc",
+   "mon": {
+    "hr": 64,
+    "spo2": 95
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/syncope",
+   "t": "Robert wstaje „do stolika czwartego”, robi dwa kroki, blednie i osuwa się po ścianie. Skóra chłodna, ciśnienie ledwo oznaczalne.",
+   "op": [
+    {
+     "t": "Położyć płasko, unieść nogi, sprawdzić tętno i cukier, podłączyć płyny",
+     "ok": 1,
+     "wyj": "Po chwili otwiera oczy i pyta, kto pilnuje sosu. Ciśnienie wraca."
+    },
+    {
+     "t": "Posadzić na krześle i podać wodę",
+     "ok": -1,
+     "wyj": "Na siedząco mózg dalej nie dostaje krwi. Głowa opada mu na pierś."
+    },
+    {
+     "t": "Podnieść go we dwóch i odprowadzić do łóżka",
+     "ok": -1,
+     "wyj": "Po trzecim kroku w pionie pojawiają się drgawki."
+    },
+    {
+     "t": "Poklepać po twarzy i wołać po imieniu",
+     "ok": 0,
+     "wyj": "Słyszy, ale nie ma siły odpowiedzieć."
+    }
+   ],
+   "dalej": "Leży skulony pod ścianą, usta białe.",
+   "dobrze": "Leży i mówi. Od teraz wstaje tylko z kimś. Układ autonomiczny też jest chory.",
+   "zle": "Upadł drugi raz, tym razem głową o próg."
+  },
+  "zwloka": {
+   "od": 2,
+   "t": "Robert przysypia w pół zdania, a ciała nie da się rozgrzać kocami.",
+   "smierc": "Bez tiaminy osłupienie przeszło w śpiączkę."
+  },
+  "epilog": {
+   "dobry": "Po dobie Robert odwodzi lewe oko. Po tygodniu idzie prosto, po miesiącu pamięta wszystkie stoliki. Chirurg poszerza zwężone zespolenie. W szufladzie z nożami leży teraz pudełko z witaminami.",
+   "zly": "Robert chodzi i widzi dobrze. Przepisy sprzed lat zna na pamięć, ale nie pamięta, co ugotował rano. Żona zapisuje mu to na kartkach. To zespół Korsakowa.",
+   "smierc": "W restauracji jeden stolik stoi pusty przez cały tydzień. Czwarty."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_wer",
+    "fx": "lampa",
+    "d": [
+     [
+      "tekst",
+      "Trzy miesiące później. Kuchnia restauracji, po zamknięciu."
+     ],
+     [
+      "pacjent",
+      "Łyżeczka. Tyle teraz jem naraz. Ale czuję każdy smak osobno."
+     ],
+     [
+      "zona",
+      "Powiedział wszystkim o operacji. Kelner się przyznał, że miał taką samą."
+     ],
+     [
+      "pacjent",
+      "Danie dnia dla pana docenta. Mała porcja."
+     ],
+     [
+      "kruk",
+      "U nas w stołówce to duża."
+     ],
+     [
+      "zona",
+      "A ta karta, na której było napisane „pijany”?"
+     ],
+     [
+      "kruk",
+      "Wisi w dyżurce. Zieliński musi ją przeczytać na głos, zanim kogokolwiek odeśle."
+     ],
+     [
+      "pacjent",
+      "I co, brakuje czegoś?"
+     ],
+     [
+      "kruk",
+      "Nie. Pierwszy raz od dawna niczego nie brakuje."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Cztery miesiące później. Korytarz poradni."
+     ],
+     [
+      "pacjent",
+      "Dzień dobry. My się znamy?"
+     ],
+     [
+      "kruk",
+      "Trochę. Lubi pan dosolić."
+     ],
+     [
+      "zona",
+      "Pyta mnie o to co rano. Kto to był ten pan w fartuchu."
+     ],
+     [
+      "kruk",
+      "Oczy wróciły w dobę. Pamięć stała w kolejce za badaniami, na które nie trzeba było czekać."
+     ],
+     [
+      "zona",
+      "Mam mu coś zapisać na kartce?"
+     ],
+     [
+      "kruk",
+      "Że jest trzeźwy od dwudziestu lat. To niech pamięta."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_noc",
+    "fx": "noc",
+    "d": [
+     [
+      "tekst",
+      "Noc. Na biurku karta z ołówkowym dopiskiem."
+     ],
+     [
+      "zielinski",
+      "Powiedziałem: dajmy mu się wyspać."
+     ],
+     [
+      "kruk",
+      "Słyszałem. Nie zaprotestowałem dość głośno."
+     ],
+     [
+      "zielinski",
+      "To była jedna ampułka. Mieliśmy ją w szufladzie."
+     ],
+     [
+      "kruk",
+      "Proszę wziąć gumkę i zetrzeć to słowo z karty. Potem pójdzie pan do żony i powie jej, że mąż był trzeźwy. Ona musi to usłyszeć od pana."
+     ]
+    ]
+   }
+  }
  }
 };

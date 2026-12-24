@@ -148,6 +148,12 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 3. Obsada: `tools/glosy_obsada.json`, każda postać ma własny głos. Rodzime polskie głosy, bez podrabiania prawdziwych osób. Dźwięk czysty, tylko z wyrównaną głośnością (decyzja Jana).
 4. Klucz tylko w zmiennej `ELEVENLABS_API_KEY`, nigdy w grze ani w repo. Oryginały w `art/raw/glosy/`, poza repo.
 
+### Etap 22: kolejne przypadki detektywa (od 2026-12-24)
+1. Gotowe: `wil` (choroba Wilsona), `szy` (rozwarstwienie tętnicy szyjnej), `wer` (encefalopatia Wernickego).
+2. Zostały z tabeli w `docs/TRYB-DETEKTYWA.md`: neuroborelioza (2), KZM (3), zakrzepica zatok (7), neurokiła (11), hipoglikemia przy insulinoma (16), neurocysticerkoza (17), *Ophidascaris robertsi* (19).
+3. Klucze w `bedmap` muszą pasować do tekstu, który silnik naprawdę zapisuje (np. źrenice: „zespół Hornera L”). Sprawdza to dopiero przejście przypadku w przeglądarce, `check_data.py` tego nie widzi.
+4. Grafiki: surowe pliki do `art/raw/e22/`, potem `python tools/grafiki_e22.py` (paleta, manifest, `ARTN`, `HDART`, schematyczne skany). Nowa izba przyjęć wymaga wpisu w `ZOOMHD`.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
