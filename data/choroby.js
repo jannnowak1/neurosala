@@ -246,6 +246,50 @@ window.CHOROBY = [
     "aktualizacja": "2025-04",
     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/carbon-monoxide-poisoning",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Electroencephalography",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-06",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electroencephalography-eeg",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Splątanie widać w planowaniu zegara, nie w kresce. Po leczeniu powtórz rysunek i porównaj.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 5,
+       "drz": 0.12
+      },
+      "zg": {
+       "uklad": "sciesk",
+       "wsk": "zle",
+       "kolo": 0.4
+      },
+      "op": "Spirala prawie prawidłowa. W zegarze cyfry ściśnięte, wskazówki pokazują dziesiątkę i jedenastkę zamiast godziny 11:10."
+     }
+    }
+   },
+   {
+    "b": "eeg",
+    "t": "Wolne, wysokie fale towarzyszą encefalopatii i zaburzeniom przytomności. Nie wskazują przyczyny: rozstrzyga karboksyhemoglobina.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electroencephalography-eeg",
+    "obraz": {
+     "typ": "eeg",
+     "k": "wolne"
+    }
    }
   ]
  },
@@ -353,6 +397,50 @@ window.CHOROBY = [
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/infectious-diseases/spirochetes/lyme-disease",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Overview of Meningitis",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Porażenie nerwu twarzowego nie psuje rysunku: przy zapaleniu opon bez zajęcia mózgu obie próby wypadają dobrze.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 11
+      },
+      "zg": {
+       "kolo": 0.15
+      },
+      "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
+     }
+    }
+   },
+   {
+    "b": "opony",
+    "t": "Sztywność karku wskazuje na zajęcie opon. Ujemny Kernig i Brudziński niczego nie wykluczają: Kernig jest najmniej czuły.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis",
+    "bed": {
+     "opony": {
+      "kark": 1,
+      "kernig": 0,
+      "brudz": 0
+     }
+    }
    }
   ]
  },
@@ -463,6 +551,54 @@ window.CHOROBY = [
     "aktualizacja": "2026-08",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/encephalitis",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Overview of Meningitis",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Zapalenie mózgu z zaburzeniem uwagi: chory zaczyna i porzuca zadanie.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 17,
+       "atak": 0.35,
+       "drz": 0.25
+      },
+      "zg": {
+       "uklad": "polowa",
+       "wsk": "brak",
+       "kolo": 0.7
+      },
+      "op": "Spirala chwiejna. Zegar niedokończony: brakuje połowy cyfr i wskazówek."
+     }
+    }
+   },
+   {
+    "b": "opony",
+    "t": "Zapalenie opon: kark sztywny, bolesne prostowanie kolana, odruchowe zgięcie nóg przy przyginaniu głowy.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis",
+    "bed": {
+     "opony": {
+      "kark": 1,
+      "kernig": 1,
+      "brudz": 1
+     }
+    }
    }
   ]
  },
@@ -572,6 +708,50 @@ window.CHOROBY = [
     "aktualizacja": "2026-08",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/encephalitis",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Electroencephalography",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-06",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electroencephalography-eeg",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Pobudzenie i zaburzenia pamięci rozbijają plan rysunku. Rysunek jest schematem, nie obrazem swoistym dla tej choroby.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 23,
+       "atak": 0.55
+      },
+      "zg": {
+       "uklad": "poza",
+       "wsk": "zle",
+       "kolo": 1
+      },
+      "op": "Spirala traci kształt. Cyfry zegara rozrzucone, część poza tarczą."
+     }
+    }
+   },
+   {
+    "b": "eeg",
+    "t": "Zwolnienie zapisu towarzyszy encefalopatii, a ostre fale są nieswoiste. EEG nie rozpoznaje tej choroby: robią to przeciwciała.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electroencephalography-eeg",
+    "obraz": {
+     "typ": "eeg",
+     "k": "ostre"
+    }
    }
   ]
  },
@@ -665,6 +845,44 @@ window.CHOROBY = [
     "aktualizacja": "2026-11",
     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/wernicke-encephalopathy",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Niezborność rozchwiewa kreskę, a splątanie psuje zegar.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 29,
+       "atak": 0.8
+      },
+      "zg": {
+       "uklad": "sciesk",
+       "wsk": "brak",
+       "kolo": 0.8
+      },
+      "op": "Spirala faluje szeroko, zwoje się krzyżują. Zegar z krzywą tarczą, cyfry ściśnięte, bez wskazówek."
+     }
+    }
+   },
+   {
+    "b": "chod",
+    "t": "Chód na szerokiej podstawie, powolny, krótkimi krokami.",
+    "zrodlo": "https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/wernicke-encephalopathy",
+    "bed": {
+     "mozdzek": {
+      "chod": "ataktyczny"
+     }
+    }
    }
   ]
  },
@@ -779,6 +997,50 @@ window.CHOROBY = [
     "aktualizacja": "2025-05",
     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/mineral-deficiency-and-toxicity/wilson-disease",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Tremor",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/tremor",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Drżenie widać w kresce, a układ cyfr jest dobry. U młodej osoby z drżeniem zbadaj miedź i rogówkę.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/tremor",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 31,
+       "drz": 0.95
+      },
+      "zg": {
+       "drz": 0.9,
+       "kolo": 0.3
+      },
+      "op": "Spirala cała w regularnych ząbkach: wyraźne drżenie. Zegar rozplanowany dobrze, ale kreska drży."
+     }
+    }
+   },
+   {
+    "b": "woda",
+    "t": "Zaburzenia połykania i ślinienie się należą do obrazu neurologicznej postaci choroby.",
+    "zrodlo": "https://www.msdmanuals.com/professional/nutritional-disorders/mineral-deficiency-and-toxicity/wilson-disease",
+    "bed": {
+     "polyk": {
+      "typ": "kaszel"
+     }
+    }
    }
   ]
  },
@@ -885,6 +1147,60 @@ window.CHOROBY = [
     "aktualizacja": "2024-12-23",
     "url": "https://patient.info/doctor/neurology/intracranial-venous-thrombosis",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Aphasia",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Zależy od miejsca zawału żylnego: ognisko w półkuli może zabrać połowę pola widzenia albo uwagi.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 37
+      },
+      "zg": {
+       "uklad": "polowa",
+       "wsk": "dobre",
+       "kolo": 0.2
+      },
+      "op": "Spirala prawidłowa. W zegarze brakuje cyfr po jednej stronie."
+     }
+    }
+   },
+   {
+    "b": "karty",
+    "t": "Afazja bywa objawem ogniskowym zakrzepicy. Przy nazywaniu chory opisuje przedmiot zamiast podać nazwę.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia",
+    "bed": {
+     "mowa": {
+      "afazja": "nazywanie"
+     }
+    }
+   },
+   {
+    "b": "pole",
+    "t": "Niedowidzenie połowicze: ta sama strona pola w obu oczach.",
+    "zrodlo": "https://patient.info/doctor/neurology/intracranial-venous-thrombosis",
+    "bed": {
+     "pole": {
+      "typ": "polowicze_P"
+     }
+    }
    }
   ]
  },
@@ -982,6 +1298,32 @@ window.CHOROBY = [
     "aktualizacja": "2026-03-31",
     "url": "https://patient.info/doctor/history-examination/horners-syndrome",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Bez udaru rysunki są prawidłowe.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 41,
+       "drz": 0.04
+      },
+      "zg": {
+       "kolo": 0.25
+      },
+      "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
+     }
+    }
    }
   ]
  },
@@ -1074,6 +1416,95 @@ window.CHOROBY = [
     "aktualizacja": "2026-05",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Myasthenia Gravis",
+    "wydawca": "Patient.info (Professional)",
+    "aktualizacja": "2022-09",
+    "url": "https://patient.info/doctor/neurology/myasthenia-gravis-pro",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Electromyography and Nerve Conduction Studies",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-06",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electromyography-emg-and-nerve-conduction-studies",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Ręka się męczy, a myślenie jest sprawne. Po odpoczynku kreska wraca.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 43,
+       "slab": 0.55,
+       "mala": 0.15
+      },
+      "zg": {
+       "kolo": 0.1,
+       "wsk": "dobre"
+      },
+      "op": "Spirala zaczyna się równo, potem kreska słabnie i przerywa się. Zegar rozplanowany prawidłowo."
+     }
+    }
+   },
+   {
+    "b": "licz",
+    "t": "Liczenie do 50: głos stopniowo cichnie. Pojemność życiową mierz wielokrotnie, bo wyprzedza niewydolność oddechową.",
+    "zrodlo": "https://patient.info/doctor/neurology/myasthenia-gravis-pro",
+    "bed": {
+     "odd": {
+      "glos": 1,
+      "vc": "ok"
+     }
+    }
+   },
+   {
+    "b": "woda",
+    "t": "Połykanie też się męczy: pierwsze łyki dobre, kolejne z kaszlem.",
+    "zrodlo": "https://patient.info/doctor/neurology/myasthenia-gravis-pro",
+    "bed": {
+     "polyk": {
+      "typ": "meczliwy"
+     }
+    }
+   },
+   {
+    "b": "emg",
+    "t": "Stymulacja 2–3 Hz: odpowiedź maleje o ponad 10%.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electromyography-emg-and-nerve-conduction-studies",
+    "n": "EMG: próba męczliwości",
+    "obraz": {
+     "typ": "emg",
+     "k": "spadek"
+    }
+   },
+   {
+    "b": "skan",
+    "t": "Po rozpoznaniu szuka się grasiczaka: zmiana w śródpiersiu przednim, za mostkiem.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis",
+    "n": "TK klatki: grasiczak",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ct_thymoma",
+     "w": [
+      58,
+      34,
+      13
+     ],
+     "tk": 1
+    }
    }
   ]
  },
@@ -1181,6 +1612,64 @@ window.CHOROBY = [
     "aktualizacja": "2026-06",
     "url": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Chory jest przytomny i planuje dobrze; słabną mięśnie, nie myślenie.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 47,
+       "mala": 0.45,
+       "slab": 0.3
+      },
+      "zg": {
+       "kolo": 0.15
+      },
+      "op": "Spirala mała, kreska słaba. Zegar rozplanowany prawidłowo."
+     }
+    }
+   },
+   {
+    "b": "licz",
+    "t": "Głos słaby od początku, pojemność życiowa spada. Pomiar powtarza się seryjnie.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism",
+    "bed": {
+     "odd": {
+      "glos": 1,
+      "vc": "niska"
+     }
+    }
+   },
+   {
+    "b": "woda",
+    "t": "Zaburzenia połykania grożą zachłyśnięciem.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism",
+    "bed": {
+     "polyk": {
+      "typ": "kaszel"
+     }
+    }
+   },
+   {
+    "b": "emg",
+    "t": "Przy szybkiej stymulacji odpowiedź rośnie, odwrotnie niż w miastenii.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism",
+    "n": "EMG: szybka stymulacja",
+    "obraz": {
+     "typ": "emg",
+     "k": "wzrost"
+    }
    }
   ]
  },
@@ -1319,6 +1808,67 @@ window.CHOROBY = [
     "aktualizacja": "2025-08",
     "url": "https://www.msdmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Porażenie postępujące: otępienie i drżenie naraz.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 53,
+       "drz": 0.45
+      },
+      "zg": {
+       "uklad": "powtorz",
+       "wsk": "zle",
+       "kolo": 0.5
+      },
+      "op": "Spirala drżąca. W zegarze powtarzają się te same cyfry, wskazówki ustawione błędnie."
+     }
+    }
+   },
+   {
+    "b": "romberg",
+    "t": "Wiąd rdzenia: utrata czucia głębokiego, z zamkniętymi oczami chory się chwieje.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis",
+    "bed": {
+     "mozdzek": {
+      "romberg": true
+     }
+    }
+   },
+   {
+    "b": "skokowy",
+    "t": "W wiądzie rdzenia odruchy w nogach są zniesione.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis",
+    "bed": {
+     "odr": {
+      "sko": {
+       "P": 0,
+       "L": 0
+      }
+     }
+    }
+   },
+   {
+    "b": "usg",
+    "t": "Wiąd rdzenia może dać zatrzymanie albo nietrzymanie moczu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis",
+    "bed": {
+     "pech": {
+      "zaleg": 1
+     }
+    }
    }
   ]
  },
@@ -1394,6 +1944,76 @@ window.CHOROBY = [
     "aktualizacja": "2025-12",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Najwcześniej psują się planowanie i uwaga, pamięć później.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 59,
+       "mala": 0.2
+      },
+      "zg": {
+       "uklad": "sciesk",
+       "wsk": "zle",
+       "kolo": 0.2
+      },
+      "op": "Spirala płynna. W zegarze cyfry kończą się w dwóch trzecich tarczy, wskazówki pokazują dziesiątkę i jedenastkę."
+     }
+    }
+   },
+   {
+    "b": "chod",
+    "t": "Chód magnetyczny: stopy jakby przyklejone do podłogi.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus",
+    "bed": {
+     "mozdzek": {
+      "chod": "magnetyczny"
+     }
+    }
+   },
+   {
+    "b": "plyn",
+    "t": "Płyn przejrzysty i bezbarwny. Liczy się to, czy chód poprawi się po upuście.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "obraz": {
+     "typ": "plyn",
+     "k": "przejrzysty"
+    }
+   },
+   {
+    "b": "skan",
+    "t": "Komory poszerzone nieproporcjonalnie do zaniku kory.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus",
+    "n": "TK głowy: komory",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ax_hydro",
+     "w": [
+      64,
+      50,
+      20
+     ],
+     "tk": 1
+    }
    }
   ]
  },
@@ -1483,6 +2103,70 @@ window.CHOROBY = [
     "aktualizacja": "2025-12",
     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/generalized-hypopituitarism",
     "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Rysunek jest dobry, ale chory szuka brzegów kartki: ma ubytki pola po bokach.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 61,
+       "drz": 0.08
+      },
+      "zg": {
+       "kolo": 0.35
+      },
+      "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze. Rysuje, kręcąc głową, żeby objąć wzrokiem całą kartkę."
+     }
+    }
+   },
+   {
+    "b": "pole",
+    "t": "Guz uciska skrzyżowanie wzrokowe: ubytki w skroniowych częściach pola obu oczu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/generalized-hypopituitarism",
+    "bed": {
+     "pole": {
+      "typ": "skroniowe"
+     }
+    }
+   },
+   {
+    "b": "opony",
+    "t": "Sztywny kark i gorączka naśladują zapalenie opon.",
+    "zrodlo": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/generalized-hypopituitarism",
+    "bed": {
+     "opony": {
+      "kark": 1,
+      "kernig": 1,
+      "brudz": 0
+     }
+    }
+   },
+   {
+    "b": "plyn",
+    "t": "Krew równo we wszystkich probówkach to krwawienie, a nie nakłucie krwawe. Płyn nie odróżni apopleksji od pękniętego tętniaka: potrzebne są obrazy.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "obraz": {
+     "typ": "plyn",
+     "k": "krwisty"
+    }
    }
   ]
  },
@@ -1534,6 +2218,31 @@ window.CHOROBY = [
     "aktualizacja": "2024-11",
     "url": "https://patient.info/doctor/trigeminal-neuralgia-pro",
     "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Badanie między napadami jest prawidłowe. Zaburzenia każą szukać innej przyczyny.",
+    "zrodlo": "https://patient.info/doctor/trigeminal-neuralgia-pro",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 67
+      },
+      "zg": {
+       "kolo": 0.05
+      },
+      "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
+     }
+    }
    }
   ]
  },
@@ -1614,6 +2323,62 @@ window.CHOROBY = [
     "aktualizacja": "2026-10",
     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbosacral-radiculopathy",
     "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Cauda Equina Syndrome",
+    "wydawca": "British Association of Urological Surgeons",
+    "aktualizacja": "",
+    "url": "https://www.baus.org.uk/trainees/cauda_equina_syndrome.aspx",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Uszkodzenie leży poniżej rdzenia: ręce i myślenie są sprawne.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 71,
+       "drz": 0.02
+      },
+      "zg": {
+       "kolo": 0.12
+      },
+      "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
+     }
+    }
+   },
+   {
+    "b": "skokowy",
+    "t": "Ucisk korzeni S1 znosi odruch skokowy. Odruchy wzmożone przemawiają przeciw ogonowi końskiemu.",
+    "zrodlo": "https://patient.info/doctor/history-examination/cauda-equina-syndrome-pro",
+    "bed": {
+     "odr": {
+      "sko": {
+       "P": 0,
+       "L": 0
+      }
+     }
+    }
+   },
+   {
+    "b": "usg",
+    "t": "Zaleganie ponad 200 ml zwiększa prawdopodobieństwo, ale mniejsze nie wyklucza zespołu.",
+    "zrodlo": "https://www.baus.org.uk/trainees/cauda_equina_syndrome.aspx",
+    "bed": {
+     "pech": {
+      "zaleg": 1
+     }
+    }
    }
   ]
  },
@@ -1707,6 +2472,87 @@ window.CHOROBY = [
     "aktualizacja": "2026-11",
     "url": "https://www.cdc.gov/cysticercosis/hcp/diagnosis-testing/index.html",
     "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "How to Assess Reflexes",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Niezborność i otępienie razem. Rysunek nie wskazuje przyczyny, ale pozwala śledzić poprawę po leczeniu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 73,
+       "atak": 0.5,
+       "mala": 0.1
+      },
+      "zg": {
+       "uklad": "prawa",
+       "wsk": "zle",
+       "kolo": 0.6
+      },
+      "op": "Spirala chwiejna. W zegarze wszystkie cyfry stłoczone po prawej stronie tarczy."
+     }
+    }
+   },
+   {
+    "b": "skokowy",
+    "t": "Spastyczny niedowład czterech kończyn: odruchy wzmożone. Utrzymujący się klonus świadczy o uszkodzeniu górnego neuronu ruchowego.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes",
+    "bed": {
+     "odr": {
+      "sko": {
+       "P": 2,
+       "L": 2
+      },
+      "klonus": {
+       "P": 1,
+       "L": 1
+      }
+     }
+    }
+   },
+   {
+    "b": "dwuglowy",
+    "t": "Odruch dwugłowy (C5–C6) wzmożony: uszkodzenie leży powyżej tych segmentów.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes",
+    "bed": {
+     "odr": {
+      "bic": {
+       "P": 2,
+       "L": 2
+      }
+     }
+    }
+   },
+   {
+    "b": "skan",
+    "t": "Komory poszerzone, bardziej po prawej; po kontraście obraz postaci podpajęczynówkowej.",
+    "zrodlo": "https://wwwnc.cdc.gov/eid/article/31/9/25-0014",
+    "n": "MR z kontrastem",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_tc",
+     "w": [
+      62,
+      50,
+      20
+     ]
+    }
    }
   ]
  }

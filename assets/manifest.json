@@ -1227,6 +1227,16 @@
    ],
    "frames": 1,
    "source": "pixellab create_image_pro"
+  },
+  "scan_ax_asym": {
+   "file": "scan_ax_asym.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "scan_ax_hydro, poprawka ręczna",
+   "notes": "Komory szersze po prawej stronie chorego (lewa strona obrazu)"
   }
  }
 }
