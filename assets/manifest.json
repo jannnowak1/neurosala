@@ -999,7 +999,7 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17105 (wariant 0)"
   },
   "scene_garage": {
    "file": "scene_garage.png",
@@ -1017,7 +1017,7 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17107 (wariant 0)"
   },
   "scene_mri": {
    "file": "scene_mri.png",
@@ -1026,7 +1026,7 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17109 (wariant 1)"
   },
   "scene_eeg": {
    "file": "scene_eeg.png",
@@ -1053,7 +1053,8 @@
     100
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17110 (wariant 1)",
+   "notes": "Dłonie pana Jerzego, ślad: gruby sweter."
   },
   "close_nails": {
    "file": "close_nails.png",
@@ -1080,8 +1081,8 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro",
-   "notes": "Lisie tropy dorysowane w tools/etap17_grafiki.py."
+   "source": "retrodiffusion rd_pro__default seed 17101 (wariant 0)",
+   "notes": "Lisie tropy dorysowane w tools/grafiki_rd.py."
   },
   "lab_csf": {
    "file": "lab_csf.png",
@@ -1237,6 +1238,46 @@
    "frames": 1,
    "source": "scan_ax_hydro, poprawka ręczna",
    "notes": "Komory szersze po prawej stronie chorego (lewa strona obrazu)"
+  },
+  "close_kruk": {
+   "file": "close_kruk.png",
+   "size": [
+    160,
+    120
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17104 (wariant 0)",
+   "notes": "Doc. Kruk, chwila przebłysku przy automacie z kawą."
+  },
+  "scene_coffee": {
+   "file": "scene_coffee.png",
+   "size": [
+    320,
+    120
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17103 (wariant 0)",
+   "notes": "Korytarz z automatem, tło przerwy na kawę."
+  },
+  "exam_chest": {
+   "file": "exam_chest.png",
+   "size": [
+    160,
+    100
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17115 (wariant 1)",
+   "notes": "Tło popupSteth."
+  },
+  "or_mvd": {
+   "file": "or_mvd.png",
+   "size": [
+    120,
+    80
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17114 (wariant 1)",
+   "notes": "Okienko MIKROSKOP; tętnicę i łatkę rysuje gra, żeby tętniła."
   }
  }
 }
