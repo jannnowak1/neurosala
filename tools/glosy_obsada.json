@@ -12,5 +12,12 @@
  "klasyczne": {"edh": ["Bartłomiej", "mE4ZaAjuN2kFvhpzKG06"], "edhs": ["Emilia", "PZA29eU9xAii8qmsl1cE"], "asdh": ["Lena Suzuki", "OOTZSkkPGHD1csczSCmT"], "csdh": ["Mark", "Sgu2YCTorC0ao3q8kFyk"], "sah": ["Joanna (niska)", "rNEKnPOGHUOtVng6DsI8"], "tumor": ["Jan", "Nh6FDy4azd3RiUZSHH4n"]},
  "wil": {"pacjent": ["Ignacius", "C1DBnkwmDIzoLOPlBvSg"], "matka": ["Arleta", "F9eb9uZYeJuHuO7Uvs1R"], "majster": ["Tomasz (chrypka)", "g8ZOdhoD9R6eYKPTjKbE"]},
  "szy": {"pacjentka": ["Julia", "3U1eLgixPqHuRDH10Wyb"], "maz": ["Mikołaj", "EmspiS7CSUabPeqBcrAP"], "masazysta": ["Oscar", "04BD7Fenyf9Ysq983wrd"]},
- "wer": {"pacjent": ["Piotrek", "pb8c0r30vHTjqkuyCUIQ"], "zona": ["Paula", "d6HbSxCEp91Je5dgMDY2"], "chirurg": ["Dr Daria", "2AI3SLYKkKZsvZEiHd3D"]}
+ "wer": {"pacjent": ["Piotrek", "pb8c0r30vHTjqkuyCUIQ"], "zona": ["Paula", "d6HbSxCEp91Je5dgMDY2"], "chirurg": ["Dr Daria", "2AI3SLYKkKZsvZEiHd3D"]},
+ "bor": {"pacjent": ["Andrzej", "RxylMZhSPJ04XCtgGerV"], "zona": ["Seniora Ola", "cnYygtdARUZ1LhB2crKx"], "lesniczy": ["Radek", "EddyV9SbH4NOAFUULPyo"]},
+ "kzm": {"pacjentka": ["Aleksandra", "aAY9hMI6VU335JUszdRs"], "maz": ["Konrad W.", "XKYftMgjSQsXrQSGCa6V"], "sasiadka": ["Jahanara", "DCOSBwCoQcrLth8OVv5v"]},
+ "zyl": {"pacjentka": ["Zofia", "5NJx3YreuBEwRpE2BG5G"], "trener": ["Adam", "XSd8X5P5uGhOLs5SA0Wr"], "matka": ["Izabela", "SfZNoGsqMDOAuSEOJIx4"]},
+ "kil": {"pacjent": ["Krzysztof", "QIU6zMkfEjumYmNZxpZ2"], "zona": ["Jagna", "m2VPSbnJZWpLA9r0WX9q"], "inspicjent": ["Rafał", "DlGWdEX7Evop6Ak6fseo"]},
+ "ins": {"pacjentka": ["Weronika", "ASTUQY0HwelFAKtXlaJ2"], "maz": ["Łukasz", "toq04IZVyXy3HSLOXPwh"], "dyspozytor": ["Dziadek Wiktor", "GYIFzZqrrlcE48raxPZg"]},
+ "cys": {"pacjent": ["Mateusz", "RDLrfjm9lUiYFiJCP29v"], "wspollokatorka": ["Karolina", "KmXKC3hIxAHvWbkUrC7Q"], "koordynator": ["Dorian", "6YA7KL6VKpKWMz5fDrs7"]},
+ "oph": {"pacjentka": ["Hiromi (seniorka)", "uJBDoOWkIMtQUmIa5jFV"], "wnuk": ["Kuba", "z4f8XRe3yDzSt2NEeiCV"], "herpetolog": ["IwonaFrau", "0mPn0bg29NIFzAnd7nCX"]}
 }
