@@ -1646,6 +1646,326 @@
    "frames": 1,
    "source": "retrodiffusion rd_pro__default seed 17209 (wariant 0)",
    "notes": "Tułów mapy układu nerwowego; nerwy przyciemnione, żółty to zaznaczenie."
+  },
+  "epi_ces": {
+   "file": "epi_ces.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18001",
+   "notes": "Epilog: magazynier znowu na wózku; jasna ramka zamalowana"
+  },
+  "epi_tn": {
+   "file": "epi_tn.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18002",
+   "notes": "Epilog: babcia i wnuczka"
+  },
+  "epi_co": {
+   "file": "epi_co.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18003",
+   "notes": "Epilog: rodzina przy stole, czujnik na ścianie"
+  },
+  "epi_mg": {
+   "file": "epi_mg.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18004",
+   "notes": "Epilog: grafiki w zajezdni"
+  },
+  "epi_nph": {
+   "file": "epi_nph.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18005",
+   "notes": "Epilog: stolarnia i półka"
+  },
+  "epi_pit": {
+   "file": "epi_pit.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18006",
+   "notes": "Epilog: strojenie w sali koncertowej"
+  },
+  "epi_tc": {
+   "file": "epi_tc.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18007",
+   "notes": "Epilog: ogród domu opieki i Burek"
+  },
+  "epi_bot": {
+   "file": "epi_bot.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18008",
+   "notes": "Epilog: powrót do radia"
+  },
+  "epi_nmdar": {
+   "file": "epi_nmdar.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18009",
+   "notes": "Epilog: pracownia konserwacji"
+  },
+  "epi_noc": {
+   "file": "epi_noc.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18021",
+   "notes": "Kruk nocą nad szachownicą"
+  },
+  "epi_korytarz": {
+   "file": "epi_korytarz.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18022",
+   "notes": "Rodzina na szpitalnym korytarzu"
+  },
+  "epi_puste": {
+   "file": "epi_puste.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18023",
+   "notes": "Puste łóżko o świcie"
+  },
+  "epi_okno": {
+   "file": "epi_okno.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18053",
+   "notes": "Kruk przy oknie, deszcz"
+  },
+  "epi_oiom": {
+   "file": "epi_oiom.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18054",
+   "notes": "Kruk czuwa na OIOM-ie"
+  },
+  "epi_schody": {
+   "file": "epi_schody.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18055",
+   "notes": "Rezydenci po dyżurze"
+  },
+  "kryzys_oddech": {
+   "file": "kryzys_oddech.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18051",
+   "notes": "Wentylacja workiem"
+  },
+  "kryzys_telefon": {
+   "file": "kryzys_telefon.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18052",
+   "notes": "Telefon w gabinecie"
+  },
+  "scene_cellar": {
+   "file": "scene_cellar.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18024",
+   "notes": "Piwnica z przetworami"
+  },
+  "scene_dorm": {
+   "file": "scene_dorm.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18025",
+   "notes": "Pokój w akademiku"
+  },
+  "scene_kitchen_co": {
+   "file": "scene_kitchen_co.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18026",
+   "notes": "Kuchnia Malinowskich"
+  },
+  "close_jar": {
+   "file": "close_jar.png",
+   "size": [
+    160,
+    100
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18027",
+   "notes": "Szuflada w dyżurce"
+  },
+  "port_bot_pacjent": {
+   "file": "port_bot_pacjent.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18031",
+   "notes": "Paweł Gawron"
+  },
+  "port_bot_zona": {
+   "file": "port_bot_zona.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18032",
+   "notes": "Żona"
+  },
+  "port_bot_tesciowa": {
+   "file": "port_bot_tesciowa.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18033",
+   "notes": "Teściowa"
+  },
+  "port_bot_realizator": {
+   "file": "port_bot_realizator.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18034",
+   "notes": "Realizator dźwięku"
+  },
+  "port_nmdar_pacjentka": {
+   "file": "port_nmdar_pacjentka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18035",
+   "notes": "Maja Rybak"
+  },
+  "port_nmdar_matka": {
+   "file": "port_nmdar_matka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18036",
+   "notes": "Matka"
+  },
+  "port_nmdar_kinga": {
+   "file": "port_nmdar_kinga.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18037",
+   "notes": "Współlokatorka"
+  },
+  "port_nmdar_psychiatra": {
+   "file": "port_nmdar_psychiatra.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18038",
+   "notes": "Psychiatra"
+  },
+  "port_co_pac": {
+   "file": "port_co_pac.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18039",
+   "notes": "Teresa Malinowska"
+  },
+  "port_nph_pac": {
+   "file": "port_nph_pac.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18040",
+   "notes": "Stanisław Wierzbicki"
+  },
+  "scan_usg_jajnik": {
+   "file": "scan_usg_jajnik.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 18056 (wariant 0)",
+   "notes": "Schemat: torbiel jajnika z jasnym guzkiem i cieniem; ramka i pseudonapisy usunięte"
   }
  }
 }

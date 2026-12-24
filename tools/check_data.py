@@ -132,6 +132,8 @@ def main():
                 err.append(f'{cid}: zlecenie {k}: brak grafiki {im}')
         for dz in P.get('dni', {}).values():
             dostepne.update(daje(dz.get('daje')))
+        for n in ([P['nagly']] if P.get('nagly') else []) + [z['ryz']['nagly'] for z in P.get('zlecenia', {}).values() if (z.get('ryz') or {}).get('nagly')]:
+            dostepne.update(daje(n.get('daje')))
         for w in P.get('wymaga', []):
             if w not in ev:
                 err.append(f'{cid}: wymaga nieistniejącego dowodu {w}')
@@ -180,6 +182,45 @@ def main():
                     err.append(f'{cid}: przebłysk {i + 1} wymaga nieznanego dowodu {e}')
         if not P.get('przeblyski'):
             warn.append(f'{cid}: brak przebłysków')
+        # etap 18: ryzyko badań, nagły objaw, sceny epilogu
+        for k, z in P.get('zlecenia', {}).items():
+            r = z.get('ryz')
+            if not r:
+                continue
+            d = r.get('dz', P.get('dz'))
+            baza = {x['id']: x for x in CH.get(d, {}).get('szkodzi', [])}
+            if r.get('id') not in baza:
+                err.append(f'{cid}: zlecenie {k}: ryz.id {r.get("id")} nie ma wpisu szkodzi w {d}')
+            elif baza[r['id']]['zrodlo'] not in {s.get('url') for s in CH[d].get('zrodla', [])}:
+                err.append(f'{cid}: zlecenie {k}: szkodzi {r.get("id")} bez źródła w bazie')
+            for ev_ in r.get('zanim', []):
+                if ev_ not in ev:
+                    err.append(f'{cid}: zlecenie {k}: ryz.zanim wskazuje nieznany dowód {ev_}')
+            if not r.get('t'):
+                err.append(f'{cid}: zlecenie {k}: brak opisu szkody')
+        for nn, N_ in [('nagly', P.get('nagly'))] + [(f'zlecenie {k}', (z.get('ryz') or {}).get('nagly')) for k, z in P.get('zlecenia', {}).items()]:
+            if not N_:
+                continue
+            if not any(o.get('ok', 0) > 0 for o in N_.get('op', [])):
+                err.append(f'{cid}: {nn}: nagły objaw bez właściwej czynności')
+            if N_.get('zrodlo') and N_['zrodlo'] not in {s.get('url') for s in CH.get(P.get('dz'), {}).get('zrodla', [])}:
+                err.append(f'{cid}: {nn}: źródło nagłego objawu spoza bazy choroby')
+            if N_.get('fx') not in {'drgawki', 'oddech', 'zapasc', 'nogi', 'zrenica', 'telefon', None}:
+                err.append(f'{cid}: {nn}: nieznany efekt {N_.get("fx")}')
+        if P.get('nagly') and not CH.get(P.get('dz'), {}).get('nagle'):
+            err.append(f'{cid}: nagły objaw bez wpisu nagle w {P.get("dz")}')
+        SC = P.get('sceny') or {}
+        for k in ('dobry', 'zly'):
+            if k not in SC:
+                err.append(f'{cid}: brak sceny epilogu „{k}”')
+        if not P.get('niesmiertelny') and 'smierc' not in SC:
+            err.append(f'{cid}: brak sceny epilogu „smierc” (przypadek śmiertelny)')
+        for k, S in SC.items():
+            if not (ROOT / f'assets/{S.get("img")}.png').exists():
+                err.append(f'{cid}: scena {k}: brak grafiki {S.get("img")}')
+            for i, (kto, _) in enumerate(S.get('d', [])):
+                if kto not in {'kruk', 'tekst', 'nowicka', 'zielinski', 'lis', 'pac'} and kto not in P.get('osoby', {}):
+                    err.append(f'{cid}: scena {k}, kwestia {i + 1}: nieznana postać {kto}')
         lecz = json.dumps(P.get('leczenie', []), ensure_ascii=False)
         if DAWKA.search(lecz):
             err.append(f'{cid}: dawka leku w leczeniu: {DAWKA.search(lecz).group(0)}')

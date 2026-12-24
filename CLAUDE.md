@@ -93,6 +93,13 @@ Trzech wykładowców (prof. Wiesław Krajewski: stara sala, lampa naftowa, kreda
 ### Etap 10: encyklopedia i wykłady
 Encyklopedia z tagami przypadków: zakładka „Ten przypadek”, linki z karty pacjenta i wykładów, „zobacz też”, wyszukiwarka. Wykłady do każdego przypadku, wykładowca dobrany do tematu.
 
+### Etap 18: dramat, głosy i ryzyko (od 2026-12-24)
+1. **Głosy.** W ustawieniach wybór głosu dla każdej roli (`GLROLE` w `index.html`) z przyciskiem „Odsłuchaj”; wybór zapisuje się w `localStorage` (`neurosalaGlosy`). Najlepsze polskie głosy są w Edge i tak to w grze napisane. Słowa, które syntezator czyta źle, dopisuj do słownika `PRON`, a trudne wyrazy do `TRUDNE` (strona testowa `index.html#wymowa`).
+2. **Poziomy w trybie detektywa** (`KDIFF`): Nauka bez konsekwencji; Rezydent (`risk: 1`) — złe badanie albo zwłoka pogarsza stan chorego; Specjalista (`risk: 2`) — chory może umrzeć, a w trakcie badania pojawia się nagły objaw z kilkoma sekundami na jedną właściwą czynność.
+3. **Dane.** Każde szkodliwe badanie i każdy nagły objaw ma wpis w `data/choroby.js` (`szkodzi`, `nagle`) ze źródłem z listy `zrodla` tej choroby. W przypadku: `zlecenia.*.ryz` (z `zanim`: dowody, które zabezpieczają badanie), `nagly`, `zwloka`, `leczenie[].smierc`, `niesmiertelny`.
+4. **Epilogi.** `sceny.{dobry,zly,smierc}` = grafika (`img`), efekt (`fx`: snieg, kurz, lampa, noc, cisza) i dialog `d: [[kto, tekst]]`; `kto` to `kruk`, `tekst`, rezydent, `pac` albo id osoby z przypadku. Zły i śmiertelny epilog poważny, bez drastyczności.
+5. **Kontrola.** `python tools/check_data.py` sprawdza też `ryz`, `nagly` i sceny; grafiki dodaje `tools/grafiki_e18.py`.
+
 ## Trzecia faza: tryb detektywa (od 2026-12-22)
 
 Pełny projekt: **`docs/TRYB-DETEKTYWA.md`**. Przeczytaj go przed każdym etapem z tej fazy. Zakres: neurologia i neurochirurgia. Mechanika przygodowa (rozmowy, przedmioty, tablica hipotez), nie symulacja laboratorium. Grafika dalej pixel art z Retro Diffusion i PixelLab.
