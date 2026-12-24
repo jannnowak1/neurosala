@@ -176,4 +176,23 @@ for i, n in enumerate(PORT):
     if (P / f"rd_port_{n}_v0.png").exists():
         one("port_" + n, op(f"rd_port_{n}_v0"), f"seed {17301 + i} (wariant 0)", "Portret w oknie rozmowy.")
 
+# metoda Kruka: ikony CO i JAK PILNE (rd_craft__item) oraz tułów na mapę układu nerwowego
+ICO = "naczyniowe guz zapalenie toksyna autoimmun ucisk plyn natychmiast dzis planowo".split()
+for i, n in enumerate(ICO):
+    v = 1 if n == "guz" else 0
+    if (P / f"rd_ico_{n}_v{v}.png").exists():
+        one("ico_" + n, op(f"rd_ico_{n}_v{v}"), f"seed {17401 + i} (wariant {v})", "Ikona w panelu METODA KRUKA.")
+        MAN["ico_" + n]["source"] = MAN["ico_" + n]["source"].replace("rd_pro__default", "rd_craft__item")
+if (P / "rd_map_v0.png").exists():
+    s = op("rd_map_v0")
+    bg = s.getpixel((2, 100))
+    b = Image.new("RGBA", (120, 160))
+    warm = [hx(x) for x in "ffd800 e0a85e c4803e f4cc8c d9c39a c8b890 bd6b38 9c5a2a c08a70 8e7a58 b0786a d6a38c".split()]
+    for y in range(26, 140):                                  # od szyi w dół, 20 px niżej: nad tym duża głowa z kodu
+        for x in range(120):
+            q = s.getpixel((x, y))
+            if q != bg:
+                b.putpixel((x, y + 20), hx("2a7a92") if q in warm else q)
+    one("map_body", b, "seed 17209 (wariant 0)", "Tułów mapy układu nerwowego; nerwy przyciemnione, żółty to zaznaczenie.")
+
 mf.write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")

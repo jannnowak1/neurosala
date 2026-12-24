@@ -62,3 +62,5 @@ Dlaczego tak: Pro najlepiej trzyma kadr i anatomię. Tylko on pokazał całego p
 **Ładniejsze sceny (po etapie 17), Retro Diffusion Pro:** `rd_pro__default` daje wyraźnie lepsze światło i czytelność przedmiotów niż PixelLab przy lokacjach, portretach z bliska i przekrojach anatomicznych. Przedmiot, który jest dowodem w sprawie, trzeba sprawdzić na wyniku: model pominął ziemię pod paznokciami i dziury w podeszwach, więc te dwie grafiki zostały z PixelLab. Wybór wariantów, poprawki i strefy klikania zapisuje `tools/grafiki_rd.py`.
 
 **Portrety rozmówców:** 96×96, `rd_pro__default`, plik `port_<przypadek>_<osoba>.png`; okno rozmowy bierze go samo po nazwie. Wspólny szkielet promptu: „dialogue portrait, head and shoulders, facing the viewer slightly from the side: … plain dark teal background, soft light from top-left, dark outlines”. Nowa osoba w przypadku = nowy portret i wpis w `ARTN`.
+
+**Ikony metody Kruka:** `rd_craft__item`, 32×32 (0,03 USD za sztukę), `ico_<id>.png`. Mapa układu nerwowego: tułów z grafiki `map_body.png`, powiększona głowa i strefy klikania z kodu (`drawNeuro`).

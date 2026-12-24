@@ -1875,6 +1875,160 @@
       "variant": 1,
       "prompt": "early 1990s VGA DOS game, surgical atlas view from directly above onto a patient lying face down on an operating table: the bare lower back exactly in the center of the picture, the spine is a soft vertical groove exactly along the vertical center line, skin with a thin translucent amber antiseptic rectangle over the lumbar area, folded teal-green surgical drapes neatly framing the back on all four sides, the edge of the padded table and a small steel instrument tray at the side, bright operating lamp light from top-left, soft smooth shading, clean and not gory, dark outlines, no head, no buttocks, no hands, no wounds, no text, no UI",
       "notes": "Pole operacji kręgosłupa; cel L4/L5 w (161,112)."
+    },
+    {
+      "id": "ico_naczyniowe",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17401,
+      "variant": 0,
+      "prompt": "a branching red blood vessel with a big shiny red blood drop, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_guz",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17402,
+      "variant": 1,
+      "prompt": "a round lumpy purple tumor growth, bumpy cluster of cells, shiny highlight, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_zapalenie",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17403,
+      "variant": 0,
+      "prompt": "an orange spiky round bacteria germ with small flames around it, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_toksyna",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17404,
+      "variant": 0,
+      "prompt": "a corked glass poison bottle with glowing green liquid and a small skull on it, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_autoimmun",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17405,
+      "variant": 0,
+      "prompt": "a cyan Y-shaped antibody in front of a small steel shield, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_ucisk",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17406,
+      "variant": 0,
+      "prompt": "a steel C-clamp vise squeezing a yellow nerve cord, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_plyn",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17407,
+      "variant": 0,
+      "prompt": "three clear blue water drops above a small blue wave, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_natychmiast",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17408,
+      "variant": 0,
+      "prompt": "a glowing red emergency siren beacon light, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_dzis",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17409,
+      "variant": 0,
+      "prompt": "a round yellow alarm clock with two bells, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_planowo",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17410,
+      "variant": 0,
+      "prompt": "a small wall calendar page with a green check mark, green header, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "map_body",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        120,
+        160
+      ],
+      "seed": 17209,
+      "variant": 0,
+      "prompt": "medical atlas illustration on a plain very dark navy background: full body front view of a standing neutral adult human figure as a translucent dark blue glass silhouette, perfectly symmetrical and centered, arms slightly away from the body, legs slightly apart, inside the figure the glowing nervous system: a pink brain filling the upper head, a small brainstem below it, one pale straight spinal cord down the middle of the back, fine golden nerves running into the arms and legs, simple smooth body without details, head to feet fully visible, dark outlines, no text, no labels",
+      "notes": "Tułów mapy układu nerwowego; nerwy przyciemnione, żółty to zaznaczenie."
     }
   ]
 }

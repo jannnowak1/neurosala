@@ -1536,6 +1536,116 @@
    "frames": 1,
    "source": "retrodiffusion rd_pro__default seed 17322 (wariant 0)",
    "notes": "Portret w oknie rozmowy."
+  },
+  "ico_naczyniowe": {
+   "file": "ico_naczyniowe.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17401 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_guz": {
+   "file": "ico_guz.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17402 (wariant 1)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_zapalenie": {
+   "file": "ico_zapalenie.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17403 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_toksyna": {
+   "file": "ico_toksyna.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17404 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_autoimmun": {
+   "file": "ico_autoimmun.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17405 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_ucisk": {
+   "file": "ico_ucisk.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17406 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_plyn": {
+   "file": "ico_plyn.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17407 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_natychmiast": {
+   "file": "ico_natychmiast.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17408 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_dzis": {
+   "file": "ico_dzis.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17409 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_planowo": {
+   "file": "ico_planowo.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17410 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "map_body": {
+   "file": "map_body.png",
+   "size": [
+    120,
+    160
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17209 (wariant 0)",
+   "notes": "Tułów mapy układu nerwowego; nerwy przyciemnione, żółty to zaznaczenie."
   }
  }
 }
