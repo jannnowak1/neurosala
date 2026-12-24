@@ -137,5 +137,6 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 4. **Encyklopedia:** hasła chorób powstają z bazy w stałym układzie (czym jest, objawy, badania, z czym się myli, leczenie, ciekawostka), z kategoriami, wyszukiwarką i „zobacz też”. Działy anatomia, badania i leki (grupy i działanie, bez dawek) są w `data/wiedza.js` (`HASLA`).
 5. **Tablica:** karta hipotezy i propozycja rezydenta mają przycisk „W encyklopedii”.
 6. **Wykłady:** po jednym na grupę (`WYKLADY_GRUP` w `data/wiedza.js`), wykładowca dobrany do tematu, rysunek na tablicy lub ekranie. „Przypomnij sobie wykład” na tablicy otwiera wykład grupy przypiętej hipotezy.
+7. **Odprawa i wskazówki:** trzy pierwsze hipotezy wiszą od razu, kolejne czekają na kliknięcie świecącej ODPRAWY (darmowa; bez nowin odprawa kosztuje godzinę). Na poziomie Nauka, na próbę, dowody za i przeciw wybranej hipotezie mrugają, z zastrzeżeniem, że może być różnie.
 
 Źródła obowiązkowe i naprawdę otwarte, bez dawek i bez wymyślonych wartości laboratoryjnych.
