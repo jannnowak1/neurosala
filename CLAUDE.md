@@ -127,3 +127,15 @@ Panel kroplówek i leków z własnymi ikonami, reakcje anestezjologa, EtCO₂ i 
 4. Sceny wizyt (`wizyta`, `wizyty`), zbliżenia do obserwacji Kruka (`zblizenie`), gabinet, pracownie.
 
 Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_data.py`. Skany i rysunki pacjentów są schematyczne, nie diagnostyczne.
+
+## Czwarta faza: wiedza (od 2026-12-24)
+
+### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
+1. **Braki:** każda hipoteza użyta w `data/przypadki_d.js` ma pełny rekord w `data/choroby.js`.
+2. **Kontrola:** `python tools/arkusz_chorob.py` kończy się błędem, gdy hipoteza, dowód lub odprawa wskazuje chorobę spoza bazy. Uruchamiaj go **przed każdym commitem z przypadkami lub chorobami** (tabela na ekran: `--tabela`).
+3. **Baza:** ok. 100 chorób partiami po ok. 10, w grupach (`grupa`): `naczyniowe`, `napady_bole`, `zapalne`, `infekcje`, `zwyrodnieniowe`, `nerwowo_miesniowe`, `rdzen`, `guzy`, `urazy`, `metaboliczne`, `nasladowcy`. Schemat jak dotąd plus `grupa` i `ciekawostka`.
+4. **Encyklopedia:** hasła chorób powstają z bazy w stałym układzie (czym jest, objawy, badania, z czym się myli, leczenie, ciekawostka), z kategoriami, wyszukiwarką i „zobacz też”. Działy anatomia, badania i leki (grupy i działanie, bez dawek) są w `data/wiedza.js` (`HASLA`).
+5. **Tablica:** karta hipotezy i propozycja rezydenta mają przycisk „W encyklopedii”.
+6. **Wykłady:** po jednym na grupę (`WYKLADY_GRUP` w `data/wiedza.js`), wykładowca dobrany do tematu, rysunek na tablicy lub ekranie. „Przypomnij sobie wykład” na tablicy otwiera wykład grupy przypiętej hipotezy.
+
+Źródła obowiązkowe i naprawdę otwarte, bez dawek i bez wymyślonych wartości laboratoryjnych.

@@ -62,7 +62,7 @@ def main():
             im = (b.get('obraz') or {}).get('img')
             if im and not (ROOT / f'assets/{im}.png').exists():
                 err.append(f'{cid}: badanie {b["b"]}: brak grafiki {im}')
-        if not any(b['b'] == 'rys' for b in r.get('przy_lozku', [])):
+        if cid in {P.get('dz') for P in PD.values()} and not any(b['b'] == 'rys' for b in r.get('przy_lozku', [])):
             err.append(f'{cid}: brak spirali i zegara')
         for o in r.get('objawy', []):
             if o['id'] not in OBJ:
