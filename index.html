@@ -281,6 +281,7 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 <script src="data/choroby.js"></script>
 <script src="data/przypadki_d.js"></script>
 <script src="data/wiedza.js"></script>
+<script src="data/glosy.js"></script>
 <script src="assets/scene_home_bath.hit.js"></script>
 <script src="assets/scene_kitchen.hit.js"></script>
 <script src="assets/scene_garage.hit.js"></script>
@@ -423,12 +424,17 @@ const VOICE=(()=>{const ss=window.speechSynthesis;let vs=[],q=[],cur=null,onEnd=
  function next(){const c=q.shift();if(!c){cur=null;SND.bed(0);const f=onEnd;onEnd=null;f&&f();return}const u=new SpeechSynthesisUtterance(c.t);u.lang='pl-PL';u.voice=c.v;u.pitch=c.p;u.rate=c.r;u.volume=1;
   u.onend=u.onerror=()=>{if(cur===u)setTimeout(()=>{if(cur===u)next()},c.g)};cur=u;ss.speak(u)}
  const choose=(who,k)=>{const p=P[who]||P.doctor;return vs.find(v=>v.name===sel[who])||pick(p[0],k==null?p[3]:k)};
- function say(t,who='doctor',k,raw){if(!t||!SND.on||!ss)return;if(!vs.length)load();if(!vs.length)return;stop();const p=P[who]||P.doctor,v=choose(who,k),
+ /* nagrania aktorskie (tools/glosy.py): assets/glosy/<skrót tekstu>.mp3, spis w data/glosy.js. Bez nagrania czyta przeglądarka */
+ let au=null,nagr=true;try{nagr=localStorage.getItem('neurosalaNagrania')!=='0'}catch(e){}
+ const gid=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),0x01000193)>>>0;return h.toString(16).padStart(8,'0')};
+ function say(t,who='doctor',k,raw,kto){if(!t||!SND.on)return;const G=window.GLOSY||{},wl=gid(t+'|'+kto),id=G[wl]?wl:gid(String(t));if(raw||!nagr||!G[id])return synt(t,who,k,raw);
+  stop();const a=au=new Audio('assets/glosy/'+id+'.mp3'),zap=()=>{if(au===a){au=null;synt(t,who,k,raw)}};a.onended=()=>{if(au===a)au=null};a.onerror=zap;const pl=a.play();pl&&pl.catch(zap)}
+ function synt(t,who,k,raw){if(!raw)t=String(t).replace(/\([^)]*\)\s*/g,'');if(!ss)return;if(!t.trim())return stop();if(!vs.length)load();if(!vs.length)return;stop();const p=P[who]||P.doctor,v=choose(who,k),
    bp=p[1]*(p[0]&&!MALE.test(v.name)&&!sel[who]?.84:1),j=()=>1+(Math.random()-.5)*.07;
   q=(raw?[String(t)]:chunks(t)).map(c=>({t:c,v,p:Math.max(.5,Math.min(1.5,bp*(/\?/.test(c)?1.05:1)*j())),r:Math.max(.6,Math.min(1.4,p[2]*(/!/.test(c)?1.07:/…/.test(c)?.92:1)*j())),g:/[!?…]/.test(c)?170:90}));
   SND.bed(1);next()}
- function stop(){q=[];cur=null;onEnd=null;ss&&ss.cancel();SND.bed(0)}
- return{say,stop,pron,list:()=>{load();return vs},get ok(){return !!ss},auto:who=>{const p=P[who]||P.doctor;return vs.length?pick(p[0],p[3]):null},
+ function stop(){if(au){const a=au;au=null;a.pause()}q=[];cur=null;onEnd=null;ss&&ss.cancel();SND.bed(0)}
+ return{say,stop,pron,get nagr(){return nagr},set nagr(v){nagr=!!v;try{localStorage.setItem('neurosalaNagrania',v?'1':'0')}catch(e){}},list:()=>{load();return vs},get ok(){return !!ss},auto:who=>{const p=P[who]||P.doctor;return vs.length?pick(p[0],p[3]):null},
   get sel(){return sel},set(who,n){if(n)sel[who]=n;else delete sel[who];try{localStorage.setItem(VKEY,JSON.stringify(sel))}catch(e){}},onload(f){ss&&ss.addEventListener?.('voiceschanged',f)}}})();
 /* ======================= USTAWIENIA: głosy ról i test wymowy ======================= */
 const GLROLE=[['patient','Pacjent','Panie doktorze, od rana widzę podwójnie. Trochę zmarzłem.'],['patientF','Pacjentka','Pani doktor, ręce mi drętwieją i boli mnie głowa.'],['kruk','Doc. Kruk','Szukaj tego, co nie pasuje. Reszta sama się ułoży.'],['rezF','Rezydentki: Nowicka i Lis','Proszę zlecić MR głowy i EMG, zanim cokolwiek wykluczymy.'],['rezM','Rezydent: Zieliński','Ja bym już dzwonił na salę. TK mamy, czego jeszcze chcemy?'],['anest','Anestezjolog','Ciśnienie spada, 90/50. Proszę się pospieszyć.'],['nurse','Pielęgniarka','GCS 13, źrenice równe. Podać coś jeszcze, doktorze?'],['f','Rodzina i świadkowie: kobieta','On nigdy nie narzeka. Jak przyjechał, to znaczy, że jest źle.'],['m','Rodzina i świadkowie: mężczyzna','Ja tam się nie znam, ale od tygodnia był jakiś inny.']];
@@ -437,12 +443,12 @@ function backM(){VOICE.stop();closeM();if((s&&screen==='game')||screen==='kruk')
 function settings(){const L=VOICE.list(),edge=/Edg\//.test(navigator.userAgent),nm=v=>v.name.replace(/^Microsoft /,'').replace(/ Online \(Natural\)/,' (naturalny)').replace(/ - Polish.*$/,'');
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>USTAWIENIA: GŁOSY</span><span>${L.length} ${L.length===1?'polski głos':L.length%10>1&&L.length%10<5&&(L.length%100<10||L.length%100>20)?'polskie głosy':'polskich głosów'}</span></div><div class="pb">
  <p>${edge?'<span class="ok">Grasz w Edge: tu są najlepsze polskie głosy (z dopiskiem „naturalny”). Potrzebują internetu.</span>':'<b class="warn">Najlepsze polskie głosy są w przeglądarce Microsoft Edge</b> (Marek i Zofia, z dopiskiem „naturalny”). W innych przeglądarkach głosy brzmią bardziej jak automat.'}</p>
- ${L.length?`<div class="gls">${GLROLE.map(([k,n])=>{const a=VOICE.auto(k),c=VOICE.sel[k];return `<label for="gl_${k}">${n}</label><select id="gl_${k}" data-glr="${k}"><option value="">Automatycznie${a?`: ${hE(nm(a))}`:''}</option>${L.map(v=>`<option value="${hE(v.name)}"${v.name===c?' selected':''}>${hE(nm(v))}</option>`).join('')}</select><button class="btn" data-glp="${k}">▶ Odsłuchaj</button>`}).join('')}</div>`:`<p class="warn">Ta przeglądarka nie ma polskiego głosu, więc postacie milczą. Otwórz grę w Edge albo dodaj polski głos w ustawieniach Windows (Czas i język → Mowa).</p>`}
- <p id="glMsg" class="mut" aria-live="polite">${SND.on?'Wybór zapisuje się sam, w tej przeglądarce.':'Dźwięk jest wyłączony: włącz go, żeby coś usłyszeć.'}</p>
- <div class="row" style="flex-wrap:wrap">${SND.on?'':'<button class="btn" id="glOn">Włącz dźwięk</button>'}<button class="btn" id="glR">Przywróć automatyczne</button><button class="btn" id="glW">Test wymowy</button><button class="btn pri" id="glX">Gotowe</button></div></div>`;openM();
+ ${L.length?`<div class="gls">${GLROLE.map(([k,n])=>{const a=VOICE.auto(k),c=VOICE.sel[k];return `<label for="gl_${k}">${n}</label><select id="gl_${k}" data-glr="${k}"><option value="">Automatycznie${a?`: ${hE(nm(a))}`:''}</option>${L.map(v=>`<option value="${hE(v.name)}"${v.name===c?' selected':''}>${hE(nm(v))}</option>`).join('')}</select><button class="btn" data-glp="${k}">▶ Odsłuchaj</button>`}).join('')}</div>`:`<p class="warn">Ta przeglądarka nie ma polskiego głosu, więc postacie bez nagranych głosów milczą. Otwórz grę w Edge albo dodaj polski głos w ustawieniach Windows (Czas i język → Mowa).</p>`}
+ <p id="glMsg" class="mut" aria-live="polite">${SND.on?'Postacie z nagranym głosem mówią nim zawsze; wybór wyżej dotyczy pozostałych. Zapisuje się sam, w tej przeglądarce.':'Dźwięk jest wyłączony: włącz go, żeby coś usłyszeć.'}</p>
+ <div class="row" style="flex-wrap:wrap">${SND.on?'':'<button class="btn" id="glOn">Włącz dźwięk</button>'}<button class="btn" id="glN" aria-pressed="${VOICE.nagr}">Nagrane głosy: ${VOICE.nagr?'tak':'nie'}</button><button class="btn" id="glR">Przywróć automatyczne</button><button class="btn" id="glW">Test wymowy</button><button class="btn pri" id="glX">Gotowe</button></div></div>`;openM();
  $('mbox').querySelectorAll('[data-glr]').forEach(e=>e.onchange=()=>{VOICE.set(e.dataset.glr,e.value);const g=GLROLE.find(x=>x[0]===e.dataset.glr);VOICE.say(g[2],g[0]);$('glMsg').textContent='Zapisano: '+g[1]+'.'});
  $('mbox').querySelectorAll('[data-glp]').forEach(b=>b.onclick=()=>{const g=GLROLE.find(x=>x[0]===b.dataset.glp);VOICE.say(g[2],g[0])});
- if($('glOn'))$('glOn').onclick=()=>{$('bSnd').click();settings()};$('glR').onclick=()=>{GLROLE.forEach(g=>VOICE.set(g[0],''));settings()};$('glW').onclick=()=>wymowa();$('glX').onclick=backM}
+ if($('glOn'))$('glOn').onclick=()=>{$('bSnd').click();settings()};$('glN').onclick=()=>{VOICE.nagr=!VOICE.nagr;settings();$('glN').focus()};$('glR').onclick=()=>{GLROLE.forEach(g=>VOICE.set(g[0],''));settings()};$('glW').onclick=()=>wymowa();$('glX').onclick=backM}
 VOICE.onload(()=>{if(!$('modal').hidden&&$('glMsg'))settings()});
 /* test wymowy: trudne słowa z gry, każde ze słownikiem PRON i bez niego. Otwiera się też adresem index.html#wymowa */
 const TRUDNE={'„rz” jako r + z':['zmarznięty','marzną mi ręce','zamarzło','zmarzł na kość','to mnie mierzi','erzac kawy'],
@@ -2600,7 +2606,9 @@ function kPersonInfo(pid){const O=K.P.osoby[pid],known=kAllEv(),ask=[],pres=[];
 function kPersonTag(pid){const I=kPersonInfo(pid),na=K.diff==='nauka';if(!I.left&&!I.hide.length)return '<span class="ok">✓ nic już nie ukrywa</span>';
  if(I.left)return `<span class="mut">ma jeszcze coś do powiedzenia</span>`;return K.diff==='spec'?'':`<span class="warn">coś ukrywa${na&&!I.ready.length?': zdobądź dowód gdzie indziej':''}</span>`}
 /* głos rozmówcy: pacjent i pielęgniarka mają swoje role, reszta to rodzina i świadkowie; płeć po imieniu (bez tytułu) */
-function kGlos(pid,O){if(/^pacjentka$/.test(pid))return ['patientF'];if(pid==='pacjent')return ['patient'];if(pid==='siostra')return ['nurse'];const im=O.n.split(' ').find(x=>!/\.$/.test(x)&&!/^dr$/i.test(x))||O.n;return [/a$/i.test(im)?'f':'m',O.n.length]}
+/* wynik to argumenty VOICE.say: rola, numer głosu, bez trybu surowego, kto mówi (gdy dwie osoby mają tę samą kwestię) */
+function kGlos(pid,O){const [a,b]=kRola(pid,O);return [a,b,false,K.cid+'/'+pid]}
+function kRola(pid,O){if(/^pacjentka$/.test(pid))return ['patientF'];if(pid==='pacjent')return ['patient'];if(pid==='siostra')return ['nurse'];const im=O.n.split(' ').find(x=>!/\.$/.test(x)&&!/^dr$/i.test(x))||O.n;return [/a$/i.test(im)?'f':'m',O.n.length]}
 const kQ=t=>{const m=/Kruk: „([^”]+)”/.exec(t||'');return m&&m[1]};
 function kTalkView(pid,N,extra){const O=K.P.osoby[pid],known=kAllEv(),I=kPersonInfo(pid),na=K.diff==='nauka',rz=K.diff!=='spec';
  setTimeout(()=>VOICE.say(N.t,...kGlos(pid,O)),0);

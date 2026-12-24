@@ -1,12 +1,5 @@
 {
- "kruk_casting": {
-  "Tomasz": "g8ZOdhoD9R6eYKPTjKbE", "Krzysztof": "NlMGPUVoOXudfCuGbRiH", "Bruno": "JxVKcxm9wtnCYEs8V00p",
-  "Adam": "hIssydxXZ1WuDorjx6Ic", "Ryszard": "rUOVqZ1ISbf2yl2Vbpwa"
- },
- "zespol": {
-  "nowicka": ["Kate", "uvear2FyfRVNE3AJh2sG"], "zielinski": ["Kamil", "mr1ubFaLs5xVrh1EqWtc"],
-  "lis": ["Kinga", "hq1SDzCP9HutY7Ea9PAW"], "anest": ["Arkadiusz", "NVY0keDZfvfaxrTUzhSK"]
- },
+ "zespol": {"nowicka": ["Kate", "uvear2FyfRVNE3AJh2sG"], "zielinski": ["Kamil", "mr1ubFaLs5xVrh1EqWtc"], "lis": ["Kinga", "hq1SDzCP9HutY7Ea9PAW"], "anest": ["Arkadiusz", "NVY0keDZfvfaxrTUzhSK"], "kruk": ["Własny 1", "HFMifpE6tNs6tYurMtbN"], "nurse": ["Magdalena", "fEfGdiGJK4l3imI70mtC"]},
  "ces": {"pacjent": ["Michał", "ynIo8Bwfrnj9CiMSjKZM"], "brat": ["Maciej", "Qs4qmNrqlneCgYPLSNQ7"], "zona": ["Kasia", "2IG19NvuEAFSWMSkq7wB"]},
  "tn": {"pacjentka": ["Beatrycze", "r0DBxdmWULSkPhMsgKav"], "corka": ["Klaudia", "WXnNy6lZvKOJ5vPGvjF0"], "dentysta": ["Piotr", "gFl0NeqphJUaoBLtWrqM"]},
  "co": {"pac": ["Alicja", "ldzFbnOs5w23MLcNBXQx"], "maz": ["Henry", "7wG1Xb86NcD408WGmfbJ"], "corka": ["Nikola", "ykDBnRZutaXI5uM62p9r"], "sasiad": ["Tomasz Z", "xsSg7GkDPDhaGZpbKOLn"]},
@@ -15,5 +8,6 @@
  "pit": {"pacjent": ["Damian", "S1JKkpuAQNsowB8ZvKRO"], "zona": ["Wanda", "gHGjEjdr2LBds0XHTsvg"], "kierowniczka": ["IwonaK", "74Aolxyv6bUq7ZAIooY5"]},
  "tc": {"pacjentka": ["Beata", "W0sqKm1Sfw1EzlCH14FQ"], "corka": ["Ania", "F4S1QHSHuBfGEaPzx8aN"], "weterynarz": ["Rafał", "ju4v8uYSowm1stRz3YUN"], "neurolog": ["Michał (chłodny)", "bhehD3jAYQsch18622NF"]},
  "bot": {"pacjent": ["Paweł (radiowy)", "8qCMI2ZZW5ZGwmg0lM1l"], "zona": ["Luiza", "C8ZVSJxcymeT86xT429O"], "tesciowa": ["Magdalena (niska)", "N0GCuK2B0qwWozQNTS8F"], "realizator": ["Tomasz G", "JWUOwsYG4XgR9Od3eeon"]},
- "nmdar": {"pacjentka": ["Maria", "d4Z5Fvjohw3zxGpV8XUV"], "matka": ["Marta", "ZbFUdeJgbBcPvBm3bn1d"], "kinga": ["Katarzyna", "DAbt4ua9QcE7MISTjwx1"], "psychiatra": ["Tomasz (myśliciel)", "0el4HQ5fH8KITMM7DKzD"]}
+ "nmdar": {"pacjentka": ["Maria", "d4Z5Fvjohw3zxGpV8XUV"], "matka": ["Marta", "ZbFUdeJgbBcPvBm3bn1d"], "kinga": ["Katarzyna", "DAbt4ua9QcE7MISTjwx1"], "psychiatra": ["Tomasz (myśliciel)", "0el4HQ5fH8KITMM7DKzD"]},
+ "klasyczne": {"edh": ["Bartłomiej", "mE4ZaAjuN2kFvhpzKG06"], "edhs": ["Emilia", "PZA29eU9xAii8qmsl1cE"], "asdh": ["Lena Suzuki", "OOTZSkkPGHD1csczSCmT"], "csdh": ["Mark", "Sgu2YCTorC0ao3q8kFyk"], "sah": ["Joanna (niska)", "rNEKnPOGHUOtVng6DsI8"], "tumor": ["Jan", "Nh6FDy4azd3RiUZSHH4n"]}
 }

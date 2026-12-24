@@ -1,42 +1,29 @@
-"""Głosy postaci z ElevenLabs: casting i próbki obsady (tools/glosy_obsada.json), strona w review/glosy/.
-Klucz tylko ze zmiennej ELEVENLABS_API_KEY. Istniejących nagrań nie generuje drugi raz. Wymaga ffmpeg i deno.
-  python tools/glosy.py            szacunek liczby znaków, nic nie wysyła
-  python tools/glosy.py --generuj  wysyła"""
-import base64, html, json, os, pathlib, re, subprocess, sys, urllib.error, urllib.request
+"""Nagrania postaci z ElevenLabs: wszystkie kwestie, które gra podaje do VOICE.say.
+Obsada: tools/glosy_obsada.json. Klucz tylko ze zmiennej ELEVENLABS_API_KEY. Wymaga ffmpeg i deno.
+  python tools/glosy.py            ile kwestii brakuje i ile to znaków, nic nie wysyła
+  python tools/glosy.py --generuj  nagrywa brakujące, składa assets/glosy/ i data/glosy.js
+Oryginały zostają w art/raw/glosy/ (poza repo). Zmieniony tekst albo głos nagrywa się od nowa,
+a nagrania, których gra już nie używa, znikają z assets/glosy/."""
+import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / 'review' / 'glosy'
-API = 'https://api.elevenlabs.io/v1/'
+RAW, GRA = ROOT / 'art/raw/glosy', ROOT / 'assets/glosy'
 MODEL = 'eleven_v3'
-KRUK = ('[dry, sarcastic] Gratuluję. Większość ludzi chwali się samochodem. '
-        '[quiet, serious] W tej chorobie nie widać. Mięśnie, którymi człowiek pokazuje strach, też są słabe.')
-# głos od zera: opis typu postaci, nigdy nazwisko prawdziwej osoby
-KRUK_OPIS = ('Native Polish male, late fifties. A brilliant, world-weary senior neurologist. Low, gravelly, slightly '
-             'hoarse baritone with a worn, lived-in texture. Dry, sardonic, commanding charisma; speaks quietly and '
-             'unhurriedly, with precise pauses, and never needs to raise his voice. Warmth hidden under irony. '
-             'Intimate close-mic studio recording, natural acting, not a narrator or announcer.')
-ZESPOL = {'nowicka': 'Barbara Nowicka, rezydentka', 'zielinski': 'Tomasz Zieliński, rezydent',
-          'lis': 'Zuzanna Lis, rezydentka', 'anest': 'Anestezjolog'}
-# próbkowanie z lat 90.: (podpis, częstotliwość, bity, pasmo od, do, stopień kompresji)
-RETRO = {'sb': ('Sound Blaster', 11025, 8, 150, 5000, 5), 'sbp': ('Sound Blaster +', 11025, 7, 200, 4500, 8)}
+# wskazówki aktorskie dla Kruka zależnie od sceny (znaczniki modelu v3, nie są czytane)
+KRUK = {'start': '[dry, thoughtful]', 'dobry': '[dry, sarcastic]', 'zly': '[quiet, serious]',
+        'smierc': '[quiet, grave]', 'przeblysk': '[thoughtful]'}
+
+# zapis tylko do mowy, tekst w grze bez zmian
+MOWA = {'około 31': 'około trzydziestu jeden', 'EtCO₂': 'ce o dwa w wydechu', 'Hiperwentyluję': 'Hiper-wentyluję', 'hiperwentyluję': 'hiper-wentyluję'}
 
 
-def post(sciezka, dane):
-    req = urllib.request.Request(API + sciezka, data=json.dumps(dane).encode(), headers={
-        'xi-api-key': os.environ['ELEVENLABS_API_KEY'], 'Content-Type': 'application/json'})
-    try:
-        with urllib.request.urlopen(req, timeout=180) as o:
-            return o.read(), o.headers.get('character-cost')
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f'{e.code} {e.read().decode("utf-8", "replace")[:300]}') from None
-
-
-def retro(src, dst, sr, bity, lo, hi, ratio):
-    f = (f'highpass=f={lo},lowpass=f={hi},acompressor=threshold=-24dB:ratio={ratio}:attack=4:release=90:makeup=3,'
-         f'loudnorm=I=-16:TP=-1.5,aresample={sr},acrusher=bits={bity}:mode=lin:mix=1:aa=0,'
-         f'aresample=22050:filter_size=1:phase_shift=0')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(src), '-af', f, '-ac', '1', '-b:a', '32k', str(dst)], check=True)
+def gid(t):
+    """Ten sam skrót co gid() w index.html (FNV-1a po jednostkach UTF-16)."""
+    h, b = 0x811c9dc5, t.encode('utf-16-le')
+    for i in range(0, len(b), 2):
+        h = ((h ^ int.from_bytes(b[i:i + 2], 'little')) * 0x01000193) & 0xffffffff
+    return f'{h:08x}'
 
 
 def przypadki():
@@ -46,96 +33,97 @@ def przypadki():
     return json.loads(r.stdout)
 
 
-def skrot(t, n=110):
-    """Pierwsze zdania kwestii, bez didaskaliów w nawiasach."""
-    t = re.sub(r'\([^)]*\)\s*', '', t).strip()
-    w = ''
-    for z in re.findall(r'[^.!?…]+[.!?…]+\s*|[^.!?…]+$', t):
-        if w and len(w) + len(z) > n:
-            break
-        w += z
-    return w.strip()
+def kwestie(obs):
+    """[(gdzie, kto, tekst dokładnie jak w grze, scena)]"""
+    o = []
+    for c, p in przypadki().items():
+        m = re.search(r'Kruk: „([^”]+)”', p.get('kruk') or '')
+        if m:
+            o.append((c, 'kruk', m[1], 'start'))
+        o += [(c, 'kruk', x['m'], 'przeblysk') for x in p.get('przeblyski', [])]
+        for k, O in p['osoby'].items():
+            o += [(c, k, n['t'], '') for n in [*O['w'].values(), *O.get('przedstaw', {}).values()]]
+            if O.get('domysl'):
+                o.append((c, k, O['domysl'], ''))
+        for sc, s in p.get('sceny', {}).items():
+            o += [(c, k, t, sc) for k, t in s.get('d', []) if k != 'tekst']
+    src = (ROOT / 'index.html').read_text(encoding='utf-8')
+    o += [('zespol', 'kruk', t, 'przeblysk') for t in re.findall(r"rest\?'(Za mało wiem[^']+)':'(Wszystko już[^']+)'", src)[0]]
+    # personel na sali: kwestie stałe; te składane w locie czyta przeglądarka
+    for kto, t in re.findall(r"s\.mentor=[^;]*?'(Anestezjolog|Pielęgniarka): „([^”'$]+)”", src):
+        o.append(('zespol', 'anest' if kto == 'Anestezjolog' else 'nurse', t, ''))
+    o += [('zespol', 'anest', t, '') for t in re.findall(r"ANS\('([^']+)'\)", src)]
+    o += [('zespol', 'nurse', f'Stop! Planowana strona jest {a}, a pole przygotowane po {b}.', '')
+          for a, b in (('lewa', 'prawej'), ('prawa', 'lewej'))]
+    slowa = re.findall(r"^\s*words:\{([^}]*)\}", src, re.M)
+    if len(slowa) != len(obs['klasyczne']):
+        raise SystemExit('Liczba przypadków klasycznych nie zgadza się z obsadą')
+    for c, w in zip(obs['klasyczne'], slowa):
+        o += [('klasyczne', c, t, '') for t in re.findall(r"'([^']+)'", w)]
+    return list({(g, k, t): (g, k, t, s) for g, k, t, s in o}.values())
 
 
-def lista():
-    obs, P, o = json.loads((ROOT / 'tools/glosy_obsada.json').read_text(encoding='utf-8')), przypadki(), []
-    dial = [d for p in P.values() for s in p.get('sceny', {}).values() for d in s.get('d', [])]
-    for k, (g, vid) in obs['zespol'].items():
-        t = 'Ciśnienie spada, 90/50. Proszę się pospieszyć.' if k == 'anest' else next(t for w, t in dial if w == k)
-        o.append((f'zespol_{k}', 'Zespół', ZESPOL[k], g, vid, skrot(t)))
-    for c, p in P.items():
-        for k, (g, vid) in obs[c].items():
-            if k == 'pac':
-                n = f"{p['pacjent']['n']}, {p['pacjent']['wiek']}"
-                t = next((t for s in p['sceny'].values() for w, t in s.get('d', []) if w == 'pac'), None)
-            else:
-                O = p['osoby'][k]
-                n, t = f"{O['n']}, {O['rola']}", O['w'][O.get('start') or next(iter(O['w']))]['t']
-            if t:
-                o.append((f'{c}_{k}', p['tytul'], n, g, vid, skrot(t)))
-        brak = set(p['osoby']) - set(obs[c])
-        if brak:
-            print('BRAK OBSADY:', c, brak)
-    return obs, o
+def mow(vid, tekst):
+    req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128',
+        data=json.dumps({'text': tekst, 'model_id': MODEL}).encode(),
+        headers={'xi-api-key': os.environ['ELEVENLABS_API_KEY'], 'Content-Type': 'application/json'})
+    for proba in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as o:
+                return o.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (409, 429, 500, 502, 503) or proba == 4:
+                raise RuntimeError(f'{e.code} {e.read().decode("utf-8", "replace")[:300]}') from None
+            time.sleep(2 ** proba)
 
 
 def main():
-    obs, osoby = lista()
-    zad = [(f'kruk_{n}', v, KRUK) for n, v in obs['kruk_casting'].items()] + [(i, v, t) for i, _, _, _, v, t in osoby]
-    brak = [z for z in zad if not (OUT / f'{z[0]}.mp3').exists()]
-    print(f'{len(brak)} nagrań, {sum(len(z[2]) for z in brak)} znaków + projekt głosu Kruka')
+    obs = json.loads((ROOT / 'tools/glosy_obsada.json').read_text(encoding='utf-8'))
+    zad, kto, bledy = [], {}, []
+    for g, k, t, sc in kwestie(obs):
+        glos = obs[g].get(k) or obs['zespol'].get(k)
+        if not glos:
+            raise SystemExit(f'Brak głosu: {g}/{k}')
+        i = gid(t)
+        if kto.setdefault(i, glos[1]) != glos[1]:  # ta sama kwestia u innej osoby: skrót z dopisaną osobą
+            i = gid(f'{t}|{g}/{k}')
+            kto[i] = glos[1]
+        # didaskalia w nawiasach są na ekranie, ale nikt ich nie mówi
+        mowa = re.sub(r'\([^)]*\)\s*', '', t).strip()
+        for z, na in MOWA.items():
+            mowa = mowa.replace(z, na)
+        if mowa:
+            zad.append((i, f'{KRUK[sc]} {mowa}' if k == 'kruk' else mowa, RAW / f'{i}_{glos[1][:8]}.mp3', glos[1]))
+    zad = list({z[0]: z for z in zad}.values())
+    brak = [z for z in zad if not z[2].exists()]
+    print(f'{len(zad)} kwestii, do nagrania {len(brak)}, {sum(len(z[1]) for z in brak)} znaków')
     if '--generuj' not in sys.argv:
         return
-    OUT.mkdir(parents=True, exist_ok=True)
+    RAW.mkdir(parents=True, exist_ok=True)
+    GRA.mkdir(parents=True, exist_ok=True)
 
-    def nagraj(z):
+    def zrob(z):
+        i, mowa, src, vid = z
+        dst = GRA / f'{i}.mp3'
         try:
-            b, koszt = post(f'text-to-speech/{z[1]}?output_format=mp3_44100_128', {'text': z[2], 'model_id': MODEL})
-            (OUT / f'{z[0]}.mp3').write_bytes(b)
-            return f'ok {z[0]} {koszt}'
+            if not src.exists():
+                src.write_bytes(mow(vid, mowa))
+            if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
+                subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(src), '-af', 'loudnorm=I=-16:TP=-1.5',
+                                '-ar', '44100', '-ac', '1', '-b:a', '64k', str(dst)], check=True)
         except Exception as e:
-            return f'BŁĄD {z[0]} {e}'
-    with ThreadPoolExecutor(3) as ex:
-        for w in ex.map(nagraj, brak):
-            print(w, flush=True)
-    proj = OUT / 'kruk_projekt.json'
-    if not proj.exists():
-        try:
-            b, koszt = post('text-to-voice/design', {'voice_description': KRUK_OPIS, 'text': KRUK, 'model_id': 'eleven_ttv_v3'})
-            ids = {}
-            for i, p in enumerate(json.loads(b)['previews'], 1):
-                (OUT / f'kruk_Własny {i}.mp3').write_bytes(base64.b64decode(p['audio_base_64']))
-                ids[f'Własny {i}'] = p['generated_voice_id']
-            proj.write_text(json.dumps(ids, ensure_ascii=False, indent=1), encoding='utf-8')
-            print('ok projekt głosu', koszt, len(ids))
-        except Exception as e:
-            print('BŁĄD projekt głosu', e)
-
-    def odtw(i, wersje):
-        r = ''
-        for k in wersje:
-            retro(OUT / f'{i}.mp3', OUT / f'{i}.{k}.mp3', *RETRO[k][1:])
-            r += f'<label>{RETRO[k][0]} <audio controls preload="none" src="{html.escape(i)}.{k}.mp3"></audio></label>'
-        return r + f'<label>czysty <audio controls preload="none" src="{html.escape(i)}.mp3"></audio></label>'
-    s = f'<h2>Doc. Kruk: casting</h2><p><i>{html.escape(re.sub(r"\[[^]]*\] ", "", KRUK))}</i></p>'
-    wl = list(json.loads(proj.read_text(encoding='utf-8'))) if proj.exists() else []
-    for n in wl + list(obs['kruk_casting']):
-        if (OUT / f'kruk_{n}.mp3').exists():
-            s += f'<h3>{n}</h3>' + odtw(f'kruk_{n}', ['sbp', 'sb'])
-    tyt = ''
-    for i, sekcja, n, g, _, t in osoby:
-        if not (OUT / f'{i}.mp3').exists():
-            continue
-        if sekcja != tyt:
-            tyt = sekcja
-            s += f'<h2>{html.escape(tyt)}</h2>'
-        s += f'<h3>{html.escape(n)} <small>głos: {g}</small></h3><p><i>{html.escape(t)}</i></p>' + odtw(i, ['sbp'])
-    (OUT / 'index.html').write_text(
-        '<!doctype html><html lang="pl"><meta charset="utf-8"><title>Neurosala: obsada głosów</title><style>'
-        'body{font:16px sans-serif;max-width:720px;margin:2em auto;padding:0 1em}h2{margin-top:2em;border-bottom:2px solid}'
-        'h3{margin:1.2em 0 .2em}p{margin:.2em 0}small{font-weight:400;color:#555}label{display:flex;align-items:center;gap:1em;'
-        'justify-content:space-between;margin:.3em 0}</style><h1>Obsada głosów</h1>' + s + '</html>', encoding='utf-8')
+            bledy.append(f'{mowa[:60]} | {e}')
+    with ThreadPoolExecutor(5) as ex:
+        list(ex.map(zrob, zad))
+    for f in GRA.glob('*.mp3'):
+        if f.stem not in kto:
+            f.unlink()
+    spis = sorted(f.stem for f in GRA.glob('*.mp3'))
+    (ROOT / 'data/glosy.js').write_text('/* spis nagrań z assets/glosy/, tworzy tools/glosy.py */\nwindow.GLOSY={'
+        + ','.join(f'"{x}":1' for x in spis) + '};\n', encoding='utf-8')
+    print(len(spis), 'nagrań w grze,', sum(f.stat().st_size for f in GRA.glob('*.mp3')) // 1024, 'KB')
+    if bledy:
+        raise SystemExit('\n'.join(['BŁĘDY:', *bledy]))
 
 
-if __name__ == '__main__':
-    main()
+main()
