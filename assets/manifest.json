@@ -2655,6 +2655,126 @@
    ],
    "source": "retrodiffusion rd_pro__default (etap 23)",
    "seed": 2305
+  },
+  "tss_nos": {
+   "file": "tss_nos.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2401,
+   "source": "retrodiffusion rd_pro__default (etap 24)"
+  },
+  "tss_zatoka": {
+   "file": "tss_zatoka.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2403,
+   "source": "retrodiffusion rd_pro__default (etap 24)"
+  },
+  "tss_siodlo": {
+   "file": "tss_siodlo.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2404,
+   "source": "retrodiffusion rd_pro__default (etap 24)"
+  },
+  "tss_guz": {
+   "file": "tss_guz.png",
+   "frames": 3,
+   "size": [
+    336,
+    96
+   ],
+   "seed": 2412,
+   "source": "retrodiffusion rd_core__default (etap 24)"
+  },
+  "mvd_kosc": {
+   "file": "mvd_kosc.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2405,
+   "source": "retrodiffusion rd_pro__default (etap 24)"
+  },
+  "mvd_kat": {
+   "file": "mvd_kat.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2402,
+   "source": "retrodiffusion rd_pro__default (etap 24)"
+  },
+  "mvd_plytka": {
+   "file": "mvd_plytka.png",
+   "frames": 1,
+   "size": [
+    128,
+    128
+   ],
+   "seed": 2407,
+   "source": "retrodiffusion rd_core__default (etap 24)"
+  },
+  "mvd_teflon": {
+   "file": "mvd_teflon.png",
+   "frames": 1,
+   "size": [
+    64,
+    40
+   ],
+   "seed": 2408,
+   "source": "retrodiffusion rd_core__default (etap 24)"
+  },
+  "icon_glue": {
+   "file": "icon_glue.png",
+   "frames": 1,
+   "size": [
+    32,
+    32
+   ],
+   "seed": 2409,
+   "source": "retrodiffusion rd_core__default (etap 24)"
+  },
+  "icon_graft": {
+   "file": "icon_graft.png",
+   "frames": 1,
+   "size": [
+    32,
+    32
+   ],
+   "seed": 2410,
+   "source": "retrodiffusion rd_core__default (etap 24)"
+  },
+  "icon_endoscope": {
+   "file": "icon_endoscope.png",
+   "frames": 1,
+   "size": [
+    32,
+    32
+   ],
+   "seed": 2411,
+   "source": "retrodiffusion rd_core__default (etap 24)"
+  },
+  "tss_plytka": {
+   "file": "tss_plytka.png",
+   "frames": 1,
+   "size": [
+    308,
+    274
+   ],
+   "seed": 0,
+   "source": "z obrazu mvd (kosc_1): tools/grafiki_op2.py"
   }
  }
 }
