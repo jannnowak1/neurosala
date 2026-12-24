@@ -142,6 +142,12 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 4. **Skrypty:** `tools/grafiki_512.py` (paletyzacja, kopiowanie do `assets/`, manifest z CRLF, wpis do `HDART`), `tools/maski_512.py` (prostokąty stref → maski → `hitmask.py`).
 5. Pacjent w izbie przyjęć zawsze w kadrze z góry, głowa u góry na osi, stopy odkryte: inaczej siatka części ciała nie pasuje.
 
+### Etap 21: nagrane głosy (od 2026-12-24)
+1. Wszystkie stałe kwestie mają nagrania z ElevenLabs (model v3): `assets/glosy/<skrót tekstu>.mp3`, spis w `data/glosy.js`. Gra odtwarza zwykłe pliki, więc działa u każdego bez klucza. Czego nie nagrano (teksty składane w locie), czyta głos przeglądarki.
+2. **Po każdej zmianie kwestii albo nowym przypadku:** `python tools/glosy.py` (szacunek), potem `--generuj`. Zmiana jednej litery w kwestii zmienia skrót i wymaga nowego nagrania.
+3. Obsada: `tools/glosy_obsada.json`, każda postać ma własny głos. Rodzime polskie głosy, bez podrabiania prawdziwych osób. Dźwięk czysty, tylko z wyrównaną głośnością (decyzja Jana).
+4. Klucz tylko w zmiennej `ELEVENLABS_API_KEY`, nigdy w grze ani w repo. Oryginały w `art/raw/glosy/`, poza repo.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady

@@ -1,0 +1,129 @@
+"""Nagrania postaci z ElevenLabs: wszystkie kwestie, które gra podaje do VOICE.say.
+Obsada: tools/glosy_obsada.json. Klucz tylko ze zmiennej ELEVENLABS_API_KEY. Wymaga ffmpeg i deno.
+  python tools/glosy.py            ile kwestii brakuje i ile to znaków, nic nie wysyła
+  python tools/glosy.py --generuj  nagrywa brakujące, składa assets/glosy/ i data/glosy.js
+Oryginały zostają w art/raw/glosy/ (poza repo). Zmieniony tekst albo głos nagrywa się od nowa,
+a nagrania, których gra już nie używa, znikają z assets/glosy/."""
+import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+RAW, GRA = ROOT / 'art/raw/glosy', ROOT / 'assets/glosy'
+MODEL = 'eleven_v3'
+# wskazówki aktorskie dla Kruka zależnie od sceny (znaczniki modelu v3, nie są czytane)
+KRUK = {'start': '[dry, thoughtful]', 'dobry': '[dry, sarcastic]', 'zly': '[quiet, serious]',
+        'smierc': '[quiet, grave]', 'przeblysk': '[thoughtful]'}
+
+# zapis tylko do mowy, tekst w grze bez zmian
+MOWA = {'około 31': 'około trzydziestu jeden', 'EtCO₂': 'ce o dwa w wydechu', 'Hiperwentyluję': 'Hiper-wentyluję', 'hiperwentyluję': 'hiper-wentyluję'}
+
+
+def gid(t):
+    """Ten sam skrót co gid() w index.html (FNV-1a po jednostkach UTF-16)."""
+    h, b = 0x811c9dc5, t.encode('utf-16-le')
+    for i in range(0, len(b), 2):
+        h = ((h ^ int.from_bytes(b[i:i + 2], 'little')) * 0x01000193) & 0xffffffff
+    return f'{h:08x}'
+
+
+def przypadki():
+    js = ("globalThis.window=globalThis;(0,eval)(Deno.readTextFileSync('data/przypadki_d.js'));"
+          "console.log(JSON.stringify(PRZYPADKI_D))")
+    r = subprocess.run(['deno', 'run', '--allow-read', '-'], input=js.encode(), capture_output=True, cwd=ROOT, check=True)
+    return json.loads(r.stdout)
+
+
+def kwestie(obs):
+    """[(gdzie, kto, tekst dokładnie jak w grze, scena)]"""
+    o = []
+    for c, p in przypadki().items():
+        m = re.search(r'Kruk: „([^”]+)”', p.get('kruk') or '')
+        if m:
+            o.append((c, 'kruk', m[1], 'start'))
+        o += [(c, 'kruk', x['m'], 'przeblysk') for x in p.get('przeblyski', [])]
+        for k, O in p['osoby'].items():
+            o += [(c, k, n['t'], '') for n in [*O['w'].values(), *O.get('przedstaw', {}).values()]]
+            if O.get('domysl'):
+                o.append((c, k, O['domysl'], ''))
+        for sc, s in p.get('sceny', {}).items():
+            o += [(c, k, t, sc) for k, t in s.get('d', []) if k != 'tekst']
+    src = (ROOT / 'index.html').read_text(encoding='utf-8')
+    o += [('zespol', 'kruk', t, 'przeblysk') for t in re.findall(r"rest\?'(Za mało wiem[^']+)':'(Wszystko już[^']+)'", src)[0]]
+    # personel na sali: kwestie stałe; te składane w locie czyta przeglądarka
+    for kto, t in re.findall(r"s\.mentor=[^;]*?'(Anestezjolog|Pielęgniarka): „([^”'$]+)”", src):
+        o.append(('zespol', 'anest' if kto == 'Anestezjolog' else 'nurse', t, ''))
+    o += [('zespol', 'anest', t, '') for t in re.findall(r"ANS\('([^']+)'\)", src)]
+    o += [('zespol', 'nurse', f'Stop! Planowana strona jest {a}, a pole przygotowane po {b}.', '')
+          for a, b in (('lewa', 'prawej'), ('prawa', 'lewej'))]
+    slowa = re.findall(r"^\s*words:\{([^}]*)\}", src, re.M)
+    if len(slowa) != len(obs['klasyczne']):
+        raise SystemExit('Liczba przypadków klasycznych nie zgadza się z obsadą')
+    for c, w in zip(obs['klasyczne'], slowa):
+        o += [('klasyczne', c, t, '') for t in re.findall(r"'([^']+)'", w)]
+    return list({(g, k, t): (g, k, t, s) for g, k, t, s in o}.values())
+
+
+def mow(vid, tekst):
+    req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128',
+        data=json.dumps({'text': tekst, 'model_id': MODEL}).encode(),
+        headers={'xi-api-key': os.environ['ELEVENLABS_API_KEY'], 'Content-Type': 'application/json'})
+    for proba in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as o:
+                return o.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (409, 429, 500, 502, 503) or proba == 4:
+                raise RuntimeError(f'{e.code} {e.read().decode("utf-8", "replace")[:300]}') from None
+            time.sleep(2 ** proba)
+
+
+def main():
+    obs = json.loads((ROOT / 'tools/glosy_obsada.json').read_text(encoding='utf-8'))
+    zad, kto, bledy = [], {}, []
+    for g, k, t, sc in kwestie(obs):
+        glos = obs[g].get(k) or obs['zespol'].get(k)
+        if not glos:
+            raise SystemExit(f'Brak głosu: {g}/{k}')
+        i = gid(t)
+        if kto.setdefault(i, glos[1]) != glos[1]:  # ta sama kwestia u innej osoby: skrót z dopisaną osobą
+            i = gid(f'{t}|{g}/{k}')
+            kto[i] = glos[1]
+        # didaskalia w nawiasach są na ekranie, ale nikt ich nie mówi
+        mowa = re.sub(r'\([^)]*\)\s*', '', t).strip()
+        for z, na in MOWA.items():
+            mowa = mowa.replace(z, na)
+        if mowa:
+            zad.append((i, f'{KRUK[sc]} {mowa}' if k == 'kruk' else mowa, RAW / f'{i}_{glos[1][:8]}.mp3', glos[1]))
+    zad = list({z[0]: z for z in zad}.values())
+    brak = [z for z in zad if not z[2].exists()]
+    print(f'{len(zad)} kwestii, do nagrania {len(brak)}, {sum(len(z[1]) for z in brak)} znaków')
+    if '--generuj' not in sys.argv:
+        return
+    RAW.mkdir(parents=True, exist_ok=True)
+    GRA.mkdir(parents=True, exist_ok=True)
+
+    def zrob(z):
+        i, mowa, src, vid = z
+        dst = GRA / f'{i}.mp3'
+        try:
+            if not src.exists():
+                src.write_bytes(mow(vid, mowa))
+            if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
+                subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(src), '-af', 'loudnorm=I=-16:TP=-1.5',
+                                '-ar', '44100', '-ac', '1', '-b:a', '64k', str(dst)], check=True)
+        except Exception as e:
+            bledy.append(f'{mowa[:60]} | {e}')
+    with ThreadPoolExecutor(5) as ex:
+        list(ex.map(zrob, zad))
+    for f in GRA.glob('*.mp3'):
+        if f.stem not in kto:
+            f.unlink()
+    spis = sorted(f.stem for f in GRA.glob('*.mp3'))
+    (ROOT / 'data/glosy.js').write_text('/* spis nagrań z assets/glosy/, tworzy tools/glosy.py */\nwindow.GLOSY={'
+        + ','.join(f'"{x}":1' for x in spis) + '};\n', encoding='utf-8')
+    print(len(spis), 'nagrań w grze,', sum(f.stat().st_size for f in GRA.glob('*.mp3')) // 1024, 'KB')
+    if bledy:
+        raise SystemExit('\n'.join(['BŁĘDY:', *bledy]))
+
+
+main()
