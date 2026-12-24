@@ -2605,6 +2605,56 @@
     128
    ],
    "source": "kod: tools/grafiki_e23.py"
+  },
+  "lar_kosc": {
+   "file": "lar_kosc.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 23)",
+   "seed": 2301
+  },
+  "lar_kora": {
+   "file": "lar_kora.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 23)",
+   "seed": 2302
+  },
+  "lar_ognisko": {
+   "file": "lar_ognisko.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 23)",
+   "seed": 2303
+  },
+  "lar_szalka": {
+   "file": "lar_szalka.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 23)",
+   "seed": 2304
+  },
+  "lar_opona": {
+   "file": "lar_opona.png",
+   "frames": 1,
+   "size": [
+    256,
+    200
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 23)",
+   "seed": 2305
   }
  }
 }
