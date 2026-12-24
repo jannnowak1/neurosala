@@ -10131,5 +10131,5327 @@ window.PRZYPADKI_D = {
     ]
    }
   }
+ },
+ "bor": {
+  "id": "bor",
+  "tytul": "Sezon na kurki",
+  "sub": "emerytowany listonosz przestał się uśmiechać, a w nocy chodzi po ścianach z bólu",
+  "dz": "neuroborelioza",
+  "poziom": 3,
+  "pacjent": {
+   "n": "Stanisław Gajda",
+   "wiek": 67,
+   "img": "er_bor"
+  },
+  "intro": "Środa, wczesny ranek, koniec września. Stanisława Gajdę (67 lat), emerytowanego listonosza, przywiozła żona. Od trzech tygodni ból pleców nie daje mu spać. Od dwóch dni herbata wylewa mu się z ust. W przychodni usłyszał: korzonki i nerwy.",
+  "kruk": "Kruk opowiada pacjentowi dowcip o listonoszu i psie. Dowcip jest dobry. Pan Stanisław mówi „świetne” z twarzą jak maska. Kruk: „Śmieje się pan tylko głosem. Proszę państwa, gdzie się podziała reszta uśmiechu?”",
+  "dowody": {
+   "plecy": {
+    "t": "Od trzech tygodni palący ból pleców, najgorszy w nocy",
+    "src": "objaw",
+    "obj": "bole_korzeniowe",
+    "start": true,
+    "za": [
+     "neuroborelioza",
+     "rwa_kulszowa"
+    ]
+   },
+   "herbata": {
+    "t": "Od dwóch dni picie wycieka mu z obu kącików ust",
+    "src": "objaw",
+    "obj": "porazenie_twarzowe",
+    "start": true,
+    "za": [
+     "neuroborelioza",
+     "porazenie_bella"
+    ]
+   },
+   "zmeczony": {
+    "t": "Od lata zmęczony, latem kilka dni gorączki",
+    "src": "objaw",
+    "obj": "oslabienie_ogolne",
+    "start": true,
+    "za": [
+     "neuroborelioza"
+    ]
+   },
+   "twarz": {
+    "t": "Obie połowy twarzy porażone obwodowo",
+    "src": "badanie przy łóżku",
+    "obj": "porazenie_twarzowe_obustronne",
+    "za": [
+     "neuroborelioza",
+     "guillain_barre"
+    ],
+    "pr": [
+     "porazenie_bella",
+     "udar_pnia",
+     "rwa_kulszowa"
+    ]
+   },
+   "wedruje": {
+    "t": "Ból wędruje: raz łopatka, raz biodro, raz pod żebrami",
+    "src": "rozmowa: pacjent",
+    "obj": "bole_korzeniowe",
+    "za": [
+     "neuroborelioza"
+    ],
+    "pr": [
+     "rwa_kulszowa"
+    ]
+   },
+   "odruchy": {
+    "t": "Odruchy skokowe prawidłowe po obu stronach",
+    "src": "badanie przy łóżku",
+    "pr": [
+     "guillain_barre"
+    ]
+   },
+   "stale": {
+    "t": "Twarz jest tak samo słaba rano i wieczorem, odpoczynek nic nie daje",
+    "src": "rozmowa: żona",
+    "pr": [
+     "miastenia"
+    ]
+   },
+   "plama": {
+    "t": "W lipcu na łydce miał czerwony krąg, który rósł przez trzy tygodnie",
+    "src": "rozmowa: żona",
+    "obj": "rumien_wedrujacy",
+    "za": [
+     "neuroborelioza"
+    ]
+   },
+   "las": {
+    "t": "Od czerwca prawie codziennie w lesie na grzybach",
+    "src": "rozmowa: leśniczy",
+    "za": [
+     "neuroborelioza"
+    ]
+   },
+   "kleszcze": {
+    "t": "W tym rewirze kleszczy jest mnóstwo, a pan Stanisław chodzi w krótkich spodniach",
+    "src": "rozmowa: leśniczy",
+    "za": [
+     "neuroborelioza"
+    ]
+   },
+   "masc": {
+    "t": "W apteczce maść „na uczulenie”, kupiona w lipcu",
+    "src": "wizyta w domu",
+    "za": [
+     "neuroborelioza"
+    ]
+   },
+   "pies": {
+    "t": "Pies dostaje tabletki od kleszczy, pan Stanisław nie ma nic",
+    "src": "wizyta w domu",
+    "za": [
+     "neuroborelioza"
+    ]
+   },
+   "kark": {
+    "t": "Kark lekko sztywny",
+    "src": "badanie przy łóżku",
+    "obj": "sztywnosc_karku",
+    "za": [
+     "neuroborelioza"
+    ]
+   },
+   "mr": {
+    "t": "Rezonans kręgosłupa: bez ucisku korzeni",
+    "src": "obrazowanie",
+    "pr": [
+     "rwa_kulszowa"
+    ]
+   },
+   "tk": {
+    "t": "TK głowy: bez krwawienia i bez guza",
+    "src": "obrazowanie"
+   },
+   "plyn": {
+    "t": "W płynie limfocyty, około stu komórek w mikrolitrze",
+    "src": "badanie płynu",
+    "za": [
+     "neuroborelioza"
+    ],
+    "pr": [
+     "guillain_barre",
+     "porazenie_bella",
+     "miastenia"
+    ]
+   },
+   "sero": {
+    "t": "Przeciwciała przeciw Borrelia dodatnie, potwierdzone drugim testem",
+    "src": "badanie krwi",
+    "za": [
+     "neuroborelioza"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjent": {
+    "n": "Stanisław Gajda",
+    "rola": "pacjent, 67 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Czterdzieści lat nosiłem listy. Żaden pies mnie tak nie urządził jak te plecy. A teraz jeszcze pluję herbatą jak niemowlę.",
+      "op": [
+       {
+        "t": "Gdzie dokładnie boli?",
+        "do": "gdzie"
+       },
+       {
+        "t": "Kiedy jest najgorzej?",
+        "do": "noc"
+       },
+       {
+        "t": "Czy zauważył pan latem coś na skórze?",
+        "do": "skora"
+       }
+      ]
+     },
+     "gdzie": {
+      "t": "No właśnie nigdzie na stałe. W poniedziałek pod łopatką, we wtorek w biodrze. Dzisiaj pas pod żebrami, jakby mnie ktoś żelazkiem przejechał.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "wedruje"
+     },
+     "noc": {
+      "t": "W nocy. W dzień jeszcze ujdzie. O drugiej wstaję i chodzę od okna do pieca. Pies już się przyzwyczaił.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "skora": {
+      "t": "Na skórze? Nic. Uczulenie jakieś miałem, żona smarowała. Przeszło.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "plama": {
+      "t": "A, to! To od gumki w skarpecie. Tak mówiła aptekarka. Duże było, to prawda."
+     },
+     "twarz": {
+      "t": "Czyli się nie uśmiecham? A ja cały czas się uśmiecham. W środku."
+     },
+     "kleszcze": {
+      "t": "Panie, ja kleszcze zdejmuję z psa. Na siebie nie patrzę, bo na co tu patrzeć."
+     }
+    },
+    "domysl": "Korzonki. Torba ważyła dwadzieścia kilo, to się należy."
+   },
+   "zona": {
+    "n": "Janina Gajda",
+    "rola": "żona, 65 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Ja myślałam, że on jest na mnie obrażony. Dwa dni siedzi z taką kamienną miną. A on po prostu nie może.",
+      "op": [
+       {
+        "t": "Czy twarz jest lepsza rano albo po odpoczynku?",
+        "do": "rano"
+       },
+       {
+        "t": "Jak minęło lato?",
+        "do": "lato"
+       },
+       {
+        "t": "Smarowała go pani jakąś maścią?",
+        "do": "masc"
+       }
+      ]
+     },
+     "rano": {
+      "t": "Nie. Rano tak samo, wieczorem tak samo. Oka nie domyka, śpi i patrzy.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "stale"
+     },
+     "lato": {
+      "t": "W lipcu trzy dni leżał z gorączką. Potem był jakiś taki bez siły. Ale na grzyby i tak poszedł.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "masc": {
+      "t": "Na uczulenie, na łydkę. Drobiazg. Nie ma o czym mówić.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "masc": {
+      "t": "No dobrze. To była plama. Czerwony krąg, najpierw jak moneta, potem jak talerz, w środku blady. Trzy tygodnie rósł. Chciałam do lekarza, a on mówi: Janka, nie rób wstydu z powodu skarpetki.",
+      "daje": "plama"
+     },
+     "zmeczony": {
+      "t": "Bo to się zaczęło od tej łydki. Miał czerwony krąg jak talerz, w środku blady. Rósł i rósł, aż zniknął.",
+      "daje": "plama"
+     },
+     "sero": {
+      "t": "Czyli od kleszcza. A ja psu kupuję tabletki co miesiąc. Psu!"
+     }
+    },
+    "domysl": "Że to ze starości. On od roku mówi, że wszystko jest ze starości."
+   },
+   "lesniczy": {
+    "n": "Marcin Borek",
+    "rola": "leśniczy, 45 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Pana Stanisława znam od dziecka, nosił nam listy do leśniczówki. Teraz codziennie nosi koszyk.",
+      "op": [
+       {
+        "t": "Jak często bywa w lesie?",
+        "do": "czesto"
+       },
+       {
+        "t": "Dużo macie tu kleszczy?",
+        "do": "duzo"
+       }
+      ]
+     },
+     "czesto": {
+      "t": "Od czerwca prawie dzień w dzień. O piątej już widzę jego rower pod szlabanem.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "las"
+     },
+     "duzo": {
+      "t": "W tym roku plaga. Ja wieczorem oglądam całą skórę i co drugi dzień któregoś znajduję. A pan Stanisław? Krótkie spodnie i sandały. Mówię mu, a on, że kleszcz listonosza nie ruszy.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "kleszcze"
+     }
+    },
+    "przedstaw": {
+     "plama": {
+      "t": "Krąg z bladym środkiem? U nas na szkoleniu pokazują takie zdjęcie na pierwszym slajdzie."
+     },
+     "twarz": {
+      "t": "Obie strony? Mój poprzednik miał jedną. Też po kleszczu."
+     }
+    },
+    "domysl": "Ja się znam na drzewach. Ale jak drzewo choruje, to pytam, co po nim chodziło."
+   }
+  },
+  "wizyta": {
+   "n": "Dom państwa Gajdów",
+   "img": "scene_bor",
+   "hit": "scene_bor",
+   "h": 2,
+   "t": "Pani Janina prosi, żeby nie patrzeć na bałagan. W kuchni pachnie suszonymi grzybami. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "apteczka": {
+     "n": "apteczka",
+     "t": "Między plastrami wymięta maść „na uczulenia”. Paragon z połowy lipca.",
+     "daje": "masc"
+    },
+    "pies": {
+     "n": "pies",
+     "t": "Bury śpi na dywaniku. Na szyi zawieszka: „tabletka przeciw kleszczom, pierwszy dzień miesiąca”. Dla pana Stanisława zawieszki nie ma.",
+     "daje": "pies"
+    },
+    "kosz": {
+     "n": "kosz z kurkami",
+     "t": "Świeże kurki, jeszcze z mchem. Zebrane wczoraj, mimo bólu."
+    },
+    "kalosze": {
+     "n": "kalosze",
+     "t": "Kalosze czyste, nieużywane. Pani Janina wzdycha: „On woli sandały”."
+    },
+    "grzyby": {
+     "n": "suszone grzyby",
+     "t": "Sznury prawdziwków. Całe lato w jednym rzędzie."
+    },
+    "kalendarz": {
+     "n": "kalendarz",
+     "t": "Kalendarz bez wpisów. Tylko przy pierwszym dniu miesiąca narysowany pies."
+    },
+    "okno": {
+     "n": "okno",
+     "t": "Las zaczyna się dziesięć metrów za płotem."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Czwartek. Pan Stanisław znowu nie spał. Pielęgniarka zakleja mu na noc oko, żeby nie wyschło.",
+    "daje": [
+     "stale"
+    ]
+   }
+  },
+  "zlecenia": {
+   "mr": {
+    "n": "MR kręgosłupa lędźwiowego",
+    "h": 2,
+    "t": "Zmiany stosowne do wieku, bez ucisku korzeni. Bólu wędrującego po całych plecach to nie tłumaczy.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_lumbar"
+    }
+   },
+   "tk": {
+    "n": "TK głowy",
+    "h": 1,
+    "t": "Bez krwawienia i bez guza.",
+    "daje": "tk",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ax_normal",
+     "tk": 1
+    }
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa z badaniem płynu",
+    "h": 2,
+    "t": "Limfocyty, około stu komórek w mikrolitrze. To limfocytowe zapalenie opon, a nie „korzonki”.",
+    "daje": "plyn",
+    "obraz": {
+     "typ": "plyn",
+     "k": "przejrzysty"
+    },
+    "ryz": {
+     "id": "lp_bez_tk",
+     "zanim": [
+      "tk"
+     ],
+     "naj": "Zrób TK głowy.",
+     "fx": "zapasc",
+     "t": "Anestezjolog wchodzi i zabiera igłę: chory z porażeniem nerwów czaszkowych nie miał obrazu głowy. Pan Stanisław godzinę leżał skulony na darmo, zasłabł z bólu, a wy dalej nie wiecie, czy punkcja jest bezpieczna."
+    }
+   },
+   "sero": {
+    "n": "Serologia w kierunku boreliozy",
+    "h": 2,
+    "t": "Test przesiewowy dodatni, potwierdzony drugim testem. Same przeciwciała IgG świadczyłyby tylko o dawnym kontakcie: liczą się razem z objawami i płynem.",
+    "daje": "sero"
+   },
+   "ekg": {
+    "n": "EKG",
+    "h": 1,
+    "t": "Odstęp PR wydłużony: blok przedsionkowo-komorowy pierwszego stopnia. Tę chorobę widać czasem także w sercu. Podłącz monitor."
+   },
+   "blokada": {
+    "n": "Blokada przykręgosłupowa na ból",
+    "h": 2,
+    "t": "Ulga na dwie godziny. O drugiej w nocy pan Stanisław znowu chodzi.",
+    "szkoda": 1
+   }
+  },
+  "leczenie": [
+   {
+    "id": "ceft",
+    "t": "Antybiotyk dożylnie: ceftriakson, cefotaksym albo penicylina G",
+    "ok": 1,
+    "wyj": "W zapaleniu opon i korzeni antybiotyk podaje się dożylnie."
+   },
+   {
+    "id": "oko",
+    "t": "Ochrona rogówek: krople i zaklejanie oczu na noc",
+    "ok": 1,
+    "wyj": "Oczy, które się nie domykają, wysychają i owrzodzieją szybciej, niż wróci uśmiech."
+   },
+   {
+    "id": "nlpz",
+    "t": "Lek przeciwbólowy z grupy NLPZ i monitor EKG",
+    "ok": 1,
+    "wyj": "Ból ustąpi po leczeniu przyczyny, ale nie tej samej nocy."
+   },
+   {
+    "id": "steryd",
+    "t": "Sam steryd, jak w porażeniu Bella",
+    "ok": -1,
+    "wyj": "Porażenie Bella zwykle nie jest obustronne. Tu jest zakażenie, a ono zostało bez leczenia."
+   },
+   {
+    "id": "rok",
+    "t": "Antybiotyk przez rok, dla pewności",
+    "ok": -1,
+    "wyj": "Przedłużanie leczenia nie pomaga, nawet gdy zmęczenie utrzymuje się miesiącami."
+   },
+   {
+    "id": "dom",
+    "t": "Rehabilitacja kręgosłupa i wypis",
+    "ok": -1,
+    "wyj": "Kręgosłup jest zdrowy. Chore są korzenie, nerwy czaszkowe i, jak się okaże, serce.",
+    "smierc": "Pan Stanisław wrócił do domu z ćwiczeniami. Trzeciego dnia pies szczekał pod drzwiami łazienki. Serce zwolniło i już nie przyspieszyło."
+   }
+  ],
+  "wymaga": [
+   "twarz",
+   "plyn"
+  ],
+  "bed": {
+   "twarz": {
+    "typ": "obwodowe",
+    "strona": "obie"
+   },
+   "opony": {
+    "kark": 1,
+    "kernig": 0,
+    "brudz": 0
+   },
+   "rys": {
+    "sp": {
+     "seed": 11
+    },
+    "zg": {
+     "kolo": 0.15
+    },
+    "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "przejrzysty; próbki do badań",
+    "upust": false
+   }
+  },
+  "exam": {
+   "glos:glowa": "Mówi rozsądnie i z humorem, ale „p” i „b” wychodzą mu jak dmuchnięcia. Twarz ani drgnie.",
+   "reka:plecy": "Ucisk kręgosłupa nie boli. Boli skóra: pan Stanisław wzdryga się od samej koszuli.",
+   "reka:dlonP": "Siła prawidłowa, uścisk mocny.",
+   "reka:dlonL": "Siła prawidłowa, uścisk mocny.",
+   "mlotek:kolanoP": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "mlotek:kolanoL": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "steto:klatka": "Płuca czyste. Serce wolne, miarowe. Wolniejsze, niż wypada przy takim bólu."
+  },
+  "bedmap": {
+   "Nerw twarzowy": {
+    "Obie połowy": "twarz"
+   },
+   "Sztywność karku": {
+    "obecna": "kark"
+   },
+   "Odruch skokowy P": {
+    "prawidłowy": "odruchy"
+   },
+   "Odruch skokowy L": {
+    "prawidłowy": "odruchy"
+   },
+   "Punkcja lędźwiowa": "plyn"
+  },
+  "odprawa": [
+   {
+    "kto": "zielinski",
+    "h": "rwa_kulszowa",
+    "t": "Listonosz, czterdzieści lat z torbą. Plecy mają prawo boleć.",
+    "spr": "MR kręgosłupa. I zapytaj, czy ból siedzi w jednym miejscu.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "porazenie_bella",
+    "t": "Kącik ust opada, oko się nie domyka. Porażenie Bella widuję co tydzień.",
+    "spr": "Zbadaj mimikę po obu stronach, nie tylko po jednej.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "guillain_barre",
+    "t": "Ból pleców i słaba twarz z obu stron. Tak potrafi się zacząć zespół Guillaina-Barrégo.",
+    "spr": "Odruchy, a potem płyn.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "miastenia",
+    "t": "Maska zamiast twarzy. Miastenia też tak wygląda.",
+    "spr": "Zapytaj, czy rano jest lepiej.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "udar_pnia",
+    "t": "Nerwy czaszkowe to także pień. Udar trzeba wykluczyć.",
+    "spr": "Sprawdź, czy porażona jest cała twarz i czy jest coś jeszcze.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "neuroborelioza",
+    "t": "Grzybiarz, wrzesień, twarz po obu stronach. Zapytałabym żonę o lipiec.",
+    "spr": "Skóra, las, płyn i serologia.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "nerwy",
+    "ogon"
+   ],
+   "co": [
+    "zapalenie"
+   ],
+   "pilne": [
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Mózg pracuje bez zarzutu. Chorują nerwy twarzowe i korzenie, czyli to, co z niego wychodzi.",
+    "co": "Gorączka latem, potem ból korzeni, potem nerwy. Ktoś tu wędruje i zostawia stan zapalny.",
+    "pilne": "Nie minuty, ale i nie poradnia za kwartał. Posłuchaj serca."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "twarz"
+    ],
+    "t": "W radiu w dyżurce gra tylko jeden głośnik. Kruk stuka w drugi i ten pierwszy też milknie.",
+    "m": "Jeden głośnik to pech. Dwa naraz to kabel. Co psuje oba nerwy jednocześnie u zdrowego człowieka?"
+   },
+   {
+    "wym": [
+     "las",
+     "zmeczony"
+    ],
+    "t": "Sprzątaczka zdejmuje z psa portiera coś małego i wrzuca do słoika. „Od lata już czwarty”, mówi.",
+    "m": "Na psa patrzą wszyscy. Kto obejrzał łydki listonosza?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Lyme Disease (L.M. Bush, M.T. Vazquez-Pertejo)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/infectious-diseases/spirochetes/lyme-disease",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "całkowity blok serca",
+   "po": 4,
+   "fx": "zapasc",
+   "mon": {
+    "hr": 28,
+    "spo2": 90
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/spirochetes/lyme-disease",
+   "t": "Pan Stanisław siada, mówi „jakoś mi ciemno” i osuwa się na poduszkę. Na monitorze załamki P biegną swoim rytmem, a komory swoim, dwadzieścia osiem na minutę.",
+   "op": [
+    {
+     "t": "Wezwać pomoc i kardiologa, przygotować czasową stymulację serca",
+     "ok": 1,
+     "wyj": "Elektrody na klatce, impuls, i komory wracają do marszu. Pan Stanisław pyta, kto zgasił światło."
+    },
+    {
+     "t": "Podać lek zwalniający serce, bo rytm jest nierówny",
+     "ok": -1,
+     "wyj": "Rytm już był za wolny. Teraz znika."
+    },
+    {
+     "t": "Położyć na boku i poczekać, to omdlenie",
+     "ok": 0,
+     "wyj": "Omdlenie mija. To nie mija."
+    },
+    {
+     "t": "Podać lek przeciwpadaczkowy, bo drgnęły mu ręce",
+     "ok": -1,
+     "wyj": "Ręce drgnęły, bo mózg nie dostaje krwi. Lek tego nie zmieni."
+    }
+   ],
+   "dalej": "Przerwy między uderzeniami się wydłużają.",
+   "dobrze": "To blok w przebiegu tej samej choroby. Stymulacja zwykle jest potrzebna tylko na czas leczenia.",
+   "zle": "Serce stanęło, zanim ktoś spojrzał na zapis."
+  },
+  "epilog": {
+   "dobry": "Po tygodniu antybiotyku pan Stanisław przesypia noc. Po sześciu tygodniach unosi prawy kącik ust, po dziesięciu lewy. Do lasu wraca w kaloszach. Pies nadal pod ścisłą opieką.",
+   "zly": "Ból w końcu ustąpił, ale lewa połowa twarzy została słabsza. Pan Stanisław mówi, że uśmiecha się teraz na pół etatu.",
+   "smierc": "W przedpokoju stoją dwa kosze. Pies kładzie się między nimi i nie daje ich ruszyć."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_bor",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Rok później. Las, szósta rano."
+     ],
+     [
+      "pacjent",
+      "Panie docencie, niech pan uważa. To nie kurka, to lisówka."
+     ],
+     [
+      "kruk",
+      "Po czym pan poznaje?"
+     ],
+     [
+      "pacjent",
+      "Po uśmiechu. Prawdziwa kurka jest krzywa z jednej strony, jak ja w listopadzie."
+     ],
+     [
+      "zona",
+      "Kalosze ma, skarpety ma, a wieczorem oglądam go z lampką jak świąteczny obrus."
+     ],
+     [
+      "lesniczy",
+      "Kleszcz listonosza nie ruszy, co?"
+     ],
+     [
+      "pacjent",
+      "Ruszy. Ale musi najpierw przejść przez Jankę."
+     ],
+     [
+      "kruk",
+      "Proszę to opowiedzieć mojemu Zielińskiemu. On ogląda tylko zdjęcia."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Pół roku później. Korytarz poradni."
+     ],
+     [
+      "zona",
+      "Lubię tę lewą stronę. Jest poważna. A prawa się śmieje."
+     ],
+     [
+      "pacjent",
+      "Dwóch listonoszy w cenie jednego."
+     ],
+     [
+      "kruk",
+      "Trzy tygodnie leczyliśmy panu kręgosłup, który był zdrowy."
+     ],
+     [
+      "pacjent",
+      "Listy też czasem szły trzy tygodnie. Najważniejsze, że doszły."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_noc",
+    "fx": "noc",
+    "d": [
+     [
+      "tekst",
+      "Noc. Na parapecie dyżurki stoi słoik suszonych grzybów."
+     ],
+     [
+      "nowicka",
+      "Przyniosła je pani Janina. Powiedziała, że mąż obiecał."
+     ],
+     [
+      "kruk",
+      "Monitor pokazywał wolne tętno od przyjęcia."
+     ],
+     [
+      "nowicka",
+      "Pomyślałam: listonosz, wysportowany."
+     ],
+     [
+      "kruk",
+      "Ja też. Niech to pani zapamięta zamiast mnie. Ja zapamiętam grzyby."
+     ]
+    ]
+   }
+  }
+ },
+ "kzm": {
+  "id": "kzm",
+  "tytul": "Ser od sąsiadki",
+  "sub": "grypa minęła, minął dobry tydzień, a potem nauczycielka przestała poznawać męża",
+  "dz": "kleszczowe_zapalenie_mozgu",
+  "pilne": 1,
+  "poziom": 3,
+  "pacjent": {
+   "n": "Lidia Kruszyna",
+   "wiek": 44,
+   "img": "er_kzm"
+  },
+  "intro": "Niedziela, południe, koniec maja. Lidię Kruszynę (44 lata), nauczycielkę biologii, przywiózł mąż. Od rana gorączkuje, boli ją głowa i myli słowa. Męża nazwała „panem dyrektorem”. Kleszcza nie było, tego mąż jest pewien.",
+  "kruk": "Kruk pyta panią Lidię, jaki jest miesiąc, a potem przegląda kalendarz w jej telefonie. Kruk: „Dwa tygodnie temu odwołała pani lekcje. Tydzień temu poszła pani w góry. Dziś nie wie pani, że jest maj. To jest jedna choroba w trzech aktach czy trzy choroby?”",
+  "dowody": {
+   "goraczka": {
+    "t": "Od rana wysoka gorączka i silny ból głowy",
+    "src": "objaw",
+    "obj": "goraczka",
+    "start": true,
+    "za": [
+     "kleszczowe_zapalenie_mozgu",
+     "opryszczkowe_zapalenie_mozgu",
+     "bakteryjne_zapalenie_opon"
+    ]
+   },
+   "splatana": {
+    "t": "Myli słowa, męża nazwała „panem dyrektorem”",
+    "src": "objaw",
+    "obj": "splatanie",
+    "start": true,
+    "za": [
+     "kleszczowe_zapalenie_mozgu",
+     "opryszczkowe_zapalenie_mozgu"
+    ],
+    "pr": [
+     "migrena"
+    ]
+   },
+   "brakkl": {
+    "t": "Kleszcza nikt nie widział",
+    "src": "rozmowa: mąż",
+    "start": true
+   },
+   "fazy": {
+    "t": "Dwa tygodnie temu „grypa” przez pięć dni, potem tydzień zdrowia",
+    "src": "rozmowa: mąż",
+    "za": [
+     "kleszczowe_zapalenie_mozgu"
+    ],
+    "pr": [
+     "bakteryjne_zapalenie_opon",
+     "opryszczkowe_zapalenie_mozgu",
+     "infekcja_wirusowa"
+    ]
+   },
+   "ser": {
+    "t": "Przed pierwszą gorączką jadła świeży kozi ser od sąsiadki",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "kleszczowe_zapalenie_mozgu"
+    ]
+   },
+   "surowe": {
+    "t": "Sąsiadka robi ser z surowego mleka i nie podgrzewa go",
+    "src": "rozmowa: sąsiadka",
+    "za": [
+     "kleszczowe_zapalenie_mozgu"
+    ]
+   },
+   "wnuk": {
+    "t": "Wnuk sąsiadki też jadł ser i też miał „grypę” w maju",
+    "src": "rozmowa: sąsiadka",
+    "za": [
+     "kleszczowe_zapalenie_mozgu"
+    ]
+   },
+   "palnik": {
+    "t": "W mleczarni palnik jest zimny, a garnek do pasteryzacji zakurzony",
+    "src": "wizyta: zagroda",
+    "za": [
+     "kleszczowe_zapalenie_mozgu"
+    ]
+   },
+   "szczep": {
+    "t": "Nigdy nie szczepiła się przeciw kleszczowemu zapaleniu mózgu",
+    "src": "rozmowa: mąż",
+    "za": [
+     "kleszczowe_zapalenie_mozgu"
+    ]
+   },
+   "kark": {
+    "t": "Kark sztywny",
+    "src": "badanie przy łóżku",
+    "obj": "sztywnosc_karku",
+    "za": [
+     "kleszczowe_zapalenie_mozgu",
+     "bakteryjne_zapalenie_opon"
+    ],
+    "pr": [
+     "infekcja_wirusowa",
+     "migrena"
+    ]
+   },
+   "rys": {
+    "t": "Zegar niedokończony: brakuje połowy cyfr i wskazówek",
+    "src": "badanie przy łóżku",
+    "obj": "splatanie"
+   },
+   "drzenie": {
+    "t": "Ręce drżą przy sięganiu po kubek",
+    "src": "badanie przy łóżku",
+    "obj": "drzenie",
+    "za": [
+     "kleszczowe_zapalenie_mozgu"
+    ]
+   },
+   "tk": {
+    "t": "TK głowy: bez krwawienia, guza i obrzęku",
+    "src": "obrazowanie",
+    "pr": [
+     "ropien_mozgu"
+    ]
+   },
+   "plyn": {
+    "t": "Płyn: limfocyty, glukoza prawidłowa, białko lekko podwyższone, bakterii nie ma",
+    "src": "badanie płynu",
+    "za": [
+     "kleszczowe_zapalenie_mozgu",
+     "opryszczkowe_zapalenie_mozgu"
+    ],
+    "pr": [
+     "bakteryjne_zapalenie_opon"
+    ]
+   },
+   "hsv": {
+    "t": "PCR wirusa opryszczki w płynie ujemny",
+    "src": "badanie płynu",
+    "pr": [
+     "opryszczkowe_zapalenie_mozgu"
+    ]
+   },
+   "igm": {
+    "t": "Swoiste IgM przeciw wirusowi KZM w płynie i surowicy",
+    "src": "badanie płynu",
+    "za": [
+     "kleszczowe_zapalenie_mozgu"
+    ],
+    "pr": [
+     "opryszczkowe_zapalenie_mozgu"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjentka": {
+    "n": "Lidia Kruszyna",
+    "rola": "pacjentka, 44 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Proszę usiąść, zaraz będzie dzwonek. Kto dziś dyżurny? Tak mi jasno w oczy…",
+      "op": [
+       {
+        "t": "Pani Lidio, co panią boli?",
+        "do": "boli"
+       },
+       {
+        "t": "Co pani ostatnio jadła?",
+        "do": "jadla"
+       },
+       {
+        "t": "Pamięta pani wycieczkę w góry?",
+        "do": "gory"
+       }
+      ]
+     },
+     "boli": {
+      "t": "Głowa. Cała głowa, jakby ktoś w niej przestawiał ławki.",
+      "op": [
+       {
+        "t": "Jeszcze jedno pytanie, pani Lidio.",
+        "do": "s"
+       }
+      ]
+     },
+     "jadla": {
+      "t": "Ser. Biały, od Jadzi, jeszcze ciepły. Mówiłam dzieciom: to jest lekcja o bakteriach. Dobrych bakteriach.",
+      "op": [
+       {
+        "t": "Jeszcze jedno pytanie, pani Lidio.",
+        "do": "s"
+       }
+      ],
+      "daje": "ser"
+     },
+     "gory": {
+      "t": "Tydzień temu? Byłam zdrowa. Śpiewałam. Potem ktoś zgasił górę.",
+      "op": [
+       {
+        "t": "Jeszcze jedno pytanie, pani Lidio.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "tk": {
+      "t": "Ładny ten mózg. Trzeba go opisać na tablicy."
+     },
+     "surowe": {
+      "t": "Niegotowane… to było w podręczniku. Rozdział siódmy. Dlaczego ja nie pamiętam rozdziału siódmego?"
+     }
+    },
+    "domysl": "Niech pan nie podpowiada. Ja sama."
+   },
+   "maz": {
+    "n": "Paweł Kruszyna",
+    "rola": "mąż, 48 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Dwadzieścia lat małżeństwa, a ona do mnie „panie dyrektorze”. Myślałem, że żartuje. Ona zawsze żartuje.",
+      "op": [
+       {
+        "t": "Czy chorowała wcześniej w tym miesiącu?",
+        "do": "wczesniej"
+       },
+       {
+        "t": "Czy jest szczepiona przeciw kleszczowemu zapaleniu mózgu?",
+        "do": "szczepiona"
+       },
+       {
+        "t": "Skąd pewność, że nie było kleszcza?",
+        "do": "pewnosc"
+       }
+      ]
+     },
+     "wczesniej": {
+      "t": "Dwa tygodnie temu. Gorączka, bóle mięśni, pięć dni w łóżku. Zwykła grypa. Potem tydzień jak nowo narodzona, byliśmy w górach. I dziś rano to.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "fazy"
+     },
+     "szczepiona": {
+      "t": "Nie. Mówiła, że musi, co roku mówiła uczniom, że trzeba. Sama nigdy nie znalazła czasu.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "szczep"
+     },
+     "pewnosc": {
+      "t": "Bo oboje mamy na tym punkcie fioła. Oglądamy się po każdym spacerze. Nie było.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "ser": {
+      "t": "Ser od pani Jadwigi? Ja nie jadłem, nie znoszę koziego. Lidia zjadła cały krążek."
+     },
+     "wnuk": {
+      "t": "Czyli to nie las. To nasza lodówka."
+     },
+     "igm": {
+      "t": "Jest na to lek? Niech pan powie, że jest na to lek."
+     }
+    },
+    "domysl": "Że to udar. Albo że mnie karze za te góry."
+   },
+   "sasiadka": {
+    "n": "Jadwiga Sęk",
+    "rola": "sąsiadka, 71 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Moje kozy zdrowe! Jak ktoś mówi, że od mojego sera, to niech przyjdzie i spojrzy im w oczy.",
+      "op": [
+       {
+        "t": "Podgrzewa pani mleko przed zrobieniem sera?",
+        "do": "mleko"
+       },
+       {
+        "t": "Kto jeszcze jadł ten ser?",
+        "do": "kto"
+       }
+      ]
+     },
+     "mleko": {
+      "t": "Podgrzewam, jak trzeba. (poprawia chustkę) Tak jak mama robiła.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "kto": {
+      "t": "Połowa wsi. I nikt się nie skarżył.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "palnik": {
+      "t": "No to po co pan pyta, jak pan widział? Nie gotuję. Gotowany to nie ser, tylko guma. Mama nie gotowała i żyła dziewięćdziesiąt lat.",
+      "daje": "surowe"
+     },
+     "ser": {
+      "t": "Od mojego? Pani Lidka? Ona mi wnuka uczyła czytać… Nie gotuję mleka, panie doktorze. Nigdy nie gotowałam.",
+      "daje": "surowe"
+     },
+     "fazy": {
+      "t": "Grypa w maju, mówi pan? Mój Krzyś też miał. Tydzień po Lidce. On zjadł pół krążka. Jemu nic nie będzie?",
+      "daje": "wnuk"
+     },
+     "surowe": {
+      "t": "To niech pan i Krzysia obejrzy. Mój wnuk. Też jadł i też gorączkował w maju.",
+      "daje": "wnuk"
+     }
+    },
+    "domysl": "Ludzie teraz chorują od wszystkiego. Od powietrza też."
+   }
+  },
+  "wizyta": {
+   "n": "Zagroda pani Jadwigi",
+   "img": "scene_kzm",
+   "hit": "scene_kzm",
+   "h": 2,
+   "t": "Pani Jadwiga wpuszcza cię do mleczarni, ale staje w drzwiach z założonymi rękami. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "palnik": {
+     "n": "palnik i garnek",
+     "t": "Palnik zimny. W garnku do podgrzewania mleka warstwa kurzu i martwa mucha.",
+     "daje": "palnik"
+    },
+    "sery": {
+     "n": "sery",
+     "t": "Okrągłe, białe, jeszcze wilgotne. Kartka z datą: wczoraj."
+    },
+    "koza": {
+     "n": "koza",
+     "t": "Koza patrzy na ciebie i żuje. Wygląda zdrowo. Koza z wirusem KZM też wygląda zdrowo."
+    },
+    "banka": {
+     "n": "bańka na mleko",
+     "t": "Bańka czysta, wyszorowana. Czysta to nie to samo co przegotowana."
+    },
+    "butelki": {
+     "n": "butelki mleka",
+     "t": "Mleko z dzisiejszego ranka. Na etykiecie dopisane ręcznie: „prosto od kozy”."
+    },
+    "zeszyt": {
+     "n": "zeszyt",
+     "t": "Lista odbiorców sera. Przy nazwisku Kruszyna trzy krzyżyki."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Poniedziałek. Pani Lidia prawie nie otwiera oczu. Mąż trzyma jej klucze do pracowni biologicznej."
+   }
+  },
+  "zlecenia": {
+   "tk": {
+    "n": "TK głowy",
+    "h": 1,
+    "t": "Bez krwawienia, guza i obrzęku. Teraz punkcja jest bezpieczniejsza.",
+    "daje": "tk",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ax_normal",
+     "tk": 1
+    }
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa z badaniem płynu",
+    "h": 1,
+    "t": "Limfocyty, glukoza prawidłowa, białko lekko podwyższone, w preparacie bez bakterii: obraz wirusowy.",
+    "daje": "plyn",
+    "obraz": {
+     "typ": "plyn",
+     "k": "przejrzysty"
+    },
+    "ryz": {
+     "id": "lp_bez_tk",
+     "zanim": [
+      "tk"
+     ],
+     "naj": "Zrób TK głowy.",
+     "fx": "zrenica",
+     "t": "Chora jest splątana, a nikt nie sprawdził, czy w głowie nie ma obrzęku. Przy pierwszych kroplach płynu przestaje odpowiadać. Igła wyjęta."
+    }
+   },
+   "hsv": {
+    "n": "PCR w kierunku opryszczki z płynu",
+    "h": 1,
+    "t": "Ujemny.",
+    "daje": "hsv",
+    "wym": [
+     "plyn"
+    ]
+   },
+   "igm": {
+    "n": "Przeciwciała przeciw wirusowi KZM",
+    "h": 1,
+    "t": "Swoiste IgM w płynie i surowicy. Nie była szczepiona, więc wynik da się czytać wprost.",
+    "daje": "igm"
+   },
+   "krew": {
+    "n": "Morfologia, CRP, posiewy krwi",
+    "h": 1,
+    "t": "CRP niewysokie. Posiewy w toku. To niczego nie rozstrzyga."
+   },
+   "grypa": {
+    "n": "Wymaz w kierunku grypy",
+    "h": 1,
+    "t": "Ujemny. Pytanie było o dwa tygodnie spóźnione."
+   }
+  },
+  "leczenie": [
+   {
+    "id": "acyk",
+    "t": "Acyklowir dożylnie do czasu wykluczenia opryszczki",
+    "ok": 1,
+    "wyj": "Opryszczkowe zapalenie mózgu zabija szybko, a acyklowir ma mało działań niepożądanych. Nie czeka się na wynik, a po jego wykluczeniu lek się odstawia."
+   },
+   {
+    "id": "objawowe",
+    "t": "Leczenie podtrzymujące: płyny, gorączka, nadzór oddechu i napadów",
+    "ok": 1,
+    "wyj": "Na KZM nie ma swoistego leku. Dobra opieka jest całym leczeniem."
+   },
+   {
+    "id": "zgloszenie",
+    "t": "Zgłosić zachorowanie i zbadać innych, którzy jedli ser",
+    "ok": 1,
+    "wyj": "Jedno gospodarstwo to nie jeden chory. Wnuk pani Jadwigi też gorączkował."
+   },
+   {
+    "id": "czekaj",
+    "t": "Wstrzymać acyklowir do wyniku PCR",
+    "ok": -1,
+    "wyj": "Godziny bez leku w opryszczkowym zapaleniu mózgu kosztują pamięć albo życie.",
+    "smierc": "Wynik PCR miał być w poniedziałek. W niedzielę wieczorem przyszły napady, jeden za drugim, a nikt nie był przygotowany."
+   },
+   {
+    "id": "szczepionka",
+    "t": "Podać szczepionkę przeciw KZM, skoro nie była szczepiona",
+    "ok": -1,
+    "wyj": "Szczepionka zapobiega. Tu zakażenie już trwa."
+   },
+   {
+    "id": "doxy",
+    "t": "Sam antybiotyk na kleszcze i do domu",
+    "ok": -1,
+    "wyj": "KZM wywołuje wirus. Antybiotyk na boreliozę go nie leczy."
+   }
+  ],
+  "wymaga": [
+   "tk",
+   "plyn"
+  ],
+  "bed": {
+   "opony": {
+    "kark": 1,
+    "kernig": 1,
+    "brudz": 1
+   },
+   "rys": {
+    "sp": {
+     "seed": 17,
+     "atak": 0.35,
+     "drz": 0.25
+    },
+    "zg": {
+     "uklad": "polowa",
+     "wsk": "brak",
+     "kolo": 0.7
+    },
+    "op": "Spirala chwiejna. Zegar niedokończony: brakuje połowy cyfr i wskazówek."
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "przejrzysty; próbki do badań",
+    "upust": false
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Otwiera oczy na głos, myśli, że jest w szkole. Zdania zaczyna i porzuca w połowie.",
+    "daje": "splatana"
+   },
+   "reka:dlonP": {
+    "t": "Ściska na polecenie, dopiero za trzecim razem. Ręka drży przy sięganiu po kubek.",
+    "daje": "drzenie"
+   },
+   "reka:dlonL": {
+    "t": "Siła prawidłowa, ręka drży.",
+    "daje": "drzenie"
+   },
+   "mlotek:kolanoP": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "mlotek:kolanoL": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "steto:klatka": "Serce szybkie, miarowe. Płuca czyste."
+  },
+  "bedmap": {
+   "Sztywność karku": {
+    "obecna": "kark"
+   },
+   "Spirala i zegar": "rys",
+   "Punkcja lędźwiowa": "plyn"
+  },
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "bakteryjne_zapalenie_opon",
+    "t": "Gorączka, ból głowy, splątanie. Bakterie wykluczamy pierwsze, bo zabijają najszybciej.",
+    "spr": "TK, płyn i antybiotyk, jeśli płyn będzie mętny.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "ropien_mozgu",
+    "t": "Gorączka i zmiana zachowania. Może siedzi tam ropień.",
+    "spr": "TK głowy przed każdą igłą.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "infekcja_wirusowa",
+    "t": "Dwa tygodnie temu grypa, teraz nawrót. Bywa.",
+    "spr": "Sprawdź kark. Zwykła infekcja go nie usztywnia.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "opryszczkowe_zapalenie_mozgu",
+    "t": "Dopóki nie mam wyniku, traktuję to jak opryszczkę. Lek najpierw, pytania potem.",
+    "spr": "PCR z płynu.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "migrena",
+    "t": "Ból głowy i światłowstręt u nauczycielki w maju. Zmęczenie też istnieje.",
+    "spr": "Migrena nie daje gorączki ani sztywnego karku. Zbadaj.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "kleszczowe_zapalenie_mozgu",
+    "t": "Gorączka, tydzień spokoju i druga gorączka. Kleszcz to nie jedyna droga. Zapytałabym, co jadła.",
+    "spr": "Przeciwciała IgM i rozmowa z tym, kto robi ser.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg"
+   ],
+   "co": [
+    "zapalenie"
+   ],
+   "pilne": [
+    "natychmiast"
+   ],
+   "wsk": {
+    "gdzie": "Myli słowa i ludzi. Sam ból głowy byłby w oponach, ale splątanie mieszka wyżej.",
+    "co": "Gorączka, sztywny kark, limfocyty. Pytanie nie brzmi „czy”, tylko „czyje”.",
+    "pilne": "Dopóki opryszczka nie jest wykluczona, liczą się godziny."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "fazy"
+    ],
+    "t": "Kruk ogląda w telewizji mecz. Pierwsza połowa, przerwa, wszyscy idą po kawę. „Najgorzej, jak ktoś wyjdzie w przerwie i myśli, że to koniec”, mówi.",
+    "m": "To nie był nawrót grypy. To była przerwa. Która choroba gra na dwie połowy?"
+   },
+   {
+    "wym": [
+     "brakkl",
+     "ser"
+    ],
+    "t": "Pielęgniarka wącha mleko z lodówki i wylewa. „Bez terminu, bez etykiety, ktoś przywiózł ze wsi.”",
+    "m": "Kleszcz nie ugryzł pani Lidii. A kogo ugryzł przed nią? Kto dał jej to na talerzu?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Factsheet on tick-borne encephalitis (TBE) for health professionals",
+    "wydawca": "ECDC",
+    "aktualizacja": "2024-01-22",
+    "url": "https://www.ecdc.europa.eu/en/tick-borne-encephalitis/facts/factsheet",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Encephalitis (R.S. Klein)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-08",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/encephalitis",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "napad drgawkowy",
+   "po": 3,
+   "fx": "drgawki",
+   "mon": {
+    "hr": 138,
+    "spo2": 89
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+   "t": "Pani Lidia krzyczy jedną sylabę, sztywnieje i zaczyna się trząść. Z ust cieknie ślina, mąż próbuje włożyć jej między zęby łyżkę.",
+   "op": [
+    {
+     "t": "Odsunąć łyżkę, ułożyć na boku, podłożyć coś pod głowę i mierzyć czas",
+     "ok": 1,
+     "wyj": "Napad mija po półtorej minuty. Oddech wraca, zęby całe, łyżka też."
+    },
+    {
+     "t": "Włożyć łyżkę, żeby nie odgryzła języka",
+     "ok": -1,
+     "wyj": "Pęka ząb, a jego kawałek jedzie tam, gdzie powietrze."
+    },
+    {
+     "t": "Przytrzymać ręce i nogi, żeby się nie obiła",
+     "ok": 0,
+     "wyj": "Drgawki nie słabną od trzymania. Bark jest już zwichnięty."
+    },
+    {
+     "t": "Podać do ust tabletkę na uspokojenie",
+     "ok": -1,
+     "wyj": "Nieprzytomna nie połyka. Tabletka i ślina idą do płuc."
+    }
+   ],
+   "dalej": "Leży na wznak, usta sinieją.",
+   "dobrze": "Teraz dostęp dożylny, cukier i lek przeciwpadaczkowy pod ręką.",
+   "zle": "Zachłysnęła się, zanim ktoś obrócił ją na bok."
+  },
+  "zwloka": {
+   "od": 2,
+   "t": "Pani Lidii nie można już dobudzić głosem.",
+   "smierc": "Zapalenie objęło pień mózgu, a leczenie zaczęto zbyt późno."
+  },
+  "epilog": {
+   "dobry": "Po dwóch tygodniach pani Lidia poznaje męża, po trzech poprawia pielęgniarce ortografię. Przez pół roku szybko się męczy. Wnuk pani Jadwigi przechorował tylko pierwszą fazę. W mleczarni palnik wreszcie jest gorący.",
+   "zly": "Pani Lidia wróciła do domu, ale nie do szkoły. Lewa ręka jest słabsza, a hałas dwudziestu pięciu uczniów to za dużo. Uczy jednego: Krzysia, w kuchni.",
+   "smierc": "Pracownia biologiczna jest zamknięta do końca roku. Na tablicy został rozdział siódmy."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_kzm",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Wrzesień. Łąka za wsią."
+     ],
+     [
+      "sasiadka",
+      "Gotuję. Codziennie gotuję. Siedemdziesiąt jeden lat żyłam bez termometru, a teraz mam trzy."
+     ],
+     [
+      "pacjentka",
+      "I jaki wychodzi ser?"
+     ],
+     [
+      "sasiadka",
+      "Gorszy. Ale klienci poznają mężów."
+     ],
+     [
+      "maz",
+      "Panie docencie, żona wróciła do pracy. Wczoraj powiedziała do mnie „panie dyrektorze”."
+     ],
+     [
+      "kruk",
+      "I?"
+     ],
+     [
+      "maz",
+      "Żartowała. Tym razem sprawdziłem."
+     ],
+     [
+      "pacjentka",
+      "Zaszczepiłam całą klasę. To znaczy namówiłam. Rozdział siódmy przerabiam teraz osobiście."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Pół roku później. Korytarz poradni."
+     ],
+     [
+      "pacjentka",
+      "Pamiętam łacińskie nazwy wszystkich pająków. Nie pamiętam, czy wyłączyłam gaz."
+     ],
+     [
+      "maz",
+      "Wyłączyłaś. Ja teraz sprawdzam. To moje nowe hobby."
+     ],
+     [
+      "kruk",
+      "Wirusa nie umiemy leczyć. Umiemy tylko pilnować, żeby nie zabrał za dużo."
+     ],
+     [
+      "pacjentka",
+      "Zabrał hałas. Tęsknię za hałasem, panie docencie."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_noc",
+    "fx": "noc",
+    "d": [
+     [
+      "tekst",
+      "Noc. W dyżurce stoi krążek białego sera, nieruszony."
+     ],
+     [
+      "lis",
+      "Pani Jadwiga przyniosła. Pyta, czy to od niej."
+     ],
+     [
+      "kruk",
+      "I co jej pani powiedziała?"
+     ],
+     [
+      "lis",
+      "Że od wirusa."
+     ],
+     [
+      "kruk",
+      "Dobrze. To prawda. Resztę powie jej sanepid, ja jutro zadzwonię, że wnuk jest zdrowy. Ktoś musi jej to powiedzieć najpierw."
+     ]
+    ]
+   }
+  }
+ },
+ "zyl": {
+  "id": "zyl",
+  "tytul": "Czterdzieści dwa kilometry",
+  "sub": "ból głowy po maratonie miał minąć po nawodnieniu, minął tylko czas",
+  "dz": "zakrzepica_zatok",
+  "pilne": 1,
+  "poziom": 3,
+  "pacjent": {
+   "n": "Natalia Zych",
+   "wiek": 29,
+   "img": "er_zyl"
+  },
+  "intro": "Czwartek, wieczór. Natalię Zych (29 lat), graficzkę i biegaczkę, przywiózł trener. W niedzielę przebiegła maraton w upale. Od poniedziałku boli ją głowa, codziennie mocniej. Dziś w tramwaju straciła przytomność i miała drgawki.",
+  "kruk": "Kruk ogląda medal Natalii, waży go w dłoni i kładzie na poduszce. Pacjentka krzywi się i siada. Kruk: „Ciekawe. Na siedząco boli mniej. Migrena woli leżeć. Komu przeszkadza leżenie?”",
+  "dowody": {
+   "bol": {
+    "t": "Ból głowy narasta od czterech dni",
+    "src": "objaw",
+    "obj": "bol_glowy",
+    "start": true,
+    "za": [
+     "zakrzepica_zatok",
+     "guz_mozgu"
+    ],
+    "pr": [
+     "krwotok_podpajeczynowkowy"
+    ]
+   },
+   "napad": {
+    "t": "Dziś pierwszy w życiu napad drgawkowy",
+    "src": "objaw",
+    "obj": "napady",
+    "start": true,
+    "za": [
+     "zakrzepica_zatok",
+     "guz_mozgu",
+     "padaczka"
+    ],
+    "pr": [
+     "migrena"
+    ]
+   },
+   "maraton": {
+    "t": "W niedzielę maraton w upale",
+    "src": "objaw",
+    "start": true,
+    "za": [
+     "zakrzepica_zatok",
+     "hiponatremia"
+    ]
+   },
+   "lezenie": {
+    "t": "Ból silniejszy na leżąco i przy kaszlu, budzi nad ranem",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "zakrzepica_zatok",
+     "guz_mozgu"
+    ],
+    "pr": [
+     "migrena",
+     "popunkcyjny_bol_glowy"
+    ]
+   },
+   "tabletki": {
+    "t": "Bierze dwuskładnikową antykoncepcję hormonalną",
+    "src": "wizyta w mieszkaniu",
+    "za": [
+     "zakrzepica_zatok"
+    ]
+   },
+   "odwod": {
+    "t": "Po biegu wymiotowała i prawie nic nie piła przez dwa dni",
+    "src": "rozmowa: trener",
+    "obj": "nudnosci_wymioty",
+    "za": [
+     "zakrzepica_zatok"
+    ],
+    "pr": [
+     "hiponatremia"
+    ]
+   },
+   "woda": {
+    "t": "Na szafce pełna butelka z napojem po biegu, nietknięta",
+    "src": "wizyta w mieszkaniu",
+    "za": [
+     "zakrzepica_zatok"
+    ],
+    "pr": [
+     "hiponatremia"
+    ]
+   },
+   "matka": {
+    "t": "Matka miała zakrzepicę żył nogi, babcia zator płuc",
+    "src": "rozmowa: matka",
+    "za": [
+     "zakrzepica_zatok"
+    ]
+   },
+   "tarcza": {
+    "t": "Dno oka: obustronna tarcza zastoinowa",
+    "src": "badanie przy łóżku",
+    "obj": "tarcza_zastoinowa",
+    "za": [
+     "zakrzepica_zatok",
+     "guz_mozgu"
+    ],
+    "pr": [
+     "migrena",
+     "padaczka",
+     "hiponatremia"
+    ]
+   },
+   "nazywanie": {
+    "t": "Opisuje przedmioty zamiast je nazwać",
+    "src": "badanie przy łóżku",
+    "obj": "afazja",
+    "za": [
+     "zakrzepica_zatok"
+    ],
+    "pr": [
+     "hiponatremia"
+    ]
+   },
+   "sod": {
+    "t": "Sód we krwi prawidłowy",
+    "src": "badanie krwi",
+    "pr": [
+     "hiponatremia"
+    ]
+   },
+   "dd": {
+    "t": "D-dimer podwyższony",
+    "src": "badanie krwi",
+    "za": [
+     "zakrzepica_zatok"
+    ]
+   },
+   "tk": {
+    "t": "TK bez kontrastu: krwotoku i guza nie widać, zatoka strzałkowa jaśniejsza niż zwykle",
+    "src": "obrazowanie",
+    "za": [
+     "zakrzepica_zatok"
+    ],
+    "pr": [
+     "krwotok_podpajeczynowkowy"
+    ]
+   },
+   "mrv": {
+    "t": "Wenografia MR: brak przepływu w zatoce strzałkowej górnej",
+    "src": "obrazowanie",
+    "za": [
+     "zakrzepica_zatok"
+    ],
+    "pr": [
+     "guz_mozgu",
+     "padaczka"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjentka": {
+    "n": "Natalia Zych",
+    "rola": "pacjentka, 29 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Trzy godziny trzydzieści osiem. Życiówka. I potem ta głowa. Ja nie mam czasu na głowę.",
+      "op": [
+       {
+        "t": "Kiedy boli najbardziej?",
+        "do": "kiedy"
+       },
+       {
+        "t": "Bierze pani jakieś leki?",
+        "do": "leki"
+       },
+       {
+        "t": "Czy ból przyszedł nagle?",
+        "do": "nagle"
+       }
+      ]
+     },
+     "kiedy": {
+      "t": "Jak leżę. O czwartej rano budzi mnie i muszę usiąść. Jak kaszlnę, to mam w oczach takie… no, te… świeci się, w lampie.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "lezenie"
+     },
+     "leki": {
+      "t": "Żadnych. Magnez. Coś na głowę. Nic takiego.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "nagle": {
+      "t": "Nie, rósł. Poniedziałek taki, wtorek większy, wczoraj już nie mogłam patrzeć w ekran.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "tabletki": {
+      "t": "A, tabletki antykoncepcyjne? To nie są leki. To są… no, tabletki. Dziesięć lat biorę."
+     },
+     "nazywanie": {
+      "t": "Wiem, co to jest! Wiem, tylko to słowo stoi za drzwiami i nie wchodzi."
+     },
+     "mrv": {
+      "t": "Zakrzep? W głowie? Przecież ja mam tętno spoczynkowe czterdzieści osiem."
+     }
+    },
+    "domysl": "Odwodnienie. Wszyscy mówią, że odwodnienie."
+   },
+   "trener": {
+    "n": "Radosław Lach",
+    "rola": "trener, 40 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Piękny bieg. Naprawdę piękny. Końcówka w trzydziestu stopniach. Ja jej mówiłem, że głowa musi boleć.",
+      "op": [
+       {
+        "t": "Jak się czuła zaraz po mecie?",
+        "do": "meta"
+       },
+       {
+        "t": "Piła coś po biegu?",
+        "do": "pila"
+       }
+      ]
+     },
+     "meta": {
+      "t": "Trochę wymiotowała. Każdy wymiotuje. To znaczy nie każdy, ale zdarza się.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "pila": {
+      "t": "Miała pić. Dostała ode mnie butelkę. (obraca gwizdek w palcach) No, mówiła, że pije.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "woda": {
+      "t": "Pełna? Nie ruszyła? Bo ona mi pisała w poniedziałek, że wymiotuje i nic jej nie wchodzi. Odpisałem: zaciśnij zęby. Mam to w telefonie.",
+      "daje": "odwod"
+     },
+     "napad": {
+      "t": "Ja tam byłem. W tramwaju. Trzymałem jej głowę. Dwa dni prawie nic nie piła, wymiotowała, wiedziałem o tym i nic nie zrobiłem.",
+      "daje": "odwod"
+     },
+     "mrv": {
+      "t": "To przez bieg? Przeze mnie?"
+     }
+    },
+    "domysl": "Skurcz. Albo elektrolity. U nas zawsze elektrolity."
+   },
+   "matka": {
+    "n": "Grażyna Zych",
+    "rola": "matka, 56 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Ja jej mówiłam: dziewczyno, po co ty tak biegasz, przed czym? A ona, że przed niczym, że dla zdrowia.",
+      "op": [
+       {
+        "t": "Czy ktoś w rodzinie miał zakrzepicę?",
+        "do": "rodzina"
+       },
+       {
+        "t": "Czy Natalia miała migreny?",
+        "do": "migreny"
+       }
+      ]
+     },
+     "rodzina": {
+      "t": "Ja miałam, w nodze, po porodzie. Zastrzyki w brzuch pół roku. A moja mama umarła na zator. Myśli pan, że to ważne? Nigdy jej nie mówiłam, nie chciałam straszyć.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "matka"
+     },
+     "migreny": {
+      "t": "Nigdy. To zdrowe dziecko. Aspiryny w domu nie miała.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "tabletki": {
+      "t": "Hormony? Mnie po tej nodze zabronili. Ona o tym nie wie. Bo jej nie powiedziałam."
+     },
+     "mrv": {
+      "t": "Czyli to samo co u mnie, tylko w głowie. Moja mama, ja i teraz ona."
+     }
+    },
+    "domysl": "Przemęczenie. I ten upał."
+   }
+  },
+  "wizyta": {
+   "n": "Mieszkanie Natalii",
+   "img": "scene_zyl",
+   "hit": "scene_zyl",
+   "h": 2,
+   "t": "Trener ma zapasowy klucz. Zasłony są zaciągnięte od poniedziałku. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "pigulki": {
+     "n": "blister",
+     "t": "Tabletki antykoncepcyjne, dwuskładnikowe. Dzisiejsza jeszcze nie wzięta.",
+     "daje": "tabletki"
+    },
+    "butelka": {
+     "n": "butelka",
+     "t": "Napój z elektrolitami, pełny, zakrętka zaplombowana. Na etykiecie gwizdek narysowany przez trenera.",
+     "daje": "woda"
+    },
+    "medale": {
+     "n": "medale",
+     "t": "Rząd medali. Na najnowszym nie zdążyła wypisać czasu."
+    },
+    "buty": {
+     "n": "buty",
+     "t": "Buty z zaschniętym błotem i solą. Rzucone, nie odstawione."
+    },
+    "lozko": {
+     "n": "łóżko",
+     "t": "Cztery poduszki spiętrzone pod oparcie. Ktoś tu spał na siedząco."
+    },
+    "plan": {
+     "n": "plan treningów",
+     "t": "Od poniedziałku kartki puste."
+    },
+    "torba": {
+     "n": "torba",
+     "t": "Strój z niedzieli, numer startowy, folia ratunkowa."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Piątek. Prawa ręka Natalii jest słabsza niż wczoraj. Trener śpi na krześle z gwizdkiem w dłoni."
+   }
+  },
+  "zlecenia": {
+   "tk": {
+    "n": "TK głowy bez kontrastu",
+    "h": 1,
+    "t": "Krwotoku i guza nie widać. Zatoka strzałkowa jaśniejsza niż zwykle: to podejrzane, potrzebne jest badanie żył.",
+    "daje": "tk",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_tk_zatoka",
+     "w": [
+      64,
+      117,
+      9
+     ],
+     "tk": 1
+    }
+   },
+   "mrv": {
+    "n": "MR z wenografią",
+    "h": 2,
+    "t": "W zatoce strzałkowej górnej nie ma przepływu: zakrzep.",
+    "daje": "mrv",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mrv",
+     "w": [
+      66,
+      16,
+      22
+     ]
+    }
+   },
+   "sod": {
+    "n": "Sód i elektrolity",
+    "h": 1,
+    "t": "Sód prawidłowy.",
+    "daje": "sod"
+   },
+   "dd": {
+    "n": "D-dimer",
+    "h": 1,
+    "t": "Podwyższony. Prawidłowy i tak by nie wykluczył zakrzepicy przy takim obrazie.",
+    "daje": "dd"
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa",
+    "h": 1,
+    "t": "Ciśnienie płynu wysokie. Skład prawidłowy.",
+    "obraz": {
+     "typ": "plyn",
+     "k": "przejrzysty"
+    },
+    "ryz": {
+     "id": "lp_bez_tk",
+     "zanim": [
+      "tk",
+      "mrv"
+     ],
+     "naj": "Zrób TK głowy.",
+     "fx": "zrenica",
+     "t": "Chora po napadzie, z zaburzeniem mowy, a obrazu głowy nie ma. Po kilku kroplach płynu skarży się na ból karku i przestaje mówić. Igła wyjęta."
+    }
+   },
+   "kroplowka": {
+    "n": "Kroplówka, lek przeciwbólowy i obserwacja do rana",
+    "h": 4,
+    "t": "Nawodnienie jest potrzebne, ale samo nie rozpuści zakrzepu. Rano boli tak samo.",
+    "szkoda": 1
+   }
+  },
+  "leczenie": [
+   {
+    "id": "hep",
+    "t": "Leczenie przeciwkrzepliwe od razu, po ocenie obrazu przez neurologa",
+    "ok": 1,
+    "wyj": "To podstawa leczenia. Trwa co najmniej trzy miesiące, chyba że inna choroba na to nie pozwala."
+   },
+   {
+    "id": "napady",
+    "t": "Lek przeciwpadaczkowy, bo był napad",
+    "ok": 1,
+    "wyj": "Napady ma dwie do czterech osób na dziesięć z tą chorobą."
+   },
+   {
+    "id": "hormony",
+    "t": "Odstawić hormony, nawodnić, zbadać skłonność do zakrzepów",
+    "ok": 1,
+    "wyj": "Tabletki, odwodnienie i rodzina: trzy przyczyny naraz. Dwie można usunąć dzisiaj."
+   },
+   {
+    "id": "migrena",
+    "t": "Lek na migrenę i wypis z zaleceniem picia wody",
+    "ok": -1,
+    "wyj": "Migrena nie daje tarczy zastoinowej i pierwszego napadu.",
+    "smierc": "Natalia wróciła do mieszkania z zaciągniętymi zasłonami. W nocy zakrzep objął żyły głębokie mózgu."
+   },
+   {
+    "id": "zabieg",
+    "t": "Od razu zabieg wewnątrznaczyniowy",
+    "ok": 0,
+    "wyj": "Rezerwuje się go dla chorych, którzy szybko się pogarszają mimo leczenia przeciwkrzepliwego."
+   },
+   {
+    "id": "czekaj",
+    "t": "Poczekać z leczeniem na wyniki badań genetycznych",
+    "ok": -1,
+    "wyj": "Wyniki przyjdą za tygodnie. Zakrzep rośnie dziś."
+   }
+  ],
+  "wymaga": [
+   "tarcza",
+   "mrv"
+  ],
+  "bed": {
+   "dno": {
+    "tarcza": "zastoinowa"
+   },
+   "mowa": {
+    "afazja": "nazywanie"
+   },
+   "rys": {
+    "sp": {
+     "seed": 37
+    },
+    "zg": {
+     "uklad": "polowa",
+     "wsk": "dobre",
+     "kolo": 0.2
+    },
+    "op": "Spirala prawidłowa. W zegarze brakuje cyfr po jednej stronie."
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "podwyższone",
+    "plyn": "przejrzysty i bezbarwny",
+    "upust": false
+   }
+  },
+  "exam": {
+   "glos:glowa": "Wie, gdzie jest i jaki jest dzień. Co kilka zdań szuka słowa i denerwuje się, że go nie ma.",
+   "reka:dlonP": "Uścisk trochę słabszy niż po lewej, ręka opada o centymetr.",
+   "reka:dlonL": "Siła prawidłowa.",
+   "mlotek:kolanoP": "Odruch kolanowy żywszy niż po lewej.",
+   "mlotek:kolanoL": "Odruch kolanowy prawidłowy.",
+   "steto:klatka": "Serce wolne, sportowe, miarowe. Płuca czyste."
+  },
+  "bedmap": {
+   "Dno oka": {
+    "zastoinowa": "tarcza"
+   },
+   "Nazywanie": {
+    "zaburzone": "nazywanie"
+   }
+  },
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "migrena",
+    "t": "Młoda kobieta, ból głowy, światło przeszkadza. Najczęściej to migrena.",
+    "spr": "Zapytaj, czy woli leżeć, i zajrzyj w dno oka.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "krwotok_podpajeczynowkowy",
+    "t": "Wysiłek i ból głowy. Tętniak pęka właśnie wtedy.",
+    "spr": "TK głowy. I pytanie, czy ból przyszedł nagle.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "hiponatremia",
+    "t": "Maratończycy potrafią wypić za dużo. Mało sodu i jest napad.",
+    "spr": "Sód. I sprawdź, ile naprawdę wypiła.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "padaczka",
+    "t": "Pierwszy napad w życiu. Trzeba o tym pomyśleć.",
+    "spr": "Padaczka nie daje czterech dni bólu. Szukaj przyczyny.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "guz_mozgu",
+    "t": "Ból nad ranem, napad, obrzęk tarczy. To podręcznikowy guz.",
+    "spr": "MR głowy.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "zakrzepica_zatok",
+    "t": "Odwodnienie, a do tego może hormony. Krew nie tylko dopływa do mózgu, musi też z niego odpłynąć.",
+    "spr": "Wenografia MR. Zapytaj rodzinę o zakrzepy.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg"
+   ],
+   "co": [
+    "naczyniowe"
+   ],
+   "pilne": [
+    "natychmiast"
+   ],
+   "wsk": {
+    "gdzie": "Napad i zgubione słowa: kora mózgu. Tarcza w oku mówi, że w całej czaszce jest za ciasno.",
+    "co": "Nie przybyło guza ani wody z zewnątrz. Coś nie odpływa.",
+    "pilne": "Codziennie jest gorzej, a dziś był pierwszy napad."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "lezenie"
+    ],
+    "t": "Zlew w dyżurce jest pełny, chociaż kran ledwo kapie. Kruk nie zakręca kranu. Szuka zatyczki.",
+    "m": "Wszyscy pytają, czy krew dopływa. Nikt nie pyta, którędy odpływa."
+   },
+   {
+    "wym": [
+     "matka",
+     "odwod"
+    ],
+    "t": "Kruk miesza kisiel dla kolegi z oddziału. Za mało wody i łyżka staje w kubku.",
+    "m": "Rodzina dała gęstą krew. Upał odparował wodę. Co dołożyło trzecią łyżkę proszku?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Intracranial venous thrombosis (P. Vincent)",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2024-12-23",
+    "url": "https://patient.info/doctor/neurology/intracranial-venous-thrombosis",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "narastający obrzęk mózgu",
+   "po": 4,
+   "fx": "zrenica",
+   "mon": {
+    "hr": 52,
+    "spo2": 93
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+   "t": "Natalia mówi coraz wolniej i zasypia w pół zdania. Prawa ręka zsuwa się z łóżka. Lewa źrenica jest szersza od prawej.",
+   "op": [
+    {
+     "t": "Zabezpieczyć oddech, wezwać neurochirurga i od razu pilne TK",
+     "ok": 1,
+     "wyj": "Dwadzieścia minut później zespół stoi przy obrazie. Natalia ma rurkę, ma łóżko na OIOM-ie i ma czas."
+    },
+    {
+     "t": "Zrobić punkcję, żeby zmniejszyć ciśnienie",
+     "ok": -1,
+     "wyj": "Upuszczenie płynu od dołu przy ucisku od góry kończy się wgłobieniem."
+    },
+    {
+     "t": "Pozwolić jej się wyspać po napadzie",
+     "ok": -1,
+     "wyj": "To nie jest sen."
+    },
+    {
+     "t": "Podać lek przeciwbólowy i zgasić światło",
+     "ok": 0,
+     "wyj": "Ból ustał, bo ustaje świadomość."
+    }
+   ],
+   "dalej": "Źrenica nie reaguje już na światło.",
+   "dobrze": "Teraz trzeba leczyć przyczynę: zakrzep.",
+   "zle": "Do tomografu dojechała za późno."
+  },
+  "zwloka": {
+   "od": 2,
+   "t": "Natalia nie znajduje już co drugiego słowa.",
+   "smierc": "Zakrzep zajął kolejne żyły, a mózg nie miał którędy oddać krwi."
+  },
+  "epilog": {
+   "dobry": "Po trzech dniach leczenia ból słabnie, po tygodniu wracają słowa. Natalia bierze lek przeciwkrzepliwy przez kilka miesięcy, tabletek hormonalnych już nigdy. Pierwszy spacer: jedno okrążenie. Trener niósł wodę.",
+   "zly": "Natalia chodzi i pracuje, ale słowa nadal czasem stoją za drzwiami. Na kubku w pracowni ma napis „to do kawy”.",
+   "smierc": "Na stadionie ktoś powiesił numer startowy. Nikt nie wie kto. Trener wie."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_zyl",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Trzy miesiące później. Stadion, świt."
+     ],
+     [
+      "trener",
+      "Okrążenie. Jedno. Spacerem."
+     ],
+     [
+      "pacjentka",
+      "Wiem."
+     ],
+     [
+      "trener",
+      "I pijesz."
+     ],
+     [
+      "pacjentka",
+      "Radek, wypiłam litr. Chlupocze we mnie."
+     ],
+     [
+      "kruk",
+      "Czas?"
+     ],
+     [
+      "trener",
+      "Siedem minut czterdzieści. Na czterysta metrów."
+     ],
+     [
+      "pacjentka",
+      "Życiówka."
+     ],
+     [
+      "matka",
+      "Powiedziałam wszystkim. Siostrze, siostrzenicom, wszystkim. Koniec z tajemnicami o nogach."
+     ],
+     [
+      "kruk",
+      "To najlepszy wynik na tym stadionie."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Pół roku później. Korytarz poradni."
+     ],
+     [
+      "pacjentka",
+      "To jest… to się nakręca, pokazuje… nie. Niech pan nie mówi. Gwizdek."
+     ],
+     [
+      "trener",
+      "Gwizdek."
+     ],
+     [
+      "kruk",
+      "Czwartek od niedzieli dzieliły cztery dni. Każdy kosztował trochę słów."
+     ],
+     [
+      "pacjentka",
+      "Zostało mi dużo. Policzyłam. Wystarczy na książkę."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_noc",
+    "fx": "noc",
+    "d": [
+     [
+      "tekst",
+      "Noc. W dyżurce leży medal na wstążce."
+     ],
+     [
+      "zielinski",
+      "Trener go zostawił. Powiedział, że nie umie wziąć."
+     ],
+     [
+      "kruk",
+      "Pytał o coś?"
+     ],
+     [
+      "zielinski",
+      "Czy gdyby odpisał jej w poniedziałek coś innego."
+     ],
+     [
+      "kruk",
+      "Proszę mu nie odpowiadać dzisiaj. Jutro ja z nim usiądę. Na trybunach."
+     ]
+    ]
+   }
+  }
+ },
+ "kil": {
+  "id": "kil",
+  "tytul": "Dyrygent bez orkiestry",
+  "sub": "maestro rozdaje majątek i dyryguje oddziałem, a jego źrenice nie słuchają światła",
+  "dz": "neurokila",
+  "poziom": 4,
+  "pacjent": {
+   "n": "Konstanty Walewicz",
+   "wiek": 57,
+   "img": "er_kil"
+  },
+  "intro": "Wtorek, południe. Konstantego Walewicza (57 lat), dyrygenta, przywiozła żona prosto z próby. Od pół roku zapomina partytur, kupił trzy fortepiany i ogłosił, że napisze operę dla wszystkich miast Europy naraz. Dwóch lekarzy mówiło: wypalenie. Trzeci: otępienie.",
+  "kruk": "Maestro dyryguje kroplówką. Kruk zapala mu latarkę przed okiem, potem podsuwa pod nos własny długopis. Kruk: „Na światło nie reaguje pan wcale, a na długopis owszem. Pierwszy raz widzę źrenice, które wolą literaturę od oświetlenia.”",
+  "dowody": {
+   "pamiec": {
+    "t": "Od pół roku zapomina partytur, które znał na pamięć",
+    "src": "objaw",
+    "obj": "zaburzenia_pamieci",
+    "start": true,
+    "za": [
+     "neurokila",
+     "otepienie_czolowo_skroniowe"
+    ]
+   },
+   "wielkosc": {
+    "t": "Trzy fortepiany i opera dla całej Europy: urojenia wielkościowe",
+    "src": "objaw",
+    "obj": "objawy_psychotyczne",
+    "start": true,
+    "za": [
+     "neurokila",
+     "psychoza",
+     "otepienie_czolowo_skroniowe"
+    ]
+   },
+   "drzenie": {
+    "t": "Drżą mu ręce i usta",
+    "src": "objaw",
+    "obj": "drzenie",
+    "start": true,
+    "za": [
+     "neurokila"
+    ]
+   },
+   "zrenice": {
+    "t": "Źrenice nie zwężają się na światło, zwężają się przy patrzeniu z bliska",
+    "src": "badanie przy łóżku",
+    "obj": "nierowne_zrenice",
+    "za": [
+     "neurokila"
+    ],
+    "pr": [
+     "otepienie_czolowo_skroniowe",
+     "psychoza",
+     "guz_mozgu"
+    ]
+   },
+   "rys": {
+    "t": "W zegarze powtarzają się te same cyfry, spirala drży",
+    "src": "badanie przy łóżku",
+    "obj": "zaburzenia_wykonawcze",
+    "za": [
+     "neurokila",
+     "otepienie_czolowo_skroniowe"
+    ],
+    "pr": [
+     "psychoza"
+    ]
+   },
+   "bole": {
+    "t": "Od lat miewa przeszywające bóle nóg, jak rażenie prądem",
+    "src": "rozmowa: żona",
+    "obj": "bole_strzelajace",
+    "za": [
+     "neurokila"
+    ]
+   },
+   "trzezwy": {
+    "t": "Nie pije od dwudziestu lat i je normalnie",
+    "src": "rozmowa: żona",
+    "pr": [
+     "wernicke"
+    ]
+   },
+   "trasa": {
+    "t": "Dwadzieścia pięć lat temu po trasie miał bezbolesne owrzodzenie i wysypkę na dłoniach",
+    "src": "rozmowa: inspicjent",
+    "za": [
+     "neurokila"
+    ]
+   },
+   "przerwane": {
+    "t": "Dostał wtedy jeden zastrzyk, na kontrolę już nie poszedł",
+    "src": "rozmowa: inspicjent",
+    "za": [
+     "neurokila"
+    ]
+   },
+   "list": {
+    "t": "Stary list: „idź wreszcie do lekarza, to samo mam i ja”",
+    "src": "wizyta: garderoba",
+    "za": [
+     "neurokila"
+    ]
+   },
+   "bazgroly": {
+    "t": "W partyturze ostatnie notatki to drżące kreski, dawne są kaligraficzne",
+    "src": "wizyta: garderoba",
+    "obj": "zaburzenia_wykonawcze",
+    "za": [
+     "neurokila"
+    ]
+   },
+   "mr": {
+    "t": "MR: zanik kory czołowej i skroniowej, bez guza i bez zawałów",
+    "src": "obrazowanie",
+    "za": [
+     "neurokila",
+     "otepienie_czolowo_skroniowe"
+    ],
+    "pr": [
+     "guz_mozgu",
+     "otepienie_naczyniowe"
+    ]
+   },
+   "sero": {
+    "t": "Testy kiłowe z krwi dodatnie, dwoma metodami",
+    "src": "badanie krwi",
+    "za": [
+     "neurokila"
+    ],
+    "pr": [
+     "otepienie_naczyniowe"
+    ]
+   },
+   "plyn": {
+    "t": "Płyn: limfocyty, wysokie białko, dodatni odczyn VDRL",
+    "src": "badanie płynu",
+    "za": [
+     "neurokila"
+    ],
+    "pr": [
+     "otepienie_czolowo_skroniowe",
+     "psychoza",
+     "wernicke"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjent": {
+    "n": "Konstanty Walewicz",
+    "rola": "pacjent, 57 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Ciszej! Drugie skrzypce, ciszej! Pan z latarką niech usiądzie w rzędzie altówek. Zaczynamy od końca, bo koniec mam najlepszy.",
+      "op": [
+       {
+        "t": "Nad czym pan pracuje, maestro?",
+        "do": "opera"
+       },
+       {
+        "t": "Czy był pan kiedyś poważnie chory?",
+        "do": "choroba"
+       },
+       {
+        "t": "Jak pan sypia?",
+        "do": "sen"
+       }
+      ]
+     },
+     "opera": {
+      "t": "Dla wszystkich miast Europy. Jednocześnie. Zamówiłem trzy fortepiany, czwarty jest w drodze. Żona płacze ze wzruszenia.",
+      "op": [
+       {
+        "t": "Wróćmy do pierwszego taktu.",
+        "do": "s"
+       }
+      ]
+     },
+     "choroba": {
+      "t": "Chory? Ja? Byłem chory raz, w Lizbonie, na miłość. Leon panu powie. Nie, Leon nic nie powie, to grób.",
+      "op": [
+       {
+        "t": "Wróćmy do pierwszego taktu.",
+        "do": "s"
+       }
+      ]
+     },
+     "sen": {
+      "t": "Sen jest dla publiczności.",
+      "op": [
+       {
+        "t": "Wróćmy do pierwszego taktu.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "zrenice": {
+      "t": "Światło jest do sceny. Nie do oczu."
+     },
+     "trasa": {
+      "t": "Lizbona… Był marzec. Miałem trzydzieści dwa lata i frak, który pachniał morzem. Zapomniałem, jak miała na imię. Pan rozumie? To imię też mi zabrało."
+     },
+     "bazgroly": {
+      "t": "To nie ja pisałem. To pisał ktoś stary."
+     }
+    },
+    "domysl": "Zazdrość. Diagnoza brzmi: zazdrość dyrekcji."
+   },
+   "zona": {
+    "n": "Helena Walewicz",
+    "rola": "żona, 54 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Dwóch lekarzy powiedziało, że to wypalenie. Trzeci dał mi ulotkę o otępieniu. A on wczoraj oddał portierowi nasz samochód.",
+      "op": [
+       {
+        "t": "Czy mąż pije alkohol?",
+        "do": "alkohol"
+       },
+       {
+        "t": "Czy skarżył się na jakieś bóle?",
+        "do": "nogi"
+       },
+       {
+        "t": "Czy chorował kiedyś na coś, o czym się nie mówi?",
+        "do": "tajemnica"
+       }
+      ]
+     },
+     "alkohol": {
+      "t": "Od dwudziestu lat ani kropli. I je normalnie, sama gotuję.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "trzezwy"
+     },
+     "nogi": {
+      "t": "Nogi. Od lat. Siedzi i nagle krzyczy, jakby go prąd poraził. Mówił, że to reumatyzm dyrygentów.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "bole"
+     },
+     "tajemnica": {
+      "t": "O co pan pyta? (obraca obrączkę) Pobraliśmy się dwadzieścia lat temu. Co było wcześniej, o to nie pytałam. On też nie pytał.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "trasa": {
+      "t": "Przed naszym ślubem. Więc to nie jest zdrada. Dziwne, że w takiej chwili pierwsze, co czuję, to ulga."
+     },
+     "sero": {
+      "t": "Czy ja też powinnam się zbadać? Dobrze. Jutro. I nikt mi nie powie, że to wstyd: to bakteria."
+     },
+     "rys": {
+      "t": "On rysował mi zegary na serwetkach. Każdy pokazywał godzinę, o której się poznaliśmy."
+     }
+    },
+    "domysl": "Że go tracę po jednym takcie."
+   },
+   "inspicjent": {
+    "n": "Leon Sroka",
+    "rola": "inspicjent, 63 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Trzydzieści lat daję mu wejścia. Wiem, kiedy bierze oddech. Od wiosny bierze go w złym miejscu.",
+      "op": [
+       {
+        "t": "Był pan z nim w Lizbonie?",
+        "do": "lizbona"
+       },
+       {
+        "t": "Co się zmieniło na próbach?",
+        "do": "proby"
+       }
+      ]
+     },
+     "lizbona": {
+      "t": "Byłem. Ładne miasto. (poprawia słuchawki na szyi) Prosił, żebym o tym nie mówił, to nie mówię.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "proby": {
+      "t": "Połamał batutę, bo mu drżała. Powiedział orkiestrze, że to drży budynek.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "list": {
+      "t": "Czyli pan to znalazł. Dobrze. Miał rankę, nic nie bolało, śmiał się z tego. Potem wysypkę na dłoniach. Myślał, że od rękawiczek. Dwadzieścia pięć lat temu.",
+      "daje": "trasa"
+     },
+     "trasa": {
+      "t": "Jeden zastrzyk dostał. Na następną wizytę nie poszedł, bo była premiera. Potem trasa, potem następna premiera. I tak ćwierć wieku.",
+      "daje": "przerwane"
+     },
+     "zrenice": {
+      "t": "Coś z oczami… U nas w teatrze był kiedyś stary aktor, miał tak samo. Mówili, że to od choroby francuskiej. Kostek miał to w Lizbonie. Najpierw ranka, potem wysypka na dłoniach. Dwadzieścia pięć lat temu.",
+      "daje": "trasa"
+     }
+    },
+    "domysl": "Ja nie jestem od zdawania się. Ja jestem od dawania znaku."
+   }
+  },
+  "wizyta": {
+   "n": "Garderoba maestra",
+   "img": "scene_kil",
+   "hit": "scene_kil",
+   "h": 2,
+   "t": "Leon otwiera ci garderobę własnym kluczem i zostaje na korytarzu. Światła wokół lustra jeszcze się palą. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "walizka": {
+     "n": "walizka z listami",
+     "t": "Listy przewiązane wstążką, stempel z Lizbony sprzed ćwierćwiecza. W jednym: „Kostku, idź wreszcie do lekarza, to samo mam i ja”.",
+     "daje": "list"
+    },
+    "pulpit": {
+     "n": "partytura",
+     "t": "Stare uwagi pisane jak na zaproszeniu ślubnym. Ostatnie to drżące kreski, jedna wychodzi poza kartkę.",
+     "daje": "bazgroly"
+    },
+    "batuta": {
+     "n": "złamana batuta",
+     "t": "Batuta pęknięta w połowie. Uchwyt starty od mocnego ściskania."
+    },
+    "koperty": {
+     "n": "koperty",
+     "t": "Nieotwarte: rachunki, dwa wezwania, trzy faktury za fortepiany."
+    },
+    "frak": {
+     "n": "frak",
+     "t": "Guziki zapięte krzywo, o jeden w dół. Za czasów Leona to się nie zdarzało."
+    },
+    "lustro": {
+     "n": "lustro",
+     "t": "Na ramie karteczka jego ręką: „Nazywasz się Konstanty”."
+    },
+    "fotel": {
+     "n": "fotel",
+     "t": "Na oparciu szal żony. Czekała tu wiele wieczorów."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Środa. Maestro ustawił chorych z sali numer cztery w półkole i uczy ich wchodzić na raz. Dwóch już umie."
+   },
+   "3": {
+    "t": "Czwartek. Dziś nie dyryguje. Siedzi i pyta żonę, kto kupił te kwiaty."
+   }
+  },
+  "zlecenia": {
+   "mr": {
+    "n": "MR głowy z kontrastem",
+    "h": 2,
+    "t": "Zanik kory czołowej i skroniowej, większy, niż wypada w tym wieku. Guza i zawałów nie ma. Sam zanik nie mówi, co go zrobiło.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_zanik"
+    }
+   },
+   "sero": {
+    "n": "Testy w kierunku kiły z krwi",
+    "h": 2,
+    "t": "Dodatnie dwiema metodami: niekrętkową i krętkową. Test krętkowy zostaje dodatni po dawnym zakażeniu, więc o mózgu rozstrzygnie płyn.",
+    "daje": "sero"
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa z badaniem płynu",
+    "h": 2,
+    "t": "Limfocyty, wysokie białko i dodatni odczyn VDRL: zakażenie dotyczy układu nerwowego.",
+    "daje": "plyn",
+    "obraz": {
+     "typ": "plyn",
+     "k": "przejrzysty"
+    },
+    "ryz": {
+     "id": "lp_bez_tk",
+     "zanim": [
+      "mr"
+     ],
+     "naj": "Zrób MR głowy.",
+     "fx": "zrenica",
+     "t": "Splątany chory bez obrazu głowy. Maestro zrywa się z igłą w plecach, potem milknie i nie odpowiada na pytania. Igła wyjęta."
+    }
+   },
+   "b12": {
+    "n": "Witamina B12, tarczyca, elektrolity",
+    "h": 1,
+    "t": "W normie. Dobrze, że sprawdzone: te przyczyny otępienia też się leczy."
+   },
+   "hiv": {
+    "n": "Test w kierunku HIV",
+    "h": 1,
+    "t": "Ujemny. Przy kile robi się go zawsze."
+   },
+   "psych": {
+    "n": "Obserwacja na oddziale psychiatrycznym",
+    "h": 4,
+    "t": "Rozpoznanie: zespół maniakalny do wyjaśnienia. Wyjaśnienie wróciło do ciebie razem z pacjentem.",
+    "szkoda": 1
+   }
+  },
+  "leczenie": [
+   {
+    "id": "penicylina",
+    "t": "Penicylina G dożylnie, pełny kurs szpitalny",
+    "ok": 1,
+    "wyj": "To leczenie z wyboru w kile układu nerwowego."
+   },
+   {
+    "id": "nadzor",
+    "t": "Nadzór w pierwszej dobie: możliwa reakcja Jarischa-Herxheimera",
+    "ok": 1,
+    "wyj": "Gorączka i dreszcze po pierwszej dawce to nie uczulenie. Przy porażeniu postępującym zdarzają się wtedy napady i udary."
+   },
+   {
+    "id": "kontrola",
+    "t": "Kontrolne badania i badanie żony",
+    "ok": 1,
+    "wyj": "Skuteczność leczenia sprawdza się w kolejnych miesiącach. Partnerka powinna wiedzieć i się zbadać."
+   },
+   {
+    "id": "neurolep",
+    "t": "Lek przeciwpsychotyczny i wypis pod opiekę żony",
+    "ok": -1,
+    "wyj": "Urojenia przycichną. Krętki nie.",
+    "smierc": "Maestro był spokojny przez dwa miesiące. Potem przyszły napady, a po nich już się nie obudził."
+   },
+   {
+    "id": "otep",
+    "t": "Lek na otępienie i kontrola za pół roku",
+    "ok": -1,
+    "wyj": "To jest jedno z nielicznych otępień z leczoną przyczyną. Pół roku to dużo kory."
+   },
+   {
+    "id": "jedna",
+    "t": "Jeden zastrzyk penicyliny domięśniowo, jak we wczesnej kile",
+    "ok": -1,
+    "wyj": "Wystarcza we wczesnej kile. W płynie mózgowo-rdzeniowym stężenie byłoby za małe."
+   }
+  ],
+  "wymaga": [
+   "zrenice",
+   "plyn"
+  ],
+  "bed": {
+   "oczy": {
+    "argyll": true
+   },
+   "rys": {
+    "sp": {
+     "seed": 53,
+     "drz": 0.45
+    },
+    "zg": {
+     "uklad": "powtorz",
+     "wsk": "zle",
+     "kolo": 0.5
+    },
+    "op": "Spirala drżąca. W zegarze powtarzają się te same cyfry, wskazówki ustawione błędnie."
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "przejrzysty; próbki do badań",
+    "upust": false
+   }
+  },
+  "exam": {
+   "glos:glowa": "Mówi pięknie, głośno i nie na temat. Trudne słowa rozmazują mu się na końcach. Datę podaje sprzed dwóch lat.",
+   "reka:dlonP": {
+    "t": "Siła prawidłowa. Wyciągnięte dłonie drżą.",
+    "daje": "drzenie"
+   },
+   "reka:dlonL": {
+    "t": "Siła prawidłowa. Wyciągnięte dłonie drżą.",
+    "daje": "drzenie"
+   },
+   "mlotek:kolanoP": "Odruchy kolanowe żywe.",
+   "mlotek:kolanoL": "Odruchy kolanowe żywe.",
+   "steto:klatka": "Serce miarowe, bez szmerów. Płuca czyste."
+  },
+  "bedmap": {
+   "Źrenice": {
+    "Argyll": "zrenice"
+   },
+   "Spirala i zegar": "rys",
+   "Punkcja lędźwiowa": "plyn"
+  },
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "otepienie_czolowo_skroniowe",
+    "t": "Zmiana osobowości, brak hamulców, pięćdziesiąt siedem lat. Otępienie czołowo-skroniowe zaczyna się właśnie tak.",
+    "spr": "MR i źrenice. Otępienie nie psuje reakcji na światło.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "guz_mozgu",
+    "t": "Płat czołowy lubi takie numery. Guz potrafi kupić trzy fortepiany.",
+    "spr": "MR głowy.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "psychoza",
+    "t": "Opera dla całej Europy. Może to po prostu mania.",
+    "spr": "Zbadaj neurologicznie. Mania nie rusza źrenic.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "otepienie_naczyniowe",
+    "t": "Drobne zawały dają podobny obraz, krok po kroku.",
+    "spr": "MR pokaże zawały, jeśli są.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "wernicke",
+    "t": "Splątanie i oczy. Zapytałbym o alkohol i jedzenie.",
+    "spr": "Żona wie, czy pije.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "neurokila",
+    "t": "Źrenica, która widzi bliskie, a nie widzi światła. Podręcznik daje na to jedno słowo i nikt go nie chce powiedzieć na głos.",
+    "spr": "Testy z krwi, płyn. I przyjaciel, który milczy.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg"
+   ],
+   "co": [
+    "zapalenie"
+   ],
+   "pilne": [
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Pamięć, hamulce, plany na całą Europę: to kora. Źrenice są tylko podpisem.",
+    "co": "To nie kora umiera sama. Coś ją od lat drażni, a w płynie są limfocyty.",
+    "pilne": "Czekało ćwierć wieku, więc nie są to minuty. Ale każdy tydzień kosztuje pamięć."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "zrenice"
+    ],
+    "t": "Czujnik światła na korytarzu się zepsuł. Lampa nie reaguje na dzień ani na noc, ale gdy Kruk podchodzi blisko, zapala się.",
+    "m": "Połączenie ze światłem jest zerwane, a z bliskością działa. Kto przecina tylko jeden z dwóch kabli?"
+   },
+   {
+    "wym": [
+     "bole",
+     "pamiec"
+    ],
+    "t": "Stroiciel ogląda fortepian w holu. „Mól”, mówi. „Wszedł dwadzieścia lat temu, a pan go słyszy dopiero dziś.”",
+    "m": "Choroba nie zaczęła się pół roku temu. Pół roku temu tylko stała się głośna. Kiedy weszła?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Syphilis",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-08",
+    "url": "https://www.msdmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "napad drgawkowy",
+   "po": 5,
+   "fx": "drgawki",
+   "mon": {
+    "hr": 132,
+    "spo2": 90
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+   "t": "Maestro unosi ręce do wielkiego finału. Lewa zaczyna drgać, potem prawa, potem całe ciało. Chorzy z półkola cofają się pod ścianę.",
+   "op": [
+    {
+     "t": "Na bok, coś miękkiego pod głowę, liczyć czas, przygotować lek",
+     "ok": 1,
+     "wyj": "Napad kończy się po minucie. Maestro oddycha. Ktoś z półkola liczył na głos, równo jak metronom."
+    },
+    {
+     "t": "Przytrzymać mu ręce, żeby nie połamał",
+     "ok": 0,
+     "wyj": "Ręce i tak wygrywają. Barku szkoda."
+    },
+    {
+     "t": "Wcisnąć między zęby złożony szal",
+     "ok": -1,
+     "wyj": "Szal zatyka usta, a ślina nie ma którędy wypłynąć."
+    },
+    {
+     "t": "Podać wodę, żeby się ocknął",
+     "ok": -1,
+     "wyj": "Woda idzie do płuc."
+    }
+   ],
+   "dalej": "Leży na wznak, oddech świszczy.",
+   "dobrze": "Napady należą do tej choroby. Leczenie przyczyny nie może już czekać.",
+   "zle": "Zachłysnął się w trakcie napadu."
+  },
+  "zwloka": {
+   "od": 4,
+   "t": "Maestro nie poznaje dziś żony przez całe przedpołudnie.",
+   "smierc": "Kolejne napady przeszły w stan, z którego się nie obudził."
+  },
+  "epilog": {
+   "dobry": "Po leczeniu urojenia znikają, ręce się uspokajają. Nie wszystko wraca: wielkich symfonii maestro już nie poprowadzi z pamięci. Prowadzi z nut, krótszy program, z Leonem w kulisie. Dwa fortepiany przyjęto do zwrotu.",
+   "zly": "Choroba stanęła, ale to, co zabrała, zostało zabrane. Maestro słucha nagrań i pyta, kto tak pięknie dyryguje.",
+   "smierc": "Orkiestra zagrała bez dyrygenta. Leon dał znak do pierwszego taktu, a potem opuścił rękę."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_kil",
+    "fx": "lampa",
+    "d": [
+     [
+      "tekst",
+      "Pół roku później. Opera, próba generalna z publicznością."
+     ],
+     [
+      "pacjent",
+      "Leonie, w którym miejscu mam oddychać?"
+     ],
+     [
+      "inspicjent",
+      "Tam gdzie zawsze, maestro. Ja pokażę."
+     ],
+     [
+      "zona",
+      "Zaznaczyłam ci w nutach. Czerwone to oddech, niebieskie to ja."
+     ],
+     [
+      "kruk",
+      "Dużo niebieskiego."
+     ],
+     [
+      "pacjent",
+      "Panie docencie, dwa razy w życiu wysłano mnie na kontrolę. Raz była premiera."
+     ],
+     [
+      "kruk",
+      "A dziś?"
+     ],
+     [
+      "pacjent",
+      "Dziś też jest premiera. Kontrolę miałem o ósmej."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Rok później. Korytarz poradni. Z radia w dyżurce leci symfonia."
+     ],
+     [
+      "pacjent",
+      "Kto to prowadzi? Dobry. Trochę za szybki w drugiej części."
+     ],
+     [
+      "zona",
+      "To ty, Kostku. Wiedeń, osiemnaście lat temu."
+     ],
+     [
+      "pacjent",
+      "Tak? No to nie był taki dobry."
+     ],
+     [
+      "kruk",
+      "Trzech lekarzy patrzyło mu w papiery. Wystarczyło poświecić w oczy."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_noc",
+    "fx": "noc",
+    "d": [
+     [
+      "tekst",
+      "Noc. Na biurku leży złamana batuta."
+     ],
+     [
+      "inspicjent",
+      "Milczałem dwadzieścia pięć lat, bo prosił. Myślałem, że to lojalność."
+     ],
+     [
+      "kruk",
+      "A co to było?"
+     ],
+     [
+      "inspicjent",
+      "Nie wiem. Pan jest od nazywania."
+     ],
+     [
+      "kruk",
+      "Nie wszystkiego, panie Leonie. Niech pan usiądzie."
+     ]
+    ]
+   }
+  }
+ },
+ "ins": {
+  "id": "ins",
+  "tytul": "Pierwszy kurs",
+  "sub": "motornicza z „padaczką”, której napady nigdy nie przychodzą po śniadaniu",
+  "dz": "insulinoma",
+  "poziom": 4,
+  "pacjent": {
+   "n": "Weronika Maj",
+   "wiek": 36,
+   "img": "er_ins"
+  },
+  "intro": "Piątek, siódma rano. Weronikę Maj (36 lat), motorniczą, przywiozło pogotowie z zajezdni. O czwartej trzydzieści mówiła od rzeczy, potem miała drgawki. Od roku leczona na padaczkę, trzecim już lekiem. Bez skutku.",
+  "kruk": "Kruk czyta kartę i je drożdżówkę. Pacjentka patrzy na drożdżówkę, nie na Kruka. Kruk: „Cztery napady i cztery razy przed szóstą rano. Padaczka tak nie pilnuje rozkładu jazdy. Kto go pilnuje?”",
+  "dowody": {
+   "napady": {
+    "t": "Od roku napady drgawkowe i chwile dziwnego zachowania",
+    "src": "objaw",
+    "obj": "napady",
+    "start": true,
+    "za": [
+     "insulinoma",
+     "padaczka"
+    ],
+    "pr": [
+     "migrena"
+    ]
+   },
+   "leki": {
+    "t": "Trzeci lek przeciwpadaczkowy i żadnej poprawy",
+    "src": "objaw",
+    "start": true,
+    "za": [
+     "insulinoma",
+     "zaburzenia_czynnosciowe"
+    ]
+   },
+   "poty": {
+    "t": "Przed napadem zlewa ją pot i drżą ręce",
+    "src": "objaw",
+    "obj": "poty_drzenie",
+    "start": true,
+    "za": [
+     "insulinoma"
+    ]
+   },
+   "pora": {
+    "t": "Napady zawsze na czczo: przed śniadaniem albo gdy ominie posiłek",
+    "src": "rozmowa: mąż",
+    "za": [
+     "insulinoma"
+    ],
+    "pr": [
+     "tia",
+     "guz_mozgu"
+    ]
+   },
+   "sok": {
+    "t": "Po soku wraca do siebie w kilka minut",
+    "src": "rozmowa: mąż",
+    "za": [
+     "insulinoma"
+    ],
+    "pr": [
+     "padaczka",
+     "upojenie_alkoholowe"
+    ]
+   },
+   "noc": {
+    "t": "Co noc wstaje, żeby zjeść coś słodkiego, i wstydzi się o tym mówić",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "insulinoma"
+    ]
+   },
+   "tyje": {
+    "t": "W rok przytyła czternaście kilo",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "insulinoma"
+    ]
+   },
+   "alkomat": {
+    "t": "Alkomat w zajezdni: zero, dwa razy",
+    "src": "rozmowa: dyspozytor",
+    "pr": [
+     "upojenie_alkoholowe"
+    ]
+   },
+   "petla": {
+    "t": "Raz stanęła na pętli i nie wiedziała, gdzie jest. Batonik pomógł",
+    "src": "rozmowa: dyspozytor",
+    "obj": "splatanie",
+    "za": [
+     "insulinoma"
+    ]
+   },
+   "lodowka": {
+    "t": "Lodówka pełna soków, papierki po cukierkach na stole",
+    "src": "wizyta: mieszkanie",
+    "za": [
+     "insulinoma"
+    ]
+   },
+   "budzik": {
+    "t": "Budzik nastawiony na drugą w nocy, podpis: „zjedz”",
+    "src": "wizyta: mieszkanie",
+    "za": [
+     "insulinoma"
+    ]
+   },
+   "mr": {
+    "t": "MR głowy prawidłowy",
+    "src": "obrazowanie",
+    "pr": [
+     "guz_mozgu"
+    ]
+   },
+   "eeg": {
+    "t": "EEG po śniadaniu prawidłowe",
+    "src": "badanie"
+   },
+   "glodowka": {
+    "t": "Próba głodowa: w objawach glukoza bardzo niska, po cukrze objawy mijają",
+    "src": "badanie pod nadzorem",
+    "za": [
+     "insulinoma"
+    ],
+    "pr": [
+     "padaczka",
+     "zaburzenia_czynnosciowe",
+     "tia"
+    ]
+   },
+   "peptyd": {
+    "t": "Przy niskiej glukozie insulina i peptyd C wysokie, leków przeciwcukrzycowych we krwi brak",
+    "src": "badanie krwi",
+    "za": [
+     "insulinoma"
+    ],
+    "pr": [
+     "zaburzenia_czynnosciowe"
+    ]
+   },
+   "eus": {
+    "t": "Ultrasonografia endoskopowa: mały guzek w trzonie trzustki",
+    "src": "obrazowanie",
+    "za": [
+     "insulinoma"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjentka": {
+    "n": "Weronika Maj",
+    "rola": "pacjentka, 36 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Który to był kurs? Zero pierwszy? Kto za mnie pojechał? Błagam, niech mi pan nie zabiera tramwaju.",
+      "op": [
+       {
+        "t": "Co pani czuje przed napadem?",
+        "do": "przed"
+       },
+       {
+        "t": "Czy coś się zmieniło w pani wadze?",
+        "do": "waga"
+       },
+       {
+        "t": "Jak pani sypia?",
+        "do": "sen"
+       }
+      ]
+     },
+     "przed": {
+      "t": "Zimny pot. Ręce mi latają. Wszystko jest za szybą, a ja robię się zła. Na wszystkich. Potem nic.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "waga": {
+      "t": "Czternaście kilo w rok. Wszyscy mówią: pani Weroniko, mniej jeść. Próbowałam nie jeść. Wtedy jest najgorzej.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "tyje"
+     },
+     "sen": {
+      "t": "Normalnie. (patrzy w okno) Śpię normalnie.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "lodowka": {
+      "t": "Był pan u mnie w kuchni. No to pan wie. Wstaję w nocy i jem. Cukier z torebki też. Wstyd mi, więc mówię, że śpię.",
+      "daje": "noc"
+     },
+     "budzik": {
+      "t": "Jak o drugiej nie zjem, to o piątej jest napad. Sama to sobie wyliczyłam. Nikomu nie mówiłam, bo to brzmi jak wymówka grubasa.",
+      "daje": "noc"
+     },
+     "sok": {
+      "t": "Bo sok działa. Tabletki nie, a sok działa. Pani doktor powiedziała, że to siła sugestii."
+     },
+     "peptyd": {
+      "t": "Czyli to nie głowa. I nie słaba wola. Mogę to dostać na piśmie?"
+     }
+    },
+    "domysl": "Że będzie: proszę schudnąć i brać tabletki."
+   },
+   "maz": {
+    "n": "Łukasz Maj",
+    "rola": "mąż, 38 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Ja już umiem. Na bok, zegarek, nic do ust. Cztery razy w tym roku. Człowiek się nie powinien w tym robić dobry.",
+      "op": [
+       {
+        "t": "O jakiej porze są napady?",
+        "do": "pora"
+       },
+       {
+        "t": "Co pomaga?",
+        "do": "co"
+       }
+      ]
+     },
+     "pora": {
+      "t": "Rano. Zawsze zanim zje. I raz w Wigilię, jak czekaliśmy z kolacją na teściów.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "pora"
+     },
+     "co": {
+      "t": "Jak jeszcze kontaktuje, daję jej sok. Kilka minut i jest z powrotem moja Weronika. Mówiłem o tym lekarzowi, ale nie zapisał.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "sok"
+     }
+    },
+    "przedstaw": {
+     "noc": {
+      "t": "Wiem, że je w nocy. Udaję, że śpię. Myślałem, że jak powiem, to będzie jej przykro."
+     },
+     "lodowka": {
+      "t": "To ja kupuję te soki. Piętnaście kartonów na tydzień. Pani w sklepie pyta, czy mamy przedszkole."
+     },
+     "eus": {
+      "t": "Taki mały? Rok z życia przez coś takiego małego?"
+     }
+    },
+    "domysl": "Nie wiem. Ale to coś ma zegarek."
+   },
+   "dyspozytor": {
+    "n": "Henryk Baran",
+    "rola": "dyspozytor, 59 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Najlepsza motornicza na zmianie. Mówię od razu, żeby było zapisane.",
+      "op": [
+       {
+        "t": "Czy zdarzało się coś dziwnego w pracy?",
+        "do": "dziwne"
+       },
+       {
+        "t": "Czy była badana alkomatem?",
+        "do": "alkomat"
+       }
+      ]
+     },
+     "alkomat": {
+      "t": "Bełkotała, to musiałem. Dwa razy w tym roku. Zero i zero. Przepraszałem ją potem ciastkiem.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "alkomat"
+     },
+     "dziwne": {
+      "t": "Nie. (zdejmuje okulary, przeciera) Nic, co by wymagało raportu.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "pora": {
+      "t": "Rano, na czczo… Panie doktorze, ja muszę coś powiedzieć. W marcu stanęła na pętli i pytała mnie, jaki to jest numer. Dałem jej batonik i po chwili pojechała. Nie wpisałem tego. Wiem, co by się stało, gdyby to było na skrzyżowaniu.",
+      "daje": "petla"
+     },
+     "alkomat": {
+      "t": "No i jest jeszcze jedno. W marcu na pętli nie wiedziała, gdzie jest. Batonik i przeszło. Nie zgłosiłem.",
+      "daje": "petla"
+     }
+    },
+    "domysl": "Ja tam myślę, że ona śniadań nie je, i tyle."
+   }
+  },
+  "wizyta": {
+   "n": "Kuchnia państwa Majów",
+   "img": "scene_ins",
+   "hit": "scene_ins",
+   "h": 2,
+   "t": "Pan Łukasz otwiera drzwi o świcie. W kuchni nikt nie zgasił lodówki. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "lodowka": {
+     "n": "lodówka",
+     "t": "Soki, soki, dżem, soki. Dwa kartony otwarte jednocześnie.",
+     "daje": "lodowka"
+    },
+    "budzik": {
+     "n": "budzik",
+     "t": "Nastawiony na drugą w nocy. Na karteczce: „zjedz”. Podkreślone dwa razy.",
+     "daje": "budzik"
+    },
+    "slodycze": {
+     "n": "papierki",
+     "t": "Czekoladki, batony, landrynki. Papierki złożone równo i schowane pod pudełko.",
+     "daje": "lodowka"
+    },
+    "leki": {
+     "n": "pudełko na leki",
+     "t": "Przegródki na cały tydzień. Leki przeciwpadaczkowe brane co do dnia. Leków na cukrzycę w domu nie ma."
+    },
+    "butelki": {
+     "n": "butelki na podłodze",
+     "t": "Rozlany sok. Tu ją dziś znalazł."
+    },
+    "kurtka": {
+     "n": "kurtka motorniczej",
+     "t": "W kieszeni sześć saszetek cukru z baru na pętli."
+    },
+    "okno": {
+     "n": "okno",
+     "t": "Czwarta rano, miasto śpi. Zajezdnia już nie."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Sobota. Śniadanie spóźniło się o godzinę. Pani Weronika nakrzyczała na salową, a potem płakała i przepraszała, cała mokra od potu.",
+    "daje": [
+     "poty"
+    ]
+   }
+  },
+  "zlecenia": {
+   "mr": {
+    "n": "MR głowy",
+    "h": 2,
+    "t": "Prawidłowy.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_brain"
+    }
+   },
+   "eeg": {
+    "n": "EEG",
+    "h": 1,
+    "t": "Zapis prawidłowy. Zrobiony kwadrans po śniadaniu.",
+    "daje": "eeg",
+    "obraz": {
+     "typ": "eeg",
+     "k": "norma"
+    }
+   },
+   "glodowka": {
+    "n": "Próba głodowa na oddziale, pod nadzorem",
+    "h": 3,
+    "t": "W czternastej godzinie pot, drżenie, dziwne odpowiedzi. Glukoza bardzo niska. Po podaniu cukru wszystko mija. Trzy warunki naraz: to triada Whipple’a.",
+    "daje": "glodowka",
+    "ryz": {
+     "id": "glod_bez_nadzoru",
+     "zanim": [
+      "pora",
+      "sok"
+     ],
+     "naj": "Zapytaj męża, kiedy są napady i co pomaga.",
+     "fx": "drgawki",
+     "t": "Zleciłeś głodówkę, ale nie powiedziałeś personelowi, czego się spodziewać. Nikt nie mierzył cukru. O szóstej salowa znalazła pacjentkę w drgawkach.",
+     "nagly": {
+      "t": "Pani Weronika drży na podłodze, zlana potem. Kroplówki nie ma. Glukometr pokazuje „LO”.",
+      "fx": "drgawki",
+      "mon": {
+       "hr": 128,
+       "spo2": 91
+      },
+      "op": [
+       {
+        "t": "Glukoza dożylnie, a gdy nie ma dostępu, glukagon",
+        "ok": 1,
+        "wyj": "Po kilku minutach otwiera oczy i pyta o godzinę."
+       },
+       {
+        "t": "Wlać jej sok do ust",
+        "ok": -1,
+        "wyj": "Nieprzytomna nie połyka. Sok jest w oskrzelach."
+       },
+       {
+        "t": "Dołożyć lek przeciwpadaczkowy",
+        "ok": 0,
+        "wyj": "Nic się nie zmienia. Mózg nie ma czym pracować."
+       },
+       {
+        "t": "Czekać, aż minie, jak zwykle",
+        "ok": -1,
+        "wyj": "Zwykle ktoś dawał jej sok."
+       }
+      ],
+      "zle": "Mózg był za długo bez cukru."
+     }
+    }
+   },
+   "peptyd": {
+    "n": "Insulina, peptyd C i leki przeciwcukrzycowe w próbce z napadu",
+    "h": 1,
+    "t": "Insulina i peptyd C wysokie, choć cukier niski. Leków przeciwcukrzycowych brak. Ktoś produkuje insulinę bez pytania.",
+    "daje": "peptyd",
+    "wym": [
+     "glodowka"
+    ]
+   },
+   "eus": {
+    "n": "Ultrasonografia endoskopowa trzustki",
+    "h": 2,
+    "t": "W trzonie trzustki ciemny, okrągły guzek, trochę większy niż centymetr.",
+    "daje": "eus",
+    "wym": [
+     "peptyd"
+    ],
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_eus_trzustka",
+     "w": [
+      78,
+      62,
+      11
+     ]
+    }
+   },
+   "dieta": {
+    "n": "Konsultacja: dieta odchudzająca",
+    "h": 2,
+    "t": "Trzy małe posiłki i żadnych przekąsek po osiemnastej. O czwartej rano pielęgniarka znajduje pacjentkę zlaną potem.",
+    "szkoda": 1
+   }
+  },
+  "leczenie": [
+   {
+    "id": "chir",
+    "t": "Operacja: wyłuszczenie guzka trzustki w ośrodku z doświadczeniem",
+    "ok": 1,
+    "wyj": "Większość tych guzów jest pojedyncza i łagodna, a operacja zwykle leczy na stałe."
+   },
+   {
+    "id": "jedz",
+    "t": "Do operacji: częste posiłki, w nocy też, i lek hamujący wydzielanie insuliny (diazoksyd)",
+    "ok": 1,
+    "wyj": "Do czasu zabiegu nie wolno jej głodować. Nocne jedzenie nie było słabością, tylko leczeniem."
+   },
+   {
+    "id": "tramwaj",
+    "t": "Odstawić leki przeciwpadaczkowe pod kontrolą i nie prowadzić tramwaju do wyleczenia",
+    "ok": 1,
+    "wyj": "Padaczki nie ma. Ale do operacji jedno spóźnione śniadanie to tramwaj bez motorniczej."
+   },
+   {
+    "id": "czwarty",
+    "t": "Czwarty lek przeciwpadaczkowy",
+    "ok": -1,
+    "wyj": "Trzy nie pomogły, bo przyczyna nie siedzi w głowie.",
+    "smierc": "Czwarty lek brała sumiennie, a śniadanie zjadła za późno. Tego ranka nikogo nie było w domu."
+   },
+   {
+    "id": "dieta",
+    "t": "Dieta niskokaloryczna z przerwą nocną",
+    "ok": -1,
+    "wyj": "To przepis na napad o czwartej rano."
+   },
+   {
+    "id": "psych",
+    "t": "Psychoterapia napadów czynnościowych",
+    "ok": -1,
+    "wyj": "Glukoza spada naprawdę. Rozmowa jej nie podniesie."
+   }
+  ],
+  "wymaga": [
+   "glodowka",
+   "peptyd"
+  ],
+  "bed": {
+   "rys": {
+    "sp": {
+     "seed": 29
+    },
+    "zg": {
+     "kolo": 0.15
+    },
+    "op": "Spirala płynna, zegar kompletny. Rysuje po śniadaniu, przytomna i zniecierpliwiona."
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "przejrzysty i bezbarwny",
+    "upust": false
+   }
+  },
+  "exam": {
+   "glos:glowa": "Teraz, z kroplówką z glukozą, rozmawia rzeczowo. Napadu nie pamięta.",
+   "reka:dlonP": "Siła prawidłowa.",
+   "reka:dlonL": "Siła prawidłowa.",
+   "mlotek:kolanoP": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "mlotek:kolanoL": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "steto:klatka": "Serce szybkie, miarowe. Płuca czyste.",
+   "glos:twarz": "Język cały, bez śladu przygryzienia."
+  },
+  "bedmap": {},
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "padaczka",
+    "t": "Drgawki, splątanie po napadzie, rok historii. To padaczka, tylko źle leczona.",
+    "spr": "Sprawdź, o której są napady i co je przerywa.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "zaburzenia_czynnosciowe",
+    "t": "EEG dobre, leki nie działają. Napady mogą nie być padaczkowe.",
+    "spr": "Trzeba złapać napad i zmierzyć, co się da.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "guz_mozgu",
+    "t": "Napady i zmiana zachowania. Guz trzeba wykluczyć.",
+    "spr": "MR głowy.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "upojenie_alkoholowe",
+    "t": "Bełkot o piątej rano. Nieładnie pytać, ale trzeba.",
+    "spr": "Dyspozytor ma alkomat.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "tia",
+    "t": "Przemijające zaburzenia mowy. Przemijające, czyli niedokrwienie.",
+    "spr": "TIA nie znika po soku.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "insulinoma",
+    "t": "Zawsze na czczo, zawsze pomaga sok, a waga rośnie. Zmierzyłabym cukier w napadzie, zanim poda się sok.",
+    "spr": "Próba głodowa pod nadzorem, insulina i peptyd C.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "uklad"
+   ],
+   "co": [
+    "guz",
+    "toksyna"
+   ],
+   "pilne": [
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Mózg jest zdrowy. Ktoś co rano odcina mu dostawy.",
+    "co": "Czegoś jest za dużo i samo się produkuje.",
+    "pilne": "Do operacji można się przygotować, ale głodu nie wolno zostawić bez nadzoru ani na jedną noc."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "pora",
+     "sok"
+    ],
+    "t": "Automat z kawą na korytarzu staje codziennie o piątej. Technik nie wymienia części, tylko dosypuje kawy.",
+    "m": "Maszyna nie jest zepsuta. Jest pusta. Kto ją opróżnia co noc?"
+   },
+   {
+    "wym": [
+     "noc",
+     "tyje"
+    ],
+    "t": "Kruk patrzy, jak salowa podlewa fikus, w którym ktoś wywiercił dziurę w doniczce. „Pije jak smok, a ciągle sucho.”",
+    "m": "Je w nocy i tyje, a cukru brakuje. Dokąd on znika i kto każe mu znikać?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Insulinoma (B.M. Evers)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-05",
+    "url": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/insulinoma",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Hypoglycemia",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "ciężka hipoglikemia",
+   "po": 4,
+   "fx": "drgawki",
+   "mon": {
+    "hr": 126,
+    "spo2": 92
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia",
+   "t": "Kolacja była pięć godzin temu. Pani Weronika mówi do lampy, potem sztywnieje. Pościel mokra od potu. Pielęgniarka podaje ci glukometr: na ekranie „LO”.",
+   "op": [
+    {
+     "t": "Glukoza dożylnie; gdy nie da się założyć wkłucia, glukagon",
+     "ok": 1,
+     "wyj": "Drgawki ustają, zanim opróżnisz strzykawkę do końca. „Spóźniłam się?”, pyta."
+    },
+    {
+     "t": "Sok do ust, bo zawsze pomagał",
+     "ok": -1,
+     "wyj": "Pomagał przytomnej. Teraz spływa do płuc."
+    },
+    {
+     "t": "Lek przeciwpadaczkowy, bo to przecież padaczka",
+     "ok": 0,
+     "wyj": "Drgawki słabną, ale nikt się nie budzi."
+    },
+    {
+     "t": "Ułożyć na boku i czekać, aż samo minie",
+     "ok": -1,
+     "wyj": "Padaczkowe zwykle mijają. To nie minie bez cukru."
+    }
+   ],
+   "dalej": "Glukometr wciąż pokazuje „LO”.",
+   "dobrze": "Zapamiętaj wynik z tej próbki. To on jest rozpoznaniem.",
+   "zle": "Mózg był za długo bez cukru."
+  },
+  "epilog": {
+   "dobry": "Guzek był wielkości orzecha laskowego. Po operacji pani Weronika przesypia całą noc, pierwszą od roku. Trzy miesiące później komisja oddaje jej uprawnienia. Pierwszy kurs prowadzi po śniadaniu.",
+   "zly": "Operacja się udała, ale po długiej nocy bez cukru pani Weronika gubi się na trasach, które znała na pamięć. Pracuje w dyspozytorni, obok pana Henryka.",
+   "smierc": "O czwartej trzydzieści tramwaj numer jeden wyjechał z zajezdni z czarną wstążką przy lusterku."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_ins",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Trzy miesiące później. Pętla, świt."
+     ],
+     [
+      "dyspozytor",
+      "Melduję: motornicza po śniadaniu. Sprawdziłem osobiście, jajecznica."
+     ],
+     [
+      "pacjentka",
+      "Panie Henryku, proszę to wpisać w raport."
+     ],
+     [
+      "dyspozytor",
+      "Teraz wpisuję wszystko."
+     ],
+     [
+      "maz",
+      "Wiecie, co jest najdziwniejsze? Lodówka. Jest w niej miejsce na warzywa."
+     ],
+     [
+      "kruk",
+      "Rok temu powiedziała pani lekarzowi, że sok pomaga."
+     ],
+     [
+      "pacjentka",
+      "I usłyszałam, że to sugestia."
+     ],
+     [
+      "kruk",
+      "Proszę wsiadać, panie Zieliński. Pani motornicza opowie panu o sugestii. Trasa ma czternaście przystanków."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Pół roku później. Korytarz poradni."
+     ],
+     [
+      "pacjentka",
+      "Znam rozkład na pamięć. Tylko nie wiem, w którą stronę jest rondo."
+     ],
+     [
+      "maz",
+      "W lewo. Zawsze ci powiem, że w lewo."
+     ],
+     [
+      "kruk",
+      "Zmierzenie cukru trwa pięć sekund. Zajęło nam to rok."
+     ],
+     [
+      "pacjentka",
+      "Opóźnienia się zdarzają. Ale trzeba je ogłosić pasażerom."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_noc",
+    "fx": "noc",
+    "d": [
+     [
+      "tekst",
+      "Noc. Na stole w dyżurce stoi nieotwarty karton soku."
+     ],
+     [
+      "maz",
+      "Kupiłem z przyzwyczajenia. Nie wiem, co z nim zrobić."
+     ],
+     [
+      "kruk",
+      "Proszę zostawić."
+     ],
+     [
+      "tekst",
+      "Od tej nocy w dyżurce Kruka glukometr leży na wierzchu, obok telefonu."
+     ]
+    ]
+   }
+  }
+ },
+ "cys": {
+  "id": "cys",
+  "tytul": "Oczy w tapecie",
+  "sub": "nauczyciel po wolontariacie widzi oczy, których nie ma, a mięsa nie je od dziecka",
+  "dz": "neurocysticerkoza_solium",
+  "poziom": 4,
+  "pacjent": {
+   "n": "Bartosz Wilk",
+   "wiek": 31,
+   "img": "er_cys"
+  },
+  "intro": "Poniedziałek, noc. Bartosza Wilka (31 lat), nauczyciela, przywiozła współlokatorka. Od miesiąca po kilka razy dziennie widzi w lewym rogu pokoju oczy. Zasłonił lustra. Dziś jedno „mrugnęło”, a potem zesztywniał i dostał drgawek. Trzy lata temu uczył przez rok w wiejskiej szkole w Ameryce Środkowej.",
+  "kruk": "Bartosz pokazuje palcem: tam, zawsze tam. Kruk przesuwa parawan w inny róg sali. Oczy przesuwają się razem ze wzrokiem pacjenta, w lewo. Kruk: „Duchy zwykle mieszkają w domu. Pańskie mieszkają w pańskim polu widzenia. To ułatwia eksmisję.”",
+  "dowody": {
+   "oczy": {
+    "t": "Kilka razy dziennie widzi oczy, zawsze po lewej, przez minutę lub dwie",
+    "src": "objaw",
+    "obj": "omamy_wzrokowe",
+    "start": true,
+    "za": [
+     "neurocysticerkoza_solium",
+     "glejak"
+    ]
+   },
+   "napad": {
+    "t": "Dziś pierwszy napad drgawkowy",
+    "src": "objaw",
+    "obj": "napady",
+    "start": true,
+    "za": [
+     "neurocysticerkoza_solium",
+     "glejak",
+     "ropien_mozgu",
+     "toksoplazmoza_mozgu"
+    ],
+    "pr": [
+     "migrena"
+    ]
+   },
+   "podroz": {
+    "t": "Trzy lata temu rok w wiosce w Ameryce Środkowej",
+    "src": "objaw",
+    "start": true,
+    "za": [
+     "neurocysticerkoza_solium"
+    ]
+   },
+   "wie": {
+    "t": "Wie, że oczu nie ma. Boi się, że oszalał",
+    "src": "rozmowa: pacjent",
+    "za": [
+     "neurocysticerkoza_solium"
+    ],
+    "pr": [
+     "psychoza"
+    ]
+   },
+   "wege": {
+    "t": "Nie je mięsa od dziecka",
+    "src": "rozmowa: współlokatorka"
+   },
+   "te_same": {
+    "t": "Napady są identyczne: te same oczy, ta sama minuta, potem ból głowy",
+    "src": "rozmowa: współlokatorka",
+    "za": [
+     "neurocysticerkoza_solium",
+     "glejak"
+    ],
+    "pr": [
+     "psychoza"
+    ]
+   },
+   "kucharz": {
+    "t": "Kucharz w szkole miał tasiemca. Gotował wszystkim, także wegetarianom",
+    "src": "rozmowa: koordynator",
+    "za": [
+     "neurocysticerkoza_solium"
+    ]
+   },
+   "inni": {
+    "t": "Dwoje innych wolontariuszy z tej szkoły też miało napady",
+    "src": "rozmowa: koordynator",
+    "za": [
+     "neurocysticerkoza_solium"
+    ]
+   },
+   "zdjecie": {
+    "t": "Na zdjęciu szkolna kuchnia: jedna miska wody do mycia rąk i warzyw",
+    "src": "wizyta w mieszkaniu",
+    "za": [
+     "neurocysticerkoza_solium"
+    ]
+   },
+   "rysunki": {
+    "t": "Dziesiątki rysunków tych samych oczu, każdy z datą i godziną",
+    "src": "wizyta w mieszkaniu",
+    "obj": "omamy_wzrokowe",
+    "za": [
+     "neurocysticerkoza_solium"
+    ]
+   },
+   "eeg": {
+    "t": "EEG: wyładowania padaczkokształtne z prawej okolicy potylicznej",
+    "src": "badanie",
+    "za": [
+     "neurocysticerkoza_solium",
+     "glejak"
+    ],
+    "pr": [
+     "psychoza"
+    ]
+   },
+   "tk": {
+    "t": "TK: kilka drobnych zwapnień i małych torbieli w obu półkulach",
+    "src": "obrazowanie",
+    "za": [
+     "neurocysticerkoza_solium"
+    ],
+    "pr": [
+     "glejak"
+    ]
+   },
+   "mr": {
+    "t": "MR: torbiele, w jednej widać główkę larwy; ta po prawej z tyłu ma obrzęk",
+    "src": "obrazowanie",
+    "za": [
+     "neurocysticerkoza_solium"
+    ],
+    "pr": [
+     "glejak",
+     "ropien_mozgu",
+     "migrena"
+    ]
+   },
+   "hiv": {
+    "t": "Test HIV ujemny, odporność prawidłowa",
+    "src": "badanie krwi",
+    "pr": [
+     "toksoplazmoza_mozgu"
+    ]
+   },
+   "sero": {
+    "t": "Przeciwciała przeciw Taenia solium obecne (immunoblot)",
+    "src": "badanie krwi",
+    "za": [
+     "neurocysticerkoza_solium"
+    ]
+   },
+   "okul": {
+    "t": "Okulista: w oczach larw nie ma",
+    "src": "konsultacja"
+   }
+  },
+  "osoby": {
+   "pacjent": {
+    "n": "Bartosz Wilk",
+    "rola": "pacjent, 31 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Niech pan nie patrzy w tamten róg. Nie, niech pan spojrzy. Nic? No właśnie. Ja wiem, że nic.",
+      "op": [
+       {
+        "t": "Co dokładnie pan widzi?",
+        "do": "co"
+       },
+       {
+        "t": "Wierzy pan, że one są prawdziwe?",
+        "do": "wierzy"
+       },
+       {
+        "t": "Jak było w tamtej szkole?",
+        "do": "szkola"
+       }
+      ]
+     },
+     "co": {
+      "t": "Oczy. Dwoje, czasem więcej. Zielone, świecą. Zaczyna się od iskier, potem się składają. Minuta i gasną, a mnie boli głowa.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "wierzy": {
+      "t": "Nie. I to jest najgorsze. Wiem, że ich nie ma, a one i tak patrzą. Dlatego nikomu nie mówiłem. Kto da wariatowi dzieci do uczenia?",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "wie"
+     },
+     "szkola": {
+      "t": "Najlepszy rok życia. Trzydzieścioro dzieci, jedna mapa. Wszyscy jedliśmy razem.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "rysunki": {
+      "t": "Rysowałem, żeby sprawdzić, czy się zmieniają. Nie zmieniają się. Uczę przyrody, umiem prowadzić obserwację."
+     },
+     "eeg": {
+      "t": "Czyli to napad? Oczy to napad? Panie docencie, ja się jeszcze nigdy tak nie ucieszyłem z choroby."
+     },
+     "mr": {
+      "t": "To są larwy? Moje oczy to larwy? Ale ja nie jem mięsa!"
+     }
+    },
+    "domysl": "Że oszalałem. Proszę powiedzieć to od razu, bez okrążania."
+   },
+   "wspollokatorka": {
+    "n": "Nina Rudzka",
+    "rola": "współlokatorka, 29 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Od miesiąca śpi przy świetle. Lustra zasłonił prześcieradłem. Powiedział, że kurz.",
+      "op": [
+       {
+        "t": "Czy te chwile są do siebie podobne?",
+        "do": "podobne"
+       },
+       {
+        "t": "Co Bartosz je?",
+        "do": "je"
+       }
+      ]
+     },
+     "podobne": {
+      "t": "Identyczne. Patrzy w lewo, milknie, łapie się krawędzi stołu. Minuta, czasem dwie. Potem głowa i do łóżka.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "te_same"
+     },
+     "je": {
+      "t": "Kaszę. On nie je mięsa od dziecka, nawet żelków. Czy to ważne?",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "wege"
+     }
+    },
+    "przedstaw": {
+     "wege": {
+      "t": "No mówię, żelków. Sprawdza skład."
+     },
+     "rysunki": {
+      "t": "Znalazłam je tydzień temu. Myślałam, że to o mnie, że go śledzę. Nie odezwałam się do niego dwa dni."
+     },
+     "kucharz": {
+      "t": "Czyli wystarczyło, że ktoś nie umył rąk? I przez trzy lata nic?"
+     }
+    },
+    "domysl": "Że coś z tamtego roku. Wrócił inny. Ale wtedy myślałam, że to tęsknota."
+   },
+   "koordynator": {
+    "n": "Julian Wrona",
+    "rola": "koordynator programu, telefon, 52 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Program jest bezpieczny. Mamy procedury, szczepienia, ubezpieczenie. O co chodzi?",
+      "op": [
+       {
+        "t": "Czy ktoś jeszcze wrócił chory?",
+        "do": "chory"
+       },
+       {
+        "t": "Kto gotował w szkole?",
+        "do": "gotowal"
+       }
+      ]
+     },
+     "chory": {
+      "t": "Biegunki, jak wszędzie. (dłuższa cisza w słuchawce) Nic, co bym łączył.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "gotowal": {
+      "t": "Miejscowy kucharz. Dobry człowiek. Ryż, fasola, sałatki.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "mr": {
+      "t": "Larwy. Niech pan powtórzy. Dobrze. Dwoje innych wolontariuszy z tej szkoły ma padaczkę. Dowiedziałem się rok temu i napisałem notatkę. Notatkę.",
+      "daje": "inni"
+     },
+     "zdjecie": {
+      "t": "Ta miska… Tak. Nie było bieżącej wody. Kucharz miał tasiemca, leczyliśmy go po wyjeździe Bartosza. Nikomu tego nie napisałem.",
+      "daje": "kucharz"
+     },
+     "sero": {
+      "t": "To już trzecia osoba. Kucharz miał tasiemca, wiemy to od roku. Gotował dla wszystkich.",
+      "daje": "kucharz"
+     }
+    },
+    "domysl": "Stres po powrocie. Mamy na to broszurę."
+   }
+  },
+  "wizyta": {
+   "n": "Mieszkanie Bartosza",
+   "img": "scene_cys",
+   "hit": "scene_cys",
+   "h": 2,
+   "t": "Nina zapala wszystkie światła, zanim cię wpuści. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "tablica": {
+     "n": "zdjęcia",
+     "t": "Szkoła, dzieci, kuchnia. Na jednym zdjęciu kucharz kroi sałatę obok jedynej miski z wodą. W tej samej wodzie dzieci myją ręce.",
+     "daje": "zdjecie"
+    },
+    "rysunki": {
+     "n": "rysunki",
+     "t": "Oczy. Na każdej kartce te same, z datą, godziną i czasem trwania. Porządny materiał badawczy.",
+     "daje": "rysunki"
+    },
+    "lustro": {
+     "n": "lustro",
+     "t": "Zasłonięte płachtą. Pod spodem zwykłe lustro."
+    },
+    "swinia": {
+     "n": "figurka świni",
+     "t": "Pamiątka od uczniów. Kusi, żeby zrzucić winę na nią. Tyle że Bartosz nie je mięsa."
+    },
+    "plecak": {
+     "n": "plecak",
+     "t": "W kieszeni leki na malarię, zużyte co do jednego. Dbał o siebie."
+    },
+    "mapa": {
+     "n": "mapa",
+     "t": "Czerwona szpilka w górach. Do najbliższego szpitala sześć godzin."
+    },
+    "kanapa": {
+     "n": "kanapa",
+     "t": "Koc i poduszka. Od miesiąca śpi w salonie, przy lampie."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Wtorek. Bartosz narysował oczy na obchodzie, z zegarkiem w ręku. „Minuta czterdzieści. Punktualne są.”",
+    "daje": [
+     "te_same"
+    ]
+   }
+  },
+  "zlecenia": {
+   "tk": {
+    "n": "TK głowy",
+    "h": 1,
+    "t": "Kilka drobnych zwapnień i małych torbieli w obu półkulach. Jeden guz tak nie wygląda.",
+    "daje": "tk",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_tk_cys",
+     "w": [
+      80,
+      92,
+      9
+     ],
+     "tk": 1
+    }
+   },
+   "mr": {
+    "n": "MR głowy z kontrastem",
+    "h": 2,
+    "t": "Torbiele wielkości grochu. W jednej ciemna kropka: główka larwy. Torbiel w prawym płacie potylicznym jest otoczona obrzękiem. To ona „patrzy”.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_cys",
+     "w": [
+      48,
+      92,
+      12
+     ]
+    }
+   },
+   "eeg": {
+    "n": "EEG",
+    "h": 1,
+    "t": "Wyładowania z prawej okolicy potylicznej. Oczy po lewej stronie pokoju to napad ogniskowy kory wzrokowej.",
+    "daje": "eeg",
+    "obraz": {
+     "typ": "eeg",
+     "k": "ostre"
+    }
+   },
+   "hiv": {
+    "n": "Test HIV",
+    "h": 1,
+    "t": "Ujemny.",
+    "daje": "hiv"
+   },
+   "sero": {
+    "n": "Przeciwciała przeciw Taenia solium (immunoblot)",
+    "h": 2,
+    "t": "Obecne.",
+    "daje": "sero"
+   },
+   "okul": {
+    "n": "Badanie okulistyczne dna oka",
+    "h": 1,
+    "t": "W oczach larw nie ma. To ważne przed lekiem: ginąca larwa w oku mogłaby zabrać wzrok.",
+    "daje": "okul"
+   },
+   "albend": {
+    "n": "Lek przeciwpasożytniczy na próbę, od razu",
+    "h": 1,
+    "t": "Oczy są czyste, ale bez osłony steroidem i leku przeciwpadaczkowego lekarz prowadzący wstrzymał podanie. Decyzja należy do końcowego planu leczenia.",
+    "ryz": {
+     "id": "przeciwpasozytniczy",
+     "zanim": [
+      "okul"
+     ],
+     "naj": "Zleć badanie okulistyczne.",
+     "fx": "drgawki",
+     "t": "Podałeś lek bez osłony i bez obejrzenia oczu. Ginące larwy wywołują obrzęk: ból głowy narasta, wracają drgawki."
+    }
+   },
+   "psych": {
+    "n": "Konsultacja i lek przeciwpsychotyczny",
+    "h": 2,
+    "t": "Oczy nie znikają. Znika tylko chęć mówienia o nich.",
+    "szkoda": 1
+   }
+  },
+  "leczenie": [
+   {
+    "id": "oslona",
+    "t": "Najpierw lek przeciwpadaczkowy i steroid",
+    "ok": 1,
+    "wyj": "Leczy się napady i obrzęk. Pasożyt może poczekać kilka dni, mózg nie."
+   },
+   {
+    "id": "pasozyt",
+    "t": "Potem, po badaniu oczu, lek przeciwpasożytniczy pod osłoną steroidu",
+    "ok": 1,
+    "wyj": "Decyzja jest indywidualna i zapada z zakaźnikiem. Steroid włącza się kilka dni wcześniej."
+   },
+   {
+    "id": "zrodlo",
+    "t": "Zawiadomić program: zbadać pozostałych wolontariuszy i kucharza",
+    "ok": 1,
+    "wyj": "Jaja pochodzą od człowieka z tasiemcem, nie z talerza z mięsem. Tu są już trzy osoby."
+   },
+   {
+    "id": "sam",
+    "t": "Sam lek przeciwpasożytniczy, natychmiast",
+    "ok": -1,
+    "wyj": "Wszystkie larwy giną naraz, a mózg puchnie.",
+    "smierc": "Pierwszej nocy po leku obrzęk zamknął komory. Bartosz zdążył jeszcze narysować zegar bez wskazówek."
+   },
+   {
+    "id": "neurolep",
+    "t": "Leczenie psychozy na oddziale psychiatrycznym",
+    "ok": -1,
+    "wyj": "Bartosz od początku wiedział, że oczu nie ma. To nie jest psychoza."
+   },
+   {
+    "id": "resekcja",
+    "t": "Operacyjnie usunąć wszystkie torbiele",
+    "ok": 0,
+    "wyj": "Jest ich kilka, w obu półkulach. Operuje się wybrane, na przykład te, które zamykają odpływ płynu."
+   }
+  ],
+  "wymaga": [
+   "mr",
+   "sero"
+  ],
+  "bed": {
+   "rys": {
+    "sp": {
+     "seed": 47
+    },
+    "zg": {
+     "kolo": 0.2
+    },
+    "op": "Spirala płynna, zegar kompletny. Obok zegara dorysował małe oko i je przekreślił."
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "przejrzysty i bezbarwny",
+    "upust": false
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Mówi logicznie, trochę za cicho. „Teraz ich nie ma. Jak będą, powiem.”",
+    "daje": "wie"
+   },
+   "reka:dlonP": "Siła prawidłowa.",
+   "reka:dlonL": "Siła prawidłowa.",
+   "mlotek:kolanoP": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "mlotek:kolanoL": "Odruchy kolanowe prawidłowe, symetryczne.",
+   "steto:klatka": "Serce i płuca bez zmian."
+  },
+  "bedmap": {},
+  "odprawa": [
+   {
+    "kto": "zielinski",
+    "h": "psychoza",
+    "t": "Widzi oczy w tapecie i zasłania lustra. Nazwałbym to po imieniu.",
+    "spr": "Zapytaj, czy wierzy w to, co widzi.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "migrena",
+    "t": "Iskry w połowie pola widzenia, potem ból głowy. Aura migrenowa.",
+    "spr": "Aura trwa dłużej niż minutę i nie kończy się drgawkami.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "glejak",
+    "t": "Pierwszy napad po trzydziestce. Guz płata potylicznego dałby właśnie to.",
+    "spr": "Obraz głowy.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "ropien_mozgu",
+    "t": "Podróż, napad. Ropień albo inne zakażenie.",
+    "spr": "MR z kontrastem.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "toksoplazmoza_mozgu",
+    "t": "Kilka ognisk w mózgu to toksoplazmoza, jeśli odporność siada.",
+    "spr": "Test HIV.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "neurocysticerkoza_solium",
+    "t": "Pasożyt z tamtej wioski. Wszyscy powiedzą: „ale on nie je mięsa”. A ja zapytam, kto mu mył sałatę.",
+    "spr": "MR, przeciwciała i telefon do programu.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg"
+   ],
+   "co": [
+    "zapalenie"
+   ],
+   "pilne": [
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Oko jest zdrowe, a obraz powstaje. Zawsze po lewej, więc szukaj po prawej, z tyłu.",
+    "co": "Nie jeden guz, tylko kilku lokatorów. Hałasują dopiero, gdy umierają, bo wtedy odporność ich zauważa.",
+    "pilne": "Napad już był. Osłona dzisiaj, reszta spokojnie i w dobrej kolejności."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "te_same"
+    ],
+    "t": "Zepsuty automat z napojami co kwadrans wyświetla to samo zdjęcie pomarańczy. Zielińskiemu chce się już pić.",
+    "m": "Wyobraźnia się nie powtarza. Powtarza się zwarcie. Gdzie w mózgu wisi ten ekran?"
+   },
+   {
+    "wym": [
+     "wege",
+     "podroz"
+    ],
+    "t": "W kantynie kucharka odkłada widelec, którym mieszała mięso, i bierze czysty do sałatki. Potem poprawia czepek tą samą ręką.",
+    "m": "On nie zjadł świni. Zjadł to samo, co świnia. Czyje ręce to podały?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Taenia solium (Pork Tapeworm) Infection and Cysticercosis",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-10",
+    "url": "https://www.msdmanuals.com/professional/infectious-diseases/cestodes-tapeworms/taenia-solium-pork-tapeworm-infection-and-cysticercosis",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Helminthic Brain Infections",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/helminthic-brain-infections",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "ostre wodogłowie",
+   "po": 4,
+   "fx": "zrenica",
+   "mon": {
+    "hr": 50,
+    "spo2": 94
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/helminthic-brain-infections",
+   "t": "Bartosz wymiotuje, trzyma się za głowę i zasypia przy tobie na siedząco. Tętno zwalnia, źrenice słabo reagują. Oczu w rogu już nie szuka.",
+   "op": [
+    {
+     "t": "Wezwać neurochirurga, zabezpieczyć oddech, pilne TK i drenaż komorowy",
+     "ok": 1,
+     "wyj": "Larwa zamknęła odpływ płynu. Po założeniu drenu Bartosz otwiera oczy i pyta, czy ktoś ma kredki."
+    },
+    {
+     "t": "Punkcja lędźwiowa, żeby spuścić płyn",
+     "ok": -1,
+     "wyj": "Płyn stoi nad zatorem. Upuszczenie go z dołu wciąga mózg w dół."
+    },
+    {
+     "t": "Od razu podać lek przeciwpasożytniczy",
+     "ok": -1,
+     "wyj": "Ginąca larwa puchnie i zamyka resztę światła."
+    },
+    {
+     "t": "Lek przeciwbólowy i sen, jutro będzie lepiej",
+     "ok": 0,
+     "wyj": "Śpi coraz głębiej, a to nie jest sen."
+    }
+   ],
+   "dalej": "Na głos już nie odpowiada.",
+   "dobrze": "Torbiel zamykająca drogę płynu może wymagać osobnej operacji.",
+   "zle": "Ciśnienie w głowie wyprzedziło drenaż."
+  },
+  "epilog": {
+   "dobry": "Po leku przeciwpadaczkowym oczy znikają w ciągu tygodnia. Larwy, pod osłoną steroidu, w kilka miesięcy. Kontrolny rezonans co pół roku. Program założył w szkole studnię i zbadał osiemnaścioro wolontariuszy.",
+   "zly": "Lewa połowa pola widzenia już nie wróciła. Bartosz mówi, że oczy nareszcie zniknęły, tylko zabrały ze sobą kawałek pokoju.",
+   "smierc": "Nina odsłoniła lustro. Na ramie znalazła karteczkę: „Pamiętaj, że ich nie ma”."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_cys",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Wrzesień. Szkoła na wsi, tym razem polskiej."
+     ],
+     [
+      "pacjent",
+      "Temat lekcji: dlaczego myjemy ręce. Mam slajdy. Własne. Z mojej głowy."
+     ],
+     [
+      "wspollokatorka",
+      "Dyrektorka prosiła, żeby nie pokazywał przed obiadem."
+     ],
+     [
+      "koordynator",
+      "Studnia działa. Notatek już nie piszę, tylko dzwonię."
+     ],
+     [
+      "kruk",
+      "A oczy?"
+     ],
+     [
+      "pacjent",
+      "Trzydzieścioro par. Patrzą z każdej strony. I wszystkie mrugają."
+     ],
+     [
+      "kruk",
+      "To się nazywa wyzdrowienie."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Pół roku później. Korytarz poradni."
+     ],
+     [
+      "pacjent",
+      "Dzieci wiedzą, że trzeba podchodzić z prawej. Najmłodsza zrobiła mi znak: „pan Bartosz, wejście tędy”."
+     ],
+     [
+      "wspollokatorka",
+      "Siadam zawsze po jego lewej. Żeby ktoś tam był."
+     ],
+     [
+      "kruk",
+      "Przez miesiąc nikt nie wiedział, że pan coś widzi."
+     ],
+     [
+      "pacjent",
+      "Trzeba było przynieść rysunki wcześniej."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_noc",
+    "fx": "noc",
+    "d": [
+     [
+      "tekst",
+      "Noc. Na biurku leży plik rysunków, każdy z datą i godziną."
+     ],
+     [
+      "lis",
+      "Wszystko zapisał. Czas, stronę, kolor. Lepiej niż my."
+     ],
+     [
+      "kruk",
+      "I bał się to komukolwiek pokazać."
+     ],
+     [
+      "lis",
+      "Bo pomyślą, że zwariował."
+     ],
+     [
+      "kruk",
+      "Niech pani to powiesi w dyżurce. Nie jako przypadek. Jako instrukcję, jak słuchać."
+     ]
+    ]
+   }
+  }
+ },
+ "oph": {
+  "id": "oph",
+  "tytul": "Lokator",
+  "sub": "przyjechała z drugiego końca świata, a ktoś przyjechał w niej",
+  "dz": "ophidascaris",
+  "poziom": 4,
+  "pacjent": {
+   "n": "Helena Morawska",
+   "wiek": 62,
+   "img": "er_oph"
+  },
+  "intro": "Czwartek, przedpołudnie. Helenę Morawską (62 lata), emerytowaną kucharkę, przyprowadził wnuk. Dziewięć lat mieszkała nad jeziorem w południowo-wschodniej Australii, wróciła dwa miesiące temu. Od kwartału zapomina przepisów i straciła humor. Od roku bierze leki tłumiące odporność z powodu nadmiaru eozynofilów.",
+  "kruk": "Pani Helena opowiada Krukowi przepis na pierogi i trzeci raz soli ciasto. Kruk wylicza coś na palcach. Kruk: „Rok temu płuca, potem brzuch, teraz głowa. Leki przygasiły pożar, a dym się przeprowadza. Proszę państwa, pożar nie chodzi po schodach. Co chodzi?”",
+  "dowody": {
+   "pamiec": {
+    "t": "Od trzech miesięcy zapomina, straciła humor",
+    "src": "objaw",
+    "obj": "zaburzenia_pamieci",
+    "start": true,
+    "za": [
+     "ophidascaris",
+     "otepienie",
+     "przerzuty_mozgu"
+    ]
+   },
+   "eozyn": {
+    "t": "Rok temu bardzo dużo eozynofilów we krwi, przyczyny nie znaleziono",
+    "src": "objaw",
+    "start": true,
+    "za": [
+     "ophidascaris"
+    ]
+   },
+   "odpornosc": {
+    "t": "Od roku bierze leki tłumiące odporność",
+    "src": "objaw",
+    "start": true,
+    "za": [
+     "ophidascaris",
+     "toksoplazmoza_mozgu",
+     "ropien_mozgu"
+    ]
+   },
+   "wedrowka": {
+    "t": "Zmiany w płucach i wątrobie, które zmieniały miejsce i znikały",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "ophidascaris"
+    ],
+    "pr": [
+     "przerzuty_mozgu"
+    ]
+   },
+   "szpinak": {
+    "t": "Zbierała nad jeziorem dziki szpinak, na surowo i do pierogów",
+    "src": "rozmowa: wnuk",
+    "za": [
+     "ophidascaris"
+    ]
+   },
+   "nagle": {
+    "t": "Trzy miesiące temu była jeszcze zupełnie sprawna",
+    "src": "rozmowa: wnuk",
+    "pr": [
+     "otepienie"
+    ]
+   },
+   "waz": {
+    "t": "Na zdjęciu pyton na belce werandy i wylinka przy stole",
+    "src": "zdjęcia domu",
+    "za": [
+     "ophidascaris"
+    ]
+   },
+   "liscie": {
+    "t": "Na zdjęciu durszlak liści znad wody, obok kran z jednym wiadrem",
+    "src": "zdjęcia domu",
+    "za": [
+     "ophidascaris"
+    ]
+   },
+   "pytony": {
+    "t": "Pytony dywanowe z tego regionu roznoszą jaja nicienia Ophidascaris robertsi",
+    "src": "rozmowa: herpetolożka",
+    "za": [
+     "ophidascaris"
+    ]
+   },
+   "mr": {
+    "t": "MR: jedna zmiana w prawym płacie czołowym, wzmacnia się na brzegu",
+    "src": "obrazowanie",
+    "za": [
+     "ophidascaris",
+     "przerzuty_mozgu",
+     "ropien_mozgu",
+     "toksoplazmoza_mozgu"
+    ],
+    "pr": [
+     "otepienie"
+    ]
+   },
+   "crp": {
+    "t": "Bez gorączki, CRP prawie prawidłowe",
+    "src": "badanie krwi",
+    "pr": [
+     "ropien_mozgu"
+    ]
+   },
+   "tkk": {
+    "t": "TK klatki i brzucha: bez guza, dawne zmiany ustępują",
+    "src": "obrazowanie",
+    "pr": [
+     "przerzuty_mozgu"
+    ]
+   },
+   "sero": {
+    "t": "Przeciwciała przeciw toksoplazmie i tasiemcowi: brak",
+    "src": "badanie krwi",
+    "pr": [
+     "toksoplazmoza_mozgu",
+     "neurocysticerkoza_solium"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjentka": {
+    "n": "Helena Morawska",
+    "rola": "pacjentka, 62 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Kuba mówi, że powtarzam. Czy ja powtarzam? Kuba mówi, że powtarzam.",
+      "op": [
+       {
+        "t": "Co się działo rok temu?",
+        "do": "rok"
+       },
+       {
+        "t": "Co pani gotowała w Australii?",
+        "do": "kuchnia"
+       },
+       {
+        "t": "Bierze pani leki regularnie?",
+        "do": "leki"
+       }
+      ]
+     },
+     "rok": {
+      "t": "Kaszel, brzuch, poty. Robili zdjęcia i za każdym razem plama była gdzie indziej. Doktor mówił: wędrujące. Ja mówiłam: jak ja.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "wedrowka"
+     },
+     "kuchnia": {
+      "t": "Pierogi! Dwieście na niedzielę. Z tym, co rosło. Tam wszystko rośnie, tylko trzeba… (urywa) Co trzeba, Kuba?",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "leki": {
+      "t": "Biorę. Chyba biorę. Te małe od rana czasem zostają w pudełku.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "szpinak": {
+      "t": "Szpinak znad jeziora! Rwałam codziennie. Sąsiadki się dziwiły, a potem prosiły o przepis."
+     },
+     "waz": {
+      "t": "A, Stefan. On tam mieszkał przed nami. Nic nie robił, tylko wisiał. Nigdy go nie dotknęłam, żeby nie było."
+     },
+     "mr": {
+      "t": "Czyli jest tam coś? Bo ja mówiłam Kubie: ktoś mi przestawia garnki w głowie."
+     }
+    },
+    "domysl": "Że starość. Ale starość nie przychodzi tak z dnia na dzień, prawda?"
+   },
+   "wnuk": {
+    "n": "Kuba Morawski",
+    "rola": "wnuk, 22 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Babcia prowadziła kuchnię na osiemdziesiąt osób z pamięci. Teraz pisze sobie na ręce „wyłącz gaz”.",
+      "op": [
+       {
+        "t": "Od kiedy jest gorzej?",
+        "do": "kiedy"
+       },
+       {
+        "t": "Co babcia jadła nad jeziorem?",
+        "do": "jadla"
+       }
+      ]
+     },
+     "kiedy": {
+      "t": "Od trzech miesięcy. W czerwcu byłem u niej i ograła mnie w szachy cztery razy z rzędu. To nie przychodziło latami.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "nagle"
+     },
+     "jadla": {
+      "t": "Wszystko, co zielone. Rwała taki dziki szpinak znad wody i jadła prosto z ręki. Mam zdjęcia, mogę pokazać dom.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "szpinak"
+     }
+    },
+    "przedstaw": {
+     "waz": {
+      "t": "Stefan! Serio, tak go nazwała. Mam z nim selfie. To znaczy on ma ze mną."
+     },
+     "pytony": {
+      "t": "Zaraz. Czyli wąż, liście, babcia? To brzmi jak łańcuch pokarmowy, tylko w złą stronę."
+     },
+     "mr": {
+      "t": "To rak? Niech mi pan powie teraz, jak ona nie słyszy."
+     }
+    },
+    "domysl": "Czytałem w internecie i wyszło mi wszystko. Dosłownie wszystko."
+   },
+   "herpetolog": {
+    "n": "dr Ruth Baird",
+    "rola": "herpetolożka, połączenie wideo, 58 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Dobry wieczór, u nas już wieczór. Mówię po polsku po mamie, proszę wybaczyć akcent. Szpital dzwoni do mnie zwykle z powodu ukąszeń. Kogo ugryzło?",
+      "op": [
+       {
+        "t": "Nikogo. Jakie węże żyją nad jeziorami w tym regionie?",
+        "do": "jakie"
+       },
+       {
+        "t": "Czy pyton może czymś zarazić bez ugryzienia?",
+        "do": "zarazic"
+       }
+      ]
+     },
+     "jakie": {
+      "t": "Głównie pytony dywanowe. Łagodne. Wiszą na werandach i ludzie nadają im imiona.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "zarazic": {
+      "t": "Ugryzieniem nie. Ale one brudzą, proszę państwa, a potem pada deszcz.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "waz": {
+      "t": "Piękny okaz, dywanowy. Zobaczmy… One mają w żołądku nicienia, Ophidascaris robertsi. Jaja wychodzą z kałem na trawę, zjadają je małe ssaki i larwa po nich wędruje. Po małych ssakach. O człowieku w mózgu wiem jeden opis.",
+      "daje": "pytony"
+     },
+     "szpinak": {
+      "t": "Surowy, znad wody, gdzie są pytony? Jaja nicienia Ophidascaris są na liściach, gołym okiem ich nie widać. Zwykle zjada je mysz albo opos. Larwa potem wędruje po narządach.",
+      "daje": "pytony"
+     },
+     "liscie": {
+      "t": "Te liście rosną tam, gdzie poluje pyton. W jego kale są jaja nicienia Ophidascaris robertsi. Larwa wędruje po narządach żywiciela.",
+      "daje": "pytony"
+     },
+     "wedrowka": {
+      "t": "Wędrujące zmiany? Moje oposy tak mają. Ale pacjentka nie jest oposem?"
+     }
+    },
+    "domysl": "Ja się znam na wężach. Od ludzi są państwo."
+   }
+  },
+  "wizyta": {
+   "n": "Dom nad jeziorem (zdjęcia)",
+   "img": "scene_oph",
+   "hit": "scene_oph",
+   "h": 1,
+   "t": "Kuba otwiera na laptopie zdjęcie werandy, zrobione w czerwcu. Można je powiększać. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "pyton": {
+     "n": "pyton",
+     "t": "Gruby, wzorzysty, zwinięty na belce nad stołem. Podpis Kuby: „Stefan, lokator”.",
+     "daje": "waz"
+    },
+    "wylinka": {
+     "n": "wylinka",
+     "t": "Zrzucona skóra na deskach, metr od stołu, na którym leży jedzenie.",
+     "daje": "waz"
+    },
+    "liscie": {
+     "n": "durszlak",
+     "t": "Dzikie liście, jeszcze mokre od jeziora. Kilka spadło na stół.",
+     "daje": "liscie"
+    },
+    "kran": {
+     "n": "kran i wiadro",
+     "t": "Jeden kran, jedno wiadro. To samo do podłogi i do warzyw.",
+     "daje": "liscie"
+    },
+    "jezioro": {
+     "n": "jezioro",
+     "t": "Trzcina, eukaliptusy. Szpinak rośnie na samym brzegu."
+    },
+    "kosz": {
+     "n": "kosz z nożyczkami",
+     "t": "Sekator i kosz. Codzienny spacer pani Heleny."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Piątek. Pani Helena wstała w nocy ugotować zupę dla całego oddziału. Włączyła wszystkie palniki i zapomniała po co."
+   }
+  },
+  "zlecenia": {
+   "mr": {
+    "n": "MR głowy z kontrastem",
+    "h": 2,
+    "t": "W prawym płacie czołowym jedna zmiana, trochę ponad centymetr, wzmacnia się na brzegu. Może to być przerzut, ropień albo coś, czego nikt nie wpisał na listę.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_czolo",
+     "w": [
+      48,
+      34,
+      9
+     ]
+    }
+   },
+   "crp": {
+    "n": "Morfologia i CRP",
+    "h": 1,
+    "t": "CRP prawie prawidłowe. Eozynofile w normie, ale to zasługa leków.",
+    "daje": "crp"
+   },
+   "tkk": {
+    "n": "TK klatki piersiowej i brzucha",
+    "h": 2,
+    "t": "Guza nie ma. Dawne zmiany w płucach i wątrobie ustępują.",
+    "daje": "tkk"
+   },
+   "sero": {
+    "n": "Przeciwciała: toksoplazma, Taenia solium",
+    "h": 1,
+    "t": "Brak.",
+    "daje": "sero"
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa",
+    "h": 1,
+    "t": "Płyn bez zmian rozstrzygających.",
+    "obraz": {
+     "typ": "plyn",
+     "k": "przejrzysty"
+    },
+    "ryz": {
+     "id": "lp_bez_tk",
+     "zanim": [
+      "mr"
+     ],
+     "naj": "Zrób MR głowy.",
+     "fx": "zrenica",
+     "t": "Nikt nie wiedział, co jest w płacie czołowym, bo nikt nie zajrzał. Po kilku kroplach płynu pani Helena przestaje odpowiadać. Igła wyjęta."
+    }
+   },
+   "witaminy": {
+    "n": "Testy pamięci i witaminy",
+    "h": 2,
+    "t": "Wynik testu słaby, witaminy w normie. Test mówi, że pamięć szwankuje. To już wiedzieliśmy.",
+    "szkoda": 1
+   }
+  },
+  "leczenie": [
+   {
+    "id": "operacja",
+    "t": "Operacja: otwarta biopsja zmiany w prawym płacie czołowym",
+    "ok": 1,
+    "wyj": "Rozpoznania nie da się postawić inaczej, a zmiana leży dostępnie.",
+    "op": 1
+   },
+   {
+    "id": "leki",
+    "t": "Po operacji leki przeciwpasożytnicze i steroid w malejących dawkach",
+    "ok": 1,
+    "wyj": "Larwa mogła nie być jedna: wcześniej zmiany były w płucach i wątrobie. Steroid ogranicza zapalenie."
+   },
+   {
+    "id": "hemat",
+    "t": "Z hematologiem ograniczyć leki tłumiące odporność",
+    "ok": 1,
+    "wyj": "Osłabiona odporność mogła otworzyć larwie drogę do mózgu. Steroidu nie wolno jednak odstawić nagle."
+   },
+   {
+    "id": "wiecej",
+    "t": "Zwiększyć leki tłumiące odporność, bo choroba wraca",
+    "ok": -1,
+    "wyj": "To choroba, która na tych lekach rosła.",
+    "smierc": "Dawki poszły w górę, a coś w płacie czołowym dostało jeszcze więcej spokoju."
+   },
+   {
+    "id": "naswietl",
+    "t": "Radioterapia bez biopsji, jak w przerzucie",
+    "ok": -1,
+    "wyj": "Guza pierwotnego nie ma, a nikt nie obejrzał, co się naświetla."
+   },
+   {
+    "id": "czekaj",
+    "t": "Kontrolny rezonans za trzy miesiące",
+    "ok": -1,
+    "wyj": "W trzy miesiące straciła przepisy z całego życia."
+   }
+  ],
+  "operacja": {
+   "n": "Biopsja otwarta płata czołowego",
+   "kroki": [
+    "Pani Helena podpisuje zgodę i prosi, żeby nie ruszać pierogów. Kuba pyta, czy to da się w ogóle ominąć.",
+    "Kraniotomia nad prawym płatem czołowym. Nawigacja prowadzi do zmiany. Opona otwarta, kora spokojna, pod mikroskopem jaśniejszy fragment.",
+    "W ognisku widać coś jak nitkę. Asystent mówi: „naczynie?”. Kruk, zza szyby: „Naczynia nie są czerwone w ten sposób.”",
+    "Szczypczyki, powoli. Nitka wychodzi cała, długa jak palec. I się rusza. Na sali robi się bardzo cicho.",
+    "„Do pojemnika. Żywe”, mówi neurochirurg. Kontrola ogniska wokoło: drugiego nie ma. Hemostaza, zamknięcie opony.",
+    "Zdjęcie idzie do doktor Baird. Odpowiedź po czterech minutach: „Ophidascaris. Gratuluję i współczuję”. Badanie DNA ma to potwierdzić."
+   ]
+  },
+  "wymaga": [
+   "mr",
+   "pytony"
+  ],
+  "bed": {
+   "rys": {
+    "sp": {
+     "seed": 61
+    },
+    "zg": {
+     "uklad": "sciesk",
+     "wsk": "zle",
+     "kolo": 0.2
+    },
+    "op": "Spirala płynna. W zegarze cyfry stłoczone, wskazówki pokazują nie tę godzinę."
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "przejrzysty i bezbarwny",
+    "upust": false
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Miła, zagubiona. Z trzech słów po pięciu minutach pamięta jedno: „pieróg”.",
+    "daje": "pamiec"
+   },
+   "reka:dlonP": "Siła prawidłowa.",
+   "reka:dlonL": "Lewa ręka odrobinę wolniejsza, siła prawidłowa.",
+   "mlotek:kolanoP": "Odruchy kolanowe prawidłowe.",
+   "mlotek:kolanoL": "Odruchy kolanowe prawidłowe.",
+   "steto:klatka": "Płuca czyste. Serce miarowe."
+  },
+  "bedmap": {},
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "otepienie",
+    "t": "Sześćdziesiąt dwa lata, zapomina, apatyczna. Zaczęłabym od otępienia.",
+    "spr": "Zapytaj wnuka, jak szybko to przyszło, i zrób MR.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "przerzuty_mozgu",
+    "t": "Rok temu płuca i wątroba, teraz głowa. Przykro mi, ale to szlak przerzutów.",
+    "spr": "MR głowy, TK klatki i brzucha.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "toksoplazmoza_mozgu",
+    "t": "Tłumimy jej odporność od roku. Ktoś mógł z tego skorzystać.",
+    "spr": "MR i serologia.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "ropien_mozgu",
+    "t": "Zmiana z brzegiem, chora na lekach. Ropień bywa cichy.",
+    "spr": "CRP i obraz.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "neurocysticerkoza_solium",
+    "t": "Skoro pasożyt, to tasiemiec. Statystyka jest po mojej stronie.",
+    "spr": "Przeciwciała.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "ophidascaris",
+    "t": "Eozynofile, wędrujące plamy, weranda z wężem. Wiem, jak to brzmi. Zadzwoniłabym do kogoś, kto zna węże.",
+    "spr": "Zdjęcia domu i rozmowa z herpetolożką.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg"
+   ],
+   "co": [
+    "zapalenie"
+   ],
+   "pilne": [
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Zgubione przepisy i humor to płat czołowy.",
+    "co": "Eozynofile pojawiają się tam, gdzie jest uczulenie albo robak. Uczulenie nie wędruje z płuc do głowy.",
+    "pilne": "Nie sekundy, ale to coś nie siedzi w miejscu."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "wedrowka"
+    ],
+    "t": "Dozorca kładzie łapkę w piwnicy. Tydzień temu słychać było na parterze, wczoraj na drugim piętrze.",
+    "m": "Plama, która zmienia miejsce, to nie plama. To ślad. Kto go zostawia?"
+   },
+   {
+    "wym": [
+     "szpinak",
+     "eozyn"
+    ],
+    "t": "Zieliński je jabłko prosto z torby. Kruk zabiera mu je, myje i oddaje bez słowa.",
+    "m": "Co jeszcze było na tych liściach, zanim trafiły do pierogów?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Human Neural Larva Migrans Caused by Ophidascaris robertsi Ascarid (M.E. Hossain i wsp.)",
+    "wydawca": "CDC, Emerging Infectious Diseases 2023;29(9)",
+    "aktualizacja": "2023-09",
+    "url": "https://wwwnc.cdc.gov/eid/article/29/9/23-0351_article",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Primary Adrenal Insufficiency (Addison Disease)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-10",
+    "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/primary-adrenal-insufficiency-addison-disease",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "przełom nadnerczowy",
+   "po": 4,
+   "fx": "zapasc",
+   "mon": {
+    "hr": 124,
+    "spo2": 93
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/primary-adrenal-insufficiency-addison-disease",
+   "t": "Pani Helena blednie, wymiotuje i osuwa się na poduszkę. Ciśnienie ledwo oznaczalne. Kuba podnosi z szafki pudełko: poranne tabletki steroidu z całego tygodnia są w środku.",
+   "op": [
+    {
+     "t": "Hydrokortyzon dożylnie od razu i szybko płyny",
+     "ok": 1,
+     "wyj": "Po godzinie ciśnienie wraca. Pani Helena pyta, kto pilnuje zupy."
+    },
+    {
+     "t": "Czekać na wynik kortyzolu, potem leczyć",
+     "ok": -1,
+     "wyj": "Wynik będzie za dwie godziny. Ciśnienie nie poczeka."
+    },
+    {
+     "t": "Podać lek uspokajający, bo jest pobudzona",
+     "ok": -1,
+     "wyj": "Reszta ciśnienia znika razem z pobudzeniem."
+    },
+    {
+     "t": "Same płyny, bo pewnie się odwodniła",
+     "ok": 0,
+     "wyj": "Ciśnienie drga i spada z powrotem. Brakuje hormonu."
+    }
+   ],
+   "dalej": "Tętno szybkie i nitkowate.",
+   "dobrze": "Po miesiącach steroidów nadnercza śpią. Pominięte tabletki to dla nich nagły alarm.",
+   "zle": "Zabrakło hormonu, bez którego ciśnienie się nie utrzyma."
+  },
+  "epilog": {
+   "dobry": "Larwa miała osiem centymetrów i była żywa. Po pół roku pani Helena znów pamięta przepisy, choć nie wszystkie. Liście myje trzy razy. Stefan nadal wisi na werandzie, zdjęcie przysłali nowi właściciele.",
+   "zly": "Lokator został wyprowadzony, ale zdążył pozmieniać meble. Pani Helena gotuje teraz z kartki, a Kuba czyta na głos.",
+   "smierc": "W zeszycie z przepisami ostatnia strona urywa się w połowie zdania: „posolić dopiero…”."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_oph",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Pół roku później. Szklarnia pod miastem."
+     ],
+     [
+      "pacjentka",
+      "Raz, dwa, trzy. Trzy wody. Potem na patelnię. Surowe jedzą króliki."
+     ],
+     [
+      "wnuk",
+      "I węże, babciu."
+     ],
+     [
+      "pacjentka",
+      "Węże jedzą króliki, Kuba. Uważaj na lekcjach."
+     ],
+     [
+      "herpetolog",
+      "Państwa nicień ma osobną szufladę w kolekcji. Bardzo ładnie się prezentuje."
+     ],
+     [
+      "kruk",
+      "Panie Zieliński, co było na trzecim miejscu pana listy?"
+     ],
+     [
+      "zielinski",
+      "Tasiemiec."
+     ],
+     [
+      "kruk",
+      "Blisko. Tylko o jednego węża za mało."
+     ],
+     [
+      "pacjentka",
+      "Pierogów? Dwieście zrobiłam. Z pamięci."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Rok później. Korytarz poradni."
+     ],
+     [
+      "wnuk",
+      "Czytam jej przepis, a ona mówi: „kto to wymyślił, dobre”."
+     ],
+     [
+      "pacjentka",
+      "No bo dobre."
+     ],
+     [
+      "kruk",
+      "Szukaliśmy choroby. Trzeba było wcześniej zapytać o dom."
+     ],
+     [
+      "pacjentka",
+      "Panie doktorze, a czy ja panu mówiłam o Stefanie?"
+     ],
+     [
+      "kruk",
+      "Nie. Proszę opowiedzieć."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_noc",
+    "fx": "noc",
+    "d": [
+     [
+      "tekst",
+      "Noc. Na laptopie Kuby wciąż otwarte jest zdjęcie werandy."
+     ],
+     [
+      "wnuk",
+      "Wszystko tu było. Od pierwszego dnia miałem to na ekranie."
+     ],
+     [
+      "kruk",
+      "Wszyscy to mieliśmy na ekranie."
+     ],
+     [
+      "wnuk",
+      "To dlaczego nikt nie powiedział?"
+     ],
+     [
+      "kruk",
+      "Bo wyglądało na wakacje."
+     ]
+    ]
+   }
+  }
  }
 };

@@ -289,6 +289,13 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 <script src="assets/scene_dorm.hit.js"></script>
 <script src="assets/scene_kitchen_co.hit.js"></script>
 <script src="assets/scene_garden.hit.js"></script>
+<script src="assets/scene_bor.hit.js"></script>
+<script src="assets/scene_kzm.hit.js"></script>
+<script src="assets/scene_zyl.hit.js"></script>
+<script src="assets/scene_kil.hit.js"></script>
+<script src="assets/scene_ins.hit.js"></script>
+<script src="assets/scene_cys.hit.js"></script>
+<script src="assets/scene_oph.hit.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -313,11 +320,11 @@ const IMG={};let artLeft=0;
 const ARTN=['ico_naczyniowe','ico_guz','ico_zapalenie','ico_toksyna','ico_autoimmun','ico_ucisk','ico_plyn','ico_natychmiast','ico_dzis','ico_planowo','map_body','scene_title','or_spine','port_ces_pacjent','port_ces_brat','port_ces_zona','port_tn_pacjentka','port_tn_corka','port_tn_dentysta','port_co_maz','port_co_corka','port_co_sasiad','port_mg_pacjent','port_mg_zona','port_mg_kierownik','port_nph_corka','port_nph_zona','port_nph_siostra','port_pit_pacjent','port_pit_zona','port_pit_kierowniczka','port_tc_pacjentka','port_tc_corka','port_tc_weterynarz','port_tc_neurolog','scene_er','scene_hall','scene_or','scene_icu','scene_lecture','scene_lightbox','or_skin','or_skin_hair','or_tex_bone','or_tex_muscle','or_dura','or_flap','or_burrhole','or_burrhole_blood','or_plate','or_raney','or_staple','or_tack','or_clots',
  'or_back','anim_pupil_left','anim_pupil_right','anim_penlight','anim_arm_drop','anim_hammer','anim_babinski','anim_plantar_normal','anim_mma_bleed','char_mentor','char_professor','char_nurse','char_anesthetist','char_radiologist','char_vascular','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath',
  'close_eyes_pair','face_front_exam','anim_face_commands','body_sensory_map','eye_slitlamp','fundus_normal','fundus_papilledema','fundus_atrophy','fn_patient','gait_floor_top','back_lp','anim_gait_normal','anim_gait_ataxic','anim_gait_shuffle','romberg_stand','anim_neck_flex','anim_brudzinski','anim_kernig','anim_biceps','anim_ankle','anim_clonus','anim_drink','anim_choke','exam_spiro','exam_usg','exam_paper','exam_cards','lab_csf','icon_finger','icon_pencil','icon_usprobe','icon_ice','scene_kitchen','scene_garage','scene_garden','scene_emg','scene_mri','scene_eeg','scene_office','scene_coffee','close_kruk','exam_chest','or_mvd','or_tss','close_hands','close_nails','close_shoes','scan_ct_thymoma','scan_mr_pituitary','scan_mr_brain','scan_ax_normal','scan_ax_hydro','scan_ax_asym','scan_mr_tc','scan_mr_tn','scan_mr_lumbar',
- /* etap 18 */ 'scan_usg_jajnik','scene_cellar','scene_dorm','scene_kitchen_co','close_jar','port_bot_pacjent','port_bot_zona','port_bot_tesciowa','port_bot_realizator','port_nmdar_pacjentka','port_nmdar_matka','port_nmdar_kinga','port_nmdar_psychiatra','port_co_pac','port_nph_pac','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_bot','epi_nmdar','epi_noc','epi_korytarz','epi_puste','epi_okno','epi_oiom','epi_schody','kryzys_oddech','kryzys_telefon','epi_szy','epi_wer','epi_wil','er_young_m','port_szy_masazysta','port_szy_maz','port_szy_pacjentka','port_wer_chirurg','port_wer_pacjent','port_wer_zona','port_wil_majster','port_wil_matka','port_wil_pacjent','scan_mr_wernicke','scan_angio_szyja'];
+ /* etap 18 */ 'scan_usg_jajnik','scene_cellar','scene_dorm','scene_kitchen_co','close_jar','port_bot_pacjent','port_bot_zona','port_bot_tesciowa','port_bot_realizator','port_nmdar_pacjentka','port_nmdar_matka','port_nmdar_kinga','port_nmdar_psychiatra','port_co_pac','port_nph_pac','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_bot','epi_nmdar','epi_noc','epi_korytarz','epi_puste','epi_okno','epi_oiom','epi_schody','kryzys_oddech','kryzys_telefon','epi_szy','epi_wer','epi_wil','er_young_m','port_szy_masazysta','port_szy_maz','port_szy_pacjentka','port_wer_chirurg','port_wer_pacjent','port_wer_zona','port_wil_majster','port_wil_matka','port_wil_pacjent','scan_mr_wernicke','scan_angio_szyja','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','port_bor_lesniczy','port_bor_pacjent','port_bor_zona','port_cys_koordynator','port_cys_pacjent','port_cys_wspollokatorka','port_ins_dyspozytor','port_ins_maz','port_ins_pacjentka','port_kil_inspicjent','port_kil_pacjent','port_kil_zona','port_kzm_maz','port_kzm_pacjentka','port_kzm_sasiadka','port_oph_herpetolog','port_oph_pacjentka','port_oph_wnuk','port_zyl_matka','port_zyl_pacjentka','port_zyl_trener','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl','scan_tk_zatoka','scan_mrv','scan_mr_zanik','scan_mr_cys','scan_tk_cys','scan_mr_czolo','scan_eus_trzustka'];
 const ICON={teflon:'teflon',kleszcz:'rongeur',zastaw:'shunt_valve',tunel:'tunneler',dren:'drain',marker:'marker',skalpel:'scalpel',raney:'raney',haki:'retractor',perf:'perforator',krani:'craniotome',elew:'elevator',ssak:'suction',irr:'irrigation',bip:'bipolar',mono:'monopolar',nici:'suture',plyt:'plates',zszyw:'stapler',glos:'voice',reka:'hand',latarka:'penlight',mlotek:'hammer',steto:'stethoscope',palec:'finger',lod:'ice',igla:'pin_fork',wziernik:'ophthalmoscope',lampa:'slitlamp',punkcja:'lp_needle',rys:'pencil',karty:'cards',spiro:'spirometer',usg:'usprobe',woda:'water'};
 const ok=n=>IMG[n]&&IMG[n].complete&&IMG[n].naturalWidth>0;
 function loadArt(){ARTN.forEach(n=>{if(IMG[n])return;const im=new Image();artLeft++;im.onload=im.onerror=()=>{if(--artLeft===0)artReady()};im.src='assets/'+n+'.png';IMG[n]=im})}
-const HDART=new Set(['epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_office','scene_lecture','scene_lec_rad','scene_lec_sim','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot','epi_szy','epi_wer','epi_wil','er_young_m']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
+const HDART=new Set(['epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_office','scene_lecture','scene_lec_rad','scene_lec_sim','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot','epi_szy','epi_wer','epi_wil','er_young_m','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
 const hdS=n=>n&&HDART.has(n)&&ok(n)?1.6:1;
 const img=(c,n,x=0,y=0)=>{if(!ok(n))return;const I=IMG[n];if(HDART.has(n))c.drawImage(I,Math.round(x),Math.round(y),Math.round(I.naturalWidth/1.6),Math.round(I.naturalHeight/1.6));else c.drawImage(I,Math.round(x),Math.round(y))};
 /* wycinki pacjenta w grafikach 512x320 (piksele grafiki): g głowa, n nogi, z źrenica */
@@ -327,7 +334,14 @@ const ZOOMHD={scene_er:{g:[213,69,110,85],n:[198,222,140,98],z:[233,92,70,54]},
  er_old_f:{g:[204,80,110,85],n:[189,230,140,90],z:[224,103,70,54]},
  er_old_m:{g:[207,74,110,85],n:[192,227,140,93],z:[227,97,70,54]},
  er_young_m:{g:[200,53,110,85],n:[185,222,140,98],z:[220,74,70,54]},
- er_young_f:{g:[196,102,110,85],n:[181,243,140,77],z:[216,125,70,54]}};
+ er_young_f:{g:[196,102,110,85],n:[181,243,140,77],z:[216,125,70,54]},
+ er_bor:{g:[201,36,110,85],n:[186,222,140,98],z:[221,54,70,54]},
+ er_kzm:{g:[143,46,110,85],n:[311,222,140,98],z:[163,64,70,54]},
+ er_zyl:{g:[202,40,110,85],n:[187,222,140,98],z:[222,58,70,54]},
+ er_kil:{g:[201,36,110,85],n:[186,221,140,98],z:[221,54,70,54]},
+ er_ins:{g:[153,68,110,85],n:[308,196,140,98],z:[173,86,70,54]},
+ er_cys:{g:[201,33,110,85],n:[186,222,140,98],z:[221,51,70,54]},
+ er_oph:{g:[201,53,110,85],n:[182,206,140,98],z:[221,71,70,54]}};
 /* przesunięcie siatki części ciała do figury na grafikach 512x320: [dx,dy,skala] */
 const POZA={scene_er:[46,40,.76],er_mid_f:[24,28,.83],er_mid_m:[30,21,.89],er_old_f:[42,47,.75],er_old_m:[42,43,.76],er_young_f:[43,62,.71]};
 /* canvas o logicznym rozmiarze w x h, rysowany w skali s (1 albo 1,6) */
@@ -2698,7 +2712,7 @@ function kTreatGo(sel){const P=K.P,L=P.leczenie,op=L.find(x=>x.op&&sel.includes(
  if(K.done.ok){save.kd=save.kd||{};save.kd[K.cid]=Math.max(save.kd[K.cid]||0,K.done.pts);persist()}
  if(op&&P.operacja){if(P.operacja.sala&&CASES[P.operacja.sala]){render();kToOR(P.operacja);return}kOperation(P.operacja,0);return}kKoniec()}
 /* operacja: na razie opowiedziana krok po kroku; procedurę do wykonania rękami dodaje etap 16 */
-function kOperation(O,i){const st=O.kroki[i];$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${i+1}/${O.kroki.length}</span></div><div class="pb"><canvas id="opCv" width="320" height="120" aria-hidden="true"></canvas><p>${st}</p><div class="row"><button class="btn pri" id="opN">${i+1<O.kroki.length?'Dalej':'Zakończ'}</button></div></div>`;openM();
+function kOperation(O,i){const st=O.kroki[i];$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${i+1}/${O.kroki.length}</span></div><div class="pb"><canvas id="opCv" width="320" height="120" style="width:100%;image-rendering:pixelated" aria-hidden="true"></canvas><p>${st}</p><div class="row"><button class="btn pri" id="opN">${i+1<O.kroki.length?'Dalej':'Zakończ'}</button></div></div>`;openM();
  const c=$('opCv').getContext('2d');c.imageSmoothingEnabled=false;if(ok('scene_or'))c.drawImage(IMG.scene_or,0,40,320,120,0,0,320,120);else pr(c,'#0f3c3c',0,0,320,120);
  pr(c,'#000000',0,104,320,16);ptxt(c,'krok '+(i+1)+' z '+O.kroki.length,6,116,BK.ye);
  $('opN').onclick=()=>{SND.play('click');if(i+1<O.kroki.length)kOperation(O,i+1);else{closeM();kKoniec()}}}

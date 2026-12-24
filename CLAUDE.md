@@ -149,10 +149,11 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 4. Klucz tylko w zmiennej `ELEVENLABS_API_KEY`, nigdy w grze ani w repo. Oryginały w `art/raw/glosy/`, poza repo.
 
 ### Etap 22: kolejne przypadki detektywa (od 2026-12-24)
-1. Gotowe: `wil` (choroba Wilsona), `szy` (rozwarstwienie tętnicy szyjnej), `wer` (encefalopatia Wernickego).
-2. Zostały z tabeli w `docs/TRYB-DETEKTYWA.md`: neuroborelioza (2), KZM (3), zakrzepica zatok (7), neurokiła (11), hipoglikemia przy insulinoma (16), neurocysticerkoza (17), *Ophidascaris robertsi* (19).
-3. Klucze w `bedmap` muszą pasować do tekstu, który silnik naprawdę zapisuje (np. źrenice: „zespół Hornera L”). Sprawdza to dopiero przejście przypadku w przeglądarce, `check_data.py` tego nie widzi.
-4. Grafiki: surowe pliki do `art/raw/e22/`, potem `python tools/grafiki_e22.py` (paleta, manifest, `ARTN`, `HDART`, schematyczne skany). Nowa izba przyjęć wymaga wpisu w `ZOOMHD`.
+1. Gotowe: `wil` (choroba Wilsona), `szy` (rozwarstwienie tętnicy szyjnej), `wer` (encefalopatia Wernickego), `bor` (neuroborelioza), `kzm` (kleszczowe zapalenie mózgu z surowego mleka), `zyl` (zakrzepica zatok żylnych), `kil` (kiła układu nerwowego), `ins` (insulinoma), `cys` (wągrzyca mózgu), `oph` (*Ophidascaris robertsi*). Razem 19 przypadków.
+2. Klucze w `bedmap` muszą pasować do tekstu, który silnik naprawdę zapisuje (np. źrenice: „zespół Hornera L”). Sprawdza to dopiero przejście przypadku w przeglądarce, `check_data.py` tego nie widzi.
+3. Poziomy przypadków są tylko 1–4: przypadek z `poziom: 5` nie pokaże się w menu. W rozmowie jedna odpowiedź daje jeden dowód (`daje` to napis, nie lista).
+4. Grafiki: surowe pliki do `art/raw/e22/` albo `art/raw/e23/`, potem `python tools/grafiki_e22.py` lub `tools/grafiki_e23.py` (paleta, manifest, `ARTN`, `HDART`, schematyczne skany). Paleta nie ma zieleni liści: `zielen()` w `grafiki_e23.py` kieruje zielone piksele do zieleni z palety, żeby rośliny nie były brązowe.
+5. Nowa izba przyjęć wymaga wpisu w `ZOOMHD`, nowa wizyta: prostokątów w `tools/maski_512.py` i linii `<script src="assets/<scena>.hit.js">` w `index.html`.
 
 ## Czwarta faza: wiedza (od 2026-12-24)
 
