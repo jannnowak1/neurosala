@@ -4,11 +4,11 @@
   "scene_er": {
    "file": "scene_er.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 1001"
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
   },
   "close_eye": {
    "file": "close_eye.png",
@@ -32,11 +32,11 @@
   "scene_hall": {
    "file": "scene_hall.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 4001",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "6 drzwi (2 lewe, 1 na końcu, 3 prawe); maska wybierze 5 aktywnych."
   },
   "scene_or": {
@@ -52,20 +52,20 @@
   "scene_icu": {
    "file": "scene_icu.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 4003"
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
   },
   "scene_lecture": {
    "file": "scene_lecture.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 4004",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Tablica pusta, na środku zasłania ją dolną krawędzią mównica."
   },
   "scene_lightbox": {
@@ -671,11 +671,11 @@
   "scene_home_bath": {
    "file": "scene_home_bath.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 14001 (wariant 0 z 2)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "hit": "scene_home_bath.hit.js",
    "notes": "Wizyta domowa, przypadek detektywistyczny „Zima w bloku”: łazienka z termą gazową i zaklejoną kratką. Maska art/masks/scene_home_bath.png."
   },
@@ -1001,20 +1001,20 @@
   "scene_kitchen": {
    "file": "scene_kitchen.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17105 (wariant 0)"
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
   },
   "scene_garage": {
    "file": "scene_garage.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17202 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Piecyk i reflektory zgaszone, ślad po taśmie dorysowany w tools/grafiki_rd.py."
   },
   "scene_emg": {
@@ -1047,11 +1047,11 @@
   "scene_office": {
    "file": "scene_office.png",
    "size": [
-    320,
-    120
+    512,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17102 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Pole tablicy: 124,18 do 196,56."
   },
   "close_hands": {
@@ -1085,11 +1085,11 @@
   "scene_garden": {
    "file": "scene_garden.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17101 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Lisie tropy dorysowane w tools/grafiki_rd.py."
   },
   "lab_csf": {
@@ -1300,11 +1300,11 @@
   "scene_title": {
    "file": "scene_title.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17201 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Ilustracja w menu głównym."
   },
   "or_spine": {
@@ -1320,221 +1320,221 @@
   "port_ces_pacjent": {
    "file": "port_ces_pacjent.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17301 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_ces_brat": {
    "file": "port_ces_brat.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17302 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_ces_zona": {
    "file": "port_ces_zona.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17303 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_tn_pacjentka": {
    "file": "port_tn_pacjentka.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17304 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_tn_corka": {
    "file": "port_tn_corka.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17305 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_tn_dentysta": {
    "file": "port_tn_dentysta.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17306 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_co_maz": {
    "file": "port_co_maz.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17307 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_co_corka": {
    "file": "port_co_corka.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17308 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_co_sasiad": {
    "file": "port_co_sasiad.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17309 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_mg_pacjent": {
    "file": "port_mg_pacjent.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17310 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_mg_zona": {
    "file": "port_mg_zona.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17311 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_mg_kierownik": {
    "file": "port_mg_kierownik.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17312 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_nph_corka": {
    "file": "port_nph_corka.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17313 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_nph_zona": {
    "file": "port_nph_zona.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17314 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_nph_siostra": {
    "file": "port_nph_siostra.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17315 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_pit_pacjent": {
    "file": "port_pit_pacjent.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17316 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_pit_zona": {
    "file": "port_pit_zona.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17317 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_pit_kierowniczka": {
    "file": "port_pit_kierowniczka.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17318 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_tc_pacjentka": {
    "file": "port_tc_pacjentka.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17319 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_tc_corka": {
    "file": "port_tc_corka.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17320 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_tc_weterynarz": {
    "file": "port_tc_weterynarz.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17321 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "port_tc_neurolog": {
    "file": "port_tc_neurolog.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17322 (wariant 0)",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Portret w oknie rozmowy."
   },
   "ico_naczyniowe": {
@@ -1650,141 +1650,141 @@
   "epi_ces": {
    "file": "epi_ces.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18001",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Epilog: magazynier znowu na wózku; jasna ramka zamalowana"
   },
   "epi_tn": {
    "file": "epi_tn.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18002",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Epilog: babcia i wnuczka"
   },
   "epi_co": {
    "file": "epi_co.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18003",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Epilog: rodzina przy stole, czujnik na ścianie"
   },
   "epi_mg": {
    "file": "epi_mg.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18004",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Epilog: grafiki w zajezdni"
   },
   "epi_nph": {
    "file": "epi_nph.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18005",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Epilog: stolarnia i półka"
   },
   "epi_pit": {
    "file": "epi_pit.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18006",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Epilog: strojenie w sali koncertowej"
   },
   "epi_tc": {
    "file": "epi_tc.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18007",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Epilog: ogród domu opieki i Burek"
   },
   "epi_bot": {
    "file": "epi_bot.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18008",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Epilog: powrót do radia"
   },
   "epi_nmdar": {
    "file": "epi_nmdar.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18009",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Epilog: pracownia konserwacji"
   },
   "epi_noc": {
    "file": "epi_noc.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18021",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Kruk nocą nad szachownicą"
   },
   "epi_korytarz": {
    "file": "epi_korytarz.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18022",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Rodzina na szpitalnym korytarzu"
   },
   "epi_puste": {
    "file": "epi_puste.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18023",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Puste łóżko o świcie"
   },
   "epi_okno": {
    "file": "epi_okno.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18053",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Kruk przy oknie, deszcz"
   },
   "epi_oiom": {
    "file": "epi_oiom.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18054",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Kruk czuwa na OIOM-ie"
   },
   "epi_schody": {
@@ -1800,51 +1800,51 @@
   "kryzys_oddech": {
    "file": "kryzys_oddech.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18051",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Wentylacja workiem"
   },
   "kryzys_telefon": {
    "file": "kryzys_telefon.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18052",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Telefon w gabinecie"
   },
   "scene_cellar": {
    "file": "scene_cellar.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18024",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Piwnica z przetworami"
   },
   "scene_dorm": {
    "file": "scene_dorm.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18025",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Pokój w akademiku"
   },
   "scene_kitchen_co": {
    "file": "scene_kitchen_co.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18026",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Kuchnia Malinowskich"
   },
   "close_jar": {
@@ -1860,101 +1860,101 @@
   "port_bot_pacjent": {
    "file": "port_bot_pacjent.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18031",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Paweł Gawron"
   },
   "port_bot_zona": {
    "file": "port_bot_zona.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18032",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Żona"
   },
   "port_bot_tesciowa": {
    "file": "port_bot_tesciowa.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18033",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Teściowa"
   },
   "port_bot_realizator": {
    "file": "port_bot_realizator.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18034",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Realizator dźwięku"
   },
   "port_nmdar_pacjentka": {
    "file": "port_nmdar_pacjentka.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18035",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Maja Rybak"
   },
   "port_nmdar_matka": {
    "file": "port_nmdar_matka.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18036",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Matka"
   },
   "port_nmdar_kinga": {
    "file": "port_nmdar_kinga.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18037",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Współlokatorka"
   },
   "port_nmdar_psychiatra": {
    "file": "port_nmdar_psychiatra.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18038",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Psychiatra"
   },
   "port_co_pac": {
    "file": "port_co_pac.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18039",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Teresa Malinowska"
   },
   "port_nph_pac": {
    "file": "port_nph_pac.png",
    "size": [
-    96,
-    96
+    192,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18040",
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
    "notes": "Stanisław Wierzbicki"
   },
   "scan_usg_jajnik": {
@@ -1966,6 +1966,69 @@
    "frames": 1,
    "source": "retrodiffusion rd_pro__default seed 18056 (wariant 0)",
    "notes": "Schemat: torbiel jajnika z jasnym guzkiem i cieniem; ramka i pseudonapisy usunięte"
+  },
+  "er_young_f": {
+   "file": "er_young_f.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
+  },
+  "er_mid_f": {
+   "file": "er_mid_f.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
+  },
+  "er_mid_m": {
+   "file": "er_mid_m.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
+  },
+  "er_old_f": {
+   "file": "er_old_f.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
+  },
+  "er_old_m": {
+   "file": "er_old_m.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
+  },
+  "scene_lec_rad": {
+   "file": "scene_lec_rad.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
+  },
+  "scene_lec_sim": {
+   "file": "scene_lec_sim.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
   }
  }
 }

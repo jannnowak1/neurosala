@@ -1,0 +1,66 @@
+# -*- coding: utf-8 -*-
+"""Nowe maski stref do scen wizyt w rozdzielczości 512x320.
+
+Maski zostają w układzie logicznym 320x200 (gra przelicza kliknięcie na ten układ),
+więc prostokąty podane niżej to współrzędne logiczne odczytane z nowych grafik.
+Kolejność na liście ma znaczenie: późniejsza strefa zamalowuje wcześniejszą.
+"""
+import json, pathlib, subprocess, sys
+from PIL import Image, ImageDraw
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+MASKI = ROOT / 'art' / 'masks'
+
+KOLORY = ['#ff0000','#00ff00','#0000ff','#ffff00','#00ffff','#ff00ff','#ff8000','#8000ff',
+          '#00ff80','#0080ff','#80ff00','#ff0080','#808000','#008080','#800080','#c0c0c0']
+
+STREFY = {
+ 'scene_cellar': [
+   ('kalendarz',[20,45,24,36]), ('polki',[60,37,171,75]), ('piec',[241,116,50,50]),
+   ('garnek',[247,87,28,25]), ('pudla',[37,112,44,69]), ('kosz',[181,159,38,28]),
+   ('odpadki',[284,147,28,41]), ('sloik',[163,102,20,24]), ('widelec',[138,122,24,12]),
+   ('wieczko',[180,118,22,12])],
+ 'scene_dorm': [
+   ('okno',[95,14,48,60]), ('lozko_mai',[6,100,70,78]), ('lozko_kingi',[162,125,157,74]),
+   ('sztaluga',[81,53,41,72]), ('krzeslo',[119,94,31,41]), ('szuflada',[153,59,34,59]),
+   ('lustro',[203,25,38,59]), ('kalendarz',[242,44,20,34]), ('notes',[196,95,34,16])],
+ 'scene_kitchen_co': [
+   ('okno',[100,16,53,100]), ('rura',[34,6,25,78]), ('kaloryfer',[106,125,38,34]),
+   ('stol',[181,134,94,47]), ('drzwi',[284,12,29,176]), ('pranie',[162,91,47,66]),
+   ('palniki',[41,122,50,13]), ('czajnik',[72,103,19,22]), ('kratka',[164,24,20,16]),
+   ('kalendarz',[205,55,22,32])],
+ 'scene_garage': [
+   ('auto',[0,87,134,78]), ('narzedzia',[212,53,69,60]), ('okno',[281,37,31,72]),
+   ('krzeslo',[244,125,56,62]), ('rura',[169,47,22,56]), ('piecyk',[159,103,35,50]),
+   ('drewno',[187,128,44,38])],
+ 'scene_garden': [
+   ('siatka',[237,59,50,50]), ('warzywa',[237,122,80,34]), ('truskawki',[146,155,154,45]),
+   ('buda',[6,122,47,50]), ('pies',[44,144,44,34]), ('konewka',[103,116,31,25]),
+   ('rekawice',[84,70,16,22]), ('tropy',[120,152,26,30]), ('miska',[94,176,26,22])],
+ 'scene_home_bath': [
+   ('okno',[62,22,41,72]), ('terma',[22,37,38,78]), ('wanna',[19,122,138,59]),
+   ('pralka',[219,112,63,63]), ('pudelko',[248,95,24,24]), ('kratka',[122,26,22,18]),
+   ('lampa',[172,25,16,31]), ('pies',[187,166,47,28])],
+ 'scene_kitchen': [
+   ('okno',[178,34,53,69]), ('lodowka',[256,44,53,144]), ('kuchenka',[37,106,72,75]),
+   ('kosz',[6,140,31,47]), ('sloiki',[81,31,53,37]), ('kalendarz',[150,53,20,28]),
+   ('talerz',[180,142,38,16]), ('sloik',[159,126,22,26])],
+}
+
+def main():
+    for scena, lista in STREFY.items():
+        im = Image.new('RGB', (320, 200), (0, 0, 0))
+        d = ImageDraw.Draw(im)
+        legenda = {}
+        for i, (nazwa, (x, y, w, h)) in enumerate(lista):
+            kol = KOLORY[i]
+            legenda[kol] = nazwa
+            d.rectangle([x, y, x + w - 1, y + h - 1], fill=kol)
+        p = MASKI / (scena + '.png')
+        im.save(p)
+        (MASKI / (scena + '.legend.json')).write_text(
+            json.dumps(legenda, ensure_ascii=False, indent=1), encoding='utf8')
+        subprocess.run([sys.executable, str(ROOT / 'tools' / 'hitmask.py'), str(p)], check=True)
+
+if __name__ == '__main__':
+    main()

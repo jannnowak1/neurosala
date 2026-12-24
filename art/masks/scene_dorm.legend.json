@@ -1,11 +1,11 @@
 {
- "#ff0000": "lozko_mai",
- "#00ff00": "lozko_kingi",
- "#0000ff": "okno",
- "#ffff00": "lustro",
- "#00ffff": "kalendarz",
- "#ff00ff": "sztaluga",
- "#ff8000": "szuflada",
- "#8000ff": "notes",
- "#0080ff": "krzeslo"
+ "#ff0000": "okno",
+ "#00ff00": "lozko_mai",
+ "#0000ff": "lozko_kingi",
+ "#ffff00": "sztaluga",
+ "#00ffff": "krzeslo",
+ "#ff00ff": "szuflada",
+ "#ff8000": "lustro",
+ "#8000ff": "kalendarz",
+ "#00ff80": "notes"
 }

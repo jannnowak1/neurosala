@@ -316,10 +316,25 @@ const ARTN=['ico_naczyniowe','ico_guz','ico_zapalenie','ico_toksyna','ico_autoim
 const ICON={teflon:'teflon',kleszcz:'rongeur',zastaw:'shunt_valve',tunel:'tunneler',dren:'drain',marker:'marker',skalpel:'scalpel',raney:'raney',haki:'retractor',perf:'perforator',krani:'craniotome',elew:'elevator',ssak:'suction',irr:'irrigation',bip:'bipolar',mono:'monopolar',nici:'suture',plyt:'plates',zszyw:'stapler',glos:'voice',reka:'hand',latarka:'penlight',mlotek:'hammer',steto:'stethoscope',palec:'finger',lod:'ice',igla:'pin_fork',wziernik:'ophthalmoscope',lampa:'slitlamp',punkcja:'lp_needle',rys:'pencil',karty:'cards',spiro:'spirometer',usg:'usprobe',woda:'water'};
 const ok=n=>IMG[n]&&IMG[n].complete&&IMG[n].naturalWidth>0;
 function loadArt(){ARTN.forEach(n=>{if(IMG[n])return;const im=new Image();artLeft++;im.onload=im.onerror=()=>{if(--artLeft===0)artReady()};im.src='assets/'+n+'.png';IMG[n]=im})}
-const img=(c,n,x=0,y=0)=>{if(ok(n))c.drawImage(IMG[n],Math.round(x),Math.round(y))};
+const HDART=new Set(['epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_office','scene_lecture','scene_lec_rad','scene_lec_sim','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
+const hdS=n=>n&&HDART.has(n)&&ok(n)?1.6:1;
+const img=(c,n,x=0,y=0)=>{if(!ok(n))return;const I=IMG[n];if(HDART.has(n))c.drawImage(I,Math.round(x),Math.round(y),Math.round(I.naturalWidth/1.6),Math.round(I.naturalHeight/1.6));else c.drawImage(I,Math.round(x),Math.round(y))};
+/* wycinki pacjenta w grafikach 512x320 (piksele grafiki): g głowa, n nogi, z źrenica */
+const ZOOMHD={scene_er:{g:[213,69,110,85],n:[198,222,140,98],z:[233,92,70,54]},
+ er_mid_f:{g:[196,55,110,85],n:[181,222,140,98],z:[216,78,70,54]},
+ er_mid_m:{g:[221,47,110,85],n:[206,227,140,93],z:[241,70,70,54]},
+ er_old_f:{g:[204,80,110,85],n:[189,230,140,90],z:[224,103,70,54]},
+ er_old_m:{g:[207,74,110,85],n:[192,227,140,93],z:[227,97,70,54]},
+ er_young_f:{g:[196,102,110,85],n:[181,243,140,77],z:[216,125,70,54]}};
+/* przesunięcie siatki części ciała do figury na grafikach 512x320: [dx,dy,skala] */
+const POZA={scene_er:[46,40,.76],er_mid_f:[24,28,.83],er_mid_m:[30,21,.89],er_old_f:[42,47,.75],er_old_m:[42,43,.76],er_young_f:[43,62,.71]};
+/* canvas o logicznym rozmiarze w x h, rysowany w skali s (1 albo 1,6) */
+function scCv(cv,w,h,s){cv.width=Math.round(w*s);cv.height=Math.round(h*s);const c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.setTransform(s,0,0,s,0,0);return c}
+/* tło sceny: zawsze na całe płótno, w pełnej rozdzielczości grafiki */
+const bgi=(c,n)=>{if(!ok(n))return;const t=c.getTransform();c.setTransform(1,0,0,1,0,0);c.drawImage(IMG[n],0,0,c.canvas.width,c.canvas.height);c.setTransform(t)};
 /* klatka atlasu (sheet.py: 8 kolumn) */
 function frame(c,n,fw,fh,i,x,y,dw=fw,dh=fh){if(!ok(n))return;c.drawImage(IMG[n],(i%8)*fw,Math.floor(i/8)*fh,fw,fh,Math.round(x),Math.round(y),dw,dh)}
-function sceneCv(id,n){const cv=$(id);if(!cv)return;cv.width=320;cv.height=200;const c=cv.getContext('2d');c.fillStyle='#14142a';c.fillRect(0,0,320,200);if(ok(n))c.drawImage(IMG[n],0,0);return c}
+function sceneCv(id,n){const cv=$(id);if(!cv)return;const c=scCv(cv,320,200,hdS(n));c.fillStyle='#14142a';c.fillRect(0,0,320,200);bgi(c,n);return c}
 function iconImg(k){if(ICON[k])return `<img src="assets/icon_${ICON[k]}.png" alt="" width="32" height="32">`;const t=ERTOOLS.find(x=>x[0]===k);return `<svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" style="color:#14142a">${t?t[2]:''}</svg>`}
 /* ======================= DŹWIĘK: synteza Web Audio w stylu kart z lat 90 ======================= */
 const SND=(()=>{let ac=null,master=null,nb=null,on=(()=>{try{return localStorage.getItem('neurosalaSnd')!=='0'}catch(e){return true}})();const last={};
@@ -780,7 +795,8 @@ const ERTOOLS=[['glos','Głos','<path d="M5 10v4h4l5 4V6L9 10H5zM17 8a5 5 0 010 
  ['rys','Spirala, zegar',''],['karty','Karty',''],['spiro','Spirometr',''],['usg','USG pęcherza',''],['woda','Woda','']];
 const REGN={kolanoP:'prawe kolano',kolanoL:'lewe kolano',glowa:'głowa',oczy:'oczy',twarz:'twarz i usta',szyja:'szyja (kołnierz)',klatka:'klatka piersiowa',dlonP:'prawa dłoń',dlonL:'lewa dłoń',stopaP:'prawa stopa',stopaL:'lewa stopa'};
 function patientSVG(){
- return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Pacjent na łóżku. Wybierz narzędzie i kliknij w część ciała.">
+ const Z=POZA[C().pat.scene],tr=Z?` transform="translate(${Z[0]},${Z[1]}) scale(${Z[2]})"`:'';
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Pacjent na łóżku. Wybierz narzędzie i kliknij w część ciała."><g${tr}>
  <g class="rg" data-reg="glowa"><ellipse cx="160" cy="39" rx="17" ry="17"/></g>
  <g class="rg" data-reg="oczy"><rect x="149" y="40" width="22" height="8"/></g>
  <g class="rg" data-reg="twarz"><rect x="152" y="48" width="16" height="10"/></g>
@@ -791,8 +807,8 @@ function patientSVG(){
  <g class="rg" data-reg="kolanoP"><ellipse cx="143" cy="150" rx="10" ry="6"/></g>
  <g class="rg" data-reg="kolanoL"><ellipse cx="178" cy="150" rx="10" ry="6"/></g>
  <g class="rg" data-reg="stopaP"><ellipse cx="137" cy="171" rx="12" ry="9"/></g>
- <g class="rg" data-reg="stopaL"><ellipse cx="183" cy="171" rx="12" ry="9"/></g></svg>`}
-function drawPatient(){const cv=$('pcv');if(!cv||cv.dataset.ok)return;cv.width=320;cv.height=200;const c=cv.getContext('2d');c.fillStyle='#14142a';c.fillRect(0,0,320,200);const sn=C().pat.scene;if(ok(sn)){c.drawImage(IMG[sn],0,0);cv.dataset.ok=1}}
+ <g class="rg" data-reg="stopaL"><ellipse cx="183" cy="171" rx="12" ry="9"/></g></g></svg>`}
+function drawPatient(){const cv=$('pcv');if(!cv||cv.dataset.ok)return;const sn0=C().pat.scene,s0=hdS(sn0);cv.width=Math.round(320*s0);cv.height=Math.round(200*s0);const c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.fillStyle='#14142a';c.fillRect(0,0,cv.width,cv.height);const sn=sn0;if(ok(sn)){c.drawImage(IMG[sn],0,0,cv.width,cv.height);cv.dataset.ok=1}}
 function erAct(reg){if(!tool){say('Najpierw wybierz narzędzie z pasa obok pacjenta.',1);render();return}
  const k=tool+':'+reg,h=C().exam[k]||BEDX[k]||BEDX[tool+':*'];let t=1,msg='Nic istotnego tym sposobem nie stwierdzasz.',bad=1;
  if(h){const [E,V,M]=gcsParts(s.gcsF);const r=h({E,V,M,g:Math.round(s.gcsF)});if(r===null){advance(t);checkDeath();render();return}if(r){msg=r;bad=0}}else t=.5;
@@ -800,10 +816,10 @@ function erAct(reg){if(!tool){say('Najpierw wybierz narzędzie z pasa obok pacje
 function say(t,bad){s.say={t,bad}}
 /* badania z animacją: okienko z płótnem, wspólna pętla i obsługa wskaźnika */
 let AN=null;
-function animBox(title,text,hint,btn,cw,ch,cur,step,act){$('mbox').className='mbox panel sm';
+function animBox(title,text,hint,btn,cw,ch,cur,step,act,sc=1){$('mbox').className='mbox panel sm';
  const bs=Array.isArray(btn)?btn:[[btn,'btn']];
- $('mbox').innerHTML=`<div class="ttl"><span>${title}</span></div><div class="pb"><canvas id="anc" width="${cw}" height="${ch}" style="width:100%;touch-action:none;cursor:${cur};background:#14142a"></canvas><p class="mut" style="margin:6px 0 2px">${hint}</p><p style="margin:2px 0" id="anT" aria-live="polite">${text}</p><div class="row" style="flex-wrap:wrap">${bs.map(b=>`<button class="btn" data-anb="${b[1]}">${b[0]}</button>`).join('')}<button class="btn pri" id="mX">Zamknij</button></div></div>`;openM();
- const cv=$('anc'),c=cv.getContext('2d'),st={down:false,x:-99,y:-99,x0:0,y0:0,path:0};c.imageSmoothingEnabled=false;
+ $('mbox').innerHTML=`<div class="ttl"><span>${title}</span></div><div class="pb"><canvas id="anc" width="${Math.round(cw*sc)}" height="${Math.round(ch*sc)}" style="width:100%;touch-action:none;cursor:${cur};background:#14142a"></canvas><p class="mut" style="margin:6px 0 2px">${hint}</p><p style="margin:2px 0" id="anT" aria-live="polite">${text}</p><div class="row" style="flex-wrap:wrap">${bs.map(b=>`<button class="btn" data-anb="${b[1]}">${b[0]}</button>`).join('')}<button class="btn pri" id="mX">Zamknij</button></div></div>`;openM();
+ const cv=$('anc'),c=cv.getContext('2d'),st={down:false,x:-99,y:-99,x0:0,y0:0,path:0};c.imageSmoothingEnabled=false;c.setTransform(sc,0,0,sc,0,0);
  const pt=e=>{const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width*cw,y:(e.clientY-r.top)/r.height*ch}};
  cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);const p=pt(e);Object.assign(st,p,{down:true,x0:p.x,y0:p.y,path:0});act('down',st)};
  cv.onpointermove=e=>{const p=pt(e);if(st.down)st.path+=Math.hypot(p.x-st.x,p.y-st.y);Object.assign(st,p);act('move',st)};
@@ -2529,7 +2545,7 @@ function kFinal(id){if(K.done)return;const ok_=id===K.dz,bad=kBad();let pts=0;
  if(ok_)pts=Math.max(10,100+(K.lokP||0)-5*(K.lokW||0)+(K.olsn?50:0)-10*Math.max(0,K.briefs-1)-15*bad.length-(K.struckDz?30:0)-20*(K.day-1));
  K.done={id,ok:ok_,pts,bad:bad.length,stage:K.P?'leczenie':'epilog'};if(ok_&&!K.P){save.kruk=Math.max(save.kruk||0,pts);persist()}render();scrollTo(0,0)}
 /* scena gabinetu: tablica odzwierciedla stan, Kruk z termosem, szachownica, rezydenci na odprawie */
-function kScene(c,o={}){pr(c,'#0f3c3c',0,0,320,120);img(c,'scene_office');if(o.flash){pr(c,'#ffd800',122,16,76,42)}
+function kScene(c,o={}){pr(c,'#0f3c3c',0,0,320,120);bgi(c,'scene_office');if(o.flash){pr(c,'#ffd800',122,16,76,42)}
  const hs=K?K.hyps:[];hs.slice(0,5).forEach((h,i)=>{const x=125+i*14;pr(c,'#000000',x,19,13,7);pr(c,h.x?'#9090a8':'#f2f2e4',x+1,20,11,5);if(h.x)pr(c,'#d4141a',x+1,22,11,1);const p=K.pins[h.id];
   p.za.slice(0,7).forEach((e,j)=>pr(c,'#3cff5a',x+1,28+j*4,5,3));p.pr.slice(0,7).forEach((e,j)=>pr(c,'#ff5a4e',x+7,28+j*4,5,3))});
  pr(c,(K&&K.chess%2)?'#f2f2e4':'#14142a',22+(K?K.chess%4:0)*8,78,2,5);
@@ -2566,7 +2582,7 @@ function renderKruk(){const el=$('kruk');if(!K){kruNew();return}
   <div class="panel"><div class="ttl"><span>PACJENT</span>${K.P?`<span>${K.P.pacjent.n}, ${K.P.pacjent.wiek} ${lat(K.P.pacjent.wiek)}</span>`:''}</div><div class="pb">${kStan()}<p style="margin:0">${K.intro}</p></div></div>
   
  </div></div>`;
- const c=$('kcv').getContext('2d');c.imageSmoothingEnabled=false;kScene(c,{t:kT});kLoop();
+ const c=scCv($('kcv'),320,120,hdS('scene_office'));kScene(c,{t:kT});kLoop();
  el.querySelectorAll('canvas[data-coi]').forEach(cv=>coIcon(cv.getContext('2d'),cv.dataset.coi));
  el.querySelectorAll('[data-rspr]').forEach(cv=>{const x=cv.getContext('2d'),k=cv.dataset.rspr;x.imageSmoothingEnabled=false;if(ok(REZ[k].spr))frame(x,REZ[k].spr,48,64,K.briefs%2,0,0);else{pell(x,REZ[k].col,24,46,10,18);pell(x,'#e2b496',24,18,7,8)}})}
 /* ---------- etap 14: przypadki z danych, rozmowy, przedstawianie dowodów, wizyta domowa ---------- */
@@ -2602,7 +2618,7 @@ function kTalkView(pid,N,extra){const O=K.P.osoby[pid],known=kAllEv(),I=kPersonI
   ${I.got.length?`<ul>${I.got.map(d=>`<li>${K.ev[d].t}</li>`).join('')}</ul>`:'<p class="mut">Jeszcze nic istotnego.</p>'}
   <p>${rz?(!I.left&&!I.hide.length?'<span class="ok">Ta osoba powiedziała już wszystko, co wie.</span>':I.left?`<span class="mut">Zadaj jeszcze pytania: ${na?'pytania z kropką • dają nowe dowody.':'nie wszystko padło.'}</span>`:'<span class="warn">Na pytania odpowiada wymijająco. Coś ukrywa: pokaż właściwy dowód.</span>'):''}</p></div></div>
   <div class="row"><button class="btn pri" id="kTX">Zakończ rozmowę</button></div></div>`;
- if($('modal').hidden)openM();{const c=$('kTP');if(c){const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(IMG['port_'+K.cid+'_'+pid],0,0)}}
+ if($('modal').hidden)openM();{const c=$('kTP');if(c){const I=IMG['port_'+K.cid+'_'+pid];c.width=I.naturalWidth;c.height=I.naturalHeight;const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(I,0,0)}}
  $('mbox').querySelectorAll('[data-kop]').forEach(b=>b.onclick=()=>{const o=ops[+b.dataset.kop],k=pid+':'+o.do;SND.play('click');if(!K.asked[k]){K.asked[k]=1;kHours(.25)}kTalk(pid,o.do)});
  $('mbox').querySelectorAll('[data-kpres]').forEach(b=>b.onclick=()=>{const e=b.dataset.kpres,r=(O.przedstaw||{})[e],k=pid+':'+e;SND.play('pick');if(!K.shown[k]){K.shown[k]=1;kHours(.25)}
   let got='';if(r&&r.daje&&kGive(r.daje))got=`<b class="ok">Trafiony! Nowy dowód w skrzynce: „${K.ev[r.daje].t}”.</b>`;else if(r)got='<span class="mut">Reaguje, ale nic nowego z tego nie wynika.</span>';else got='<span class="mut">Nietrafiony: ten dowód nic tej osobie nie mówi.</span>';if(r&&r.flag)K.flags[r.flag]=1;
@@ -2616,10 +2632,10 @@ function hitAt(id,x,y){const H=(window.HIT||{})[id];if(!H)return null;if(!HITD[i
 const kPlaces=()=>[K.P.wizyta,...(K.P.wizyty||[])].filter(Boolean);
 function kVisit(n){const V=kPlaces()[n];if(!V)return;if(K.vis[n]!==K.day){const d=K.day;K.vis[n]=d;kHours(V.h)}const seen={};
  animBox(V.n.toUpperCase(),V.t,'Najedź kursorem na przedmiot i kliknij, żeby go obejrzeć.',[],320,200,'pointer',(c,dt,st)=>{
-  pr(c,BK.bg,0,0,320,200);if(ok(V.img))c.drawImage(IMG[V.img],0,0);
+  pr(c,BK.bg,0,0,320,200);bgi(c,V.img);
   const z=st.x>-50?hitAt(V.hit,st.x,st.y):null,S=z&&V.strefy[z];cv_cursor(S);
   if(S){c.font='14px VT323';const w=Math.ceil(c.measureText(S.n).width)+8,x=Math.max(2,Math.min(318-w,st.x-w/2)),y=st.y>44?st.y-24:st.y+16;pr(c,'#000000',x,y,w,14);pr(c,seen[z]?BK.gy2:BK.ye,x,y+13,w,1);ptxt(c,S.n,x+4,y+11,seen[z]?BK.gy3:BK.ye)}},
-  (ev,st)=>{if(ev!=='down')return;const z=hitAt(V.hit,st.x,st.y),S=z&&V.strefy[z];if(!S)return;seen[z]=1;let t=S.t;if(S.daje&&kGive(S.daje))t+=` Nowy dowód w skrzynce: „${K.ev[S.daje].t}”.`;$('anT').textContent=t;SND.play('click')});
+  (ev,st)=>{if(ev!=='down')return;const z=hitAt(V.hit,st.x,st.y),S=z&&V.strefy[z];if(!S)return;seen[z]=1;let t=S.t;if(S.daje&&kGive(S.daje))t+=` Nowy dowód w skrzynce: „${K.ev[S.daje].t}”.`;$('anT').textContent=t;SND.play('click')},hdS(V.img));
  function cv_cursor(S){const cv=$('anc');if(cv)cv.style.cursor=S?'pointer':'default'}}
 /* ---------- etap 15: przyjęcie, badanie przy łóżku, zlecenia, leczenie, operacja i epilog ---------- */
 /* poziom trudności w trybie detektywa: godziny dyżuru na dzień, podpowiedzi Kruka przy przypinaniu, ostrzeżenia przed szkodliwym leczeniem */
@@ -2645,7 +2661,7 @@ function kBed(msg){const P=K.P;K.bst=K.bst||{flags:{},f:{},t:0};
   <div class="lbl">GDZIE</div><div class="kbr">${KREG.map(r=>`<button class="btn" data-kbr="${r[0]}">${r[1]}</button>`).join('')}</div></div></div>
   <p id="kbRes" aria-live="polite" style="min-height:2.4em;margin:8px 0">${msg||'Wybierz narzędzie, potem część ciała. Każde badanie to kwadrans dyżuru.'}</p>
   <div class="row"><button class="btn pri" id="kbX">Wróć do gabinetu</button></div></div>`;openM();
- const c=$('kbCv').getContext('2d');c.imageSmoothingEnabled=false;pr(c,BK.bg,0,0,320,200);if(ok(P.pacjent.img))c.drawImage(IMG[P.pacjent.img],0,0);
+ const c=scCv($('kbCv'),320,200,hdS(P.pacjent.img));pr(c,BK.bg,0,0,320,200);bgi(c,P.pacjent.img);
  $('mbox').querySelectorAll('[data-kbt]').forEach(b=>b.onclick=()=>{kTool=b.dataset.kbt;SND.play('pick');$('mbox').querySelectorAll('[data-kbt]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
  $('mbox').querySelectorAll('[data-kbr]').forEach(b=>b.onclick=()=>kBedAct(b.dataset.kbr));
  $('kbX').onclick=()=>{closeM();render()}}
@@ -2711,9 +2727,9 @@ function kKryzys(N,done,main){SND.play('alarm');VOICE.stop();const L=shuf(N.op.m
   kMonitor('crCv',ok?{hr:84,spo2:97}:{...(N.mon||{}),fx:N.fx});$('crX').onclick=()=>{modalLock=false;done()};$('crX').focus()};
  show(N.t);let lt=performance.now(),beep=0;tm=setInterval(()=>{if(!K||screen!=='kruk'){clearInterval(tm);modalLock=false;return}const n=performance.now(),dt=(n-lt)/1000;lt=n;if(document.hidden||over)return;t-=dt;const e=$('crT'),b=$('crB');if(e)e.textContent=Math.max(0,Math.ceil(t))+' s';if(b)b.style.width=Math.max(0,t/limit*100)+'%';if((beep+=dt)>1){beep=0;SND.play('beep',88)}if(t<=0)fail(null)},100)}
 /* łóżko chorego i monitor: fx = drgawki, oddech, zapasc, nogi, zrenica, telefon */
-function kMonitor(id,m){const cv=$(id),c=cv.getContext('2d');c.imageSmoothingEnabled=false;const P=K.P,hr=m.hr||110,sp=m.spo2||90;let f=0,x=0,ph=0,py=0;const tr=[];
+function kMonitor(id,m){const cv=$(id),P=K.P,c=scCv(cv,320,130,hdS(m.fx==='telefon'?null:P.pacjent.img)),hr=m.hr||110,sp=m.spo2||90;let f=0,x=0,ph=0,py=0;const tr=[];
  const fig=m.fx==='telefon'?null:P.pacjent.img;const dr=()=>{if($(id)!==cv)return;f++;const sh=m.fx==='drgawki'?[0,2,-1,-2,1][f%5]:0;pr(c,BK.bg,0,0,320,130);
-  if(fig&&ok(fig)){const zoom=m.fx==='nogi'?[90,92,140,108]:m.fx==='zrenica'?[125,20,70,54]:[90,14,140,108],dy=m.fx==='oddech'||!m.fx?Math.sin(f/14)*(m.fx?.6:1.2):0;c.drawImage(IMG[fig],zoom[0],zoom[1],zoom[2],zoom[3],sh,Math.round(dy)-2,172,134);
+  if(fig&&ok(fig)){const Z=ZOOMHD[fig],zf=ok(fig)?IMG[fig].naturalWidth/320:1,zoom=Z?(m.fx==='nogi'?Z.n:m.fx==='zrenica'?Z.z:Z.g):(m.fx==='nogi'?[90,92,140,108]:m.fx==='zrenica'?[125,20,70,54]:[90,14,140,108]).map(v=>Math.round(v*zf)),dy=m.fx==='oddech'||!m.fx?Math.sin(f/14)*(m.fx?.6:1.2):0;c.drawImage(IMG[fig],zoom[0],zoom[1],zoom[2],zoom[3],sh,Math.round(dy)-2,172,134);
    if(m.fx==='oddech'&&f%40<28){c.globalAlpha=.16;pr(c,'#2a7af2',0,0,172,130);c.globalAlpha=1}
    if(m.fx==='zapasc'){c.globalAlpha=.22;pr(c,'#c8c8d4',0,0,172,130);c.globalAlpha=1}
    if(m.fx==='zrenica'){pr(c,'#000',6,82,74,42);[[24,9],[60,3]].forEach(([X,R])=>{pell(c,'#f2f2e4',X,103,15,10);pell(c,'#6b4a32',X,103,9,9);pell(c,'#000',X,103,R*.95,R*.95);pr(c,'#fff',X-3,99,2,2)})}}
@@ -2737,17 +2753,17 @@ function kKto(w){const Q=K.P,R=REZ[w];if(w==='kruk')return{n:'Doc. Kruk',v:['kru
  const O=Q.osoby[w];if(O)return{n:O.n,v:kGlos(w,O),img:ok('port_'+K.cid+'_'+w)?'port_'+K.cid+'_'+w:null};return{n:Q.pacjent.n,v:[/a$/i.test(Q.pacjent.n.split(' ')[0])?'patientF':'patient'],img:ok('port_'+K.cid+'_pac')?'port_'+K.cid+'_pac':null}}
 function kEpilog(){const d=K.done,k=d.dead?'smierc':d.dobry?'dobry':'zly',S=(K.P.sceny||{})[k];if(!S)return;let i=0,ch=0,f=0;
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"${k==='dobry'?'':' style="background:#585878;color:#f2f2e4"'}><span>EPILOG</span><span>${K.P.tytul}</span></div><div class="pb"><canvas id="epCv" width="320" height="200" style="width:100%;image-rendering:pixelated" role="img" aria-label="Scena epilogu"></canvas>
-  <div class="epd"><canvas id="epP" width="72" height="72" aria-hidden="true"></canvas><p id="epT" aria-live="polite"></p></div><div class="row"><button class="btn" id="epS">Pomiń</button><button class="btn pri" id="epN">Dalej</button></div></div>`;openM();
- const c=$('epCv').getContext('2d'),q=$('epP').getContext('2d');c.imageSmoothingEnabled=q.imageSmoothingEnabled=false;
- const line=()=>{ch=0;const [w,t]=S.d[i],O=kKto(w);pr(q,'#0f3c3c',0,0,72,72);$('epP').style.visibility=O.img||O.spr?'visible':'hidden';if(O.img&&ok(O.img)){const Z=O.z||[0,0,96,96];q.drawImage(IMG[O.img],...Z,0,0,72,72)}else if(O.spr&&ok(O.spr))q.drawImage(IMG[O.spr],8,0,32,32,0,0,72,72);
+  <div class="epd"><canvas id="epP" width="144" height="144" style="width:72px;height:72px" aria-hidden="true"></canvas><p id="epT" aria-live="polite"></p></div><div class="row"><button class="btn" id="epS">Pomiń</button><button class="btn pri" id="epN">Dalej</button></div></div>`;openM();
+ const c=scCv($('epCv'),320,200,hdS(S.img)),q=$('epP').getContext('2d');q.imageSmoothingEnabled=false;
+ const line=()=>{ch=0;const [w,t]=S.d[i],O=kKto(w);pr(q,'#0f3c3c',0,0,144,144);$('epP').style.visibility=O.img||O.spr?'visible':'hidden';if(O.img&&ok(O.img)){const Z=O.z||[0,0,IMG[O.img].naturalWidth,IMG[O.img].naturalHeight];q.drawImage(IMG[O.img],...Z,0,0,144,144)}else if(O.spr&&ok(O.spr))q.drawImage(IMG[O.spr],8,0,32,32,0,0,144,144);
   $('epT').innerHTML=(O.n?`<b>${O.n}:</b> `:'')+'<span id="epL"></span>';$('epN').textContent=i+1<S.d.length?'Dalej':'Koniec';if(O.v)VOICE.say(t,...O.v);else VOICE.stop()};
  const fin=()=>{VOICE.stop();closeM();render()};$('epS').onclick=fin;$('epN').onclick=()=>{const t=S.d[i][1];if(ch<t.length){ch=t.length;return}if(++i<S.d.length)line();else fin()};$('epN').focus();
- const tick=()=>{if($('epCv')!==c.canvas||$('modal').hidden)return;f++;pr(c,BK.bg,0,0,320,200);img(c,S.img);(EPFX[S.fx]||EPFX.cisza)(c,f);if(k!=='dobry'){c.globalAlpha=.18;pr(c,'#14142a',0,0,320,200);c.globalAlpha=1}
+ const tick=()=>{if($('epCv')!==c.canvas||$('modal').hidden)return;f++;pr(c,BK.bg,0,0,320,200);bgi(c,S.img);(EPFX[S.fx]||EPFX.cisza)(c,f);if(k!=='dobry'){c.globalAlpha=.18;pr(c,'#14142a',0,0,320,200);c.globalAlpha=1}
   const e=$('epL'),t=S.d[i][1];if(e&&e.textContent.length<t.length){ch=Math.min(t.length,ch+2);e.textContent=t.slice(0,ch)}setTimeout(tick,50)};line();tick();SND.play(k==='dobry'?'win':'lose')}
 function kAdmission(){const P=K.P;$('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>PRZYJĘCIE</span><span>${P.pacjent.n}, ${P.pacjent.wiek} ${lat(P.pacjent.wiek)}</span></div><div class="pb">
  <canvas id="adCv" width="320" height="200" style="width:100%;image-rendering:pixelated" aria-label="Pacjent w izbie przyjęć"></canvas><p>${P.intro}</p><p class="ksay"><b>Kruk:</b> ${P.kruk}</p>
  <p class="mut">Poziom: ${DIFF[K.diff].n}. Dyżur ma ${KD().h} godzin dziennie. ${KD().risk?'<b class="warn">'+KD().d+'</b>':KD().d}${KD().hint?' Kruk podpowie, gdy przypniesz dowód w złe miejsce, a panel CO TERAZ? pokaże następny krok.':' Panel CO TERAZ? podpowie za punkty.'}</p><p class="ksay lvlt"><b>Poziom ${kLv()}: ${LVT[kLv()][0]}</b><br>${LVT[kLv()][1]}${P.pilne?` <b class="warn">Przypadek pilny: decyzja o leczeniu najpóźniej ${P.pilne}. dnia.</b>`:''}</p><div class="row"><button class="btn pri" id="adGo">Do gabinetu</button></div></div>`;openM();
- const c=$('adCv').getContext('2d');c.imageSmoothingEnabled=false;pr(c,BK.bg,0,0,320,200);if(ok(P.pacjent.img))c.drawImage(IMG[P.pacjent.img],0,0);
+ const c=scCv($('adCv'),320,200,hdS(P.pacjent.img));pr(c,BK.bg,0,0,320,200);bgi(c,P.pacjent.img);
  VOICE.say(kQ(P.kruk),'kruk');$('adGo').onclick=()=>{VOICE.stop();closeM();render();if(!save.tut){save.tut=1;persist();kTut()}}}
 /* zdarzenia gabinetu: kliknięcia, przeciąganie wskaźnikiem (mysz, dotyk) i klawiatura */
 function kDropAt(eid,target){if(!target)return false;const z=target.closest('[data-dz]');if(!z)return false;const v=z.dataset.dz;if(v==='box')kToBox(eid);else{const [h,side]=v.split(':');kPin(eid,h,side)}return true}

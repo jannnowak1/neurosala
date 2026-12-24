@@ -135,6 +135,13 @@ Panel kroplówek i leków z własnymi ikonami, reakcje anestezjologa, EtCO₂ i 
 
 Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_data.py`. Skany i rysunki pacjentów są schematyczne, nie diagnostyczne.
 
+### Etap 20: wyższa rozdzielczość grafik (od 2026-12-24)
+1. **Sceny 512×320** (gabinet Kruka 512×192): izby przyjęć, epilogi, kryzysy, wizyty domowe, hol, OIOM, sale wykładowe, ekran tytułowy. Gra dalej liczy wszystko w układzie logicznym 320×200: lista `HDART` w `index.html` mówi, które grafiki są w podwójnej skali, `scCv`/`bgi`/`hdS` skalują płótno, `pt()` zwraca współrzędne logiczne, więc maski stref (`art/masks/`, 320×200) i kliknięcia zostają bez zmian.
+2. **Portrety 192×192** zamiast 96×96 (`port_*`), kadr liczony z `naturalWidth`.
+3. **Siatka części ciała** w klasycznej izbie (`patientSVG`) jest przesuwana i skalowana do figury na grafice: `POZA[id] = [dx, dy, skala]`. Zbliżenia w kryzysie: `ZOOMHD[id] = {g: głowa, n: nogi, z: źrenica}` w pikselach grafiki. Po każdej nowej izbie przyjęć sprawdź nakładkę (`tools/` + arkusz podglądu) i popraw oba wpisy.
+4. **Skrypty:** `tools/grafiki_512.py` (paletyzacja, kopiowanie do `assets/`, manifest z CRLF, wpis do `HDART`), `tools/maski_512.py` (prostokąty stref → maski → `hitmask.py`).
+5. Pacjent w izbie przyjęć zawsze w kadrze z góry, głowa u góry na osi, stopy odkryte: inaczej siatka części ciała nie pasuje.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady

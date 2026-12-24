@@ -1,9 +1,9 @@
 {
- "#ff0000": "okno",
+ "#ff0000": "auto",
  "#00ff00": "narzedzia",
- "#0000ff": "auto",
- "#ffff00": "rura",
- "#00ffff": "piecyk",
- "#ff00ff": "drewno",
- "#ff8000": "krzeslo"
+ "#0000ff": "okno",
+ "#ffff00": "krzeslo",
+ "#00ffff": "rura",
+ "#ff00ff": "piecyk",
+ "#ff8000": "drewno"
 }
