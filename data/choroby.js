@@ -128,32 +128,40 @@ window.OBJAWY = {
  "porazenie_spojrzenia": "trudność w patrzeniu w dół i w górę",
  "krzyk_przez_sen": "krzyk i ruchy podczas snu",
  "drzenie_spoczynkowe": "drżenie spoczynkowe jednej ręki",
- "sztywnosc_miesni": "sztywność mięśni, spowolnienie"
+ "sztywnosc_miesni": "sztywność mięśni, spowolnienie",
+ "nawroty_oslabienia": "osłabienie narastające ponad 2 miesiące",
+ "suchosc_poprawa": "siła poprawia się po krótkim wysiłku",
+ "wysypka_powiek": "fioletowa wysypka powiek, grudki na stawach dłoni",
+ "miotonia": "opóźnione rozluźnianie uścisku dłoni",
+ "mrowienia_dloni": "mrowienie kciuka i dwóch palców, budzące w nocy",
+ "opadajaca_stopa": "opadająca stopa",
+ "niezgrabne_dlonie": "niezgrabne dłonie, trudność z guzikami",
+ "chromanie_neurogenne": "ból nóg przy staniu i chodzeniu, ulga po pochyleniu",
+ "bezbolesne_oparzenia": "bezbolesne oparzenia i skaleczenia dłoni",
+ "bol_potylicy": "ból potylicy przy kaszlu i wysiłku",
+ "mlekotok": "mlekotok, zmiany hormonalne",
+ "niedosluch_jednostronny": "jednostronny postępujący niedosłuch",
+ "uraz_glowy": "uraz głowy",
+ "niepamiec": "niepamięć urazu",
+ "przerwa_jasna": "przerwa przejaśnienia po urazie",
+ "nierowne_zrenice": "nierówne źrenice",
+ "poty_drzenie": "zimny pot, drżenie rąk, kołatanie serca",
+ "trzepotanie_rak": "trzepotanie rąk (asterixis)",
+ "zamglone_widzenie": "zamglone widzenie",
+ "bol_brzucha": "kolkowy ból brzucha",
+ "opadajaca_dlon": "opadająca dłoń",
+ "zapach_alkoholu": "zapach alkoholu, zataczanie się",
+ "drzenie_pecz": "drżenia pęczkowe",
+ "niezgodnosc_objawow": "objawy zmienne, niezgodne z anatomią",
+ "glosy": "głosy komentujące, urojenia",
+ "zawroty_polozeniowe": "krótkie zawroty przy zmianie pozycji głowy",
+ "zanik_klebu": "zanik kłębu kciuka",
+ "bol_za_uchem": "ból za uchem przed porażeniem twarzy"
 };
 
 /* Rozpoznania, z którymi mylone są choroby z bazy, a które nie mają (jeszcze) własnego rekordu. */
 window.CHOROBY_INNE = {
- "cidp": "Przewlekła zapalna polineuropatia demielinizacyjna (CIDP)",
- "zapalenie_miesni": "Zapalenia mięśni (idiopatyczne miopatie zapalne)",
- "porazenie_bella": "Samoistne porażenie nerwu twarzowego (Bella)",
- "mielopatia_szyjna": "Mielopatia szyjna",
- "stenoza_ledzwiowa": "Stenoza kanału lędźwiowego",
- "jamistosc_rdzenia": "Jamistość rdzenia",
- "ucisk_rdzenia": "Ostry ucisk rdzenia",
- "glejak": "Glejaki",
- "przerzuty_mozgu": "Przerzuty do mózgu",
- "chloniak_oun": "Pierwotny chłoniak ośrodkowego układu nerwowego",
- "przewlekly_krwiak_podtwardowkowy": "Przewlekły krwiak podtwardówkowy",
- "hipoglikemia": "Hipoglikemia",
- "encefalopatia_watrobowa": "Encefalopatia wątrobowa",
- "niedobor_b12": "Niedobór witaminy B12 (zwyrodnienie sznurowe rdzenia)",
- "upojenie_alkoholowe": "Upojenie alkoholowe",
- "odstawienie_alkoholu": "Alkoholowy zespół abstynencyjny i majaczenie drżenne",
- "zaburzenia_czynnosciowe": "Czynnościowe zaburzenia neurologiczne",
- "psychoza": "Pierwotne zaburzenie psychiczne (psychoza)",
- "bppv": "Łagodne położeniowe zawroty głowy (BPPV)",
  "guz_pancoasta": "Guz szczytu płuca (Pancoasta)",
- "kryza_cholinergiczna": "Przełom cholinergiczny",
  "zapalenie_watroby": "Wirusowe, polekowe lub alkoholowe zapalenie wątroby"
 };
 
@@ -6150,7 +6158,7 @@ window.CHOROBY = [
    "udar_pnia"
   ],
   "pulapki": [
-   "niektóre leki na stwardnienie rozsiane pogarszają NMOSD, więc rozróżnienie ma znaczenie",
+   "to osobna choroba z innym leczeniem niż stwardnienie rozsiane, więc przeciwciała bada się przed wyborem leku",
    "rzuty zostawiają większe ubytki niż w stwardnieniu rozsianym"
   ],
   "leczenie": {
@@ -6490,7 +6498,7 @@ window.CHOROBY = [
    ]
   },
   "przebieg": "Dobrze reaguje na wczesne leczenie, ale zdarzają się nawroty i trwałe luki w pamięci.",
-  "ciekawostka": "Skurcz twarzy i ręki trwa zwykle poniżej trzech sekund. Bywa pierwszym objawem, zanim zawiedzie pamięć.",
+  "ciekawostka": "Krótki, jednostronny skurcz twarzy i ręki jest tak charakterystyczny, że powinien od razu skierować na badanie przeciwciał.",
   "zrodla": [
    {
     "tytul": "Clinical Features and Therapeutic Effects of Anti-leucine-rich Glioma Inactivated 1 Encephalitis: A Systematic Review",
@@ -6726,7 +6734,7 @@ window.CHOROBY = [
   "pulapki": [
    "brak gorączki nie wyklucza ropnia",
    "na obrazie może wyglądać jak guz",
-   "punkcja lędźwiowa grozi wgłobieniem i niewiele wnosi"
+   "narasta w dni i tygodnie, więc łatwo go przeoczyć na początku"
   ],
   "leczenie": {
    "dobre": [
@@ -6735,7 +6743,7 @@ window.CHOROBY = [
     "glikokortykosteroid przy dużym obrzęku"
    ],
    "zle": [
-    "punkcja lędźwiowa"
+    "zwlekanie z obrazowaniem, bo „nie ma gorączki”"
    ]
   },
   "przebieg": "Uleczalny, ale może zostawić ubytki i napady.",
@@ -7405,8 +7413,7 @@ window.CHOROBY = [
    "poprzeczne_zapalenie_rdzenia"
   ],
   "pulapki": [
-   "pełna triada: ból, gorączka, niedowład, pojawia się późno, więc nie czekaj na nią",
-   "punkcja przez ropień może rozsiać zakażenie"
+   "pełna triada: ból, gorączka, niedowład, pojawia się późno, więc nie czekaj na nią"
   ],
   "leczenie": {
    "dobre": [
@@ -7414,8 +7421,7 @@ window.CHOROBY = [
     "pilny drenaż chirurgiczny przy ubytkach"
    ],
    "zle": [
-    "leczenie „korzonków” bez pomiaru temperatury",
-    "punkcja w miejscu ropnia"
+    "leczenie „korzonków” bez pomiaru temperatury"
    ]
   },
   "przebieg": "Sprawność po leczeniu zależy od tego, jaka była przed operacją.",
@@ -7507,7 +7513,7 @@ window.CHOROBY = [
     "terapia mowy"
    ],
    "zle": [
-    "inhibitory cholinoesterazy z rutyny, jak w chorobie Alzheimera"
+    "zakładanie, że to choroba Alzheimera, bo „to przecież otępienie”"
    ]
   },
   "przebieg": "Postępuje przez lata.",
@@ -7748,6 +7754,13 @@ window.CHOROBY = [
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2026-10",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Secondary and Atypical Parkinsonism",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-03",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/secondary-and-atypical-parkinsonism",
     "dostep": "2026-12-24"
    }
   ],
@@ -8159,7 +8172,7 @@ window.CHOROBY = [
   ],
   "leczenie": {
    "dobre": [
-    "opieka zespołu, wentylacja nieinwazyjna, żywienie",
+    "opieka zespołu, wspomaganie oddechu i żywienia",
     "ryluzol, edarawon",
     "leczenie spastyczności i ślinienia"
    ],
@@ -8402,7 +8415,3503 @@ window.CHOROBY = [
     }
    }
   ]
+ },
+ {
+  "id": "cidp",
+  "nazwa": "Przewlekła zapalna polineuropatia demielinizacyjna (CIDP)",
+  "kategoria": "nerwowo_miesniowe",
+  "grupa": "nerwowo_miesniowe",
+  "skrot": "Kuzynka zespołu Guillaina-Barrégo, która nie zatrzymuje się po miesiącu. Symetryczne osłabienie mięśni bliższych i dalszych narasta ponad 8 tygodni albo nawraca. Odruchy znikają. Leczy się dobrze.",
+  "objawy": [
+   {
+    "id": "nawroty_oslabienia",
+    "czestosc": "zawsze",
+    "od": "miesiace"
+   },
+   {
+    "id": "oslabienie_proksymalne",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "zniesione_odruchy",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "mrowienia",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "emg": "Cechy demielinizacji w badaniu przewodnictwa.",
+   "plyn": "Dużo białka przy prawidłowej liczbie komórek."
+  },
+  "slady": [
+   "najpierw wyglądało na zespół Guillaina-Barrégo, a potem wróciło",
+   "schody i mycie włosów"
+  ],
+  "mylona_z": [
+   "guillain_barre",
+   "neuropatia_obwodowa",
+   "niedobor_b12",
+   "zapalenie_miesni"
+  ],
+  "pulapki": [
+   "granicą jest czas: postęp dłuższy niż 2 miesiące",
+   "osłabienie bliższych mięśni nie pasuje do zwykłej neuropatii cukrzycowej"
+  ],
+  "leczenie": {
+   "dobre": [
+    "immunoglobuliny, glikokortykosteroidy, plazmafereza",
+    "leki immunosupresyjne",
+    "w wybranych przypadkach nowsze leki biologiczne"
+   ],
+   "zle": [
+    "uznanie za „neuropatię cukrzycową” bez badania przewodnictwa"
+   ]
+  },
+  "przebieg": "Przebieg powolny albo z nawrotami. Wielu chorych wymaga leczenia podtrzymującego.",
+  "ciekawostka": "Steroid szkodzi w zespole Guillaina-Barrégo, a pomaga w CIDP. Różnicę robi czas trwania.",
+  "zrodla": [
+   {
+    "tytul": "Chronic Inflammatory Demyelinating Polyneuropathy (CIDP)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-10",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/chronic-inflammatory-demyelinating-polyneuropathy-cidp",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "skokowy",
+    "t": "Odruchy zniesione, także w rękach.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/chronic-inflammatory-demyelinating-polyneuropathy-cidp",
+    "bed": {
+     "odr": {
+      "sko": {
+       "P": 0,
+       "L": 0
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "lambert_eaton",
+  "nazwa": "Zespół Lamberta-Eatona",
+  "kategoria": "nerwowo_miesniowe",
+  "grupa": "nerwowo_miesniowe",
+  "skrot": "Przeciwciała blokują kanały wapniowe i z nerwu uwalnia się za mało acetylocholiny. Słabe uda, suche usta, brak odruchów. Po krótkim wysiłku siła na chwilę rośnie. U połowy chorych kryje się za tym rak drobnokomórkowy płuca.",
+  "objawy": [
+   {
+    "id": "oslabienie_proksymalne",
+    "czestosc": "zawsze",
+    "od": "miesiace"
+   },
+   {
+    "id": "suchosc_ust",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "suchosc_poprawa",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "zniesione_odruchy",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "zaparcia",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "opadanie_powiek",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "oslabienie_ogolne",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "emg": "Przy szybkiej stymulacji lub po wysiłku odpowiedź wyraźnie rośnie.",
+   "przeciwciala": "Przeciw kanałom wapniowym typu P/Q.",
+   "tk_klatki": "Poszukiwanie raka płuca, powtarzane w czasie."
+  },
+  "slady": [
+   "palacz, który nie wstaje z niskiego fotela",
+   "uścisk dłoni mocnieje przy trzymaniu",
+   "suchość w ustach"
+  ],
+  "mylona_z": [
+   "miastenia",
+   "botulizm",
+   "zapalenie_miesni",
+   "cidp"
+  ],
+  "pulapki": [
+   "w miastenii wysiłek osłabia, tu na chwilę wzmacnia",
+   "prawidłowe pierwsze TK klatki nie zamyka poszukiwań"
+  ],
+  "leczenie": {
+   "dobre": [
+    "leczenie nowotworu",
+    "leki poprawiające przewodnictwo w złączu",
+    "leczenie immunologiczne"
+   ],
+   "zle": [
+    "zakończenie diagnostyki na rozpoznaniu choroby złącza"
+   ]
+  },
+  "przebieg": "Zależy od nowotworu. Zespół może wyprzedzać jego wykrycie.",
+  "ciekawostka": "To odwrotność miastenii w badaniu EMG: odpowiedź po wysiłku rośnie, zamiast maleć.",
+  "zrodla": [
+   {
+    "tytul": "Disorders of Neuromuscular Transmission",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-05",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/disorders-of-neuromuscular-transmission",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "emg",
+    "t": "Odpowiedź rośnie przy szybkiej stymulacji: przyrost, nie spadek.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/disorders-of-neuromuscular-transmission",
+    "obraz": {
+     "typ": "emg",
+     "k": "wzrost"
+    }
+   },
+   {
+    "b": "skokowy",
+    "t": "Odruch słaby lub nieobecny, po wysiłku na chwilę wraca.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/disorders-of-neuromuscular-transmission",
+    "bed": {
+     "odr": {
+      "sko": {
+       "P": 0,
+       "L": 0
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "zapalenie_miesni",
+  "nazwa": "Zapalenia mięśni (idiopatyczne miopatie zapalne)",
+  "kategoria": "nerwowo_miesniowe",
+  "grupa": "nerwowo_miesniowe",
+  "skrot": "Autoimmunologiczne osłabienie mięśni ud i barków. W zapaleniu skórno-mięśniowym dochodzi fioletowa wysypka powiek i grudki na stawach dłoni. Czucie i odruchy są zwykle zachowane.",
+  "objawy": [
+   {
+    "id": "oslabienie_proksymalne",
+    "czestosc": "zawsze",
+    "od": "miesiace"
+   },
+   {
+    "id": "bole_miesni",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "wysypka_powiek",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "dysfagia",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "dusznosc_wysilkowa",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "krew": "Kinaza kreatynowa podwyższona, przeciwciała swoiste.",
+   "emg": "Obraz miopatyczny.",
+   "mr": "Obrzęk mięśni, wskazuje miejsce biopsji.",
+   "biopsja": "Gdy brak typowych zmian skórnych."
+  },
+  "slady": [
+   "nie sięga na górną półkę",
+   "wstaje, podpierając się rękami",
+   "cienie na powiekach, które nie są makijażem"
+  ],
+  "mylona_z": [
+   "miastenia",
+   "lambert_eaton",
+   "sla",
+   "cidp",
+   "dystrofia_miotoniczna"
+  ],
+  "pulapki": [
+   "statyny i niedoczynność tarczycy też osłabiają mięśnie",
+   "u dorosłych z postacią skórno-mięśniową szukaj nowotworu",
+   "mocz ciemny jak herbata to rozpad mięśni"
+  ],
+  "leczenie": {
+   "dobre": [
+    "glikokortykosteroidy i leki immunosupresyjne",
+    "rehabilitacja",
+    "badanie w kierunku nowotworu"
+   ],
+   "zle": [
+    "leczenie wtrętowego zapalenia mięśni dużymi ilościami steroidu mimo braku efektu"
+   ]
+  },
+  "przebieg": "U wielu chorych poprawa po leczeniu, częste nawroty.",
+  "ciekawostka": "Grudki na knykciach omijają przestrzenie między stawami. W toczniu bywa odwrotnie.",
+  "zrodla": [
+   {
+    "tytul": "Idiopathic Inflammatory Myopathies",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-04",
+    "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/idiopathic-inflammatory-myopathies",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "dystrofia_miotoniczna",
+  "nazwa": "Dystrofia miotoniczna",
+  "kategoria": "nerwowo_miesniowe",
+  "grupa": "nerwowo_miesniowe",
+  "skrot": "Najczęstsza z dystrofii ujawniających się u dorosłych, dziedziczna. Dłoń nie chce się rozluźnić po uścisku, słabną twarz, dłonie i stopy, a do tego dochodzą zaćma i zaburzenia rytmu serca.",
+  "objawy": [
+   {
+    "id": "miotonia",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "oslabienie_ogolne",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "opadanie_powiek",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "dysfagia",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "zaparcia",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "opadajaca_stopa",
+    "czestosc": "czasem",
+    "od": "lata"
+   }
+  ],
+  "badania": {
+   "genetyka": "Badanie DNA potwierdza rozpoznanie.",
+   "emg": "Wyładowania miotoniczne.",
+   "ekg": "Zaburzenia przewodzenia, kontrolowane co roku."
+  },
+  "slady": [
+   "nie puszcza klamki",
+   "wczesna zaćma i łysienie czołowe",
+   "rodzic z tym samym uściskiem dłoni"
+  ],
+  "mylona_z": [
+   "miastenia",
+   "zapalenie_miesni",
+   "sla"
+  ],
+  "pulapki": [
+   "groźniejsze od słabych rąk bywa serce",
+   "chory rzadko sam skarży się na „niepuszczanie” dłoni, trzeba o nie zapytać"
+  ],
+  "leczenie": {
+   "dobre": [
+    "leczenie objawowe miotonii, kontrola serca, ortezy",
+    "poradnictwo genetyczne"
+   ],
+   "zle": [
+    "pominięcie kontroli serca"
+   ]
+  },
+  "przebieg": "Postępuje powoli przez dziesięciolecia.",
+  "ciekawostka": "W kolejnych pokoleniach choroba często zaczyna się wcześniej i ciężej.",
+  "zrodla": [
+   {
+    "tytul": "Myotonic Dystrophy",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2024-01",
+    "url": "https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/myotonic-dystrophy",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "woda",
+    "t": "Krztuszenie przy piciu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/myotonic-dystrophy",
+    "bed": {
+     "polyk": {
+      "typ": "kaszel"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ciesn_nadgarstka",
+  "nazwa": "Zespół cieśni nadgarstka",
+  "kategoria": "nerwowo_miesniowe",
+  "grupa": "nerwowo_miesniowe",
+  "skrot": "Ucisk nerwu pośrodkowego w nadgarstku. Mrowieją kciuk, palec wskazujący, środkowy i połowa serdecznego, głównie w nocy. Strząsanie dłoni przynosi ulgę.",
+  "objawy": [
+   {
+    "id": "mrowienia_dloni",
+    "czestosc": "zawsze",
+    "od": "miesiace"
+   },
+   {
+    "id": "mrowienia",
+    "czestosc": "zawsze",
+    "od": "miesiace"
+   },
+   {
+    "id": "zanik_klebu",
+    "czestosc": "rzadko",
+    "od": "lata"
+   },
+   {
+    "id": "niezgrabne_dlonie",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "badanie_reki": "Objaw Tinela, próba Phalena, ucisk na nerw.",
+   "emg": "Badanie przewodnictwa przy wątpliwościach i przed operacją."
+  },
+  "slady": [
+   "budzi się i strząsa ręce",
+   "praca przy taśmie",
+   "ciąża, cukrzyca, niedoczynność tarczycy"
+  ],
+  "mylona_z": [
+   "mielopatia_szyjna",
+   "neuropatia_obwodowa",
+   "niedobor_b12",
+   "udar_tetniczy"
+  ],
+  "pulapki": [
+   "obustronne drętwienie dłoni z niezgrabnością to może być rdzeń szyjny",
+   "mały palec nie należy do nerwu pośrodkowego"
+  ],
+  "leczenie": {
+   "dobre": [
+    "poprawa ergonomii, szyna na noc",
+    "wstrzyknięcie steroidu",
+    "operacyjne odbarczenie przy osłabieniu i zaniku"
+   ],
+   "zle": [
+    "czekanie, gdy zanika kłąb kciuka"
+   ]
+  },
+  "przebieg": "Zwykle dobre. Utrwalony zanik może się nie cofnąć.",
+  "ciekawostka": "Pytanie „co robisz z ręką, gdy cię budzi?” bywa trafniejsze niż badanie młotkiem.",
+  "zrodla": [
+   {
+    "tytul": "Carpal Tunnel Syndrome",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-09",
+    "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "porazenie_bella",
+  "nazwa": "Porażenie Bella",
+  "kategoria": "nerwowo_miesniowe",
+  "grupa": "nerwowo_miesniowe",
+  "skrot": "Nagłe jednostronne porażenie całej połowy twarzy, razem z czołem. Rozwija się w 48–72 godziny, często po bólu za uchem. Rozpoznaje się je po wykluczeniu innych przyczyn.",
+  "objawy": [
+   {
+    "id": "porazenie_twarzowe",
+    "czestosc": "zawsze",
+    "od": "dni"
+   },
+   {
+    "id": "bol_za_uchem",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "lzawienie",
+    "czestosc": "czasem",
+    "od": "dni"
+   }
+  ],
+  "badania": {
+   "wywiad": "Nagły początek, brak innych objawów neurologicznych.",
+   "serologia": "Borelioza w rejonach z kleszczami.",
+   "mr": "Gdy porażenie narasta powoli albo dochodzą inne objawy."
+  },
+  "slady": [
+   "łza ścieka, powieka nie domyka się",
+   "jedzenie bez smaku",
+   "dźwięki zbyt głośne po jednej stronie"
+  ],
+  "mylona_z": [
+   "udar_tetniczy",
+   "neuroborelioza",
+   "nerwiak_przedsionkowy",
+   "guillain_barre"
+  ],
+  "pulapki": [
+   "sprawne czoło oznacza uszkodzenie ośrodkowe, czyli możliwy udar",
+   "pęcherzyki w uchu to półpasiec",
+   "obustronne porażenie to nie Bell"
+  ],
+  "leczenie": {
+   "dobre": [
+    "glikokortykosteroidy podane wcześnie",
+    "krople i opatrunek na oko"
+   ],
+   "zle": [
+    "pozostawienie niedomykającego się oka bez ochrony"
+   ]
+  },
+  "przebieg": "U większości chorych twarz wraca do sprawności w ciągu miesięcy.",
+  "ciekawostka": "Czoło dostaje nerwy z obu półkul. Dlatego po udarze zwykle marszczy się nadal.",
+  "zrodla": [
+   {
+    "tytul": "Facial Nerve Palsy",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "porazenie_strzalkowego",
+  "nazwa": "Neuropatia nerwu strzałkowego (opadająca stopa)",
+  "kategoria": "nerwowo_miesniowe",
+  "grupa": "nerwowo_miesniowe",
+  "skrot": "Ucisk nerwu przy głowie strzałki. Stopa opada i zahacza o podłogę, drętwieje jej grzbiet. Zdarza się po długim klęczeniu, zakładaniu nogi na nogę i po schudnięciu.",
+  "objawy": [
+   {
+    "id": "opadajaca_stopa",
+    "czestosc": "zawsze",
+    "od": "dni"
+   },
+   {
+    "id": "mrowienia",
+    "czestosc": "czesto",
+    "od": "dni"
+   }
+  ],
+  "badania": {
+   "badanie_nogi": "Słabe unoszenie i odwracanie stopy na zewnątrz, zachowane odwracanie do środka.",
+   "emg": "Miejsce uszkodzenia."
+  },
+  "slady": [
+   "szybkie odchudzanie",
+   "gips",
+   "noc w dziwnej pozycji",
+   "brak bólu pleców"
+  ],
+  "mylona_z": [
+   "rwa_kulszowa",
+   "udar_tetniczy",
+   "sla"
+  ],
+  "pulapki": [
+   "korzeń L5 daje podobny obraz, ale osłabia też odwodzenie biodra i odwracanie stopy do środka",
+   "opadająca stopa z żywymi odruchami pochodzi z mózgu lub rdzenia"
+  ],
+  "leczenie": {
+   "dobre": [
+    "usunięcie ucisku, orteza, ćwiczenia",
+    "operacja, gdy przyczyną jest guz lub trwały ucisk"
+   ],
+   "zle": [
+    "operacja kręgosłupa z powodu nerwu uciśniętego w kolanie"
+   ]
+  },
+  "przebieg": "Po przemijającym ucisku zwykle wraca do sprawności w tygodnie lub miesiące.",
+  "ciekawostka": "Nerw leży tu tuż pod skórą na kości. Wystarczy skrzyżowana noga.",
+  "zrodla": [
+   {
+    "tytul": "Mononeuropathies",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-07",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/mononeuropathies",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbosacral Radiculopathy",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-10",
+    "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbosacral-radiculopathy",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "mielopatia_szyjna",
+  "nazwa": "Mielopatia szyjna",
+  "kategoria": "rdzen",
+  "grupa": "rdzen",
+  "skrot": "Powolny ucisk rdzenia w zwyrodniałej szyi. Najpierw niezgrabne dłonie i sztywny chód, potem spastyczność i pęcherz. Ból szyi może być niewielki.",
+  "objawy": [
+   {
+    "id": "niezgrabne_dlonie",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "spastycznosc",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "hiperrefleksja",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "mrowienia",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "babinski",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "lhermitte",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "nietrzymanie_moczu",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "zanik_miesni",
+    "czestosc": "czasem",
+    "od": "lata"
+   }
+  ],
+  "badania": {
+   "mr": "MR szyi: ucisk rdzenia i zmiana sygnału.",
+   "emg": "Pomaga odróżnić SLA."
+  },
+  "slady": [
+   "guziki, klucze, coraz brzydsze pismo",
+   "nogi jak z drewna",
+   "pogorszenie po upadku"
+  ],
+  "mylona_z": [
+   "sla",
+   "ciesn_nadgarstka",
+   "stwardnienie_rozsiane",
+   "wodoglowie_normotensyjne",
+   "niedobor_b12"
+  ],
+  "pulapki": [
+   "łatwo ją wziąć za cieśń nadgarstka i „wiek”",
+   "niewielki uraz szyi może wywołać nagły zespół środkowy rdzenia"
+  ],
+  "leczenie": {
+   "dobre": [
+    "odbarczenie operacyjne przy istotnym lub postępującym ucisku",
+    "obserwacja łagodnych postaci"
+   ],
+   "zle": [
+    "czekanie, gdy chód i dłonie się pogarszają"
+   ]
+  },
+  "przebieg": "Postępuje skokami. Operacja przede wszystkim zatrzymuje pogarszanie.",
+  "ciekawostka": "Odruchy podpowiadają piętro: osłabione tam, gdzie jest ucisk, a wygórowane poniżej.",
+  "zrodla": [
+   {
+    "tytul": "Cervical Spondylosis and Spondylotic Cervical Myelopathy",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-03",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "skokowy",
+    "t": "Odruchy skokowe wygórowane, klonus.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy",
+    "bed": {
+     "odr": {
+      "sko": {
+       "P": 2,
+       "L": 2
+      },
+      "klonus": {
+       "P": 1,
+       "L": 1
+      }
+     }
+    }
+   },
+   {
+    "b": "dwuglowy",
+    "t": "Odruch dwugłowy żywy: ucisk leży powyżej.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy",
+    "bed": {
+     "odr": {
+      "bic": {
+       "P": 2,
+       "L": 2
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "stenoza_ledzwiowa",
+  "nazwa": "Stenoza kanału lędźwiowego",
+  "kategoria": "rdzen",
+  "grupa": "rdzen",
+  "skrot": "Zwężenie kanału w lędźwiach. Ból i drętwienie pośladków oraz nóg pojawiają się przy staniu i chodzeniu, a mijają po pochyleniu się lub usiąściu.",
+  "objawy": [
+   {
+    "id": "chromanie_neurogenne",
+    "czestosc": "zawsze",
+    "od": "lata"
+   },
+   {
+    "id": "bol_krzyza",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "mrowienia",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "oslabienie_ogolne",
+    "czestosc": "czasem",
+    "od": "lata"
+   }
+  ],
+  "badania": {
+   "mr": "MR lędźwi; wynik musi pasować do objawów.",
+   "badanie_nogi": "Tętno na stopach, żeby wykluczyć chorobę tętnic."
+  },
+  "slady": [
+   "opiera się na wózku sklepowym i idzie dalej",
+   "pod górę lżej niż w dół",
+   "rowerem jeździ bez bólu"
+  ],
+  "mylona_z": [
+   "rwa_kulszowa",
+   "zespol_ogona_konskiego",
+   "neuropatia_obwodowa"
+  ],
+  "pulapki": [
+   "w chromaniu naczyniowym wystarczy stanąć, tu trzeba się pochylić",
+   "zwężenie na MR ma wiele osób bez objawów"
+  ],
+  "leczenie": {
+   "dobre": [
+    "fizjoterapia, leki przeciwbólowe",
+    "odbarczenie przy nasilonych objawach"
+   ],
+   "zle": [
+    "operacja samego obrazu MR"
+   ]
+  },
+  "przebieg": "Często stabilna przez lata.",
+  "ciekawostka": "Kanał jest szerszy w zgięciu. Dlatego pomaga wózek w supermarkecie.",
+  "zrodla": [
+   {
+    "tytul": "Lumbar Spinal Stenosis",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-10",
+    "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-spinal-stenosis",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "jamistosc_rdzenia",
+  "nazwa": "Jamistość rdzenia",
+  "kategoria": "rdzen",
+  "grupa": "rdzen",
+  "skrot": "Jama z płynem w środku rdzenia. Niszczy krzyżujące się włókna bólu i temperatury, więc powstaje „peleryna” bez bólu na barkach i ramionach, a dotyk zostaje. Dłonie słabną i chudną.",
+  "objawy": [
+   {
+    "id": "rozszczepienie_czucia",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "bezbolesne_oparzenia",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "zanik_miesni",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "spastycznosc",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "oczoplas",
+    "czestosc": "rzadko",
+    "od": "lata"
+   }
+  ],
+  "badania": {
+   "mr": "MR całego rdzenia i pogranicza czaszkowo-szyjnego, z kontrastem."
+  },
+  "slady": [
+   "blizny po oparzeniach, których nie pamięta",
+   "dawny uraz kręgosłupa",
+   "skrzywienie kręgosłupa"
+  ],
+  "mylona_z": [
+   "sla",
+   "mielopatia_szyjna",
+   "guz_kregoslupa",
+   "chiari"
+  ],
+  "pulapki": [
+   "badanie samego dotyku niczego nie wykryje: sprawdź też ból i temperaturę",
+   "za jamą może kryć się guz rdzenia"
+  ],
+  "leczenie": {
+   "dobre": [
+    "odbarczenie i leczenie przyczyny, na przykład malformacji Chiariego lub guza"
+   ],
+   "zle": [
+    "sama obserwacja, gdy ubytki narastają"
+   ]
+  },
+  "przebieg": "Postępuje powoli. Operacja rzadko cofa utrwalone ubytki.",
+  "ciekawostka": "Włókna bólu krzyżują się tuż przy kanale środkowym. To pierwsze miejsce, które niszczy jama.",
+  "zrodla": [
+   {
+    "tytul": "Syrinx of the Spinal Cord or Brain Stem",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-03",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/syrinx-of-the-spinal-cord-or-brain-stem",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Craniocervical Junction Abnormalities",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-05",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/craniocervical-junction-abnormalities/craniocervical-junction-abnormalities",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "chiari",
+  "nazwa": "Malformacja Chiariego",
+  "kategoria": "rdzen",
+  "grupa": "rdzen",
+  "skrot": "Migdałki móżdżku schodzą przez otwór wielki do kanału kręgowego. Ból potylicy przy kaszlu, zawroty, oczopląs, krztuszenie się. Często towarzyszy jej jamistość rdzenia.",
+  "objawy": [
+   {
+    "id": "bol_potylicy",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "zawroty",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "oczoplas",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "dysfagia",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "ataksja",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "mrowienia",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "zaburzenia_sluchu",
+    "czestosc": "czasem",
+    "od": "lata"
+   }
+  ],
+  "badania": {
+   "mr": "Położenie migdałków i jamistość rdzenia."
+  },
+  "slady": [
+   "ból od śmiechu i kichnięcia",
+   "młody dorosły ze „zwykłymi” bólami głowy"
+  ],
+  "mylona_z": [
+   "jamistosc_rdzenia",
+   "stwardnienie_rozsiane",
+   "idiopatyczne_nadcisnienie",
+   "popunkcyjny_bol_glowy"
+  ],
+  "pulapki": [
+   "obniżone migdałki bez objawów to znalezisko, a nie choroba",
+   "mogą też opaść przy niskim ciśnieniu płynu, a wtedy operacja szkodzi"
+  ],
+  "leczenie": {
+   "dobre": [
+    "obserwacja przy braku objawów",
+    "odbarczenie tylnego dołu czaszki, gdy są powtarzalne objawy neurologiczne"
+   ],
+   "zle": [
+    "operacja bez objawów"
+   ]
+  },
+  "przebieg": "Po operacji typu I większość chorych odczuwa poprawę.",
+  "ciekawostka": "W dużym przeglądzie badań MR typ I znaleziono mniej więcej u jednej na tysiąc trzysta osób.",
+  "zrodla": [
+   {
+    "tytul": "pi_chi",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2023-04",
+    "url": "https://patient.info/doctor/neurology/chiari-malformations",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Craniocervical Junction Abnormalities",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-05",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/craniocervical-junction-abnormalities/craniocervical-junction-abnormalities",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "ucisk_rdzenia",
+  "nazwa": "Ostry ucisk rdzenia",
+  "kategoria": "rdzen",
+  "grupa": "rdzen",
+  "skrot": "Stan nagły: przerzut, ropień, krwiak lub krążek uciska rdzeń. Ból pleców wyprzedza niedowład nóg, poziom czucia i zatrzymanie moczu.",
+  "objawy": [
+   {
+    "id": "bol_krzyza",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "niedowlad_nog",
+    "czestosc": "zawsze",
+    "od": "dni"
+   },
+   {
+    "id": "poziom_czucia",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "zatrzymanie_moczu",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "bole_korzeniowe",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "babinski",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "hiperrefleksja",
+    "czestosc": "czasem",
+    "od": "dni"
+   },
+   {
+    "id": "niedowlad_czterokonczynowy",
+    "czestosc": "czasem",
+    "od": "dni"
+   }
+  ],
+  "badania": {
+   "mr": "Natychmiast, całego kręgosłupa.",
+   "biopsja": "Gdy guz pierwotny nie jest znany."
+  },
+  "slady": [
+   "nowotwór w wywiadzie",
+   "nogi miękną od wczoraj",
+   "kłopot z oddaniem moczu"
+  ],
+  "mylona_z": [
+   "poprzeczne_zapalenie_rdzenia",
+   "guillain_barre",
+   "zawal_rdzenia",
+   "zespol_ogona_konskiego",
+   "guz_kregoslupa"
+  ],
+  "pulapki": [
+   "w ostrej fazie nogi są wiotkie i bez odruchów",
+   "prawidłowy MR lędźwi nie wystarcza, bo ucisk może być wyżej",
+   "zaburzenia czucia mogą zacząć się w kroczu"
+  ],
+  "leczenie": {
+   "dobre": [
+    "glikokortykosteroidy przy ucisku nowotworowym",
+    "pilna operacja lub radioterapia",
+    "antybiotyki przy ropniu"
+   ],
+   "zle": [
+    "odkładanie MR do rana"
+   ]
+  },
+  "przebieg": "O wyniku decyduje, czy chory chodził przed leczeniem.",
+  "ciekawostka": "Opukanie kręgosłupa pomaga: wyraźna tkliwość przemawia za przerzutem, ropniem lub krwiakiem.",
+  "zrodla": [
+   {
+    "tytul": "Spinal Cord Compression",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-03",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/spinal-cord-compression",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Spinal Tumors",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-05",
+    "url": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/spinal-tumors",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "skokowy",
+    "t": "Odruchy wygórowane poniżej ucisku.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/spinal-cord-compression",
+    "bed": {
+     "odr": {
+      "sko": {
+       "P": 2,
+       "L": 2
+      },
+      "klonus": {
+       "P": 1,
+       "L": 1
+      }
+     }
+    }
+   },
+   {
+    "b": "usg",
+    "t": "Zaleganie moczu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/spinal-cord-compression",
+    "bed": {
+     "pech": {
+      "zaleg": 1
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "glejak",
+  "nazwa": "Glejaki",
+  "kategoria": "guzy",
+  "grupa": "guzy",
+  "skrot": "Pierwotne guzy tkanki glejowej, od wolno rosnących po glejaka wielopostaciowego. Zaczynają się napadem, zmianą zachowania, bólem głowy lub narastającym ubytkiem ogniskowym.",
+  "objawy": [
+   {
+    "id": "napady",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "objawy_ogniskowe",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "zmiana_osobowosci",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "afazja",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "niedowlad_polowiczy",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "mr": "MR z gadolinem.",
+   "biopsja": "Histopatologia i cechy molekularne, na przykład IDH i MGMT."
+  },
+  "slady": [
+   "pierwszy napad po czterdziestce",
+   "słowa uciekają od kilku tygodni"
+  ],
+  "mylona_z": [
+   "przerzuty_mozgu",
+   "chloniak_oun",
+   "ropien_mozgu",
+   "udar_tetniczy",
+   "stwardnienie_rozsiane"
+  ],
+  "pulapki": [
+   "ujemne TK bez kontrastu nie wyklucza guza",
+   "glejak o małej złośliwości może się nie wzmacniać"
+  ],
+  "leczenie": {
+   "dobre": [
+    "możliwie szerokie, bezpieczne usunięcie",
+    "radioterapia",
+    "chemioterapia, na przykład temozolomid",
+    "deksametazon przy obrzęku"
+   ],
+   "zle": [
+    "usuwanie za wszelką cenę z obszarów mowy i ruchu"
+   ]
+  },
+  "przebieg": "Zależy od typu, cech molekularnych, wieku i zakresu operacji.",
+  "ciekawostka": "Dziś o nazwie guza decydują geny, a nie tylko wygląd pod mikroskopem.",
+  "zrodla": [
+   {
+    "tytul": "Gliomas",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-07",
+    "url": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/gliomas",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Overview of Central Nervous System Tumors",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/overview-of-central-nervous-system-tumors",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "eeg",
+    "t": "EEG: ognisko napadowe.",
+    "zrodlo": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/gliomas",
+    "obraz": {
+     "typ": "eeg",
+     "k": "ostre"
+    }
+   },
+   {
+    "b": "karty",
+    "t": "Trudność z nazywaniem przedmiotów.",
+    "zrodlo": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/gliomas",
+    "bed": {
+     "mowa": {
+      "afazja": "nazywanie"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "przerzuty_mozgu",
+  "nazwa": "Przerzuty do mózgu",
+  "kategoria": "guzy",
+  "grupa": "guzy",
+  "skrot": "Najczęstsze guzy mózgu u dorosłych. Zwykle mnogie, z dużym obrzękiem. Pochodzą głównie z płuca, piersi, skóry (czerniak), nerki i jelita grubego.",
+  "objawy": [
+   {
+    "id": "bol_glowy",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   },
+   {
+    "id": "objawy_ogniskowe",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   },
+   {
+    "id": "nudnosci_wymioty",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   },
+   {
+    "id": "zmiana_osobowosci",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   },
+   {
+    "id": "ataksja",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   }
+  ],
+  "badania": {
+   "mr": "MR z kontrastem: liczba i położenie zmian.",
+   "tk_klatki": "Poszukiwanie guza pierwotnego, najpierw w płucach.",
+   "biopsja": "Gdy guz pierwotny nie jest znany."
+  },
+  "slady": [
+   "nowotwór sprzed lat",
+   "kaszel i chudnięcie",
+   "nagłe pogorszenie po krwawieniu do zmiany"
+  ],
+  "mylona_z": [
+   "glejak",
+   "ropien_mozgu",
+   "toksoplazmoza_mozgu",
+   "udar_tetniczy"
+  ],
+  "pulapki": [
+   "przerzut bywa pierwszym objawem raka",
+   "pojedyncza zmiana wymaga potwierdzenia, bo może być ropniem lub glejakiem"
+  ],
+  "leczenie": {
+   "dobre": [
+    "deksametazon przy obrzęku",
+    "operacja pojedynczej zmiany, radiochirurgia, radioterapia",
+    "leczenie układowe"
+   ],
+   "zle": [
+    "punkcja lędźwiowa przy efekcie masy"
+   ]
+  },
+  "przebieg": "Zależy od rodzaju nowotworu i skuteczności leczenia układowego.",
+  "ciekawostka": "Zmian w mózgu jest zwykle więcej niż jedna: ponad 80% przerzutów jest mnogich.",
+  "zrodla": [
+   {
+    "tytul": "Overview of Central Nervous System Tumors",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/overview-of-central-nervous-system-tumors",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "chod",
+    "t": "Chód niezborny przy zmianie w móżdżku.",
+    "zrodlo": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/overview-of-central-nervous-system-tumors",
+    "bed": {
+     "mozdzek": {
+      "chod": "ataktyczny"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "oponiak",
+  "nazwa": "Oponiak",
+  "kategoria": "guzy",
+  "grupa": "guzy",
+  "skrot": "Guz opon, zwykle łagodny i wolno rosnący. Uciska mózg z zewnątrz, więc latami nie daje objawów. Częstszy u kobiet i w starszym wieku.",
+  "objawy": [
+   {
+    "id": "napady",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "zmiana_osobowosci",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "objawy_ogniskowe",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "zaburzenia_widzenia",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "otepienie",
+    "czestosc": "rzadko",
+    "od": "lata"
+   }
+  ],
+  "badania": {
+   "mr": "MR z kontrastem: jednorodnie wzmacniający się guz przylegający do opony."
+  },
+  "slady": [
+   "powolna obojętność u starszej osoby",
+   "utrata węchu",
+   "przypadkowe znalezisko po urazie"
+  ],
+  "mylona_z": [
+   "otepienie",
+   "przerzuty_mozgu",
+   "glejak"
+  ],
+  "pulapki": [
+   "oponiak w linii środkowej może udawać otępienie",
+   "mały, przypadkowy guz zwykle wystarczy obserwować"
+  ],
+  "leczenie": {
+   "dobre": [
+    "obserwacja małych bezobjawowych",
+    "usunięcie objawowych lub rosnących",
+    "radiochirurgia"
+   ],
+   "zle": [
+    "operacja każdego przypadkowego oponiaka"
+   ]
+  },
+  "przebieg": "Zwykle dobre po całkowitym usunięciu. Bywają nawroty.",
+  "ciekawostka": "To jeden z nielicznych guzów mózgu, które częściej mają kobiety.",
+  "zrodla": [
+   {
+    "tytul": "Meningiomas",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-05",
+    "url": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/meningiomas",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Overview of Central Nervous System Tumors",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/overview-of-central-nervous-system-tumors",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "eeg",
+    "t": "EEG: ognisko nad uciśniętą korą.",
+    "zrodlo": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/meningiomas",
+    "obraz": {
+     "typ": "eeg",
+     "k": "ostre"
+    }
+   }
+  ]
+ },
+ {
+  "id": "chloniak_oun",
+  "nazwa": "Pierwotny chłoniak ośrodkowego układu nerwowego",
+  "kategoria": "guzy",
+  "grupa": "guzy",
+  "skrot": "Chłoniak ograniczony do mózgu, płynu lub oka. Szybko narastają zmiana zachowania, splątanie i objawy ogniskowe. Częstszy przy obniżonej odporności i w starszym wieku.",
+  "objawy": [
+   {
+    "id": "zmiana_osobowosci",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   },
+   {
+    "id": "objawy_ogniskowe",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   },
+   {
+    "id": "zaburzenia_widzenia",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   }
+  ],
+  "badania": {
+   "mr": "Zmiana mocno się wzmacnia i ogranicza dyfuzję.",
+   "biopsja": "Stereotaktyczna, najlepiej przed podaniem steroidu.",
+   "plyn": "Komórki chłoniaka, DNA wirusa Epsteina-Barr.",
+   "hiv": "Test HIV."
+  },
+  "slady": [
+   "zmiana „znikła” po steroidzie",
+   "HIV, przeszczep",
+   "męty w oku"
+  ],
+  "mylona_z": [
+   "toksoplazmoza_mozgu",
+   "glejak",
+   "przerzuty_mozgu",
+   "pml"
+  ],
+  "pulapki": [
+   "steroid podany przed biopsją może dać fałszywie ujemny wynik",
+   "poprawa po steroidzie nie wyklucza nowotworu"
+  ],
+  "leczenie": {
+   "dobre": [
+    "chemioterapia z metotreksatem",
+    "radioterapia lub leczenie konsolidujące",
+    "steroid po biopsji"
+   ],
+   "zle": [
+    "steroid przed biopsją bez pilnej potrzeby",
+    "próba szerokiego wycięcia"
+   ]
+  },
+  "przebieg": "Zwykle dobrze odpowiada na początku, ale często nawraca.",
+  "ciekawostka": "Nazywany guzem duchem, bo po steroidzie potrafi zniknąć z obrazu, by potem wrócić.",
+  "zrodla": [
+   {
+    "tytul": "Primary Brain Lymphomas",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-05",
+    "url": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/primary-brain-lymphomas",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Zegar niedokończony: chory traci wątek.",
+    "zrodlo": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/primary-brain-lymphomas",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 17,
+       "atak": 0.35,
+       "drz": 0.25
+      },
+      "zg": {
+       "uklad": "polowa",
+       "wsk": "brak",
+       "kolo": 0.7
+      },
+      "op": "Spirala chwiejna. Zegar niedokończony: brakuje połowy cyfr i wskazówek."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "gruczolak_przysadki",
+  "nazwa": "Gruczolak przysadki",
+  "kategoria": "guzy",
+  "grupa": "guzy",
+  "skrot": "Zwykle łagodny guz przysadki. Daje objawy hormonalne albo uciska skrzyżowanie wzrokowe i zabiera widzenie z boków. Guz wydzielający prolaktynę leczy się tabletkami.",
+  "objawy": [
+   {
+    "id": "ubytki_pola_widzenia",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "zaburzenia_miesiaczkowania",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "mlekotok",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "oslabienie_ogolne",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "mr": "MR przysadki z kontrastem.",
+   "hormony": "Prolaktyna przed decyzją o operacji, pozostałe osie hormonalne.",
+   "pole_widzenia": "Perymetria."
+  },
+  "slady": [
+   "obija się o framugi po obu stronach",
+   "za ciasna obrączka i większe buty",
+   "niepłodność"
+  ],
+  "mylona_z": [
+   "apopleksja_przysadki",
+   "idiopatyczne_nadcisnienie",
+   "migrena"
+  ],
+  "pulapki": [
+   "prolaktynę podnoszą też leki przeciwpsychotyczne i ciąża",
+   "nagły ból głowy z utratą wzroku to krwotok do guza"
+  ],
+  "leczenie": {
+   "dobre": [
+    "agonista dopaminy w guzie wydzielającym prolaktynę",
+    "operacja przez nos w innych objawowych guzach",
+    "uzupełnienie hormonów",
+    "radioterapia"
+   ],
+   "zle": [
+    "operacja bez oznaczenia prolaktyny"
+   ]
+  },
+  "przebieg": "Zwykle dobre. Widzenie może się poprawić po odbarczeniu.",
+  "ciekawostka": "Neurochirurg dochodzi do przysadki przez nos.",
+  "zrodla": [
+   {
+    "tytul": "Pituitary Tumors",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-05",
+    "url": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/pituitary-tumors",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "pole",
+    "t": "Ubytek pól skroniowych po obu stronach.",
+    "zrodlo": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/pituitary-tumors",
+    "bed": {
+     "pole": {
+      "typ": "skroniowe"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "nerwiak_przedsionkowy",
+  "nazwa": "Nerwiak przedsionkowy (osłoniak)",
+  "kategoria": "guzy",
+  "grupa": "guzy",
+  "skrot": "Łagodny guz osłonki ósmego nerwu. Powoli zabiera słuch w jednym uchu, dzwoni w nim i zaburza równowagę. Duży uciska nerw trójdzielny, twarzowy i pień mózgu.",
+  "objawy": [
+   {
+    "id": "niedosluch_jednostronny",
+    "czestosc": "zawsze",
+    "od": "lata"
+   },
+   {
+    "id": "szum_uszny",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "ataksja",
+    "czestosc": "czesto",
+    "od": "lata"
+   },
+   {
+    "id": "zawroty",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "porazenie_twarzowe",
+    "czestosc": "rzadko",
+    "od": "lata"
+   },
+   {
+    "id": "bol_napadowy_twarzy",
+    "czestosc": "rzadko",
+    "od": "lata"
+   }
+  ],
+  "badania": {
+   "audiometria": "Niedosłuch czuciowo-nerwowy po jednej stronie.",
+   "mr": "MR z gadolinem kąta mostowo-móżdżkowego."
+  },
+  "slady": [
+   "przekłada telefon do drugiego ucha",
+   "szum tylko po jednej stronie"
+  ],
+  "mylona_z": [
+   "bppv",
+   "porazenie_bella",
+   "neuralgia_trojdzielna",
+   "stwardnienie_rozsiane"
+  ],
+  "pulapki": [
+   "jednostronny niedosłuch to wskazanie do MR, a nie „wiek”",
+   "guzy po obu stronach sugerują nerwiakowłókniakowatość typu 2"
+  ],
+  "leczenie": {
+   "dobre": [
+    "obserwacja małych",
+    "radiochirurgia lub mikrochirurgia rosnących i objawowych"
+   ],
+   "zle": [
+    "aparat słuchowy bez wyjaśnienia przyczyny"
+   ]
+  },
+  "przebieg": "Rośnie powoli. Słuch bywa trudny do uratowania.",
+  "ciekawostka": "Nazwa „nerwiak nerwu słuchowego” myli: guz prawie zawsze wyrasta z części przedsionkowej, odpowiedzialnej za równowagę.",
+  "zrodla": [
+   {
+    "tytul": "Vestibular Schwannoma",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-07",
+    "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/vestibular-schwannoma",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "romberg",
+    "t": "Po zamknięciu oczu chwieje się.",
+    "zrodlo": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/vestibular-schwannoma",
+    "bed": {
+     "mozdzek": {
+      "romberg": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "wstrzasnienie_mozgu",
+  "nazwa": "Wstrząśnienie mózgu",
+  "kategoria": "urazy",
+  "grupa": "urazy",
+  "skrot": "Przemijające zaburzenie czynności mózgu po urazie: splątanie, niepamięć, czasem utrata przytomności. Obraz TK jest prawidłowy. Ból głowy i trudność ze skupieniem mijają zwykle w tygodnie.",
+  "objawy": [
+   {
+    "id": "uraz_glowy",
+    "czestosc": "zawsze",
+    "od": "godziny"
+   },
+   {
+    "id": "niepamiec",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "zawroty",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "nudnosci_wymioty",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "zaburzenia_koncentracji",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   }
+  ],
+  "badania": {
+   "tk_mr": "TK u chorych z grupy ryzyka: obniżony GCS, dłuższa utrata przytomności, leki przeciwkrzepliwe, objawy ogniskowe.",
+   "badanie_neurologiczne": "Powtarzane w obserwacji."
+  },
+  "slady": [
+   "trzeci raz pyta, co się stało",
+   "zawodnik chce wrócić na boisko"
+  ],
+  "mylona_z": [
+   "krwiak_nadtwardowkowy",
+   "stluczenie_mozgu",
+   "przewlekly_krwiak_podtwardowkowy",
+   "upojenie_alkoholowe"
+  ],
+  "pulapki": [
+   "pogarszanie się po poprawie to krwiak do czasu wykluczenia",
+   "utrata przytomności nie jest konieczna do rozpoznania"
+  ],
+  "leczenie": {
+   "dobre": [
+    "obserwacja, odpoczynek, stopniowy powrót do nauki i sportu"
+   ],
+   "zle": [
+    "powrót do gry tego samego dnia"
+   ]
+  },
+  "przebieg": "Zwykle ustępuje w ciągu tygodni. Kolejne urazy w okresie gojenia są groźniejsze.",
+  "ciekawostka": "Najsilniejszym czynnikiem ryzyka wstrząśnienia jest wcześniejsze wstrząśnienie.",
+  "zrodla": [
+   {
+    "tytul": "Sports-Related Concussion (SRC)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-10",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/sports-related-concussion-src",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Traumatic Brain Injury (TBI)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "chod",
+    "t": "Chód niepewny, chwiejny.",
+    "zrodlo": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/sports-related-concussion-src",
+    "bed": {
+     "mozdzek": {
+      "chod": "ataktyczny"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "stluczenie_mozgu",
+  "nazwa": "Stłuczenie mózgu",
+  "kategoria": "urazy",
+  "grupa": "urazy",
+  "skrot": "Ognisko zmiażdżonej i ukrwionej kory, najczęściej w płatach czołowych i skroniowych. Obraz waha się od niemal prawidłowego po śpiączkę. Zmiany mogą się powiększać w pierwszych dobach.",
+  "objawy": [
+   {
+    "id": "uraz_glowy",
+    "czestosc": "zawsze",
+    "od": "godziny"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "objawy_ogniskowe",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "niepamiec",
+    "czestosc": "czesto",
+    "od": "godziny"
+   }
+  ],
+  "badania": {
+   "tk_mr": "Drobne ogniska krwi w korze; kontrolne TK, bo mogą się zlewać."
+  },
+  "slady": [
+   "uderzenie w potylicę, a stłuczenie z przodu",
+   "drażliwość drugiego dnia"
+  ],
+  "mylona_z": [
+   "ostry_krwiak_podtwardowkowy",
+   "wstrzasnienie_mozgu",
+   "dai",
+   "krwotok_srodmozgowy"
+  ],
+  "pulapki": [
+   "pierwsze TK może nie pokazać pełnej skali",
+   "stłuczenie leży często po stronie przeciwnej do uderzenia"
+  ],
+  "leczenie": {
+   "dobre": [
+    "obserwacja, dobre utlenowanie i ciśnienie",
+    "leczenie nadciśnienia śródczaszkowego",
+    "operacja przy narastającym efekcie masy"
+   ],
+   "zle": [
+    "niedotlenienie i spadki ciśnienia"
+   ]
+  },
+  "przebieg": "Zależy od rozległości i wieku. Możliwe napady i zmiany zachowania.",
+  "ciekawostka": "Mózg potrafi stłuc się po stronie przeciwnej do uderzenia, gdy odbije się od czaszki.",
+  "zrodla": [
+   {
+    "tytul": "Traumatic Brain Injury (TBI)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "eeg",
+    "t": "EEG: miejscowe zwolnienie.",
+    "zrodlo": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi",
+    "obraz": {
+     "typ": "eeg",
+     "k": "wolne"
+    }
+   }
+  ]
+ },
+ {
+  "id": "krwiak_nadtwardowkowy",
+  "nazwa": "Krwiak nadtwardówkowy",
+  "kategoria": "urazy",
+  "grupa": "urazy",
+  "skrot": "Krew między kością a oponą twardą, zwykle po złamaniu kości skroniowej i uszkodzeniu tętnicy oponowej środkowej. Po chwili poprawy chory gwałtownie się pogarsza.",
+  "objawy": [
+   {
+    "id": "uraz_glowy",
+    "czestosc": "zawsze",
+    "od": "godziny"
+   },
+   {
+    "id": "przerwa_jasna",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "nudnosci_wymioty",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "nierowne_zrenice",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "niedowlad_polowiczy",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "godziny"
+   }
+  ],
+  "badania": {
+   "tk_mr": "TK: soczewkowata zmiana, która nie przekracza szwów.",
+   "badanie_neurologiczne": "GCS i źrenice, powtarzane."
+  },
+  "slady": [
+   "„już mu przeszło”, a godzinę później nie można go dobudzić",
+   "siniak na skroni"
+  ],
+  "mylona_z": [
+   "ostry_krwiak_podtwardowkowy",
+   "wstrzasnienie_mozgu",
+   "upojenie_alkoholowe"
+  ],
+  "pulapki": [
+   "klasyczną przerwę jasną ma mniej niż jedna trzecia chorych",
+   "szeroka źrenica pojawia się po stronie krwiaka, niedowład zwykle po przeciwnej",
+   "zwolnienie tętna z nadciśnieniem to późny sygnał"
+  ],
+  "leczenie": {
+   "dobre": [
+    "pilna kraniotomia i usunięcie dużego lub objawowego krwiaka",
+    "obserwacja i kontrolne TK małego krwiaka u przytomnego chorego"
+   ],
+   "zle": [
+    "otwieranie opony bez wskazań",
+    "punkcja lędźwiowa"
+   ]
+  },
+  "przebieg": "Dobre, jeśli operacja wyprzedzi wgłobienie.",
+  "ciekawostka": "Opona u osób starszych mocno przyrasta do kości, dlatego krwiak nadtwardówkowy jest u nich rzadszy.",
+  "zrodla": [
+   {
+    "tytul": "pi_edh",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2023-04",
+    "url": "https://patient.info/doctor/neurology/extradural-haematoma-pro",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Traumatic Brain Injury (TBI)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "ostry_krwiak_podtwardowkowy",
+  "nazwa": "Ostry krwiak podtwardówkowy",
+  "kategoria": "urazy",
+  "grupa": "urazy",
+  "skrot": "Krew pod oponą twardą, zwykle z zerwanych żył mostkowych. Często towarzyszy jej stłuczenie mózgu, dlatego rokowanie jest gorsze niż w krwiaku nadtwardówkowym.",
+  "objawy": [
+   {
+    "id": "uraz_glowy",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "niedowlad_polowiczy",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "nierowne_zrenice",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "afazja",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "godziny"
+   }
+  ],
+  "badania": {
+   "tk_mr": "Sierpowata zmiana, która przekracza szwy; ważne przesunięcie linii środkowej.",
+   "krew": "Krzepnięcie, INR."
+  },
+  "slady": [
+   "warfaryna albo inny lek przeciwkrzepliwy",
+   "upadek z własnej wysokości",
+   "alkohol"
+  ],
+  "mylona_z": [
+   "krwiak_nadtwardowkowy",
+   "udar_tetniczy",
+   "stluczenie_mozgu",
+   "krwotok_srodmozgowy"
+  ],
+  "pulapki": [
+   "u osoby starszej na leku przeciwkrzepliwym wystarczy błahy uraz",
+   "przerwa jasna może wystąpić i tutaj"
+  ],
+  "leczenie": {
+   "dobre": [
+    "odwrócenie działania leku przeciwkrzepliwego",
+    "kraniotomia z otwarciem opony",
+    "obserwacja małych, bezobjawowych"
+   ],
+   "zle": [
+    "opóźnienie operacji przy wgłobieniu"
+   ]
+  },
+  "przebieg": "Poważne, zwłaszcza u osób starszych i w śpiączce.",
+  "ciekawostka": "U osób starszych mózg jest nieco mniejszy, więc żyły mostkowe są napięte i łatwiej się zrywają.",
+  "zrodla": [
+   {
+    "tytul": "pi_sdh",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2025-01",
+    "url": "https://patient.info/doctor/neurology/subdural-haematoma-pro",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Traumatic Brain Injury (TBI)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "karty",
+    "t": "Zaburzenia nazywania przy krwiaku nad półkulą dominującą.",
+    "zrodlo": "https://patient.info/doctor/neurology/subdural-haematoma-pro",
+    "bed": {
+     "mowa": {
+      "afazja": "nazywanie"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "przewlekly_krwiak_podtwardowkowy",
+  "nazwa": "Przewlekły krwiak podtwardówkowy",
+  "kategoria": "urazy",
+  "grupa": "urazy",
+  "skrot": "Płynna krew zebrana tygodniami po drobnym, często zapomnianym urazie. Splątanie, ból głowy, zaburzenia chodu i niedowład u starszej osoby. Leczenie jest zwykle skuteczne.",
+  "objawy": [
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   },
+   {
+    "id": "niedowlad_polowiczy",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   },
+   {
+    "id": "zmiana_osobowosci",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   },
+   {
+    "id": "upadki",
+    "czestosc": "czesto",
+    "od": "tygodnie"
+   },
+   {
+    "id": "afazja",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   },
+   {
+    "id": "zaburzenia_pamieci",
+    "czestosc": "czasem",
+    "od": "tygodnie"
+   }
+  ],
+  "badania": {
+   "tk_mr": "TK: sierpowata, ciemna lub mieszana zmiana, czasem po obu stronach.",
+   "krew": "Krzepnięcie."
+  },
+  "slady": [
+   "upadek trzy tygodnie temu",
+   "alkohol, leki przeciwkrzepliwe",
+   "stan zmienny z dnia na dzień"
+  ],
+  "mylona_z": [
+   "otepienie",
+   "udar_tetniczy",
+   "majaczenie",
+   "wodoglowie_normotensyjne",
+   "guz_mozgu"
+  ],
+  "pulapki": [
+   "rodzina nie pamięta urazu, trzeba dopytać",
+   "krwiaki po obu stronach nie przesuwają linii środkowej",
+   "„nagłe otępienie” wymaga TK"
+  ],
+  "leczenie": {
+   "dobre": [
+    "otwory trepanacyjne, płukanie i dren",
+    "odstawienie lub odwrócenie leków przeciwkrzepliwych",
+    "czasem embolizacja tętnicy oponowej środkowej"
+   ],
+   "zle": [
+    "rozległa kraniotomia jako pierwszy wybór",
+    "uznanie za otępienie bez TK"
+   ]
+  },
+  "przebieg": "Zwykle dobre. Nawroty u 5–30% operowanych.",
+  "ciekawostka": "To jedna z niewielu przyczyn „otępienia”, które ustępuje po małym zabiegu.",
+  "zrodla": [
+   {
+    "tytul": "pi_sdh",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2025-01",
+    "url": "https://patient.info/doctor/neurology/subdural-haematoma-pro",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Traumatic Brain Injury (TBI)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "W zegarze brakuje połowy: zaniedbywanie strony.",
+    "zrodlo": "https://patient.info/doctor/neurology/subdural-haematoma-pro",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 37
+      },
+      "zg": {
+       "uklad": "polowa",
+       "wsk": "dobre",
+       "kolo": 0.2
+      },
+      "op": "Spirala prawidłowa. W zegarze brakuje cyfr po jednej stronie."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "dai",
+  "nazwa": "Rozlany uraz aksonalny",
+  "kategoria": "urazy",
+  "grupa": "urazy",
+  "skrot": "Rozerwanie włókien w całym mózgu przez gwałtowne szarpnięcie z obrotem. Chory jest nieprzytomny ponad 6 godzin, a TK wygląda niewinnie.",
+  "objawy": [
+   {
+    "id": "uraz_glowy",
+    "czestosc": "zawsze",
+    "od": "godziny"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "zawsze",
+    "od": "godziny"
+   },
+   {
+    "id": "niepamiec",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "zaburzenia_pamieci",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "tk_mr": "TK może być prawidłowe albo pokazać drobne ogniska krwi.",
+   "mr": "Liczne mikrokrwawienia w istocie białej, ciele modzelowatym i pniu."
+  },
+  "slady": [
+   "wypadek przy dużej prędkości",
+   "stan chorego dużo gorszy niż obraz TK"
+  ],
+  "mylona_z": [
+   "stluczenie_mozgu",
+   "stan_padaczkowy",
+   "upojenie_alkoholowe"
+  ],
+  "pulapki": [
+   "rozdźwięk między śpiączką a „ładnym” TK to wskazówka, a nie powód do uspokojenia",
+   "wyklucz napady, leki i alkohol"
+  ],
+  "leczenie": {
+   "dobre": [
+    "intensywna terapia: tlen, ciśnienie, kontrola ciśnienia śródczaszkowego",
+    "długa rehabilitacja"
+   ],
+   "zle": [
+    "szukanie krwiaka do operacji na siłę"
+   ]
+  },
+  "przebieg": "Od dobrego powrotu po trwałe zaburzenia świadomości. Poprawa trwa miesiącami.",
+  "ciekawostka": "Nie trzeba uderzenia w głowę. Wystarczy gwałtowne wyhamowanie z obrotem.",
+  "zrodla": [
+   {
+    "tytul": "Traumatic Brain Injury (TBI)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "eeg",
+    "t": "EEG: rozlane zwolnienie.",
+    "zrodlo": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi",
+    "obraz": {
+     "typ": "eeg",
+     "k": "wolne"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hipoglikemia",
+  "nazwa": "Hipoglikemia",
+  "kategoria": "metaboliczne",
+  "grupa": "metaboliczne",
+  "skrot": "Za mało cukru dla mózgu. Zimny pot, drżenie i głód, a potem splątanie, dziwne zachowanie, napad, śpiączka. U starszych potrafi dać niedowład i afazję jak udar.",
+  "objawy": [
+   {
+    "id": "poty_drzenie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "zaburzenia_widzenia",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "niedowlad_polowiczy",
+    "czestosc": "rzadko",
+    "od": "godziny"
+   },
+   {
+    "id": "afazja",
+    "czestosc": "rzadko",
+    "od": "godziny"
+   },
+   {
+    "id": "pobudzenie",
+    "czestosc": "czasem",
+    "od": "godziny"
+   }
+  ],
+  "badania": {
+   "krew": "Glikemia z palca, od razu, u każdego z zaburzeniami przytomności lub „udarem”."
+  },
+  "slady": [
+   "cukrzyca i insulina",
+   "pominięty posiłek",
+   "pen w kieszeni",
+   "alkohol"
+  ],
+  "mylona_z": [
+   "udar_tetniczy",
+   "padaczka",
+   "upojenie_alkoholowe",
+   "majaczenie",
+   "psychoza"
+  ],
+  "pulapki": [
+   "beta-bloker i długa cukrzyca odbierają objawy ostrzegawcze",
+   "po lekach pobudzających wydzielanie insuliny spadek może wrócić po godzinach"
+  ],
+  "leczenie": {
+   "dobre": [
+    "glukoza doustnie u przytomnego, dożylnie lub glukagon u nieprzytomnego",
+    "szukanie przyczyny",
+    "obserwacja"
+   ],
+   "zle": [
+    "jedzenie podawane nieprzytomnemu",
+    "diagnostyka udaru bez pomiaru glikemii"
+   ]
+  },
+  "przebieg": "Szybko odwracalna, jeśli nie trwa długo. Przedłużona uszkadza mózg.",
+  "ciekawostka": "Najtańszy test w neurologii: kropla krwi z palca, zanim zacznie się cokolwiek innego.",
+  "zrodla": [
+   {
+    "tytul": "Hypoglycemia",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "eeg",
+    "t": "EEG: zwolnienie, które cofa się po podaniu glukozy.",
+    "zrodlo": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia",
+    "obraz": {
+     "typ": "eeg",
+     "k": "wolne"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hiponatremia",
+  "nazwa": "Hiponatremia",
+  "kategoria": "metaboliczne",
+  "grupa": "metaboliczne",
+  "skrot": "Za mało sodu względem wody. Gdy rozwija się szybko, mózg puchnie: ból głowy, splątanie, napady, śpiączka. Przewlekła daje ospałość, upadki i złą koncentrację.",
+  "objawy": [
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "nudnosci_wymioty",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "upadki",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "zaburzenia_koncentracji",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "oslabienie_ogolne",
+    "czestosc": "czesto",
+    "od": "dni"
+   }
+  ],
+  "badania": {
+   "krew": "Sód i osmolalność surowicy.",
+   "mocz": "Osmolalność i sód w moczu.",
+   "badanie_ogolne": "Ocena nawodnienia: odwodniony, prawidłowy czy obrzęknięty."
+  },
+  "slady": [
+   "tiazyd, lek przeciwdepresyjny, karbamazepina",
+   "maraton i litry wody",
+   "rak płuca",
+   "stan po operacji głowy"
+  ],
+  "mylona_z": [
+   "majaczenie",
+   "padaczka",
+   "limbiczne_zapalenie_mozgu",
+   "demielinizacja_osmotyczna"
+  ],
+  "pulapki": [
+   "zbyt szybkie wyrównanie grozi demielinizacją osmotyczną",
+   "po krwotoku podpajęczynówkowym ograniczanie płynów może zaszkodzić"
+  ],
+  "leczenie": {
+   "dobre": [
+    "leczenie przyczyny",
+    "hipertoniczna sól przy ciężkich objawach, pod ścisłą kontrolą",
+    "powolne wyrównywanie"
+   ],
+   "zle": [
+    "szybkie wyrównanie przewlekłej hiponatremii",
+    "płyny hipotoniczne"
+   ]
+  },
+  "przebieg": "Zależy od przyczyny i ostrożności leczenia.",
+  "ciekawostka": "Mózg w kilka dni przyzwyczaja się do niskiego sodu. Dlatego nie wolno go zaskoczyć nagłą poprawą.",
+  "zrodla": [
+   {
+    "tytul": "Hyponatremia",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "eeg",
+    "t": "EEG: rozlane fale wolne.",
+    "zrodlo": "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia",
+    "obraz": {
+     "typ": "eeg",
+     "k": "wolne"
+    }
+   }
+  ]
+ },
+ {
+  "id": "demielinizacja_osmotyczna",
+  "nazwa": "Zespół osmotycznej demielinizacji",
+  "kategoria": "metaboliczne",
+  "grupa": "metaboliczne",
+  "skrot": "Uszkodzenie osłonki mielinowej, zwłaszcza w moście, po zbyt szybkim wyrównaniu niskiego sodu. Chory najpierw się poprawia, a po kilku dniach traci mowę, połykanie i ruch.",
+  "objawy": [
+   {
+    "id": "dyzartria",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "dysfagia",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "niedowlad_czterokonczynowy",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "porazenie_galek",
+    "czestosc": "czasem",
+    "od": "dni"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "czasem",
+    "od": "dni"
+   }
+  ],
+  "badania": {
+   "mr": "Zmiana w moście; na początku obraz może być prawidłowy.",
+   "krew": "Przebieg stężeń sodu z ostatnich dni."
+  },
+  "slady": [
+   "alkohol, niedożywienie, choroba wątroby",
+   "„sód ładnie poszedł w górę” w jeden dzień"
+  ],
+  "mylona_z": [
+   "udar_pnia",
+   "guillain_barre",
+   "hiponatremia",
+   "wernicke"
+  ],
+  "pulapki": [
+   "między błędem a objawami mijają dni, więc łatwo przeoczyć związek",
+   "przytomny chory w zespole zamknięcia porusza tylko oczami"
+  ],
+  "leczenie": {
+   "dobre": [
+    "zapobieganie: powolne wyrównywanie sodu",
+    "przy zbyt szybkim wzroście ponowne ostrożne obniżenie",
+    "leczenie wspomagające"
+   ],
+   "zle": [
+    "szybkie wyrównanie sodu w przewlekłej hiponatremii"
+   ]
+  },
+  "przebieg": "Uszkodzenie bywa trwałe, ale część chorych wyraźnie się poprawia.",
+  "ciekawostka": "W zespole zamknięcia zostaje ruch oczu w górę i w dół. Zawsze poproś nieruchomego chorego: spójrz w górę.",
+  "zrodla": [
+   {
+    "tytul": "Hyponatremia",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "woda",
+    "t": "Krztuszenie przy piciu, zaburzenia połykania.",
+    "zrodlo": "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia",
+    "bed": {
+     "polyk": {
+      "typ": "kaszel"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "encefalopatia_watrobowa",
+  "nazwa": "Encefalopatia wątrobowa",
+  "kategoria": "metaboliczne",
+  "grupa": "metaboliczne",
+  "skrot": "Mózg zatruwany przez substancje, których chora wątroba nie usuwa. Odwrócony sen, zmiana zachowania, trzepotanie rąk, splątanie, śpiączka. Napad zwykle coś wyzwala.",
+  "objawy": [
+   {
+    "id": "trzepotanie_rak",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "zaburzenia_snu",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "objawy_watrobowe",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "zmiana_osobowosci",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "czasem",
+    "od": "dni"
+   },
+   {
+    "id": "ataksja",
+    "czestosc": "czasem",
+    "od": "dni"
+   }
+  ],
+  "badania": {
+   "krew": "Próby wątrobowe, elektrolity, glikemia, morfologia; amoniak pomocniczo.",
+   "eeg": "Rozlane zwolnienie.",
+   "tk_mr": "Wyklucza krwiak: przy marskości o niego łatwo.",
+   "posiewy": "Szukanie zakażenia, także w płynie z brzucha."
+  },
+  "slady": [
+   "krwawienie z przewodu pokarmowego, zaparcie, infekcja, lek nasenny lub moczopędny",
+   "żółte białkówki"
+  ],
+  "mylona_z": [
+   "majaczenie",
+   "odstawienie_alkoholu",
+   "wernicke",
+   "przewlekly_krwiak_podtwardowkowy",
+   "wilson"
+  ],
+  "pulapki": [
+   "samo stężenie amoniaku nie rozstrzyga",
+   "objawy ogniskowe to nie encefalopatia, tylko wskazanie do TK"
+  ],
+  "leczenie": {
+   "dobre": [
+    "usunięcie przyczyny",
+    "laktuloza, ryfaksymina",
+    "żywienie bez głodzenia"
+   ],
+   "zle": [
+    "leki uspokajające",
+    "drastyczne ograniczanie białka"
+   ]
+  },
+  "przebieg": "Zwykle odwracalna, gdy znajdzie się wyzwalacz. Nawraca.",
+  "ciekawostka": "Poproś o wyciągnięcie rąk jak przy zatrzymywaniu ruchu: dłonie „machają” na pożegnanie.",
+  "zrodla": [
+   {
+    "tytul": "Portosystemic Encephalopathy",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-08",
+    "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portosystemic-encephalopathy",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Zegar i spirala rozjeżdżają się: prosty test do codziennego śledzenia poprawy.",
+    "zrodlo": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portosystemic-encephalopathy",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 17,
+       "atak": 0.35,
+       "drz": 0.25
+      },
+      "zg": {
+       "uklad": "polowa",
+       "wsk": "brak",
+       "kolo": 0.7
+      },
+      "op": "Spirala chwiejna. Zegar niedokończony: brakuje połowy cyfr i wskazówek."
+     }
+    }
+   },
+   {
+    "b": "eeg",
+    "t": "EEG: rozlane zwolnienie.",
+    "zrodlo": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portosystemic-encephalopathy",
+    "obraz": {
+     "typ": "eeg",
+     "k": "wolne"
+    }
+   }
+  ]
+ },
+ {
+  "id": "niedobor_b12",
+  "nazwa": "Niedobór witaminy B12 (zwyrodnienie sznurowe rdzenia)",
+  "kategoria": "metaboliczne",
+  "grupa": "metaboliczne",
+  "skrot": "Uszkodzenie sznurów tylnych i bocznych rdzenia oraz nerwów. Mrowienie stóp, utrata czucia ułożenia i niepewny chód po ciemku, potem spastyczność i zaburzenia pamięci. Może wystąpić bez anemii.",
+  "objawy": [
+   {
+    "id": "mrowienia",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "zaburzenia_czucia_glebokiego",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "ataksja",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "zniesione_odruchy",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "babinski",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "spastycznosc",
+    "czestosc": "czasem",
+    "od": "lata"
+   },
+   {
+    "id": "zaburzenia_pamieci",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "objawy_psychotyczne",
+    "czestosc": "rzadko",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "krew": "Witamina B12, a przy wyniku granicznym kwas metylomalonowy; morfologia, kwas foliowy.",
+   "mr": "Zmiany w sznurach tylnych rdzenia."
+  },
+  "slady": [
+   "dieta wegańska bez suplementów",
+   "operacja żołądka",
+   "metformina",
+   "podtlenek azotu",
+   "chwieje się pod prysznicem z zamkniętymi oczami"
+  ],
+  "mylona_z": [
+   "neuropatia_obwodowa",
+   "mielopatia_szyjna",
+   "neurokila",
+   "stwardnienie_rozsiane",
+   "otepienie"
+  ],
+  "pulapki": [
+   "prawidłowa morfologia nie wyklucza choroby",
+   "sam kwas foliowy poprawi krew, a nerwy dalej będą się niszczyć"
+  ],
+  "leczenie": {
+   "dobre": [
+    "witamina B12, przy ubytkach neurologicznych pozajelitowo",
+    "leczenie przyczyny wchłaniania"
+   ],
+   "zle": [
+    "sam kwas foliowy"
+   ]
+  },
+  "przebieg": "Wczesne leczenie cofa objawy, późne tylko je zatrzymuje.",
+  "ciekawostka": "Zapasy B12 w wątrobie starczają na lata. Dlatego kłopoty zaczynają się długo po zmianie diety.",
+  "zrodla": [
+   {
+    "tytul": "Vitamin B12 Deficiency",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-06",
+    "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Subacute Combined Degeneration",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-03",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/subacute-combined-degeneration",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "romberg",
+    "t": "Po zamknięciu oczu pada: brakuje czucia ułożenia.",
+    "zrodlo": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency",
+    "bed": {
+     "mozdzek": {
+      "romberg": true
+     }
+    }
+   },
+   {
+    "b": "chod",
+    "t": "Chód niepewny, gorszy po ciemku.",
+    "zrodlo": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency",
+    "bed": {
+     "mozdzek": {
+      "chod": "ataktyczny"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "metanol",
+  "nazwa": "Zatrucie metanolem",
+  "kategoria": "metaboliczne",
+  "grupa": "metaboliczne",
+  "skrot": "Trucizna z podrabianego alkoholu, rozpuszczalników i płynu do spryskiwaczy. Kilkanaście godzin po wypiciu, już po „wytrzeźwieniu”, przychodzą zamglone widzenie, ból głowy i ciężka kwasica.",
+  "objawy": [
+   {
+    "id": "zamglone_widzenie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "nudnosci_wymioty",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "zawroty",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "zapach_alkoholu",
+    "czestosc": "czasem",
+    "od": "godziny"
+   }
+  ],
+  "badania": {
+   "gazometria": "Kwasica metaboliczna.",
+   "krew": "Stężenie metanolu, luka osmolalna; wyniki nie mogą opóźniać leczenia.",
+   "dno_oka": "Obrzęk i przekrwienie tarczy."
+  },
+  "slady": [
+   "alkohol z nieznanego źródła",
+   "kilka osób naraz"
+  ],
+  "mylona_z": [
+   "upojenie_alkoholowe",
+   "migrena",
+   "idiopatyczne_nadcisnienie",
+   "hipoglikemia"
+  ],
+  "pulapki": [
+   "kilkanaście godzin bez objawów usypia czujność",
+   "podany równocześnie etanol opóźnia zatrucie"
+  ],
+  "leczenie": {
+   "dobre": [
+    "fomepizol lub etanol jako odtrutka",
+    "hemodializa",
+    "leczenie kwasicy",
+    "ostrzeżenie innych, którzy pili"
+   ],
+   "zle": [
+    "czekanie na wynik stężenia",
+    "odesłanie „do wytrzeźwienia”"
+   ]
+  },
+  "przebieg": "Wczesne leczenie ratuje życie i wzrok. Późne: ślepota lub śmierć.",
+  "ciekawostka": "Odtrutką może być zwykły alkohol: zajmuje enzym, który zamieniłby metanol w truciznę.",
+  "zrodla": [
+   {
+    "tytul": "Symptoms and Treatment of Specific Poisons",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-04",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/symptoms-and-treatment-of-specific-poisons",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "olow",
+  "nazwa": "Zatrucie ołowiem",
+  "kategoria": "metaboliczne",
+  "grupa": "metaboliczne",
+  "skrot": "Przewlekłe zatrucie ze starych farb, ceramiki, amunicji lub pracy. U dorosłych bóle brzucha, zaparcia, zmiana nastroju i opadająca dłoń. U dzieci cierpi rozwój, a ciężkie zatrucie daje encefalopatię.",
+  "objawy": [
+   {
+    "id": "bol_brzucha",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "zaparcia",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "zmiana_osobowosci",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "opadajaca_dlon",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "zaburzenia_koncentracji",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "bol_glowy",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "drzenie",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   },
+   {
+    "id": "napady",
+    "czestosc": "rzadko",
+    "od": "dni"
+   }
+  ],
+  "badania": {
+   "krew": "Stężenie ołowiu we krwi pełnej, morfologia z rozmazem.",
+   "wywiad": "Praca, hobby, remont, naczynia, leki ludowe."
+  },
+  "slady": [
+   "renowacja starego domu",
+   "strzelnica",
+   "kolorowa ceramika z podróży",
+   "dziecko zjada płatki farby"
+  ],
+  "mylona_z": [
+   "neuropatia_obwodowa",
+   "porazenie_strzalkowego",
+   "sla",
+   "otepienie"
+  ],
+  "pulapki": [
+   "osłabienie bez zaburzeń czucia mylone jest z SLA",
+   "bóle brzucha prowadzą do chirurga zamiast do toksykologa"
+  ],
+  "leczenie": {
+   "dobre": [
+    "usunięcie źródła",
+    "leczenie chelatujące według stężenia i objawów",
+    "zbadanie domowników"
+   ],
+   "zle": [
+    "chelatacja bez usunięcia źródła"
+   ]
+  },
+  "przebieg": "Część zmian, zwłaszcza u dzieci, jest trwała.",
+  "ciekawostka": "Nie ustalono bezpiecznego stężenia ołowiu we krwi.",
+  "zrodla": [
+   {
+    "tytul": "Lead Poisoning",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-04",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/lead-poisoning",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "upojenie_alkoholowe",
+  "nazwa": "Upojenie alkoholowe",
+  "kategoria": "nasladowcy",
+  "grupa": "nasladowcy",
+  "skrot": "Bełkotliwa mowa, zataczanie się, oczopląs, senność. Groźne samo w sobie, gdy tłumi oddech, a jeszcze groźniejsze, gdy zasłania krwiak, hipoglikemię lub zatrucie metanolem.",
+  "objawy": [
+   {
+    "id": "zapach_alkoholu",
+    "czestosc": "zawsze",
+    "od": "godziny"
+   },
+   {
+    "id": "ataksja",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "dyzartria",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "oczoplas",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "nudnosci_wymioty",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "niewydolnosc_oddechowa",
+    "czestosc": "rzadko",
+    "od": "godziny"
+   }
+  ],
+  "badania": {
+   "krew": "Glikemia i elektrolity, stężenie alkoholu.",
+   "tk_mr": "Przy urazie głowy, objawach ogniskowych lub braku poprawy w oczekiwanym czasie."
+  },
+  "slady": [
+   "rana na głowie pod włosami",
+   "znajomi mówią, że wypił niewiele"
+  ],
+  "mylona_z": [
+   "krwiak_nadtwardowkowy",
+   "ostry_krwiak_podtwardowkowy",
+   "hipoglikemia",
+   "metanol",
+   "wernicke"
+  ],
+  "pulapki": [
+   "„pijany” to rozpoznanie dopiero po wykluczeniu reszty",
+   "stan powinien się poprawiać z godziny na godzinę, a jeśli nie, to szukaj dalej"
+  ],
+  "leczenie": {
+   "dobre": [
+    "drożność dróg oddechowych, ułożenie na boku, nawodnienie, tiamina",
+    "obserwacja z powtarzaniem GCS"
+   ],
+   "zle": [
+    "pozostawienie bez nadzoru „żeby się wyspał”"
+   ]
+  },
+  "przebieg": "Zwykle mija w godziny.",
+  "ciekawostka": "Osoba przyzwyczajona do alkoholu może rozmawiać przy stężeniu, które innego pozbawi przytomności.",
+  "zrodla": [
+   {
+    "tytul": "Alcohol Toxicity and Withdrawal",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/alcohol-toxicity-and-withdrawal",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "chod",
+    "t": "Chód niezborny, na szerokiej podstawie.",
+    "zrodlo": "https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/alcohol-toxicity-and-withdrawal",
+    "bed": {
+     "mozdzek": {
+      "chod": "ataktyczny"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "odstawienie_alkoholu",
+  "nazwa": "Alkoholowy zespół abstynencyjny i majaczenie drżenne",
+  "kategoria": "metaboliczne",
+  "grupa": "metaboliczne",
+  "skrot": "Pobudzenie układu nerwowego po odstawieniu alkoholu. Najpierw drżenie, poty i lęk, potem napady, a po 2–3 dobach majaczenie z omamami, gorączką i szybkim tętnem.",
+  "objawy": [
+   {
+    "id": "drzenie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "poty_drzenie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "pobudzenie",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "omamy_wzrokowe",
+    "czestosc": "czasem",
+    "od": "dni"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czasem",
+    "od": "dni"
+   },
+   {
+    "id": "chwiejnosc_autonomiczna",
+    "czestosc": "czasem",
+    "od": "dni"
+   },
+   {
+    "id": "goraczka",
+    "czestosc": "czasem",
+    "od": "dni"
+   }
+  ],
+  "badania": {
+   "wywiad": "Kiedy był ostatni kieliszek.",
+   "krew": "Glikemia, elektrolity, magnez, wątroba.",
+   "tk_mr": "Przy pierwszym napadzie, urazie lub objawach ogniskowych."
+  },
+  "slady": [
+   "trzecia doba po operacji lub przyjęciu do szpitala",
+   "widzi owady na kołdrze",
+   "myśli, że jest w pracy"
+  ],
+  "mylona_z": [
+   "majaczenie",
+   "padaczka",
+   "psychoza",
+   "wernicke",
+   "hipoglikemia"
+  ],
+  "pulapki": [
+   "pacjent nie wspomni o alkoholu, dopóki nie zapytasz",
+   "równocześnie może mieć zapalenie opon, krwiak lub encefalopatię Wernickego"
+  ],
+  "leczenie": {
+   "dobre": [
+    "benzodiazepiny, w ciężkich przypadkach oddział intensywnej terapii",
+    "tiamina, płyny, elektrolity"
+   ],
+   "zle": [
+    "lek przeciwpsychotyczny zamiast benzodiazepiny",
+    "glukoza bez tiaminy"
+   ]
+  },
+  "przebieg": "Łagodne objawy mijają w dni. Majaczenie drżenne bez leczenia może zabić.",
+  "ciekawostka": "Mózg przyzwyczajony do hamulca po jego puszczeniu przyspiesza. Stąd drżenie, napady i pot.",
+  "zrodla": [
+   {
+    "tytul": "Alcohol Toxicity and Withdrawal",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/alcohol-toxicity-and-withdrawal",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Spirala cała w ząbkach: drżenie.",
+    "zrodlo": "https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/alcohol-toxicity-and-withdrawal",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 31,
+       "drz": 0.95
+      },
+      "zg": {
+       "drz": 0.9,
+       "kolo": 0.3
+      },
+      "op": "Spirala cała w regularnych ząbkach: wyraźne drżenie. Zegar rozplanowany dobrze, ale kreska drży."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "kryza_cholinergiczna",
+  "nazwa": "Przełom cholinergiczny",
+  "kategoria": "metaboliczne",
+  "grupa": "metaboliczne",
+  "skrot": "Nadmiar acetylocholiny po środkach owadobójczych albo po przedawkowaniu leków na miastenię. Ślinotok, łzawienie, wąskie źrenice, wolne tętno, drżenia pęczkowe i niewydolność oddechowa.",
+  "objawy": [
+   {
+    "id": "slinienie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "zwezona_zrenica",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "drzenie_pecz",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "oslabienie_ogolne",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "niewydolnosc_oddechowa",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "nudnosci_wymioty",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "splatanie",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "czasem",
+    "od": "godziny"
+   }
+  ],
+  "badania": {
+   "wywiad": "Oprysk, magazyn, leki na miastenię.",
+   "krew": "Aktywność cholinoesterazy; nie czekaj na wynik."
+  },
+  "slady": [
+   "rolnik po oprysku",
+   "mokry od potu i śliny",
+   "zapach czosnku lub benzyny z ubrania"
+  ],
+  "mylona_z": [
+   "miastenia",
+   "botulizm",
+   "stan_padaczkowy",
+   "tezec"
+  ],
+  "pulapki": [
+   "w miastenii osłabienie z przedawkowania leku wygląda jak przełom miasteniczny",
+   "ubranie chorego może zatruć personel",
+   "osłabienie potrafi wrócić po dobie lub później"
+  ],
+  "leczenie": {
+   "dobre": [
+    "odkażenie i zdjęcie ubrania",
+    "atropina, pralidoksym",
+    "wspomaganie oddechu, benzodiazepiny przy drgawkach"
+   ],
+   "zle": [
+    "kontakt bez rękawic",
+    "dokładanie leków na miastenię w niejasnym osłabieniu"
+   ]
+  },
+  "przebieg": "Zależy od dawki trucizny i szybkości leczenia oddechu.",
+  "ciekawostka": "Botulizm to lustrzane odbicie: suche usta i szerokie źrenice, bo acetylocholiny brakuje.",
+  "zrodla": [
+   {
+    "tytul": "Organophosphate Poisoning and Carbamate Poisoning",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-04",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/organophosphate-poisoning-and-carbamate-poisoning",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Disorders of Neuromuscular Transmission",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-05",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/disorders-of-neuromuscular-transmission",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "zaburzenia_czynnosciowe",
+  "nazwa": "Czynnościowe zaburzenia neurologiczne",
+  "kategoria": "nasladowcy",
+  "grupa": "nasladowcy",
+  "skrot": "Prawdziwe, nieudawane objawy: niedowład, drżenie, napady, utrata czucia, wynikające z zaburzonego działania, a nie z uszkodzenia układu nerwowego. Rozpoznaje się je po dodatnich objawach, a nie przez samo wykluczanie.",
+  "objawy": [
+   {
+    "id": "niezgodnosc_objawow",
+    "czestosc": "zawsze",
+    "od": "dni"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "dni"
+   },
+   {
+    "id": "oslabienie_ogolne",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "mrowienia",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "drzenie",
+    "czestosc": "czasem",
+    "od": "dni"
+   },
+   {
+    "id": "zaburzenia_widzenia",
+    "czestosc": "czasem",
+    "od": "dni"
+   },
+   {
+    "id": "dysfagia",
+    "czestosc": "czasem",
+    "od": "dni"
+   },
+   {
+    "id": "zatrzymanie_moczu",
+    "czestosc": "rzadko",
+    "od": "dni"
+   }
+  ],
+  "badania": {
+   "badanie_neurologiczne": "Objaw Hoovera: słaba noga naciska podłoże, gdy unosisz drugą. Drżenie ustaje przy odwróceniu uwagi.",
+   "eeg": "Prawidłowy zapis w trakcie napadu.",
+   "mr": "Tyle badań, ile trzeba, i ani jednego więcej."
+  },
+  "slady": [
+   "oczy zaciśnięte w czasie napadu",
+   "granica drętwienia dokładnie w linii środkowej",
+   "objaw zaczął się po stresie albo po drobnym urazie"
+  ],
+  "mylona_z": [
+   "stwardnienie_rozsiane",
+   "padaczka",
+   "stan_padaczkowy",
+   "udar_tetniczy"
+  ],
+  "pulapki": [
+   "chory może mieć równocześnie padaczkę lub stwardnienie rozsiane",
+   "stres w wywiadzie niczego nie dowodzi",
+   "to nie symulacja"
+  ],
+  "leczenie": {
+   "dobre": [
+    "życzliwe wyjaśnienie rozpoznania i pokazanie dodatnich objawów",
+    "fizjoterapia, terapia poznawczo-behawioralna"
+   ],
+   "zle": [
+    "„nic panu nie jest”",
+    "kolejne badania i leki bez wskazań"
+   ]
+  },
+  "przebieg": "Zmienny. Wczesne, dobrze wyjaśnione rozpoznanie poprawia rokowanie.",
+  "ciekawostka": "Objaw Hoovera można pokazać choremu. Zobaczenie, że noga działa, bywa początkiem leczenia.",
+  "zrodla": [
+   {
+    "tytul": "Functional Neurological Symptom Disorder",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-06",
+    "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
+ },
+ {
+  "id": "psychoza",
+  "nazwa": "Pierwotna psychoza (schizofrenia)",
+  "kategoria": "nasladowcy",
+  "grupa": "nasladowcy",
+  "skrot": "Omamy, urojenia i rozkojarzenie bez choroby mózgu, którą da się wykazać. Zaczyna się zwykle w młodości, przy jasnej świadomości i orientacji. W neurologii rozpoznaje się ją na końcu, a nie na początku.",
+  "objawy": [
+   {
+    "id": "glosy",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "objawy_psychotyczne",
+    "czestosc": "zawsze",
+    "od": "miesiace"
+   },
+   {
+    "id": "zmiana_osobowosci",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "zaburzenia_koncentracji",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "pobudzenie",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "badanie_neurologiczne": "Prawidłowe.",
+   "krew": "Szukanie przyczyn somatycznych i toksycznych.",
+   "eeg": "Prawidłowe.",
+   "mr": "Przy nietypowym obrazie lub objawach neurologicznych."
+  },
+  "slady": [
+   "miesiące wycofania przed pierwszymi głosami",
+   "krewny z tą samą chorobą",
+   "orientacja zachowana"
+  ],
+  "mylona_z": [
+   "anty_nmdar",
+   "limbiczne_zapalenie_mozgu",
+   "wilson",
+   "neurokila",
+   "majaczenie",
+   "otepienie_lewy"
+  ],
+  "pulapki": [
+   "napady, gorączka, wahania świadomości, ruchy mimowolne lub późny wiek oznaczają, że to nie jest pierwotna psychoza",
+   "omamy wzrokowe częściej mają przyczynę organiczną"
+  ],
+  "leczenie": {
+   "dobre": [
+    "leki przeciwpsychotyczne wcześnie, psychoterapia, wsparcie rodziny",
+    "ocena ryzyka samobójstwa"
+   ],
+   "zle": [
+    "etykieta „psychiatryczny” przed badaniem neurologicznym"
+   ]
+  },
+  "przebieg": "Różny: od trwałej poprawy po nawroty i niesprawność.",
+  "ciekawostka": "W majaczeniu gubi się uwaga i orientacja. W schizofrenii chory zwykle wie, jaki jest dzień.",
+  "zrodla": [
+   {
+    "tytul": "Schizophrenia",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-01",
+    "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Zegar i spirala prawidłowe, orientacja zachowana.",
+    "zrodlo": "https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 71,
+       "drz": 0.02
+      },
+      "zg": {
+       "kolo": 0.12
+      },
+      "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "bppv",
+  "nazwa": "Łagodne położeniowe zawroty głowy (BPPV)",
+  "kategoria": "nasladowcy",
+  "grupa": "nasladowcy",
+  "skrot": "Kryształki z ucha wewnętrznego trafiają do kanału półkolistego. Każdy obrót w łóżku wywołuje krótkie, gwałtowne wirowanie. Słuch jest prawidłowy, a leczenie to manewr, nie tabletka.",
+  "objawy": [
+   {
+    "id": "zawroty_polozeniowe",
+    "czestosc": "zawsze",
+    "od": "dni"
+   },
+   {
+    "id": "nudnosci_wymioty",
+    "czestosc": "czesto",
+    "od": "dni"
+   },
+   {
+    "id": "oczoplas",
+    "czestosc": "czesto",
+    "od": "godziny"
+   }
+  ],
+  "badania": {
+   "proba_dix_hallpike": "Po krótkiej chwili pojawia się męczliwy oczopląs z zawrotami.",
+   "mr": "Tylko gdy oczopląs jest nietypowy albo są objawy z pnia."
+  },
+  "slady": [
+   "budzik, obrót w łóżku i sufit wiruje",
+   "sięganie na górną półkę"
+  ],
+  "mylona_z": [
+   "udar_pnia",
+   "nerwiak_przedsionkowy",
+   "migrena",
+   "stwardnienie_rozsiane"
+  ],
+  "pulapki": [
+   "zawroty ciągłe, dwojenie, dyzartria lub niemożność stania wskazują na pień albo móżdżek",
+   "oczopląs pionowy, który się nie męczy, jest ośrodkowy"
+  ],
+  "leczenie": {
+   "dobre": [
+    "manewr repozycyjny, na przykład Epleya"
+   ],
+   "zle": [
+    "długie przyjmowanie leków na zawroty, które spowalniają powrót równowagi"
+   ]
+  },
+  "przebieg": "Ustępuje po manewrze lub samoistnie. Może nawracać.",
+  "ciekawostka": "Leczenie trwa kilka minut i polega na przetoczeniu kryształków tam, skąd się wyrwały.",
+  "zrodla": [
+   {
+    "tytul": "Benign Paroxysmal Positional Vertigo",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-10",
+    "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "przy_lozku": []
  }
 ];
 /* gdzie leży uszkodzenie: do mapy układu nerwowego i kartoteki hipotez */
-window.GDZIE = {"tlenek_wegla": ["uklad"], "neuroborelioza": ["nerwy", "ogon", "mozg"], "kleszczowe_zapalenie_mozgu": ["mozg"], "anty_nmdar": ["mozg"], "wernicke": ["mozg", "pien"], "wilson": ["mozg"], "zakrzepica_zatok": ["mozg"], "rozwarstwienie_szyjnej": ["mozg", "nerwy"], "miastenia": ["zlacze"], "botulizm": ["zlacze"], "neurokila": ["mozg"], "wodoglowie_normotensyjne": ["komory"], "apopleksja_przysadki": ["przysadka"], "neuralgia_trojdzielna": ["nerwy"], "zespol_ogona_konskiego": ["ogon"], "infekcja_wirusowa": ["uklad"], "porazenie_bella": ["nerwy"], "wirusowe_zapalenie_opon": ["mozg"], "opryszczkowe_zapalenie_mozgu": ["mozg"], "psychoza": ["mozg"], "upojenie_alkoholowe": ["uklad"], "udar_pnia": ["pien"], "udar_tetniczy": ["mozg"], "guz_mozgu": ["mozg"], "idiopatyczne_nadcisnienie": ["komory"], "zapalenie_opon": ["mozg"], "migrena": ["mozg"], "klasterowy_bol_glowy": ["mozg"], "guz_pancoasta": ["obwod"], "guillain_barre": ["obwod"], "porazenie_kleszczowe": ["obwod", "zlacze"], "kryza_cholinergiczna": ["zlacze"], "otepienie_naczyniowe": ["mozg"], "otepienie": ["mozg"], "majaczenie": ["uklad"], "drzenie_samoistne": ["mozg"], "zapalenie_watroby": ["uklad"], "krwotok_podpajeczynowkowy": ["mozg"], "choroba_zeba": ["uklad"], "rwa_kulszowa": ["ogon"], "guz_kregoslupa": ["rdzen", "ogon"], "neuropatia_obwodowa": ["obwod"], "stwardnienie_rozsiane": ["mozg", "rdzen", "nerwy"], "neurocysticerkoza_crassiceps": ["komory", "mozg"], "neurocysticerkoza_solium": ["mozg", "komory"], "bakteryjne_zapalenie_opon": ["mozg"], "tia": ["mozg"], "krwotok_srodmozgowy": ["mozg", "pien"], "rcvs": ["mozg"], "padaczka": ["mozg"], "napieciowy_bol_glowy": ["mozg"], "nmosd": ["nerwy", "rdzen"], "adem": ["mozg", "rdzen"], "poprzeczne_zapalenie_rdzenia": ["rdzen"], "ropien_mozgu": ["mozg"], "toksoplazmoza_mozgu": ["mozg"], "ropien_nadtwardowkowy_kregoslupa": ["rdzen", "ogon"], "otepienie_czolowo_skroniowe": ["mozg"], "otepienie_lewy": ["mozg"], "cidp": ["mozg"], "mielopatia_szyjna": ["mozg"], "stenoza_ledzwiowa": ["mozg"], "jamistosc_rdzenia": ["mozg"], "przewlekly_krwiak_podtwardowkowy": ["mozg"], "hipoglikemia": ["mozg"], "niedobor_b12": ["mozg"], "zaburzenia_czynnosciowe": ["mozg"], "bppv": ["mozg"], "malformacja_tetniczo_zylna": ["mozg"], "pres": ["mozg"], "olbrzymiokomorkowe_tetnic": ["nerwy", "mozg"], "zawal_rdzenia": ["rdzen"], "stan_padaczkowy": ["mozg"], "bol_z_naduzywania_lekow": ["mozg"], "popunkcyjny_bol_glowy": ["komory"], "limbiczne_zapalenie_mozgu": ["mozg"], "gruzlicze_zapalenie_opon": ["mozg", "nerwy", "komory"], "pml": ["mozg"], "tezec": ["rdzen"], "polio": ["rdzen"], "wscieklizna": ["mozg"], "parkinson": ["mozg"], "psp": ["mozg", "pien"], "msa": ["mozg", "pien"], "huntington": ["mozg"], "sla": ["mozg", "rdzen"], "cjd": ["mozg"], "zapalenie_miesni": ["mozg"], "ucisk_rdzenia": ["mozg"], "glejak": ["mozg"], "przerzuty_mozgu": ["mozg"], "chloniak_oun": ["mozg"], "encefalopatia_watrobowa": ["mozg"], "odstawienie_alkoholu": ["mozg"]};
+window.GDZIE = {"tlenek_wegla": ["uklad"], "neuroborelioza": ["nerwy", "ogon", "mozg"], "kleszczowe_zapalenie_mozgu": ["mozg"], "anty_nmdar": ["mozg"], "wernicke": ["mozg", "pien"], "wilson": ["mozg"], "zakrzepica_zatok": ["mozg"], "rozwarstwienie_szyjnej": ["mozg", "nerwy"], "miastenia": ["zlacze"], "botulizm": ["zlacze"], "neurokila": ["mozg"], "wodoglowie_normotensyjne": ["komory"], "apopleksja_przysadki": ["przysadka"], "neuralgia_trojdzielna": ["nerwy"], "zespol_ogona_konskiego": ["ogon"], "infekcja_wirusowa": ["uklad"], "porazenie_bella": ["nerwy"], "wirusowe_zapalenie_opon": ["mozg"], "opryszczkowe_zapalenie_mozgu": ["mozg"], "psychoza": ["mozg"], "upojenie_alkoholowe": ["uklad", "mozg"], "udar_pnia": ["pien"], "udar_tetniczy": ["mozg"], "guz_mozgu": ["mozg"], "idiopatyczne_nadcisnienie": ["komory"], "zapalenie_opon": ["mozg"], "migrena": ["mozg"], "klasterowy_bol_glowy": ["mozg"], "guz_pancoasta": ["obwod"], "guillain_barre": ["obwod"], "porazenie_kleszczowe": ["obwod", "zlacze"], "kryza_cholinergiczna": ["zlacze", "uklad"], "otepienie_naczyniowe": ["mozg"], "otepienie": ["mozg"], "majaczenie": ["uklad"], "drzenie_samoistne": ["mozg"], "zapalenie_watroby": ["uklad"], "krwotok_podpajeczynowkowy": ["mozg"], "choroba_zeba": ["uklad"], "rwa_kulszowa": ["ogon"], "guz_kregoslupa": ["rdzen", "ogon"], "neuropatia_obwodowa": ["obwod"], "stwardnienie_rozsiane": ["mozg", "rdzen", "nerwy"], "neurocysticerkoza_crassiceps": ["komory", "mozg"], "neurocysticerkoza_solium": ["mozg", "komory"], "bakteryjne_zapalenie_opon": ["mozg"], "tia": ["mozg"], "krwotok_srodmozgowy": ["mozg", "pien"], "rcvs": ["mozg"], "padaczka": ["mozg"], "napieciowy_bol_glowy": ["mozg"], "nmosd": ["nerwy", "rdzen"], "adem": ["mozg", "rdzen"], "poprzeczne_zapalenie_rdzenia": ["rdzen"], "ropien_mozgu": ["mozg"], "toksoplazmoza_mozgu": ["mozg"], "ropien_nadtwardowkowy_kregoslupa": ["rdzen", "ogon"], "otepienie_czolowo_skroniowe": ["mozg"], "otepienie_lewy": ["mozg"], "cidp": ["obwod"], "mielopatia_szyjna": ["rdzen"], "stenoza_ledzwiowa": ["ogon"], "jamistosc_rdzenia": ["rdzen"], "przewlekly_krwiak_podtwardowkowy": ["mozg"], "hipoglikemia": ["uklad", "mozg"], "niedobor_b12": ["rdzen", "obwod"], "zaburzenia_czynnosciowe": ["mozg"], "bppv": ["nerwy"], "malformacja_tetniczo_zylna": ["mozg"], "pres": ["mozg"], "olbrzymiokomorkowe_tetnic": ["nerwy", "mozg"], "zawal_rdzenia": ["rdzen"], "stan_padaczkowy": ["mozg"], "bol_z_naduzywania_lekow": ["mozg"], "popunkcyjny_bol_glowy": ["komory"], "limbiczne_zapalenie_mozgu": ["mozg"], "gruzlicze_zapalenie_opon": ["mozg", "nerwy", "komory"], "pml": ["mozg"], "tezec": ["rdzen"], "polio": ["rdzen"], "wscieklizna": ["mozg"], "parkinson": ["mozg"], "psp": ["mozg", "pien"], "msa": ["mozg", "pien"], "huntington": ["mozg"], "sla": ["mozg", "rdzen"], "cjd": ["mozg"], "zapalenie_miesni": ["obwod"], "ucisk_rdzenia": ["rdzen"], "glejak": ["mozg"], "przerzuty_mozgu": ["mozg"], "chloniak_oun": ["mozg", "komory"], "encefalopatia_watrobowa": ["uklad", "mozg"], "odstawienie_alkoholu": ["uklad", "mozg"], "lambert_eaton": ["zlacze"], "dystrofia_miotoniczna": ["obwod"], "ciesn_nadgarstka": ["obwod"], "porazenie_strzalkowego": ["obwod"], "chiari": ["pien", "rdzen"], "oponiak": ["mozg"], "gruczolak_przysadki": ["przysadka"], "nerwiak_przedsionkowy": ["nerwy", "pien"], "wstrzasnienie_mozgu": ["mozg"], "stluczenie_mozgu": ["mozg"], "krwiak_nadtwardowkowy": ["mozg"], "ostry_krwiak_podtwardowkowy": ["mozg"], "dai": ["mozg", "pien"], "hiponatremia": ["uklad", "mozg"], "demielinizacja_osmotyczna": ["pien"], "metanol": ["nerwy", "uklad"], "olow": ["obwod", "mozg"]};

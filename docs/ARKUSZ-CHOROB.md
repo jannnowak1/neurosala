@@ -69,13 +69,50 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 | Ropień nadtwardówkowy kręgosłupa | `ropien_nadtwardowkowy_kregoslupa` | Infekcje | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-09 | MSD Manual Professional Edition |
 | Otępienie czołowo-skroniowe | `otepienie_czolowo_skroniowe` | Zwyrodnieniowe | 2 | tak | jeszcze nie | — | 2026-12-24 | 2025-02, 2026-11 | MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Otępienie z ciałami Lewy’ego | `otepienie_lewy` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
-| Choroba Parkinsona | `parkinson` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
+| Choroba Parkinsona | `parkinson` | Zwyrodnieniowe | 2 | tak | jeszcze nie | — | 2026-12-24 | 2026-10, 2026-03 | MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Postępujące porażenie nadjądrowe (PSP) | `psp` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-03 | MSD Manual Professional Edition |
 | Zanik wieloukładowy (MSA) | `msa` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-05 | MSD Manual Professional Edition |
 | Choroba Huntingtona | `huntington` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
 | Stwardnienie zanikowe boczne (SLA) | `sla` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-05 | MSD Manual Professional Edition |
 | Choroba Creutzfeldta-Jakoba | `cjd` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-09 | MSD Manual Professional Edition |
 | Drżenie samoistne | `drzenie_samoistne` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Przewlekła zapalna polineuropatia demielinizacyjna (CIDP) | `cidp` | Nerwowo-mięśniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
+| Zespół Lamberta-Eatona | `lambert_eaton` | Nerwowo-mięśniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-05 | MSD Manual Professional Edition |
+| Zapalenia mięśni (idiopatyczne miopatie zapalne) | `zapalenie_miesni` | Nerwowo-mięśniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-04 | MSD Manual Professional Edition |
+| Dystrofia miotoniczna | `dystrofia_miotoniczna` | Nerwowo-mięśniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2024-01 | MSD Manual Professional Edition |
+| Zespół cieśni nadgarstka | `ciesn_nadgarstka` | Nerwowo-mięśniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-09 | MSD Manual Professional Edition |
+| Porażenie Bella | `porazenie_bella` | Nerwowo-mięśniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-09 | MSD Manual Professional Edition |
+| Neuropatia nerwu strzałkowego (opadająca stopa) | `porazenie_strzalkowego` | Nerwowo-mięśniowe | 2 | tak | jeszcze nie | — | 2026-12-24 | 2026-07, 2026-10 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Mielopatia szyjna | `mielopatia_szyjna` | Rdzeń i kręgosłup | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-03 | MSD Manual Professional Edition |
+| Stenoza kanału lędźwiowego | `stenoza_ledzwiowa` | Rdzeń i kręgosłup | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
+| Jamistość rdzenia | `jamistosc_rdzenia` | Rdzeń i kręgosłup | 2 | tak | jeszcze nie | — | 2026-12-24 | 2025-03, 2025-05 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Malformacja Chiariego | `chiari` | Rdzeń i kręgosłup | 2 | tak | jeszcze nie | — | 2026-12-24 | 2023-04, 2025-05 | Patient.info Professional, MSD Manual Professional Edition |
+| Ostry ucisk rdzenia | `ucisk_rdzenia` | Rdzeń i kręgosłup | 2 | tak | jeszcze nie | — | 2026-12-24 | 2025-03, 2026-05 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Glejaki | `glejak` | Guzy | 2 | tak | jeszcze nie | — | 2026-12-24 | 2026-07, 2026-11 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Przerzuty do mózgu | `przerzuty_mozgu` | Guzy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Oponiak | `oponiak` | Guzy | 2 | tak | jeszcze nie | — | 2026-12-24 | 2026-05, 2026-11 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Pierwotny chłoniak ośrodkowego układu nerwowego | `chloniak_oun` | Guzy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-05 | MSD Manual Professional Edition |
+| Gruczolak przysadki | `gruczolak_przysadki` | Guzy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-05 | MSD Manual Professional Edition |
+| Nerwiak przedsionkowy (osłoniak) | `nerwiak_przedsionkowy` | Guzy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-07 | MSD Manual Professional Edition |
+| Wstrząśnienie mózgu | `wstrzasnienie_mozgu` | Urazy | 2 | tak | jeszcze nie | — | 2026-12-24 | 2026-10, 2026-11 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Stłuczenie mózgu | `stluczenie_mozgu` | Urazy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Krwiak nadtwardówkowy | `krwiak_nadtwardowkowy` | Urazy | 2 | tak | jeszcze nie | — | 2026-12-24 | 2023-04, 2026-11 | Patient.info Professional, MSD Manual Professional Edition |
+| Ostry krwiak podtwardówkowy | `ostry_krwiak_podtwardowkowy` | Urazy | 2 | tak | jeszcze nie | — | 2026-12-24 | 2025-01, 2026-11 | Patient.info Professional, MSD Manual Professional Edition |
+| Przewlekły krwiak podtwardówkowy | `przewlekly_krwiak_podtwardowkowy` | Urazy | 2 | tak | jeszcze nie | — | 2026-12-24 | 2025-01, 2026-11 | Patient.info Professional, MSD Manual Professional Edition |
+| Rozlany uraz aksonalny | `dai` | Urazy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Hipoglikemia | `hipoglikemia` | Metaboliczne i toksyczne | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-12 | MSD Manual Professional Edition |
+| Hiponatremia | `hiponatremia` | Metaboliczne i toksyczne | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Zespół osmotycznej demielinizacji | `demielinizacja_osmotyczna` | Metaboliczne i toksyczne | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Encefalopatia wątrobowa | `encefalopatia_watrobowa` | Metaboliczne i toksyczne | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-08 | MSD Manual Professional Edition |
+| Niedobór witaminy B12 (zwyrodnienie sznurowe rdzenia) | `niedobor_b12` | Metaboliczne i toksyczne | 2 | tak | jeszcze nie | — | 2026-12-24 | 2026-06, 2025-03 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Zatrucie metanolem | `metanol` | Metaboliczne i toksyczne | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-04 | MSD Manual Professional Edition |
+| Zatrucie ołowiem | `olow` | Metaboliczne i toksyczne | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-04 | MSD Manual Professional Edition |
+| Upojenie alkoholowe | `upojenie_alkoholowe` | Naśladowcy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Alkoholowy zespół abstynencyjny i majaczenie drżenne | `odstawienie_alkoholu` | Metaboliczne i toksyczne | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Przełom cholinergiczny | `kryza_cholinergiczna` | Metaboliczne i toksyczne | 2 | tak | jeszcze nie | — | 2026-12-24 | 2025-04, 2026-05 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Czynnościowe zaburzenia neurologiczne | `zaburzenia_czynnosciowe` | Naśladowcy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-06 | MSD Manual Professional Edition |
+| Pierwotna psychoza (schizofrenia) | `psychoza` | Naśladowcy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-01 | MSD Manual Professional Edition |
+| Łagodne położeniowe zawroty głowy (BPPV) | `bppv` | Naśladowcy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-10 | MSD Manual Professional Edition |
 
 ## Źródła
 
@@ -326,6 +363,7 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 
 **Choroba Parkinsona**
 - [Parkinson Disease](https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease), MSD Manual Professional Edition, akt. 2026-10, dostęp 2026-12-24
+- [Secondary and Atypical Parkinsonism](https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/secondary-and-atypical-parkinsonism), MSD Manual Professional Edition, akt. 2026-03, dostęp 2026-12-24
 
 **Postępujące porażenie nadjądrowe (PSP)**
 - [Progressive Supranuclear Palsy (PSP)](https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/progressive-supranuclear-palsy-psp), MSD Manual Professional Edition, akt. 2026-03, dostęp 2026-12-24
@@ -344,6 +382,129 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 
 **Drżenie samoistne**
 - [Tremor](https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/tremor), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Przewlekła zapalna polineuropatia demielinizacyjna (CIDP)**
+- [Chronic Inflammatory Demyelinating Polyneuropathy (CIDP)](https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/chronic-inflammatory-demyelinating-polyneuropathy-cidp), MSD Manual Professional Edition, akt. 2026-10, dostęp 2026-12-24
+
+**Zespół Lamberta-Eatona**
+- [Disorders of Neuromuscular Transmission](https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/disorders-of-neuromuscular-transmission), MSD Manual Professional Edition, akt. 2026-05, dostęp 2026-12-24
+
+**Zapalenia mięśni (idiopatyczne miopatie zapalne)**
+- [Idiopathic Inflammatory Myopathies](https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/idiopathic-inflammatory-myopathies), MSD Manual Professional Edition, akt. 2026-04, dostęp 2026-12-24
+
+**Dystrofia miotoniczna**
+- [Myotonic Dystrophy](https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/myotonic-dystrophy), MSD Manual Professional Edition, akt. 2024-01, dostęp 2026-12-24
+
+**Zespół cieśni nadgarstka**
+- [Carpal Tunnel Syndrome](https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome), MSD Manual Professional Edition, akt. 2025-09, dostęp 2026-12-24
+
+**Porażenie Bella**
+- [Facial Nerve Palsy](https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy), MSD Manual Professional Edition, akt. 2025-09, dostęp 2026-12-24
+
+**Neuropatia nerwu strzałkowego (opadająca stopa)**
+- [Mononeuropathies](https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/mononeuropathies), MSD Manual Professional Edition, akt. 2026-07, dostęp 2026-12-24
+- [Lumbosacral Radiculopathy](https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbosacral-radiculopathy), MSD Manual Professional Edition, akt. 2026-10, dostęp 2026-12-24
+
+**Mielopatia szyjna**
+- [Cervical Spondylosis and Spondylotic Cervical Myelopathy](https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy), MSD Manual Professional Edition, akt. 2025-03, dostęp 2026-12-24
+
+**Stenoza kanału lędźwiowego**
+- [Lumbar Spinal Stenosis](https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-spinal-stenosis), MSD Manual Professional Edition, akt. 2026-10, dostęp 2026-12-24
+
+**Jamistość rdzenia**
+- [Syrinx of the Spinal Cord or Brain Stem](https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/syrinx-of-the-spinal-cord-or-brain-stem), MSD Manual Professional Edition, akt. 2025-03, dostęp 2026-12-24
+- [Craniocervical Junction Abnormalities](https://www.msdmanuals.com/professional/neurologic-disorders/craniocervical-junction-abnormalities/craniocervical-junction-abnormalities), MSD Manual Professional Edition, akt. 2025-05, dostęp 2026-12-24
+
+**Malformacja Chiariego**
+- [pi_chi](https://patient.info/doctor/neurology/chiari-malformations), Patient.info Professional, akt. 2023-04, dostęp 2026-12-24
+- [Craniocervical Junction Abnormalities](https://www.msdmanuals.com/professional/neurologic-disorders/craniocervical-junction-abnormalities/craniocervical-junction-abnormalities), MSD Manual Professional Edition, akt. 2025-05, dostęp 2026-12-24
+
+**Ostry ucisk rdzenia**
+- [Spinal Cord Compression](https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/spinal-cord-compression), MSD Manual Professional Edition, akt. 2025-03, dostęp 2026-12-24
+- [Spinal Tumors](https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/spinal-tumors), MSD Manual Professional Edition, akt. 2026-05, dostęp 2026-12-24
+
+**Glejaki**
+- [Gliomas](https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/gliomas), MSD Manual Professional Edition, akt. 2026-07, dostęp 2026-12-24
+- [Overview of Central Nervous System Tumors](https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/overview-of-central-nervous-system-tumors), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Przerzuty do mózgu**
+- [Overview of Central Nervous System Tumors](https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/overview-of-central-nervous-system-tumors), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Oponiak**
+- [Meningiomas](https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/meningiomas), MSD Manual Professional Edition, akt. 2026-05, dostęp 2026-12-24
+- [Overview of Central Nervous System Tumors](https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/overview-of-central-nervous-system-tumors), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Pierwotny chłoniak ośrodkowego układu nerwowego**
+- [Primary Brain Lymphomas](https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/primary-brain-lymphomas), MSD Manual Professional Edition, akt. 2026-05, dostęp 2026-12-24
+
+**Gruczolak przysadki**
+- [Pituitary Tumors](https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/pituitary-tumors), MSD Manual Professional Edition, akt. 2026-05, dostęp 2026-12-24
+
+**Nerwiak przedsionkowy (osłoniak)**
+- [Vestibular Schwannoma](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/vestibular-schwannoma), MSD Manual Professional Edition, akt. 2026-07, dostęp 2026-12-24
+
+**Wstrząśnienie mózgu**
+- [Sports-Related Concussion (SRC)](https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/sports-related-concussion-src), MSD Manual Professional Edition, akt. 2026-10, dostęp 2026-12-24
+- [Traumatic Brain Injury (TBI)](https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Stłuczenie mózgu**
+- [Traumatic Brain Injury (TBI)](https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Krwiak nadtwardówkowy**
+- [pi_edh](https://patient.info/doctor/neurology/extradural-haematoma-pro), Patient.info Professional, akt. 2023-04, dostęp 2026-12-24
+- [Traumatic Brain Injury (TBI)](https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Ostry krwiak podtwardówkowy**
+- [pi_sdh](https://patient.info/doctor/neurology/subdural-haematoma-pro), Patient.info Professional, akt. 2025-01, dostęp 2026-12-24
+- [Traumatic Brain Injury (TBI)](https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Przewlekły krwiak podtwardówkowy**
+- [pi_sdh](https://patient.info/doctor/neurology/subdural-haematoma-pro), Patient.info Professional, akt. 2025-01, dostęp 2026-12-24
+- [Traumatic Brain Injury (TBI)](https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Rozlany uraz aksonalny**
+- [Traumatic Brain Injury (TBI)](https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Hipoglikemia**
+- [Hypoglycemia](https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia), MSD Manual Professional Edition, akt. 2025-12, dostęp 2026-12-24
+
+**Hiponatremia**
+- [Hyponatremia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Zespół osmotycznej demielinizacji**
+- [Hyponatremia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Encefalopatia wątrobowa**
+- [Portosystemic Encephalopathy](https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portosystemic-encephalopathy), MSD Manual Professional Edition, akt. 2025-08, dostęp 2026-12-24
+
+**Niedobór witaminy B12 (zwyrodnienie sznurowe rdzenia)**
+- [Vitamin B12 Deficiency](https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency), MSD Manual Professional Edition, akt. 2026-06, dostęp 2026-12-24
+- [Subacute Combined Degeneration](https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/subacute-combined-degeneration), MSD Manual Professional Edition, akt. 2025-03, dostęp 2026-12-24
+
+**Zatrucie metanolem**
+- [Symptoms and Treatment of Specific Poisons](https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/symptoms-and-treatment-of-specific-poisons), MSD Manual Professional Edition, akt. 2025-04, dostęp 2026-12-24
+
+**Zatrucie ołowiem**
+- [Lead Poisoning](https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/lead-poisoning), MSD Manual Professional Edition, akt. 2025-04, dostęp 2026-12-24
+
+**Upojenie alkoholowe**
+- [Alcohol Toxicity and Withdrawal](https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/alcohol-toxicity-and-withdrawal), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Alkoholowy zespół abstynencyjny i majaczenie drżenne**
+- [Alcohol Toxicity and Withdrawal](https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/alcohol-toxicity-and-withdrawal), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Przełom cholinergiczny**
+- [Organophosphate Poisoning and Carbamate Poisoning](https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/organophosphate-poisoning-and-carbamate-poisoning), MSD Manual Professional Edition, akt. 2025-04, dostęp 2026-12-24
+- [Disorders of Neuromuscular Transmission](https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/disorders-of-neuromuscular-transmission), MSD Manual Professional Edition, akt. 2026-05, dostęp 2026-12-24
+
+**Czynnościowe zaburzenia neurologiczne**
+- [Functional Neurological Symptom Disorder](https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder), MSD Manual Professional Edition, akt. 2026-06, dostęp 2026-12-24
+
+**Pierwotna psychoza (schizofrenia)**
+- [Schizophrenia](https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia), MSD Manual Professional Edition, akt. 2026-01, dostęp 2026-12-24
+
+**Łagodne położeniowe zawroty głowy (BPPV)**
+- [Benign Paroxysmal Positional Vertigo](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo), MSD Manual Professional Edition, akt. 2025-10, dostęp 2026-12-24
 
 ## Wynik sprawdzenia
 
