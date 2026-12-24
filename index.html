@@ -2124,7 +2124,7 @@ function popupSpiro(){const o=BED('odd');if(!coop())return noCo('pojemności ży
 function popupUSG(){const z=BED('pech').zaleg;let px=92,py=70,g=0,on=0,t=0,dn=0,scr=null;
  animBox('USG: PĘCHERZ PO ODDANIU MOCZU','Złap głowicę i przyłóż ją do podbrzusza. Przytrzymaj, aż obraz się ustali.','Płyn w USG jest czarny. Pytanie brzmi: ile moczu zostało?',[],200,120,'grab',(c,dt,st)=>{t+=dt;img(c,'exam_usg');
   /* maska ekranu aparatu: czarne piksele grafiki w obszarze monitora; obraz USG rysujemy tylko na nich */
-  if(!scr){const d=c.getImageData(136,20,48,42).data;let n=0;scr=new Uint8Array(48*42);for(let i=0;i<scr.length;i++){scr[i]=d[i*4]<16&&d[i*4+1]<16&&d[i*4+2]<24?1:0;n+=scr[i]}if(n<300)scr=null}
+  if(!scr)try{const d=c.getImageData(136,20,48,42).data;let n=0;scr=new Uint8Array(48*42);for(let i=0;i<scr.length;i++){scr[i]=d[i*4]<16&&d[i*4+1]<16&&d[i*4+2]<24?1:0;n+=scr[i]}if(n<300)scr=null}catch(e){scr=new Uint8Array(48*42).fill(1)/* gra z dysku (file://): przeglądarka blokuje odczyt pikseli, zostaje sam wycinek */}
   const at=Math.hypot(px-34,py-62)<17;on=at&&(g||on>0)?on+dt:0;
   if(at){const cx=160,cy=42,rx=z?14:5,ry=z?9:3;for(let y=26;y<56;y++)for(let x=140;x<180;x++){if(Math.abs(x-cx)>2+(y-26)*.6)continue;if(scr&&!scr[(y-20)*48+(x-136)])continue;const e=((x-cx)/rx)**2+((y-cy)/ry)**2,h=(x*73+y*151+Math.floor(t*8)*37)%97;pr(c,e<1?BK.ink:e<1.35?BK.gy3:h<30?BK.gy:h<55?BK.dk:h<62?BK.gy2:BK.bg,x,y,1,1)}}else ptxt(c,'brak',154,44,BK.gy2);
   img(c,'icon_usprobe',px-8,py-28);
