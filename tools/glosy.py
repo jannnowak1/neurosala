@@ -55,6 +55,7 @@ def kwestie(obs):
     o += [('zespol', 'anest', t, '') for t in re.findall(r"ANS\('([^']+)'\)", src)]
     o += [('zespol', 'nurse', f'Stop! Planowana strona jest {a}, a pole przygotowane po {b}.', '')
           for a, b in (('lewa', 'prawej'), ('prawa', 'lewej'))]
+    o += [('oph', k, t, 'przeblysk' if k == 'kruk' else '') for k, t in re.findall(r"larMow\('(\w+)','([^']+)'\)", src)]
     slowa = re.findall(r"^\s*words:\{([^}]*)\}", src, re.M)
     if len(slowa) != len(obs['klasyczne']):
         raise SystemExit('Liczba przypadków klasycznych nie zgadza się z obsadą')
