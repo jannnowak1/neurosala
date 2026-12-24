@@ -72,6 +72,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
       <h1>Ty trzymasz skalpel</h1>
       <p>Szpital Uniwersytecki w Nowej Woli, nocny dyżur na neurochirurgii. Zbadaj pacjenta, obejrzyj klisze, zdecyduj i operuj. Sam wybierasz narzędzia z tacki, sam tniesz i wiercisz, a pacjent na stole żyje w czasie rzeczywistym.</p>
       <p class="mut">Utknąłeś? W każdej chwili możesz przypomnieć sobie wykład profesora Krajewskiego albo zajrzeć do encyklopedii.</p>
+      <div id="gCont"></div>
       <div class="lbl">POZIOM TRUDNOŚCI</div>
       <div class="diffs" id="diffs"></div>
       <div class="lbl">PRZYPADKI</div>
@@ -122,7 +123,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .topt{display:flex;flex-direction:column;gap:5px;margin:6px 0}.topt .btn{text-align:left;margin:0}.topt .btn.done{color:var(--mut)}
 .cbtn .mut,.mstep .mut{color:#2e2e4e}.mstep.done .mut{color:#14142a}.kmet .mrow{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.mstep{display:flex;gap:6px;align-items:center;text-align:left;min-height:52px}.mstep img,.mstep canvas,.kcard img,.hmini,.cbtn canvas,.tstep img{image-rendering:pixelated}.mstep.done{border-color:var(--gr)}.pilbox{display:inline-block;width:24px;height:24px;border:2px solid #000}
 .nmap{display:grid;grid-template-columns:300px 1fr;gap:10px;align-items:start}.nmap canvas{width:300px;height:400px;image-rendering:pixelated;cursor:crosshair;border:2px solid #2e3e5e}.nleg{display:flex;flex-direction:column;gap:3px}.nleg .btn{text-align:left;min-height:28px;font-size:15px}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px}.cbtn{display:flex;gap:8px;align-items:center;text-align:left;min-height:56px}.cbtn canvas{width:64px;height:64px;border:2px solid #000}.mstep canvas{width:32px;height:32px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px}.cbtn{display:flex;gap:8px;align-items:center;text-align:left;min-height:56px}.gcont{border-left:6px solid #1d8a3a}.gcont .num{color:var(--gr)}.cbtn canvas{width:64px;height:64px;border:2px solid #000}.mstep canvas{width:32px;height:32px}
 .kfil{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px}.kfil .btn{min-height:28px;font-size:14px;padding:0 6px}.kfil .btn.on{background:var(--ye);color:#14142a}.kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px;max-height:52vh;overflow:auto}.kcard{display:flex;gap:6px;align-items:center;text-align:left;background:#fff3b0;color:#14142a;border:2px solid #14142a;box-shadow:3px 3px 0 rgba(0,0,0,.45);padding:4px;font:16px/1.1 var(--vt);cursor:pointer}.kcard .mut{color:#585878}.kcard.off{opacity:.4}.kcard.on{background:#c8f0c8}.kcard:hover:not([disabled]){transform:translate(-1px,-1px);box-shadow:4px 4px 0 rgba(0,0,0,.5)}.hmini{vertical-align:middle;margin-right:4px}
 .evc.glow,.btn.glow{outline:3px solid #ffd800;animation:gl 0.8s steps(2) infinite}@keyframes gl{50%{outline-color:#ff8a20}}.lvlt{border:2px solid var(--ye);padding:6px}
 .tsteps{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:6px 0}.tstep{display:flex;flex-direction:column;align-items:center;background:#0e1626;border:2px solid #2e3e5e;padding:4px;min-width:80px;font-size:15px}.tstep.cur{border-color:var(--ye);animation:gl .8s steps(2) infinite}.tarr{color:var(--cy)}@media(max-width:700px){.nmap{grid-template-columns:1fr}.kmet .mrow{grid-template-columns:1fr}}
@@ -625,6 +626,29 @@ function newGame(cid){cid=cid||'edh';BCTX=null;const d=DIFF[diff],c=CASES[cid];
  tool=null;lbSlice=2;lbBone=false;log(`Przyjęcie: ${c.pat.name}, ${c.pat.age} ${lat(c.pat.age)}`);screen='game';$('main').innerHTML='';if(c.startOR){goOR();return}render();scrollTo(0,0)}
 function newOR(){return{anes:0,abx:0,to:0,prep:0,scrub:0,gloves:0,pos:null,checked:0,mark:null,path:[],cut:[],cutDone:0,bleed:[],holes:[],locked:0,sel:-1,edges:[],ret:0,free:0,boneOff:0,clots:[],evac:0,mma:null,tacks:[],boneBack:0,plates:[],close:[],closed:0,blood:0,loss:0,fluidT:0,dura:0,mono:0,off:0,cov:1,lowT:0}}
 function log(x,k){s.log.unshift({t:s.t,x,k:k||''});if(k==='bad')SND.play('bad');else if(k==='ok')SND.play('ok',0,250)}
+/* ---------- zapis partii: jedna na przypadek, sama w trakcie gry (localStorage, klucz neurosalaGry) ---------- */
+const GKEY='neurosalaGry';let gLast='',gBad=false;
+const gAll=()=>{try{return JSON.parse(localStorage.getItem(GKEY))||{}}catch(e){return{}}};
+const gPut=a=>{try{localStorage.setItem(GKEY,JSON.stringify(a));gBad=false}catch(e){gBad=true}};
+const gKey=()=>screen==='game'&&s?(s.kret?'d:'+s.kret:'c:'+s.cid):screen==='kruk'&&K?(K.P?'d:'+K.cid:'cw'):null;
+function autosave(){const k=gKey();if(!k)return;const kr=screen==='kruk',end=!kr&&s.scene==='end';
+ const over=kr?K.done&&K.done.stage==='epilog':end&&!s.kret&&!(s.dead&&s.snap&&s.undos>0),touched=kr?K.min>0||K.hyps.length||K.lok||K.done:s.kret||s.t>0||s.log.length>1;
+ if(over){gDrop(k);return}if(!touched)return;
+ const g={screen,diff:kr?K.diff||diff:s.diff,s:kr?null:s,K:kr||s.kret?{...K,P:null}:null},j=k+JSON.stringify(g);if(j===gLast)return;gLast=j;const a=gAll();a[k]={...g,at:Date.now()};gPut(a)}
+function gDrop(k){const a=gAll();if(a[k]){delete a[k];gPut(a)}gLast=''}
+const gOk=(k,g)=>g&&(g.screen==='kruk'||g.s&&CASES[g.s.cid])&&(k[0]!=='d'||g.K&&PD[k.slice(2)]);
+const gList=()=>Object.entries(gAll()).filter(([k,g])=>gOk(k,g)).sort((a,b)=>b[1].at-a[1].at);
+function gName(k,g){return k==='cw'?'Gabinet doc. Kruka: ćwiczenie':k[0]==='d'?PD[k.slice(2)].tytul:CASES[g.s.cid].n}
+function gWhere(g){const w=g.screen==='kruk'?(g.K.done?'leczenie':`śledztwo, dzień ${g.K.day}, dowodów: ${g.K.box.length+Object.keys(g.K.pins||{}).length}`):{er:'izba przyjęć',or:'sala operacyjna',icu:'sala nadzoru',end:'koniec, można cofnąć błąd'}[g.s.scene];
+ const d=new Date(g.at),n=new Date(),h=d.toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit'});return `${w} · ${DIFF[g.diff].n} · ${d.toDateString()===n.toDateString()?'dziś':d.toLocaleDateString('pl-PL')} ${h}`}
+function gResume(k){const g=gAll()[k];if(!gOk(k,g))return;VOICE.stop();closeM();BCTX=null;tool=null;lbSlice=2;lbBone=false;gLast='';diff=g.diff;
+ if(g.K){K=g.K;K.P=k[0]==='d'?PD[K.cid]:undefined}if(g.s)s=g.s;screen=g.screen;$('main').innerHTML='';
+ if(screen==='game'&&s.or){T=PR().T;if(s.scene==='or'&&s.or.closed)s.scene='icu'}render();scrollTo(0,0)}
+function goMenu(){autosave();VOICE.stop();closeM();BCTX=null;screen='menu';render();scrollTo(0,0)}
+function gAsk(k,fresh){const g=gAll()[k];if(!gOk(k,g)){fresh();return}
+ $('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>PARTIA W TOKU</span><span>${gName(k,g)}</span></div><div class="pb"><p>Ten przypadek jest już zaczęty: ${gWhere(g)}.</p><p class="mut">Zaczęcie od nowa kasuje tę partię. Rekordy zostają.</p><div class="row"><button class="btn" id="gX">Anuluj</button><button class="btn" id="gN">Zacznij od nowa</button><button class="btn pri" id="gC">Kontynuuj</button></div></div>`;openM();$('gC').focus();
+ $('gC').onclick=()=>gResume(k);$('gX').onclick=()=>{closeM();render()};$('gN').onclick=()=>{closeM();gDrop(k);fresh()}}
+setInterval(autosave,2000);addEventListener('pagehide',autosave);document.addEventListener('visibilitychange',()=>{if(document.hidden)autosave()});
 function snapshot(){const x=JSON.parse(JSON.stringify(s));x.snap=null;s.snap=x}
 function mistake(text,harm,label){snapshot();s.mistakes++;s.harm+=harm||0;if(text&&!s.lessons.includes(text))s.lessons.push(text);if(label)log(label,'bad');if(text)s.mentor=text;checkDeath()}
 function advance(m){const cs=C();s.t+=m;if(cs.tick)cs.tick(m);if(!s.flags.evac&&cs.det){s.gcsF=Math.max(3,s.gcsF-m*.035*D().det*cs.det*(s.flags.mann?.6:1));s.minGcs=Math.min(s.minGcs,s.gcsF);
@@ -2288,9 +2312,10 @@ function render(){$('menu').hidden=screen!=='menu';$('game').hidden=screen!=='ga
  if(screen==='menu'){renderMenu();return}
  if(screen==='kruk'){renderKruk();return}
  if(s.scene==='er')renderER();else if(s.scene==='or')renderOR();else if(s.scene==='icu')renderICU();else renderEnd();if(s.scene==='end')mentorCard();vitals();sideUI()}
-function renderMenu(){sceneCv('heroArt',ok('scene_title')?'scene_title':'scene_hall');if($('kcases'))$('kcases').innerHTML=kLevels().map(([lv,n,L,open])=>`<div class="lvh lbl">POZIOM ${lv}: ${n}${open?'':' <span class="mut">(zalecane po ukończeniu poziomu '+(lv-1)+')</span>'}</div>`+L.map((P)=>`<button class="btn case" data-kcase="${P.id}"${open?'':' style="opacity:.6"'}><span class="num">D${Object.keys(window.PRZYPADKI_D).indexOf(P.id)+1}</span><span><b>${P.tytul}</b><span>${P.sub||'przypadek detektywistyczny'}</span></span><em>${(save.kd||{})[P.id]!=null?'rekord: '+save.kd[P.id]+' pkt':'nowy'}</em></button>`).join('')).join('');if($('kBest'))$('kBest').textContent=save.kruk?'rekord: '+save.kruk+' pkt':'nowy';$('diffs').innerHTML=Object.entries(DIFF).map(([k,d])=>`<button class="btn diff" data-diff="${k}" aria-pressed="${k===diff}"><b>${d.n}</b><span>${d.d}</span></button>`).join('');
+function renderMenu(){const GA=gList(),inG=k=>GA.some(x=>x[0]===k);$('gCont').innerHTML=(gBad?'<p class="warn">Przeglądarka nie pozwala zapisać partii (tryb prywatny albo brak miejsca).</p>':'')+(GA.length?`<div class="lbl">KONTYNUUJ</div>`+GA.slice(0,3).map(([k,g])=>`<button class="btn case gcont" data-gres="${k}"><span class="num">▶</span><span><b>${gName(k,g)}</b><span>${gWhere(g)}</span></span><em>graj dalej</em></button>`).join('')+(GA.length>3?`<p class="mut">Zaczętych przypadków: ${GA.length}. Pozostałe mają na liście napis „w toku”.</p>`:''):'');
+ sceneCv('heroArt',ok('scene_title')?'scene_title':'scene_hall');if($('kcases'))$('kcases').innerHTML=kLevels().map(([lv,n,L,open])=>`<div class="lvh lbl">POZIOM ${lv}: ${n}${open?'':' <span class="mut">(zalecane po ukończeniu poziomu '+(lv-1)+')</span>'}</div>`+L.map((P)=>`<button class="btn case" data-kcase="${P.id}"${open?'':' style="opacity:.6"'}><span class="num">D${Object.keys(window.PRZYPADKI_D).indexOf(P.id)+1}</span><span><b>${P.tytul}</b><span>${P.sub||'przypadek detektywistyczny'}</span></span><em>${(save.kd||{})[P.id]!=null?(inG('d:'+P.id)?'w toku · ':'')+'rekord: '+save.kd[P.id]+' pkt':inG('d:'+P.id)?'w toku':'nowy'}</em></button>`).join('')).join('');if($('kBest'))$('kBest').textContent=save.kruk?(inG('cw')?'w toku · ':'')+'rekord: '+save.kruk+' pkt':inG('cw')?'w toku':'nowy';$('diffs').innerHTML=Object.entries(DIFF).map(([k,d])=>`<button class="btn diff" data-diff="${k}" aria-pressed="${k===diff}"><b>${d.n}</b><span>${d.d}</span></button>`).join('');
  const B=save.best,bst=k=>typeof B==='object'&&B?B[k]:k==='edh'?B:null;
- $('cases').innerHTML=Object.entries(CASES).filter(([k,c])=>!c.hidden).map(([k,c],i)=>`<button class="btn case" data-case="${k}"><span class="num">${i+1}</span><span><b>${c.n}</b><span>${c.sub}</span></span><em>${bst(k)!=null?'rekord: '+bst(k)+' pkt':'nowy'}</em></button>`).join('')+CASE_SOON.map((c,i)=>`<button class="btn case" disabled><span class="num">${Object.keys(CASES).length+i+1}</span><span><b>${c[0]}</b><span>w przygotowaniu: ${c[1]}</span></span><em></em></button>`).join('');}
+ $('cases').innerHTML=Object.entries(CASES).filter(([k,c])=>!c.hidden).map(([k,c],i)=>`<button class="btn case" data-case="${k}"><span class="num">${i+1}</span><span><b>${c.n}</b><span>${c.sub}</span></span><em>${bst(k)!=null?(inG('c:'+k)?'w toku · ':'')+'rekord: '+bst(k)+' pkt':inG('c:'+k)?'w toku':'nowy'}</em></button>`).join('')+CASE_SOON.map((c,i)=>`<button class="btn case" disabled><span class="num">${Object.keys(CASES).length+i+1}</span><span><b>${c[0]}</b><span>w przygotowaniu: ${c[1]}</span></span><em></em></button>`).join('');}
 
 /* ======================= TRYB DETEKTYWA: GABINET KRUKA (etap 13) ======================= */
 /* Tablica różnicowa: hipotezy (choroby z bazy), dowody przeciągane pod hipotezę (za / przeciw), skreślanie,
@@ -2506,7 +2531,7 @@ function kInit(){const el=$('kruk');
   if(!b){const z=t.closest('[data-dz]');if(z&&K.sel){kDropAt(K.sel,z);renderKruk()}return}
   if(d.khs){kStrike(d.khs);renderKruk();return}if(d.khd){kDelHyp(d.khd);renderKruk();return}if(d.khf){kFinal(d.khf);return}
   if(d.kprop){kAddHyp(d.kprop);if(d.kprop===K.dz)K.help=true;renderKruk();return}
-  if(b.id==='kTreat'){kTreat();return}if(d.kbed){kBed();return}if(d.kord){kOrder(d.kord);return}if(b.id==='kAdd'){kAddHyp($('kHyp').value);renderKruk();return}if(b.id==='kBrief'){kBrief();return}if(b.id==='kTut'){kTut();return}if(b.id==='kKart'){kKart();return}if(d.kbaza){kBaza(d.kbaza);return}if(d.kflash){kFlash();return}if(d.klok){if(!b.disabled)kLok(d.klok);return}if(b.id==='kTip'){K.tips=(K.tips||0)+1;K.tipAt=K.min;SND.play('pick');render();return}if(d.ktalk){kTalk(d.ktalk);return}if(d.kvisit){kVisit(+d.kvisit);return}if(d.kzbl){kZbliz();return}if(b.id==='kNew'){K.P?kruStart(K.cid):kruNew();return}if(b.id==='kMenu'){screen='menu';BCTX=null;render()}});
+  if(b.id==='kTreat'){kTreat();return}if(d.kbed){kBed();return}if(d.kord){kOrder(d.kord);return}if(b.id==='kAdd'){kAddHyp($('kHyp').value);renderKruk();return}if(b.id==='kBrief'){kBrief();return}if(b.id==='kTut'){kTut();return}if(b.id==='kKart'){kKart();return}if(d.kbaza){kBaza(d.kbaza);return}if(d.kflash){kFlash();return}if(d.klok){if(!b.disabled)kLok(d.klok);return}if(b.id==='kTip'){K.tips=(K.tips||0)+1;K.tipAt=K.min;SND.play('pick');render();return}if(d.ktalk){kTalk(d.ktalk);return}if(d.kvisit){kVisit(+d.kvisit);return}if(d.kzbl){kZbliz();return}if(b.id==='kNew'){autosave();const P=K.P,c=K.cid;gAsk(gKey(),()=>P?kruStart(c):kruNew());return}if(b.id==='kMenu'){goMenu()}});
  el.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-dz]')&&K&&K.sel){e.preventDefault();kDropAt(K.sel,e.target);renderKruk()}});
  el.addEventListener('pointerdown',e=>{const b=e.target.closest('.evc');if(!b||!K)return;kDrag={id:b.dataset.ev,x:e.clientX,y:e.clientY,moved:false,g:null,src:b}});
  addEventListener('pointermove',e=>{if(!kDrag)return;if(!kDrag.moved&&Math.hypot(e.clientX-kDrag.x,e.clientY-kDrag.y)>6){kDrag.moved=true;const g=kDrag.src.cloneNode(true);g.className='evc ghost';document.body.appendChild(g);kDrag.g=g;kDrag.src.style.opacity=.35}
@@ -2559,15 +2584,16 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,[data-reg
  if(b.id==='bSnd'){const v=SND.toggle();b.textContent='Dźwięk: '+(v?'wł.':'wył.');b.setAttribute('aria-pressed',v);if(v)SND.play('pick');else VOICE.stop();return}
  if(d.tool||d.ert)SND.play('pick');else if(b.tagName==='BUTTON')SND.play('click');
  if(d.diff){diff=d.diff;renderMenu();return}
- if(d.case){newGame(d.case);return}
+ if(d.gres){gResume(d.gres);return}
+ if(d.case){gAsk('c:'+d.case,()=>newGame(d.case));return}
  if(d.enc){encI=+d.enc;enc();return}
  if(d.encn){encI=ENC.findIndex(x=>x[1]===d.encn);encQ='';enc();return}
  if(d.lec){lecture(d.lec,0);return}
  if(b.id==='bEnc'||b.id==='bEnc2'){enc();return}
  if(b.id==='bLec'){lecList();return}
- if(b.id==='bMenu'){screen='menu';closeM();render();return}
- if(b.id==='bKruk'){kruNew();return}
- if(d.kcase){kruStart(d.kcase);return}
+ if(b.id==='bMenu'){goMenu();return}
+ if(b.id==='bKruk'){gAsk('cw',()=>kruNew());return}
+ if(d.kcase){gAsk('d:'+d.kcase,()=>kruStart(d.kcase));return}
  if(!s)return;
  if(b.id==='bRecall'){lecture(lecFor()||'gcs',0,true);return}if(b.id==='bTools'){toolLec();return}
  if(d.reg){erAct(d.reg);return}
@@ -2580,7 +2606,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,[data-reg
  if(b.id==='bUndo'||d.x==='undo'){if(!s.snap||s.undos<=0)return;const u=D().undos<99?s.undos-1:s.undos,lec=s.lectures;s=s.snap;s.undos=u;s.lectures=lec;s.dead=false;s.mentor='Cofamy. Pomyśl jeszcze raz.';log('Cofnięto ostatni błąd');$('main').innerHTML='';render();return}
  if(d.x==='kret'){VOICE.stop();screen='kruk';BCTX=null;render();scrollTo(0,0);return}
  if(d.x==='retry'){diff=s.diff;$('main').innerHTML='';newGame(s.cid);return}
- if(d.x==='menu'){screen='menu';render()}});
+ if(d.x==='menu')goMenu()});
 $('modal').addEventListener('click',e=>{if(e.target.id==='modal'){closeM();if((s&&screen==='game')||screen==='kruk')render()}});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('modal').hidden){closeM();if((s&&screen==='game')||screen==='kruk')render()}});
 addEventListener('pointerup',fUp);
