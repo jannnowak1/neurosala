@@ -81,8 +81,11 @@ for name, raw, src, note in (
         ("scene_coffee", "rd_coffee_v0", "seed 17103 (wariant 0)", "Korytarz z automatem, tło przerwy na kawę."),
         ("scene_emg", "rd_emg_v0", "seed 17107 (wariant 0)", None),
         ("scene_mri", "rd_mri_v1", "seed 17109 (wariant 1)", None),
+        ("scene_office", "rd_office_v0", "seed 17102 (wariant 0)", "Pole tablicy: 124,18 do 196,56."),
+        ("scene_eeg", "rd_eeg_v0", "seed 17108 (wariant 0)", None),
         ("close_hands", "rd_hands_v1", "seed 17110 (wariant 1)", "Dłonie pana Jerzego, ślad: gruby sweter."),
         ("exam_chest", "rd_chest_v1", "seed 17115 (wariant 1)", "Tło popupSteth."),
+        ("or_tss", "rd_tss_v1", "seed 17113 (wariant 1)", "Przysadka 171,100; dno siodła 177,109; nozdrze 288,149."),
         ("or_mvd", "rd_mvd_v1", "seed 17114 (wariant 1)", "Okienko MIKROSKOP; tętnicę i łatkę rysuje gra, żeby tętniła.")):
     if (P / f"{raw}.png").exists():
         one(name, op(raw), src, note)

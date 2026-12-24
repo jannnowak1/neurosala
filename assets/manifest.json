@@ -1035,7 +1035,7 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17108 (wariant 0)"
   },
   "scene_office": {
    "file": "scene_office.png",
@@ -1044,7 +1044,8 @@
     120
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17102 (wariant 0)",
+   "notes": "Pole tablicy: 124,18 do 196,56."
   },
   "close_hands": {
    "file": "close_hands.png",
@@ -1278,6 +1279,16 @@
    "frames": 1,
    "source": "retrodiffusion rd_pro__default seed 17114 (wariant 1)",
    "notes": "Okienko MIKROSKOP; tętnicę i łatkę rysuje gra, żeby tętniła."
+  },
+  "or_tss": {
+   "file": "or_tss.png",
+   "size": [
+    320,
+    208
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17113 (wariant 1)",
+   "notes": "Przysadka 171,100; dno siodła 177,109; nozdrze 288,149."
   }
  }
 }
