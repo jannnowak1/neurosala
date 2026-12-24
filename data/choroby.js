@@ -479,6 +479,13 @@ window.CHOROBY = [
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -509,6 +516,22 @@ window.CHOROBY = [
       "brudz": 0
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "lp_bez_tk",
+    "b": "Punkcja lędźwiowa bez obrazu głowy",
+    "t": "Przy tarczy zastoinowej albo objawach ogniskowych najpierw TK lub MR: zmiana uciskająca mózg grozi wgłobieniem po nakłuciu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Blok serca",
+    "t": "Zapalenie mięśnia sercowego zdarza się u około 8% chorych, w ciągu tygodni od rumienia, i może dać blok przedsionkowo-komorowy, także całkowity.",
+    "rob": "EKG u każdego chorego z omdleniem. W całkowitym bloku czasowa stymulacja serca i antybiotyk dożylnie.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/spirochetes/lyme-disease"
    }
   ]
  },
@@ -620,7 +643,7 @@ window.CHOROBY = [
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2026-08",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/encephalitis",
-    "dostep": "2026-12-22"
+    "dostep": "2026-12-24"
    },
    {
     "tytul": "How to Assess Mental Status",
@@ -634,6 +657,20 @@ window.CHOROBY = [
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
     "dostep": "2026-12-24"
    }
   ],
@@ -669,6 +706,22 @@ window.CHOROBY = [
       "brudz": 1
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "lp_bez_tk",
+    "b": "Punkcja lędźwiowa bez obrazu głowy",
+    "t": "Przy tarczy zastoinowej albo objawach ogniskowych najpierw TK lub MR: zmiana uciskająca mózg grozi wgłobieniem po nakłuciu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Napad drgawkowy",
+    "t": "Zapaleniu mózgu często towarzyszą napady.",
+    "rob": "Rozluźnić ubranie, podłożyć coś miękkiego pod głowę, ułożyć na boku. Nic nie wkładać do ust.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders"
    }
   ]
  },
@@ -1349,6 +1402,13 @@ window.CHOROBY = [
     "aktualizacja": "2025-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/aphasia",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -1389,6 +1449,22 @@ window.CHOROBY = [
       "typ": "polowicze_P"
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "lp_bez_tk",
+    "b": "Punkcja lędźwiowa bez obrazu głowy",
+    "t": "Przy tarczy zastoinowej albo objawach ogniskowych najpierw TK lub MR: zmiana uciskająca mózg grozi wgłobieniem po nakłuciu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Obrzęk mózgu",
+    "t": "Zastój żylny podnosi ciśnienie śródczaszkowe; pogorszenie bywa szybkie.",
+    "rob": "Zabezpieczyć oddech, pilny obraz, neurochirurg. Bez punkcji, dopóki nie ma obrazu.",
+    "zrodlo": "https://patient.info/doctor/neurology/intracranial-venous-thrombosis"
    }
   ]
  },
@@ -2092,6 +2168,20 @@ window.CHOROBY = [
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -2146,6 +2236,22 @@ window.CHOROBY = [
       "zaleg": 1
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "lp_bez_tk",
+    "b": "Punkcja lędźwiowa bez obrazu głowy",
+    "t": "Przy tarczy zastoinowej albo objawach ogniskowych najpierw TK lub MR: zmiana uciskająca mózg grozi wgłobieniem po nakłuciu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Napad drgawkowy",
+    "t": "Napady są możliwe w porażeniu postępującym, także w pierwszej dobie leczenia (reakcja Jarischa-Herxheimera).",
+    "rob": "Ułożyć na boku, podłożyć coś miękkiego pod głowę, nic nie wkładać do ust. W pierwszej dobie po penicylinie nadzór.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders"
    }
   ]
  },
@@ -5168,6 +5274,20 @@ window.CHOROBY = [
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/helminthic-brain-infections",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -5179,6 +5299,38 @@ window.CHOROBY = [
      "typ": "eeg",
      "k": "ostre"
     }
+   },
+   {
+    "b": "rys",
+    "t": "Mała zmiana w korze wzrokowej między napadami nie psuje rysunku.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 47
+      },
+      "zg": {
+       "kolo": 0.2
+      },
+      "op": "Spirala płynna, zegar kompletny. Obok zegara dorysował małe oko i je przekreślił."
+     }
+    }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "przeciwpasozytniczy",
+    "b": "Lek przeciwpasożytniczy bez przygotowania",
+    "t": "Ginące larwy wywołują obrzęk mózgu. Steroid włącza się kilka dni wcześniej, a przy larwach w oku lub rdzeniu leku się nie podaje.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/cestodes-tapeworms/taenia-solium-pork-tapeworm-infection-and-cysticercosis"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Ostre wodogłowie",
+    "t": "Torbiel na drodze płynu mózgowo-rdzeniowego może zamknąć jego odpływ.",
+    "rob": "Neurochirurg, zabezpieczenie oddechu, pilny obraz i odbarczenie komór.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/helminthic-brain-infections"
    }
   ]
  },
@@ -12327,7 +12479,624 @@ window.CHOROBY = [
    }
   ],
   "przy_lozku": []
+ },
+ {
+  "id": "insulinoma",
+  "nazwa": "Insulinoma (guz trzustki wydzielający insulinę)",
+  "kategoria": "metaboliczne",
+  "grupa": "metaboliczne",
+  "skrot": "Rzadki guz komórek beta trzustki, który wydziela insulinę bez względu na poziom cukru. Na czczo daje niedocukrzenie: splątanie, zmianę zachowania, napady, utratę przytomności.",
+  "objawy": [
+   {
+    "id": "splatanie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "poty_drzenie",
+    "czestosc": "czesto",
+    "od": "godziny"
+   },
+   {
+    "id": "napady",
+    "czestosc": "czasem",
+    "od": "godziny"
+   },
+   {
+    "id": "spiaczka",
+    "czestosc": "rzadko",
+    "od": "godziny"
+   }
+  ],
+  "badania": {
+   "krew": "W czasie objawów: niska glukoza przy wysokiej insulinie, peptydzie C i proinsulinie. Trzeba wykluczyć podaną insulinę.",
+   "proba_glodowa": "48- lub 72-godzinna głodówka w szpitalu. Rozpoznaje triada Whipple’a: objawy na czczo, niska glukoza w czasie objawów, ustąpienie po cukrze.",
+   "obrazowanie": "Ultrasonografia endoskopowa ma ponad 90% czułości; można też użyć PET. TK okazuje się mało przydatna."
+  },
+  "slady": [
+   "napady tylko przed śniadaniem albo po opuszczonym posiłku",
+   "poprawa po soku lub cukierku",
+   "jedzenie w nocy"
+  ],
+  "mylona_z": [
+   "padaczka",
+   "zaburzenia_czynnosciowe",
+   "tia",
+   "psychoza",
+   "upojenie_alkoholowe"
+  ],
+  "pulapki": [
+   "w chwili badania cukier bywa prawidłowy",
+   "insulina podana z zewnątrz daje podobny obraz, ale peptyd C jest niski",
+   "objawy udają chorobę psychiczną albo neurologiczną"
+  ],
+  "leczenie": {
+   "dobre": [
+    "operacja: wyłuszczenie guzka lub usunięcie części trzustki",
+    "diazoksyd, czasem oktreotyd, gdy hipoglikemia się utrzymuje"
+   ],
+   "zle": [
+    "kolejne leki przeciwpadaczkowe bez zmierzenia glukozy w napadzie"
+   ]
+  },
+  "przebieg": "Około 80% guzów jest pojedynczych, a tylko około 10% złośliwych. Operacja leczy mniej więcej dziewięciu na dziesięciu chorych.",
+  "ciekawostka": "Podczas głodówki objawy pojawiają się w ciągu 48 godzin u 98% chorych, a u większości już w pierwszej dobie.",
+  "zrodla": [
+   {
+    "tytul": "Insulinoma (B.M. Evers)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-05",
+    "url": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/insulinoma",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Hypoglycemia",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "glod_bez_nadzoru",
+    "b": "Głodówka bez nadzoru",
+    "t": "Próbę głodową robi się w szpitalu, z pomiarami glukozy: objawy pojawiają się u niemal wszystkich chorych i mogą być ciężkie.",
+    "zrodlo": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/insulinoma"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Ciężka hipoglikemia",
+    "t": "Splątanie, drgawki, śpiączka.",
+    "rob": "Przytomnemu cukier doustnie. Nieprzytomnemu glukoza dożylnie, a bez dostępu glukagon. Nic do ust.",
+    "zrodlo": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "eeg",
+    "t": "Między napadami EEG może być prawidłowe; liczy się glukoza zmierzona w czasie objawów.",
+    "zrodlo": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia",
+    "obraz": {
+     "typ": "eeg",
+     "k": "norma"
+    }
+   },
+   {
+    "b": "rys",
+    "t": "Między napadami rysunek jest prawidłowy. Przy niskim cukrze uwaga siada i ten sam chory nie skończy zegara.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 29
+      },
+      "zg": {
+       "kolo": 0.15
+      },
+      "op": "Spirala płynna, zegar kompletny. Rysuje po śniadaniu, przytomna i zniecierpliwiona."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ophidascaris",
+  "nazwa": "Larwa Ophidascaris robertsi w mózgu",
+  "kategoria": "infekcje",
+  "grupa": "infekcje",
+  "skrot": "Nicień pytonów dywanowych z Australii. Człowiek może połknąć jaja z roślin zanieczyszczonych kałem węża, a larwa wędruje po narządach. Opisano jeden przypadek zajęcia mózgu u człowieka.",
+  "objawy": [
+   {
+    "id": "zaburzenia_pamieci",
+    "czestosc": "czesto",
+    "od": "miesiace"
+   },
+   {
+    "id": "apatia",
+    "czestosc": "czasem",
+    "od": "miesiace"
+   }
+  ],
+  "badania": {
+   "krew": "Eozynofilia, którą mogą maskować leki tłumiące odporność.",
+   "obrazowanie": "W opisanym przypadku zmieniające się ogniska w płucach i wątrobie, potem jedna zmiana w płacie czołowym wzmacniająca się na brzegu.",
+   "biopsja": "Usunięcie larwy podczas otwartej biopsji; gatunek potwierdziło badanie DNA."
+  },
+  "slady": [
+   "dzikie rośliny znad jeziora, gdzie żyją pytony",
+   "zmiany w narządach, które zmieniają miejsce",
+   "eozynofilia bez przyczyny"
+  ],
+  "mylona_z": [
+   "przerzuty_mozgu",
+   "ropien_mozgu",
+   "toksoplazmoza_mozgu",
+   "neurocysticerkoza_solium"
+  ],
+  "pulapki": [
+   "ujemne badania w kierunku częstszych pasożytów nie zamykają tematu",
+   "kontakt z samym wężem nie jest potrzebny"
+  ],
+  "leczenie": {
+   "dobre": [
+    "operacyjne usunięcie larwy",
+    "po zabiegu leki przeciwpasożytnicze i steroid w malejących dawkach"
+   ],
+   "zle": [
+    "zwiększanie leczenia tłumiącego odporność bez wyjaśnienia zmiany w mózgu"
+   ]
+  },
+  "przebieg": "Znany z jednego opisu. Pół roku po operacji objawy ze strony pamięci i nastroju zmniejszyły się, ale nie ustąpiły całkiem.",
+  "ciekawostka": "Larwa wyjęta z mózgu miała 80 milimetrów, była czerwona i żywa.",
+  "zrodla": [
+   {
+    "tytul": "Human Neural Larva Migrans Caused by Ophidascaris robertsi Ascarid (M.E. Hossain i wsp.)",
+    "wydawca": "CDC, Emerging Infectious Diseases 2023;29(9)",
+    "aktualizacja": "2023-09",
+    "url": "https://wwwnc.cdc.gov/eid/article/29/9/23-0351_article",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Primary Adrenal Insufficiency (Addison Disease)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-10",
+    "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/primary-adrenal-insufficiency-addison-disease",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "lp_bez_tk",
+    "b": "Punkcja lędźwiowa bez obrazu głowy",
+    "t": "Przy tarczy zastoinowej albo objawach ogniskowych najpierw TK lub MR: zmiana uciskająca mózg grozi wgłobieniem po nakłuciu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Przełom nadnerczowy",
+    "t": "Grozi choremu leczonemu długo steroidem, gdy lek zostanie nagle pominięty: spadek ciśnienia, wymioty, zapaść.",
+    "rob": "Hydrokortyzon dożylnie od razu, bez czekania na wyniki, i szybkie płyny.",
+    "zrodlo": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/primary-adrenal-insufficiency-addison-disease"
+   }
+  ],
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Zajęty płat czołowy: spirala dobra, ale planowanie zegara zawodzi.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 61
+      },
+      "zg": {
+       "uklad": "sciesk",
+       "wsk": "zle",
+       "kolo": 0.2
+      },
+      "op": "Spirala płynna. W zegarze cyfry stłoczone, wskazówki pokazują nie tę godzinę."
+     }
+    }
+   }
+  ]
  }
 ];
 /* gdzie leży uszkodzenie: do mapy układu nerwowego i kartoteki hipotez */
-window.GDZIE = {"tlenek_wegla": ["uklad"], "neuroborelioza": ["nerwy", "ogon", "mozg"], "kleszczowe_zapalenie_mozgu": ["mozg"], "anty_nmdar": ["mozg"], "wernicke": ["mozg", "pien"], "wilson": ["mozg"], "zakrzepica_zatok": ["mozg"], "rozwarstwienie_szyjnej": ["mozg", "nerwy"], "miastenia": ["zlacze"], "botulizm": ["zlacze"], "neurokila": ["mozg"], "wodoglowie_normotensyjne": ["komory"], "apopleksja_przysadki": ["przysadka"], "neuralgia_trojdzielna": ["nerwy"], "zespol_ogona_konskiego": ["ogon"], "infekcja_wirusowa": ["uklad"], "porazenie_bella": ["nerwy"], "wirusowe_zapalenie_opon": ["mozg"], "opryszczkowe_zapalenie_mozgu": ["mozg"], "psychoza": ["mozg"], "upojenie_alkoholowe": ["uklad", "mozg"], "udar_pnia": ["pien"], "udar_tetniczy": ["mozg"], "guz_mozgu": ["mozg"], "idiopatyczne_nadcisnienie": ["komory"], "zapalenie_opon": ["mozg"], "migrena": ["mozg"], "klasterowy_bol_glowy": ["mozg"], "guz_pancoasta": ["obwod"], "guillain_barre": ["obwod"], "porazenie_kleszczowe": ["obwod", "zlacze"], "kryza_cholinergiczna": ["zlacze", "uklad"], "otepienie_naczyniowe": ["mozg"], "otepienie": ["mozg"], "majaczenie": ["uklad"], "drzenie_samoistne": ["mozg"], "zapalenie_watroby": ["uklad"], "krwotok_podpajeczynowkowy": ["mozg"], "choroba_zeba": ["uklad"], "rwa_kulszowa": ["ogon"], "guz_kregoslupa": ["rdzen", "ogon"], "neuropatia_obwodowa": ["obwod"], "stwardnienie_rozsiane": ["mozg", "rdzen", "nerwy"], "neurocysticerkoza_crassiceps": ["komory", "mozg"], "neurocysticerkoza_solium": ["mozg", "komory"], "bakteryjne_zapalenie_opon": ["mozg"], "tia": ["mozg"], "krwotok_srodmozgowy": ["mozg", "pien"], "rcvs": ["mozg"], "padaczka": ["mozg"], "napieciowy_bol_glowy": ["mozg"], "nmosd": ["nerwy", "rdzen"], "adem": ["mozg", "rdzen"], "poprzeczne_zapalenie_rdzenia": ["rdzen"], "ropien_mozgu": ["mozg"], "toksoplazmoza_mozgu": ["mozg"], "ropien_nadtwardowkowy_kregoslupa": ["rdzen", "ogon"], "otepienie_czolowo_skroniowe": ["mozg"], "otepienie_lewy": ["mozg"], "cidp": ["obwod"], "mielopatia_szyjna": ["rdzen"], "stenoza_ledzwiowa": ["ogon"], "jamistosc_rdzenia": ["rdzen"], "przewlekly_krwiak_podtwardowkowy": ["mozg"], "hipoglikemia": ["uklad", "mozg"], "niedobor_b12": ["rdzen", "obwod"], "zaburzenia_czynnosciowe": ["mozg"], "bppv": ["nerwy"], "malformacja_tetniczo_zylna": ["mozg"], "pres": ["mozg"], "olbrzymiokomorkowe_tetnic": ["nerwy", "mozg"], "zawal_rdzenia": ["rdzen"], "stan_padaczkowy": ["mozg"], "bol_z_naduzywania_lekow": ["mozg"], "popunkcyjny_bol_glowy": ["komory"], "limbiczne_zapalenie_mozgu": ["mozg"], "gruzlicze_zapalenie_opon": ["mozg", "nerwy", "komory"], "pml": ["mozg"], "tezec": ["rdzen"], "polio": ["rdzen"], "wscieklizna": ["mozg"], "parkinson": ["mozg"], "psp": ["mozg", "pien"], "msa": ["mozg", "pien"], "huntington": ["mozg"], "sla": ["mozg", "rdzen"], "cjd": ["mozg"], "zapalenie_miesni": ["obwod"], "ucisk_rdzenia": ["rdzen"], "glejak": ["mozg"], "przerzuty_mozgu": ["mozg"], "chloniak_oun": ["mozg", "komory"], "encefalopatia_watrobowa": ["uklad", "mozg"], "odstawienie_alkoholu": ["uklad", "mozg"], "lambert_eaton": ["zlacze"], "dystrofia_miotoniczna": ["obwod"], "ciesn_nadgarstka": ["obwod"], "porazenie_strzalkowego": ["obwod"], "chiari": ["pien", "rdzen"], "oponiak": ["mozg"], "gruczolak_przysadki": ["przysadka"], "nerwiak_przedsionkowy": ["nerwy", "pien"], "wstrzasnienie_mozgu": ["mozg"], "stluczenie_mozgu": ["mozg"], "krwiak_nadtwardowkowy": ["mozg"], "ostry_krwiak_podtwardowkowy": ["mozg"], "dai": ["mozg", "pien"], "hiponatremia": ["uklad", "mozg"], "demielinizacja_osmotyczna": ["pien"], "metanol": ["nerwy", "uklad"], "olow": ["obwod", "mozg"]};
+window.GDZIE = {
+ "tlenek_wegla": [
+  "uklad"
+ ],
+ "neuroborelioza": [
+  "nerwy",
+  "ogon",
+  "mozg"
+ ],
+ "kleszczowe_zapalenie_mozgu": [
+  "mozg"
+ ],
+ "anty_nmdar": [
+  "mozg"
+ ],
+ "wernicke": [
+  "mozg",
+  "pien"
+ ],
+ "wilson": [
+  "mozg"
+ ],
+ "zakrzepica_zatok": [
+  "mozg"
+ ],
+ "rozwarstwienie_szyjnej": [
+  "mozg",
+  "nerwy"
+ ],
+ "miastenia": [
+  "zlacze"
+ ],
+ "botulizm": [
+  "zlacze"
+ ],
+ "neurokila": [
+  "mozg"
+ ],
+ "wodoglowie_normotensyjne": [
+  "komory"
+ ],
+ "apopleksja_przysadki": [
+  "przysadka"
+ ],
+ "neuralgia_trojdzielna": [
+  "nerwy"
+ ],
+ "zespol_ogona_konskiego": [
+  "ogon"
+ ],
+ "infekcja_wirusowa": [
+  "uklad"
+ ],
+ "porazenie_bella": [
+  "nerwy"
+ ],
+ "wirusowe_zapalenie_opon": [
+  "mozg"
+ ],
+ "opryszczkowe_zapalenie_mozgu": [
+  "mozg"
+ ],
+ "psychoza": [
+  "mozg"
+ ],
+ "upojenie_alkoholowe": [
+  "uklad",
+  "mozg"
+ ],
+ "udar_pnia": [
+  "pien"
+ ],
+ "udar_tetniczy": [
+  "mozg"
+ ],
+ "guz_mozgu": [
+  "mozg"
+ ],
+ "idiopatyczne_nadcisnienie": [
+  "komory"
+ ],
+ "zapalenie_opon": [
+  "mozg"
+ ],
+ "migrena": [
+  "mozg"
+ ],
+ "klasterowy_bol_glowy": [
+  "mozg"
+ ],
+ "guz_pancoasta": [
+  "obwod"
+ ],
+ "guillain_barre": [
+  "obwod"
+ ],
+ "porazenie_kleszczowe": [
+  "obwod",
+  "zlacze"
+ ],
+ "kryza_cholinergiczna": [
+  "zlacze",
+  "uklad"
+ ],
+ "otepienie_naczyniowe": [
+  "mozg"
+ ],
+ "otepienie": [
+  "mozg"
+ ],
+ "majaczenie": [
+  "uklad"
+ ],
+ "drzenie_samoistne": [
+  "mozg"
+ ],
+ "zapalenie_watroby": [
+  "uklad"
+ ],
+ "krwotok_podpajeczynowkowy": [
+  "mozg"
+ ],
+ "choroba_zeba": [
+  "uklad"
+ ],
+ "rwa_kulszowa": [
+  "ogon"
+ ],
+ "guz_kregoslupa": [
+  "rdzen",
+  "ogon"
+ ],
+ "neuropatia_obwodowa": [
+  "obwod"
+ ],
+ "stwardnienie_rozsiane": [
+  "mozg",
+  "rdzen",
+  "nerwy"
+ ],
+ "neurocysticerkoza_crassiceps": [
+  "komory",
+  "mozg"
+ ],
+ "neurocysticerkoza_solium": [
+  "mozg",
+  "komory"
+ ],
+ "bakteryjne_zapalenie_opon": [
+  "mozg"
+ ],
+ "tia": [
+  "mozg"
+ ],
+ "krwotok_srodmozgowy": [
+  "mozg",
+  "pien"
+ ],
+ "rcvs": [
+  "mozg"
+ ],
+ "padaczka": [
+  "mozg"
+ ],
+ "napieciowy_bol_glowy": [
+  "mozg"
+ ],
+ "nmosd": [
+  "nerwy",
+  "rdzen"
+ ],
+ "adem": [
+  "mozg",
+  "rdzen"
+ ],
+ "poprzeczne_zapalenie_rdzenia": [
+  "rdzen"
+ ],
+ "ropien_mozgu": [
+  "mozg"
+ ],
+ "toksoplazmoza_mozgu": [
+  "mozg"
+ ],
+ "ropien_nadtwardowkowy_kregoslupa": [
+  "rdzen",
+  "ogon"
+ ],
+ "otepienie_czolowo_skroniowe": [
+  "mozg"
+ ],
+ "otepienie_lewy": [
+  "mozg"
+ ],
+ "cidp": [
+  "obwod"
+ ],
+ "mielopatia_szyjna": [
+  "rdzen"
+ ],
+ "stenoza_ledzwiowa": [
+  "ogon"
+ ],
+ "jamistosc_rdzenia": [
+  "rdzen"
+ ],
+ "przewlekly_krwiak_podtwardowkowy": [
+  "mozg"
+ ],
+ "hipoglikemia": [
+  "uklad",
+  "mozg"
+ ],
+ "niedobor_b12": [
+  "rdzen",
+  "obwod"
+ ],
+ "zaburzenia_czynnosciowe": [
+  "mozg"
+ ],
+ "bppv": [
+  "nerwy"
+ ],
+ "malformacja_tetniczo_zylna": [
+  "mozg"
+ ],
+ "pres": [
+  "mozg"
+ ],
+ "olbrzymiokomorkowe_tetnic": [
+  "nerwy",
+  "mozg"
+ ],
+ "zawal_rdzenia": [
+  "rdzen"
+ ],
+ "stan_padaczkowy": [
+  "mozg"
+ ],
+ "bol_z_naduzywania_lekow": [
+  "mozg"
+ ],
+ "popunkcyjny_bol_glowy": [
+  "komory"
+ ],
+ "limbiczne_zapalenie_mozgu": [
+  "mozg"
+ ],
+ "gruzlicze_zapalenie_opon": [
+  "mozg",
+  "nerwy",
+  "komory"
+ ],
+ "pml": [
+  "mozg"
+ ],
+ "tezec": [
+  "rdzen"
+ ],
+ "polio": [
+  "rdzen"
+ ],
+ "wscieklizna": [
+  "mozg"
+ ],
+ "parkinson": [
+  "mozg"
+ ],
+ "psp": [
+  "mozg",
+  "pien"
+ ],
+ "msa": [
+  "mozg",
+  "pien"
+ ],
+ "huntington": [
+  "mozg"
+ ],
+ "sla": [
+  "mozg",
+  "rdzen"
+ ],
+ "cjd": [
+  "mozg"
+ ],
+ "zapalenie_miesni": [
+  "obwod"
+ ],
+ "ucisk_rdzenia": [
+  "rdzen"
+ ],
+ "glejak": [
+  "mozg"
+ ],
+ "przerzuty_mozgu": [
+  "mozg"
+ ],
+ "chloniak_oun": [
+  "mozg",
+  "komory"
+ ],
+ "encefalopatia_watrobowa": [
+  "uklad",
+  "mozg"
+ ],
+ "odstawienie_alkoholu": [
+  "uklad",
+  "mozg"
+ ],
+ "lambert_eaton": [
+  "zlacze"
+ ],
+ "dystrofia_miotoniczna": [
+  "obwod"
+ ],
+ "ciesn_nadgarstka": [
+  "obwod"
+ ],
+ "porazenie_strzalkowego": [
+  "obwod"
+ ],
+ "chiari": [
+  "pien",
+  "rdzen"
+ ],
+ "oponiak": [
+  "mozg"
+ ],
+ "gruczolak_przysadki": [
+  "przysadka"
+ ],
+ "nerwiak_przedsionkowy": [
+  "nerwy",
+  "pien"
+ ],
+ "wstrzasnienie_mozgu": [
+  "mozg"
+ ],
+ "stluczenie_mozgu": [
+  "mozg"
+ ],
+ "krwiak_nadtwardowkowy": [
+  "mozg"
+ ],
+ "ostry_krwiak_podtwardowkowy": [
+  "mozg"
+ ],
+ "dai": [
+  "mozg",
+  "pien"
+ ],
+ "hiponatremia": [
+  "uklad",
+  "mozg"
+ ],
+ "demielinizacja_osmotyczna": [
+  "pien"
+ ],
+ "metanol": [
+  "nerwy",
+  "uklad"
+ ],
+ "olow": [
+  "obwod",
+  "mozg"
+ ],
+ "insulinoma": [
+  "uklad"
+ ],
+ "ophidascaris": [
+  "mozg"
+ ]
+};
