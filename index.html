@@ -1398,6 +1398,7 @@ tumor:{n:'Pierwszy napad',sub:'Guz mózgu · tryb planowy · średni',par:140,
   if(!s.ord.abc)return{t:'Zacznij od oceny ABCDE.',ord:'abc'};
   if(!s.ord.glu)return{t:'Po napadzie: „Glukoza z palca”.',ord:'glu'};
   if(!s.ord.hx)return{t:'Zapytaj żonę: „Wywiad od żony”.',ord:'hx'};
+  if(!s.f.E)return{t:'GŁOS: oceń przytomność i mowę.',tool:'glos'};
   if(!s.f.M)return{t:'RĘKĄ porównaj obie dłonie.',tool:'reka'};
   if(!s.f.pup)return{t:'LATARKĄ oceń oczy.',tool:'latarka'};
   if(!s.flags.aed)return{t:'Zabezpiecz przed kolejnym napadem: „Lewetyracetam”.',ord:'aed'};
@@ -1594,7 +1595,7 @@ function fDown(e){if(!s||s.scene!=='or'||paused)return;const p=fieldPt(e),o=s.or
  if(X==='nici'){if(!o.evac||o.mma){s.mentor=o.mma?(SUB()?'Najpierw zatamuj krwawienie z żyły korowej (bipolar).':'Najpierw zatamuj krwawienie z tętnicy (bipolar).'):'Najpierw usuń krwiak.';render();return}if(o.boneBack){s.mentor='Płat jest już na miejscu.';render();return}
   if(SUB()){if(!inPoly(p,poly())){s.mentor='Szyjemy oponę: klikaj wzdłuż jej nacięcia, w obrębie okna.';render();return}}
   else if(edgeDist(p,poly())>30){s.mentor='Szew podwieszający zakłada się na brzegu okna kostnego (jasna obwódka).';render();return}
-  if(o.tacks.some(t=>dist(t,p)<34)){s.mentor='Rozstaw szwy szerzej.';render();return}
+  if(o.tacks.some(t=>dist(t,p)<(SUB()?22:34))){s.mentor='Rozstaw szwy szerzej.';render();return}
   o.tacks.push(p);advance(2);SND.play('stitch');log((SUB()?'Szew opony ':'Szew podwieszający ')+o.tacks.length,'ok');s.mentor=o.tacks.length>=4?(SUB()?'Opona zszyta szczelnie.':'Opona podwieszona.')+' Płytki: najpierw kliknij w środek okna, żeby założyć płat.':'Kolejny szew na brzegu okna ('+o.tacks.length+' z 4).';render();return}
  if(X==='plyt'){if(!o.evac||o.mma){s.mentor='Za wcześnie na zamykanie.';render();return}
   if(!o.boneBack){if(!inPoly(p,poly())){s.mentor='Kliknij w środek okna kostnego, żeby założyć płat.';render();return}
