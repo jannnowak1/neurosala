@@ -1621,7 +1621,7 @@ window.PRZYPADKI_D = {
      },
      "okno": {
       "n": "okienko",
-      "t": "Śnieg na szybie i pod drzwiami: wieje tu ze wszystkich stron."
+      "t": "Śnieg na szybie, a wrota mają szpary na palec: wieje tu ze wszystkich stron."
      },
      "krzeslo": {
       "n": "krzesło z kocem",
@@ -3336,11 +3336,7 @@ window.PRZYPADKI_D = {
   "zblizenie": {
    "n": "Dłonie pana Jerzego",
    "img": "close_hands",
-   "w": [
-    27,
-    88,
-    17
-   ],
+   "w": [36, 27, 18],
    "t0": "Dłonie stroiciela fortepianów leżą na kołdrze.",
    "t": "Kruk: „Wszyscy patrzą na palce. A ja na rękaw. Gruba wełna, a na sali dwadzieścia sześć stopni. On marznie od dawna.”",
    "daje": "sweter"
@@ -4055,7 +4051,7 @@ window.PRZYPADKI_D = {
     },
     "tropy": {
      "n": "ślady na ścieżce",
-     "t": "Małe, wąskie tropy w jednej linii, od dziury w siatce prosto przez grządki. Lis.",
+     "t": "Małe, wąskie tropy w jednej linii, od dziury w siatce ścieżką między grządkami. Lis.",
      "daje": "lisy"
     },
     "truskawki": {

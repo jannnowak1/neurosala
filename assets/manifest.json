@@ -737,11 +737,13 @@
   },
   "or_back": {
    "file": "or_back.png",
-   "w": 320,
-   "h": 208,
-   "model": "rd_pro__default",
-   "stage": 16,
-   "note": "plecy na stole, pole operacyjne lędźwiowe"
+   "size": [
+    320,
+    208
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17208 (wariant 1)",
+   "notes": "Pole operacji kręgosłupa; cel L4/L5 w (161,112)."
   },
   "icon_teflon": {
    "file": "icon_teflon.png",
@@ -800,7 +802,8 @@
     150
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17204 (wariant 0)",
+   "notes": "Tarcza w (142,74)."
   },
   "fn_patient": {
    "file": "fn_patient.png",
@@ -818,7 +821,8 @@
     150
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17204 (wariant 0)",
+   "notes": "Tarcza uniesiona, brzegi zatarte, naczynia giną na brzegu."
   },
   "fundus_atrophy": {
    "file": "fundus_atrophy.png",
@@ -827,7 +831,8 @@
     150
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17204 (wariant 0)",
+   "notes": "Tarcza blada, ostro odgraniczona."
   },
   "gait_floor_top": {
    "file": "gait_floor_top.png",
@@ -846,7 +851,8 @@
     100
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17207 (wariant 0)",
+   "notes": "Tło punkcji lędźwiowej, wycinek ×2."
   },
   "anim_face_commands": {
    "file": "anim_face_commands.png",
@@ -999,7 +1005,7 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17105 (wariant 0)"
   },
   "scene_garage": {
    "file": "scene_garage.png",
@@ -1008,7 +1014,8 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17202 (wariant 0)",
+   "notes": "Piecyk i reflektory zgaszone, ślad po taśmie dorysowany w tools/grafiki_rd.py."
   },
   "scene_emg": {
    "file": "scene_emg.png",
@@ -1017,7 +1024,7 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17107 (wariant 0)"
   },
   "scene_mri": {
    "file": "scene_mri.png",
@@ -1026,7 +1033,7 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17109 (wariant 1)"
   },
   "scene_eeg": {
    "file": "scene_eeg.png",
@@ -1035,7 +1042,7 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17108 (wariant 0)"
   },
   "scene_office": {
    "file": "scene_office.png",
@@ -1044,7 +1051,8 @@
     120
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17102 (wariant 0)",
+   "notes": "Pole tablicy: 124,18 do 196,56."
   },
   "close_hands": {
    "file": "close_hands.png",
@@ -1053,7 +1061,8 @@
     100
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "retrodiffusion rd_pro__default seed 17110 (wariant 1)",
+   "notes": "Dłonie pana Jerzego, ślad: gruby sweter."
   },
   "close_nails": {
    "file": "close_nails.png",
@@ -1080,8 +1089,8 @@
     200
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro",
-   "notes": "Lisie tropy dorysowane w tools/etap17_grafiki.py."
+   "source": "retrodiffusion rd_pro__default seed 17101 (wariant 0)",
+   "notes": "Lisie tropy dorysowane w tools/grafiki_rd.py."
   },
   "lab_csf": {
    "file": "lab_csf.png",
@@ -1237,6 +1246,406 @@
    "frames": 1,
    "source": "scan_ax_hydro, poprawka ręczna",
    "notes": "Komory szersze po prawej stronie chorego (lewa strona obrazu)"
+  },
+  "close_kruk": {
+   "file": "close_kruk.png",
+   "size": [
+    160,
+    120
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17104 (wariant 0)",
+   "notes": "Doc. Kruk, chwila przebłysku przy automacie z kawą."
+  },
+  "scene_coffee": {
+   "file": "scene_coffee.png",
+   "size": [
+    320,
+    120
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17103 (wariant 0)",
+   "notes": "Korytarz z automatem, tło przerwy na kawę."
+  },
+  "exam_chest": {
+   "file": "exam_chest.png",
+   "size": [
+    160,
+    100
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17115 (wariant 1)",
+   "notes": "Tło popupSteth."
+  },
+  "or_mvd": {
+   "file": "or_mvd.png",
+   "size": [
+    120,
+    80
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17114 (wariant 1)",
+   "notes": "Okienko MIKROSKOP; tętnicę i łatkę rysuje gra, żeby tętniła."
+  },
+  "or_tss": {
+   "file": "or_tss.png",
+   "size": [
+    320,
+    208
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17113 (wariant 1)",
+   "notes": "Przysadka 171,100; dno siodła 177,109; nozdrze 288,149."
+  },
+  "scene_title": {
+   "file": "scene_title.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17201 (wariant 0)",
+   "notes": "Ilustracja w menu głównym."
+  },
+  "or_spine": {
+   "file": "or_spine.png",
+   "size": [
+    120,
+    80
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17205 (wariant 1)",
+   "notes": "Okienko mikroskopu w operacji kręgosłupa, worek w (60,43)."
+  },
+  "port_ces_pacjent": {
+   "file": "port_ces_pacjent.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17301 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_ces_brat": {
+   "file": "port_ces_brat.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17302 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_ces_zona": {
+   "file": "port_ces_zona.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17303 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tn_pacjentka": {
+   "file": "port_tn_pacjentka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17304 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tn_corka": {
+   "file": "port_tn_corka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17305 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tn_dentysta": {
+   "file": "port_tn_dentysta.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17306 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_co_maz": {
+   "file": "port_co_maz.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17307 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_co_corka": {
+   "file": "port_co_corka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17308 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_co_sasiad": {
+   "file": "port_co_sasiad.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17309 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_mg_pacjent": {
+   "file": "port_mg_pacjent.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17310 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_mg_zona": {
+   "file": "port_mg_zona.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17311 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_mg_kierownik": {
+   "file": "port_mg_kierownik.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17312 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_nph_corka": {
+   "file": "port_nph_corka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17313 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_nph_zona": {
+   "file": "port_nph_zona.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17314 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_nph_siostra": {
+   "file": "port_nph_siostra.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17315 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_pit_pacjent": {
+   "file": "port_pit_pacjent.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17316 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_pit_zona": {
+   "file": "port_pit_zona.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17317 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_pit_kierowniczka": {
+   "file": "port_pit_kierowniczka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17318 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tc_pacjentka": {
+   "file": "port_tc_pacjentka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17319 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tc_corka": {
+   "file": "port_tc_corka.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17320 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tc_weterynarz": {
+   "file": "port_tc_weterynarz.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17321 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "port_tc_neurolog": {
+   "file": "port_tc_neurolog.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17322 (wariant 0)",
+   "notes": "Portret w oknie rozmowy."
+  },
+  "ico_naczyniowe": {
+   "file": "ico_naczyniowe.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17401 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_guz": {
+   "file": "ico_guz.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17402 (wariant 1)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_zapalenie": {
+   "file": "ico_zapalenie.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17403 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_toksyna": {
+   "file": "ico_toksyna.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17404 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_autoimmun": {
+   "file": "ico_autoimmun.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17405 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_ucisk": {
+   "file": "ico_ucisk.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17406 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_plyn": {
+   "file": "ico_plyn.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17407 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_natychmiast": {
+   "file": "ico_natychmiast.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17408 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_dzis": {
+   "file": "ico_dzis.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17409 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "ico_planowo": {
+   "file": "ico_planowo.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_craft__item seed 17410 (wariant 0)",
+   "notes": "Ikona w panelu METODA KRUKA."
+  },
+  "map_body": {
+   "file": "map_body.png",
+   "size": [
+    120,
+    160
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17209 (wariant 0)",
+   "notes": "Tułów mapy układu nerwowego; nerwy przyciemnione, żółty to zaznaczenie."
   }
  }
 }

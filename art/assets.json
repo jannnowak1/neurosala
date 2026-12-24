@@ -671,55 +671,59 @@
     },
     {
       "id": "fundus_normal",
-      "stage": 12,
+      "stage": 17,
       "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         200,
         150
       ],
-      "frames": 1,
-      "prompt": "retina fundus photograph, orange-red background, sharp pale yellow optic disc on the right, branching red vessels, macula darker spot",
-      "notes": "Dno oka prawidłowe. Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina().",
-      "generated_with": "pixellab create_image_pro (etap 17)"
+      "seed": 17204,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS game, medical atlas illustration of the back of a healthy human eye seen through an ophthalmoscope: one large round orange-brown retina disc filling the picture on a plain black background, one small round pale yellow optic disc right of the center with sharp edges, fine dark red blood vessels branching from the optic disc up and down in arcs, a slightly darker brownish macula spot left of the center, smooth even shading, muted brown and orange tones, dark outlines, no text, no UI",
+      "notes": "Tarcza w (142,74)."
     },
     {
       "id": "fundus_papilledema",
-      "stage": 12,
+      "stage": 17,
       "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         200,
         150
       ],
-      "frames": 1,
-      "prompt": "retina fundus view, swollen optic disc with blurred margins, vessels disappearing at disc edge, small flame hemorrhages",
-      "notes": "Tarcza zastoinowa (ten sam kadr co fundus_normal: inpainting tarczy). Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina().",
-      "generated_with": "pixellab create_image_pro (etap 17)"
+      "seed": 17204,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS game, medical atlas illustration of the back of a healthy human eye seen through an ophthalmoscope: one large round orange-brown retina disc filling the picture on a plain black background, one small round pale yellow optic disc right of the center with sharp edges, fine dark red blood vessels branching from the optic disc up and down in arcs, a slightly darker brownish macula spot left of the center, smooth even shading, muted brown and orange tones, dark outlines, no text, no UI",
+      "notes": "Tarcza uniesiona, brzegi zatarte, naczynia giną na brzegu."
     },
     {
       "id": "fundus_atrophy",
-      "stage": 12,
+      "stage": 17,
       "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         200,
         150
       ],
-      "frames": 1,
-      "prompt": "retina fundus view, very pale white sharply outlined optic disc, thin vessels",
-      "notes": "Zanik nerwu wzrokowego (inpainting tarczy). Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina().",
-      "generated_with": "pixellab create_image_pro (etap 17)"
+      "seed": 17204,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS game, medical atlas illustration of the back of a healthy human eye seen through an ophthalmoscope: one large round orange-brown retina disc filling the picture on a plain black background, one small round pale yellow optic disc right of the center with sharp edges, fine dark red blood vessels branching from the optic disc up and down in arcs, a slightly darker brownish macula spot left of the center, smooth even shading, muted brown and orange tones, dark outlines, no text, no UI",
+      "notes": "Tarcza blada, ostro odgraniczona."
     },
     {
       "id": "back_lp",
-      "stage": 12,
+      "stage": 17,
       "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         200,
         100
       ],
-      "frames": 1,
-      "prompt": "patient lying on the left side seen from behind, curved lower back, spinous processes and iliac crests visible, schematic atlas style, no blood",
-      "notes": "Tło punkcji lędźwiowej; poziomy i igła rysuje kod.",
-      "generated_with": "pixellab create_image_pro (etap 17)"
+      "seed": 17207,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS game, medical illustration: extreme close-up of only the bare lower back of an adult, warm natural skin filling the entire picture from the left edge to the right edge, the spine runs perfectly horizontally exactly through the middle as a soft shallow groove with five very subtle evenly spaced low bumps under the skin, long back muscles as gentle ridges above and below the groove, soft smooth shading, a narrow strip of light blue sterile drape along the top edge and another along the bottom edge, soft light from top-left, dark outlines only on the drapes, no head, no arms, no buttocks, no bed, no needle, no wounds, no text, no UI",
+      "notes": "Tło punkcji lędźwiowej, wycinek ×2."
     },
     {
       "id": "char_kruk",
@@ -1144,91 +1148,110 @@
     {
       "id": "scene_kitchen",
       "stage": 17,
-      "tool": "pixellab",
-      "model": "create_image_pro",
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         320,
         200
       ],
-      "prompt": "early 1990s VGA DOS point-and-click adventure game scene: small Polish home kitchen, first person view slightly from above. A wooden shelf with a row of glass jars of home preserves (pickles, beets, meat in jars) with metal lids, one jar standing open on the kitchen table with a fork beside it, white fridge on the left, gas stove with a pot, window with a curtain, a trash bin with an empty jar by the wall, a wall calendar, muted greens and warm browns, dark outlines, soft light from top-left, no people, no text"
+      "seed": 17105,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS point-and-click adventure game scene: small cozy Polish home kitchen in the evening, first person view slightly from above. A long wooden wall shelf with a row of glass jars of colorful home preserves with metal lids, a kitchen table in the foreground with one opened jar and beside it a plate of creamy soup with a slice of bread, a white fridge on the left, a white gas stove with a pot and small blue flames, a window with a lace curtain in the center, a waste bin with vegetable peelings on the floor, a paper wall calendar on the right wall, warm golden light from top-left, clearly readable separate objects, dark outlines, no people, no text, no UI"
     },
     {
       "id": "scene_garage",
       "stage": 17,
-      "tool": "pixellab",
-      "model": "create_image_pro",
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         320,
         200
       ],
-      "prompt": "early 1990s VGA DOS point-and-click adventure game scene: small brick home garage in winter, first person view slightly from above. An old iron wood-burning stove with a stovepipe on the right, front of an old small car on the left, closed wooden garage door with a snow-covered little window, workbench with tools on the wall, a stack of firewood, a wooden chair with a blanket next to the stove, dark outlines, soft light from top-left, no people, no text"
+      "seed": 17202,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS point-and-click adventure game scene: small brick home garage in winter, first person view slightly from above, cold blue daylight. On the left the front half of a small rounded 1970s Eastern European compact city car with round headlights and a dusty hood, in the center a fully closed solid wooden garage door with one small window covered with snow and a little snow blown in under it, a tool board with wrenches and saws above a workbench, on the right an old cold unlit iron wood stove with a cobweb on its door and a stovepipe going up the wall, a wooden chair with a dusty blanket next to it, a neat untouched stack of firewood, clearly readable separate objects, soft light from top-left, dark outlines, no people, no text, no UI",
+      "notes": "Piecyk i reflektory zgaszone, ślad po taśmie dorysowany w tools/grafiki_rd.py."
     },
     {
       "id": "scene_garden",
       "stage": 17,
-      "tool": "pixellab",
-      "model": "create_image_pro",
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         320,
         200
       ],
-      "prompt": "early 1990s VGA DOS point-and-click adventure game scene: village vegetable garden at the edge of a forest, first person view slightly from above. A brown medium-sized hunting dog sitting by a wooden kennel on the left, vegetable beds with lettuce and strawberries in the middle, a line of small fox paw prints in the wet soil crossing the bed, a hole under a broken wire fence at the back, dark spruce forest behind, a metal watering can and garden gloves on the right, a small wooden table with a bowl of unwashed strawberries, overcast soft light from top-left, dark outlines, no people, no text",
-      "notes": "Lisie tropy dorysowane w tools/etap17_grafiki.py."
+      "seed": 17101,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS point-and-click adventure game scene: village vegetable garden at the edge of a spruce forest on a bright misty autumn morning, first person view slightly from above. A brown hunting dog sitting beside a wooden kennel with straw on the left, a wire fence across the back with a dug-out hole and bent wire under it in the center, raised beds with lettuce and cabbage in the middle, a strip of bare wet soil path running from the fence hole toward the viewer, low strawberry plants with ripe red berries beside the path, a small wooden table with a bowl of red strawberries on the right, a metal watering can and clean garden gloves on the ground at the lower right, warm golden light from top-left, clearly readable objects, dark outlines, no people, no text, no UI",
+      "notes": "Lisie tropy dorysowane w tools/grafiki_rd.py."
     },
     {
       "id": "scene_office",
       "stage": 17,
-      "tool": "pixellab",
-      "model": "create_image_pro",
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         320,
         120
       ],
-      "prompt": "early 1990s VGA DOS adventure game background, strictly frontal flat view: cozy old doctor's office at night, dark teal wall, one large completely empty rectangular cork board with a wooden frame hanging exactly in the center of the wall, a bookshelf with old medical books on the far left, a night window with a moon on the far right, a small side table with a chess board below the left edge of the cork board, dark wooden floor along the bottom, desk lamp glow, dark outlines, no people, no text, no papers on the board"
+      "seed": 17102,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game background, strictly frontal flat view: cozy old doctor's office at night lit by a warm green banker's lamp, dark teal wood-panelled wall, one large completely empty rectangular dark green chalkboard with a wooden frame hanging in the center of the upper wall, a tall bookshelf full of old medical books and a skull model on the far left, a tall night window with moon and rain on the far right, a wooden desk with the lamp and papers right of center, a small table with a chess board left of center, dark wooden floor along the bottom, warm pools of light, dark outlines, no people, no text, nothing written on the board, no UI",
+      "notes": "Pole tablicy: 124,18 do 196,56."
     },
     {
       "id": "scene_emg",
       "stage": 17,
-      "tool": "pixellab",
-      "model": "create_image_pro",
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         320,
         200
       ],
-      "prompt": "early 1990s VGA DOS adventure game scene: hospital electromyography lab, first person view slightly from above. A patient's bare forearm rests on a white pillow on a table in the foreground with small round surface electrodes on the hand and thin colored wires leading to an EMG machine cart, the machine has one large completely black empty rectangular screen facing the viewer squarely in the upper right part of the picture, teal wall, cabinet, stool, dark outlines, soft light from top-left, no face visible, no text"
+      "seed": 17107,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game scene: hospital electromyography lab, first person view slightly from above. A patient's bare forearm and relaxed hand rests palm up on a white pillow on a table in the left foreground, small round surface electrodes taped to the hand with thin colored wires leading to an EMG machine on a cart at the right, the machine has one large completely black empty rectangular screen facing the viewer squarely, edges perfectly horizontal and vertical, with knobs below it, teal wall, glass cabinet, warm desk lamp glow, dark outlines, soft light from top-left, no face visible, no text, no UI"
     },
     {
       "id": "scene_mri",
       "stage": 17,
-      "tool": "pixellab",
-      "model": "create_image_pro",
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         320,
         200
       ],
-      "prompt": "early 1990s VGA DOS adventure game scene: hospital MRI room, first person view slightly from above. A large white ring-shaped MRI scanner, a patient in a light blue gown lying on the sliding table with the head going into the round bore, legs with a blanket toward the viewer, pale green walls, a control window with a dark glass on the right, soft light from top-left, dark outlines, no text"
+      "seed": 17109,
+      "variant": 1,
+      "prompt": "early 1990s VGA DOS adventure game scene: hospital MRI room, first person view slightly from above. A large white ring-shaped MRI scanner with a glowing blue ring light, a patient in a light blue gown lying on the sliding table with the head inside the round bore and the legs under a blanket toward the viewer, pale green walls, a control room window with a glowing monitor and a technician silhouette on the right, glossy floor, soft light from top-left, dark outlines, no text, no UI"
     },
     {
       "id": "scene_eeg",
       "stage": 17,
-      "tool": "pixellab",
-      "model": "create_image_pro",
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         320,
         200
       ],
-      "prompt": "early 1990s VGA DOS adventure game scene: hospital EEG room, first person view slightly from above. On the left an adult patient sits in a reclining chair with eyes closed, wearing a soft EEG cap with many small round electrodes and a bundle of thin colored wires, on the right an EEG machine on a cart with one large completely black empty rectangular screen facing the viewer squarely, dim teal room, dark outlines, soft light from top-left, no text"
+      "seed": 17108,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game scene: hospital EEG room, first person view slightly from above. On the left an adult patient sits relaxed in a reclining chair with eyes closed, wearing a soft white EEG cap with many small round electrodes and a bundle of thin colored wires, on the right an EEG machine on a cart with one large completely black empty rectangular screen facing the viewer squarely, edges perfectly horizontal and vertical, dim calm teal room with curtains and a small warm lamp, the lower part of the picture is plain floor, dark outlines, soft light from top-left, no text, no UI"
     },
     {
       "id": "close_hands",
       "stage": 17,
-      "tool": "pixellab",
-      "model": "create_image_pro",
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
       "size": [
         160,
         100
       ],
-      "prompt": "early 1990s VGA DOS game close-up illustration: an elderly woman's two hands resting on a light blue hospital blanket, seen from above, wrinkled skin, five fingers on each hand, short fingernails with dark garden soil under the nails, a few long reddish animal hairs on the sleeve of a grey wool sweater, dark outlines, soft light from top-left, no text"
+      "seed": 17110,
+      "variant": 1,
+      "prompt": "early 1990s VGA DOS game, close-up illustration: an elderly man's two hands with long slender fingers resting side by side on a light blue hospital blanket, seen from above, five fingers on each hand, clean short fingernails, both wrists covered by the thick chunky knitted cuffs of a heavy brown wool sweater, dark outlines, soft light from top-left, no text, no UI",
+      "notes": "Dłonie pana Jerzego, ślad: gruby sweter."
     },
     {
       "id": "close_nails",
@@ -1432,6 +1455,580 @@
       ],
       "from": "scan_ax_hydro",
       "notes": "Komory szersze po prawej stronie chorego (lewa strona obrazu)"
+    },
+    {
+      "id": "close_kruk",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        160,
+        120
+      ],
+      "seed": 17104,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue close-up, head and shoulders portrait: an eccentric thin doctor in his sixties, bald head, small round wire glasses, sharp nose, clean-shaven, white open lab coat over a dark green vest and white shirt with a narrow brown tie, holding a steel thermos cup of steaming coffee near his chin, three-quarter view facing right, frozen mid-sip because he has just understood something, one eyebrow raised, eyes wide and bright behind the glasses, warm amber light from a coffee machine on the right side of his face, dark teal hospital corridor behind him, dark outlines, no text, no UI",
+      "notes": "Doc. Kruk, chwila przebłysku przy automacie z kawą."
+    },
+    {
+      "id": "scene_coffee",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        320,
+        120
+      ],
+      "seed": 17103,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game background, strictly frontal flat side view: quiet hospital corridor at night, on the right side stands one big old retro coffee vending machine with a glowing amber front panel, a row of buttons, a dispensing slot with a paper cup and a soft warm light spilling on the floor, a wall clock and an empty notice board on the teal tiled wall, two empty plastic waiting chairs and a potted plant in the background, polished floor with reflections along the bottom, wide empty floor space on the left half for a character, dark outlines, moody light, no people, no text, no UI",
+      "notes": "Korytarz z automatem, tło przerwy na kawę."
+    },
+    {
+      "id": "exam_chest",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        160,
+        100
+      ],
+      "seed": 17115,
+      "variant": 1,
+      "prompt": "early 1990s VGA DOS game, medical illustration: a middle-aged man's bare chest and shoulders seen straight from the front from the neck down to the ribs, light blue hospital gown pulled down around the arms, chest fills the center of the picture, on a dark navy background with empty dark space in the upper right corner, realistic anatomy, dark outlines, soft light from top-left, face not visible, no text, no UI",
+      "notes": "Tło popupSteth."
+    },
+    {
+      "id": "or_mvd",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        120,
+        80
+      ],
+      "seed": 17114,
+      "variant": 1,
+      "prompt": "early 1990s VGA DOS game, surgical atlas illustration, view through an operating microscope: on the left edge the smooth pale pink curved surface of the brainstem, one single thick pale yellow nerve running perfectly horizontally from the brainstem across the middle of the picture to the right edge, dark clean cavity around it, soft pink folded cerebellum along the bottom edge, thin glistening membranes, bright round microscope light in the center, clean and not gory, dark outlines, no blood vessels on the nerve, no instruments, no text, no UI",
+      "notes": "Okienko MIKROSKOP; tętnicę i łatkę rysuje gra, żeby tętniła."
+    },
+    {
+      "id": "or_tss",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        320,
+        208
+      ],
+      "seed": 17113,
+      "variant": 1,
+      "prompt": "early 1990s VGA DOS game, surgical atlas illustration: clean schematic midline sagittal cross-section of a human head zoomed in on the center of the skull base, face pointing to the right, the tip of the nose with a nostril at the far right edge at mid-height, the hollow nasal passage with pink turbinates running from the nostril horizontally to the left, ending at an empty air-filled sphenoid sinus chamber in the center of the image, directly above the sinus a small bony saddle-shaped cup holding a round purple pituitary tumor, above it the folded pink brain, the brainstem and spinal cord on the left, ivory colored bone, hard palate and tongue below, dark blue background outside the head, dark outlines, educational and not gory, no text, no labels, no UI",
+      "notes": "Przysadka 171,100; dno siodła 177,109; nozdrze 288,149."
+    },
+    {
+      "id": "scene_title",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        320,
+        200
+      ],
+      "seed": 17201,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game title illustration: an old monumental university hospital building at night in heavy rain, seen from the street, many dark windows and a few glowing warm yellow ones, an ambulance with red lights parked at the lit entrance, wet cobblestones reflecting the lights, a lone thin bald doctor in a white coat with a steel thermos standing under the entrance lamp, tall bare trees, full moon behind clouds, deep teal and navy tones with warm amber highlights, dramatic mood, dark outlines, no text, no signs, no UI",
+      "notes": "Ilustracja w menu głównym."
+    },
+    {
+      "id": "or_spine",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        120,
+        80
+      ],
+      "seed": 17205,
+      "variant": 1,
+      "prompt": "early 1990s VGA DOS game, surgical atlas illustration, view through an operating microscope into a small lumbar spine opening: ivory bone edges of the vertebral arch at the top and bottom, in the middle a smooth vertical pale blue-grey dural sac tube with a few thin nerve roots branching off to the left and right, yellowish ligament at the sides, dark reddish muscle in the corners held by steel retractor blades, round bright microscope light, clean and not gory, dark outlines, no instruments, no text, no UI",
+      "notes": "Okienko mikroskopu w operacji kręgosłupa, worek w (60,43)."
+    },
+    {
+      "id": "port_ces_pacjent",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17301,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a tired strong warehouse worker aged 44, short dark brown hair, full short dark beard, grimace of back pain, light blue hospital gown, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_ces_brat",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17302,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a worried stocky man aged 40, short dark brown hair, clean-shaven, work jacket over a checked shirt, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_ces_zona",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17303,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a worried business woman aged 42 on a trip, shoulder-length auburn hair, navy blazer, holding a mobile phone to her ear, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_tn_pacjentka",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17304,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a thin elderly woman aged 63, short curly white-grey hair, tense suffering face, one hand hovering protectively near her right cheek without touching it, light blue hospital gown, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_tn_corka",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17305,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a worried young woman aged 32, dark blond hair in a loose ponytail, green sweater, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_tn_dentysta",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17306,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a dentist aged 50, thinning brown hair, moustache, rectangular glasses, white dental tunic with a face mask pulled down under the chin, holding a telephone receiver to the ear, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_co_maz",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17307,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: an irritated stubborn man aged 55 with a headache, grey receding hair, thick grey moustache, old brown winter coat with a scarf, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_co_corka",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17308,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a frightened schoolgirl aged 16 in a warm winter jacket and a knitted hat, long light brown hair, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_co_sasiad",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17309,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a nosy elderly neighbour aged 70, flat tweed cap, big ears, white stubble, one eye narrowed suspiciously, knitted cardigan, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_mg_pacjent",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17310,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a tired bus driver aged 58, short dark hair greying at the temples, short dark beard, both upper eyelids drooping heavily, eyebrows raised and forehead wrinkled to keep the eyes open, light blue hospital gown, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_mg_zona",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17311,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a caring woman aged 56, short dyed chestnut hair, round face, flowered blouse and cardigan, handbag strap on the shoulder, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_mg_kierownik",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17312,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a stout bus depot manager aged 60, bald on top with grey side hair, reading glasses pushed up on the forehead, blue uniform shirt with a dark tie, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_nph_corka",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17313,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a determined exhausted woman aged 47, straight dark bob hair, red coat, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_nph_zona",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17314,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a proud defensive elderly woman aged 74, silver hair in a neat bun, pearl earrings, plum colored knitted shawl, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_nph_siostra",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17315,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a warm cheerful senior ward nurse aged 55, blond hair pinned up, dimples, white and mint nurse uniform with a small watch pinned to the chest, holding a cookie, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_pit_pacjent",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17316,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a piano tuner aged 58 with a severe headache, short dark hair, short dark beard, very pale skin, squinting, thick chunky brown wool sweater over a light blue hospital gown, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_pit_zona",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17317,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a gentle worried woman aged 57, wavy grey-blond hair to the jaw, thin gold glasses, mustard turtleneck, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_pit_kierowniczka",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17318,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: an elegant concert hall manager aged 45, black hair tied back, red lipstick, black jacket with a silver brooch, shocked expression, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_tc_pacjentka",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17319,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a kind confused elderly retired postwoman aged 74, short curly white hair, sun-tanned wrinkled face, light blue hospital gown with a small colorful scarf, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_tc_corka",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17320,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a hopeful woman aged 45, freckles, copper red hair in a braid, denim jacket, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_tc_weterynarz",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17321,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a cheerful countryside veterinarian aged 48, messy brown hair, short beard, green field vest over a plaid shirt, stethoscope around the neck, telephone receiver at the ear, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "port_tc_neurolog",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        96,
+        96
+      ],
+      "seed": 17322,
+      "variant": 0,
+      "prompt": "early 1990s VGA DOS adventure game dialogue portrait, head and shoulders, facing the viewer slightly from the side: a self-assured hurried neurologist aged 52, slicked back black hair with grey streaks, clean-shaven, white coat over a purple tie, telephone receiver at the ear, plain dark teal background, soft light from top-left, dark outlines, no text, no UI",
+      "notes": "Portret w oknie rozmowy."
+    },
+    {
+      "id": "or_back",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        320,
+        208
+      ],
+      "seed": 17208,
+      "variant": 1,
+      "prompt": "early 1990s VGA DOS game, surgical atlas view from directly above onto a patient lying face down on an operating table: the bare lower back exactly in the center of the picture, the spine is a soft vertical groove exactly along the vertical center line, skin with a thin translucent amber antiseptic rectangle over the lumbar area, folded teal-green surgical drapes neatly framing the back on all four sides, the edge of the padded table and a small steel instrument tray at the side, bright operating lamp light from top-left, soft smooth shading, clean and not gory, dark outlines, no head, no buttocks, no hands, no wounds, no text, no UI",
+      "notes": "Pole operacji kręgosłupa; cel L4/L5 w (161,112)."
+    },
+    {
+      "id": "ico_naczyniowe",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17401,
+      "variant": 0,
+      "prompt": "a branching red blood vessel with a big shiny red blood drop, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_guz",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17402,
+      "variant": 1,
+      "prompt": "a round lumpy purple tumor growth, bumpy cluster of cells, shiny highlight, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_zapalenie",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17403,
+      "variant": 0,
+      "prompt": "an orange spiky round bacteria germ with small flames around it, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_toksyna",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17404,
+      "variant": 0,
+      "prompt": "a corked glass poison bottle with glowing green liquid and a small skull on it, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_autoimmun",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17405,
+      "variant": 0,
+      "prompt": "a cyan Y-shaped antibody in front of a small steel shield, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_ucisk",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17406,
+      "variant": 0,
+      "prompt": "a steel C-clamp vise squeezing a yellow nerve cord, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_plyn",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17407,
+      "variant": 0,
+      "prompt": "three clear blue water drops above a small blue wave, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_natychmiast",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17408,
+      "variant": 0,
+      "prompt": "a glowing red emergency siren beacon light, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_dzis",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17409,
+      "variant": 0,
+      "prompt": "a round yellow alarm clock with two bells, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "ico_planowo",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_craft__item",
+      "size": [
+        32,
+        32
+      ],
+      "seed": 17410,
+      "variant": 0,
+      "prompt": "a small wall calendar page with a green check mark, green header, dark outline",
+      "notes": "Ikona w panelu METODA KRUKA."
+    },
+    {
+      "id": "map_body",
+      "stage": 17,
+      "tool": "retrodiffusion",
+      "model": "rd_pro__default",
+      "size": [
+        120,
+        160
+      ],
+      "seed": 17209,
+      "variant": 0,
+      "prompt": "medical atlas illustration on a plain very dark navy background: full body front view of a standing neutral adult human figure as a translucent dark blue glass silhouette, perfectly symmetrical and centered, arms slightly away from the body, legs slightly apart, inside the figure the glowing nervous system: a pink brain filling the upper head, a small brainstem below it, one pale straight spinal cord down the middle of the back, fine golden nerves running into the arms and legs, simple smooth body without details, head to feet fully visible, dark outlines, no text, no labels",
+      "notes": "Tułów mapy układu nerwowego; nerwy przyciemnione, żółty to zaznaczenie."
     }
   ]
 }
