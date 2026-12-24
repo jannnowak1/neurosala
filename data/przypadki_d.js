@@ -147,6 +147,13 @@ window.PRZYPADKI_D = {
     "za": [
      "zespol_ogona_konskiego"
     ]
+   },
+   "zaleganie": {
+    "t": "USG po próbie oddania moczu: pęcherz pełny, duże zaleganie",
+    "src": "badanie przy łóżku",
+    "za": [
+     "zespol_ogona_konskiego"
+    ]
    }
   },
   "osoby": {
@@ -288,6 +295,25 @@ window.PRZYPADKI_D = {
    "czucie": {
     "wzor": "siodlo",
     "mod": "oba"
+   },
+   "rys": {
+    "sp": {
+     "seed": 71,
+     "drz": 0.02
+    },
+    "zg": {
+     "kolo": 0.12
+    },
+    "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
+   },
+   "odr": {
+    "sko": {
+     "P": 0,
+     "L": 0
+    }
+   },
+   "pech": {
+    "zaleg": 1
    }
   },
   "exam": {
@@ -304,19 +330,37 @@ window.PRZYPADKI_D = {
     "daje": "zwieracz"
    },
    "reka:plecy": "Bolesność w dole krzyża, mięśnie przykręgosłupowe napięte.",
-   "steto:klatka": "Płuca czyste, bez gorączki."
+   "steto:klatka": "Płuca czyste, bez gorączki.",
+   "mlotek:stopaP": {
+    "t": "Odruch skokowy zniesiony, po drugiej stronie tak samo. Odruch podeszwowy prawidłowy, bez objawu Babińskiego.",
+    "daje": "skokowe"
+   },
+   "mlotek:stopaL": {
+    "t": "Odruch skokowy zniesiony, po drugiej stronie tak samo. Odruch podeszwowy prawidłowy, bez objawu Babińskiego.",
+    "daje": "skokowe"
+   }
   },
   "bedmap": {
    "Czucie": {
     "siodłowe": "siodlo"
-   }
+   },
+   "USG pęcherza": "zaleganie"
   },
   "zlecenia": {
    "mr": {
     "n": "Pilny MR odcinka lędźwiowego",
     "h": 2,
     "t": "Duży centralny wypadnięty krążek L4/L5 wypełnia kanał kręgowy i uciska korzenie ogona końskiego.",
-    "daje": "mr"
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_lumbar",
+     "w": [
+      78,
+      76,
+      12
+     ]
+    }
    },
    "cewnik": {
     "n": "Cewnikowanie pęcherza",
@@ -405,6 +449,20 @@ window.PRZYPADKI_D = {
     "aktualizacja": "2026-10",
     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbosacral-radiculopathy",
     "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "Cauda Equina Syndrome",
+    "wydawca": "British Association of Urological Surgeons",
+    "aktualizacja": "",
+    "url": "https://www.baus.org.uk/trainees/cauda_equina_syndrome.aspx",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "How to Assess Reflexes",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes",
+    "dostep": "2026-12-24"
    }
   ],
   "poziom": 1,
@@ -719,7 +777,17 @@ window.PRZYPADKI_D = {
     "domysl": "To już nie moja działka."
    }
   },
-  "bed": {},
+  "bed": {
+   "rys": {
+    "sp": {
+     "seed": 67
+    },
+    "zg": {
+     "kolo": 0.05
+    },
+    "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
+   }
+  },
   "exam": {
    "reka:twarz": {
     "t": "Dotykasz lekko prawego policzka przy nosie. Pani Alicja krzyczy, twarz wykrzywia skurcz; po kilkunastu sekundach ból mija.",
@@ -742,7 +810,16 @@ window.PRZYPADKI_D = {
     "n": "MR głowy z oceną nerwów czaszkowych",
     "h": 2,
     "t": "Pętla tętnicy dotyka korzenia prawego nerwu trójdzielnego przy pniu mózgu. Bez guza, bez ognisk demielinizacyjnych.",
-    "daje": "mr"
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_tn",
+     "w": [
+      31,
+      74,
+      9
+     ]
+    }
    },
    "pantomo": {
     "n": "Zdjęcie pantomograficzne zębów",
@@ -1341,10 +1418,30 @@ window.PRZYPADKI_D = {
     "aktualizacja": "2026-10-26",
     "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
     "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "Electroencephalography",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-06",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electroencephalography-eeg",
+    "dostep": "2026-12-24"
    }
   ],
   "sub": "zimą cała rodzina „ma grypę”, a pulsoksymetr pokazuje 99%",
-  "bed": {},
+  "bed": {
+   "rys": {
+    "sp": {
+     "seed": 5,
+     "drz": 0.12
+    },
+    "zg": {
+     "uklad": "sciesk",
+     "wsk": "zle",
+     "kolo": 0.4
+    },
+    "op": "Spirala prawie prawidłowa. W zegarze cyfry ściśnięte, wskazówki pokazują dziesiątkę i jedenastkę zamiast godziny 11:10."
+   }
+  },
   "exam": {
    "glos:glowa": "Odpowiada wolno, myli dni tygodnia, ale wie, gdzie jest. Skarży się na ból całej głowy.",
    "reka:dlonP": "Siła w rękach prawidłowa i symetryczna.",
@@ -1381,7 +1478,12 @@ window.PRZYPADKI_D = {
     "n": "TK głowy",
     "h": 2,
     "t": "Bez zmian ogniskowych, bez krwawienia.",
-    "daje": "tk"
+    "daje": "tk",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ax_normal",
+     "tk": 1
+    }
    },
    "rodzina": {
     "n": "Karboksyhemoglobina u męża i córki",
@@ -1393,7 +1495,20 @@ window.PRZYPADKI_D = {
     "n": "Punkcja lędźwiowa",
     "h": 2,
     "t": "Płyn przejrzysty, bez cech zapalenia. Badanie bez wskazań: chora nie ma gorączki ani sztywności karku.",
-    "szkoda": 2
+    "szkoda": 2,
+    "obraz": {
+     "typ": "plyn",
+     "k": "przejrzysty"
+    }
+   },
+   "eeg": {
+    "n": "EEG",
+    "h": 1,
+    "t": "Zwolnienie czynności, jak w encefalopatii. Przyczyny nie wskazuje.",
+    "obraz": {
+     "typ": "eeg",
+     "k": "wolne"
+    }
    }
   },
   "leczenie": [
@@ -1482,6 +1597,45 @@ window.PRZYPADKI_D = {
     ],
     "t": "Oddziałowa zakłada sobie pulsoksymetr na palec: 99%. Potem przypala grzankę, a czujnik dymu milczy.",
     "m": "Urządzenie pokazuje tylko to, do czego je zrobiono. Pulsoksymetr nie odróżni jednego gazu na hemoglobinie od drugiego. Zleć badanie, które odróżnia."
+   }
+  ],
+  "wizyty": [
+   {
+    "n": "Garaż Malinowskich",
+    "img": "scene_garage",
+    "hit": "scene_garage",
+    "h": 1.5,
+    "t": "Garaż stoi za blokiem. Henryk Malinowski mówi, że nikt tu nie zagląda od jesieni. Sprawdź, czy to stąd bierze się choroba.",
+    "strefy": {
+     "piecyk": {
+      "n": "piecyk na drewno",
+      "t": "Zimny. W środku stary popiół i pajęczyna na drzwiczkach. W tym sezonie nikt tu nie palił."
+     },
+     "rura": {
+      "n": "rura dymowa",
+      "t": "Rura szczelna i zimna. Na złączu nie ma świeżej sadzy."
+     },
+     "auto": {
+      "n": "auto",
+      "t": "Maska zimna, na szybie kurz, akumulator odłączony. Silnik nie pracował od miesięcy. Gdyby pracował w zamkniętym garażu, byłoby to śmiertelnie groźne."
+     },
+     "okno": {
+      "n": "okienko",
+      "t": "Śnieg na szybie i pod drzwiami: wieje tu ze wszystkich stron."
+     },
+     "krzeslo": {
+      "n": "krzesło z kocem",
+      "t": "Koc zakurzony. Nikt tu nie siedział zimą."
+     },
+     "narzedzia": {
+      "n": "narzędzia",
+      "t": "Klucze i piły na swoich miejscach. Brakuje rolki szarej taśmy: na ścianie został po niej tylko jasny ślad."
+     },
+     "drewno": {
+      "n": "drewno",
+      "t": "Równy stos, nietknięty. Kruk: „Podejrzany ma alibi. Szukamy pieca, który grzeje.”"
+     }
+    }
    }
   ]
  },
@@ -1651,6 +1805,13 @@ window.PRZYPADKI_D = {
    "vc": {
     "t": "Pojemność życiowa przy łóżku prawidłowa",
     "src": "spirometria"
+   },
+   "sloiki_ok": {
+    "t": "Domowe przetwory: wszyscy jedzą z tych samych słoików od miesięcy i tylko on ma objawy",
+    "src": "wizyta domowa",
+    "pr": [
+     "botulizm"
+    ]
    }
   },
   "osoby": {
@@ -1850,6 +2011,25 @@ window.PRZYPADKI_D = {
      "oko": "L",
      "kier": "bok"
     }
+   },
+   "rys": {
+    "sp": {
+     "seed": 43,
+     "slab": 0.55,
+     "mala": 0.15
+    },
+    "zg": {
+     "kolo": 0.1,
+     "wsk": "dobre"
+    },
+    "op": "Spirala zaczyna się równo, potem kreska słabnie i przerywa się. Zegar rozplanowany prawidłowo."
+   },
+   "odd": {
+    "glos": 1,
+    "vc": "ok"
+   },
+   "polyk": {
+    "typ": "meczliwy"
    }
   },
   "exam": {
@@ -1883,7 +2063,12 @@ window.PRZYPADKI_D = {
    "Próba z lodem": {
     "dodatnia": "lod"
    },
-   "Źrenice": "zrenice"
+   "Źrenice": "zrenice",
+   "Liczenie do 50": "dyzartria",
+   "Spirometr": "vc",
+   "Połykanie wody": {
+    "kaszel": "dysfagia"
+   }
   },
   "zlecenia": {
    "achr": {
@@ -1896,19 +2081,37 @@ window.PRZYPADKI_D = {
     "n": "EMG ze stymulacją powtarzaną",
     "h": 2,
     "t": "Spadek amplitudy o ponad 10%. Pasuje do miastenii, choć EMG nie jest swoiste.",
-    "daje": "emg"
+    "daje": "emg",
+    "obraz": {
+     "typ": "emg",
+     "k": "spadek"
+    }
    },
    "tkk": {
     "n": "TK klatki piersiowej",
     "h": 2,
     "t": "Guz w śródpiersiu przednim.",
-    "daje": "grasiczak"
+    "daje": "grasiczak",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ct_thymoma",
+     "w": [
+      58,
+      34,
+      13
+     ],
+     "tk": 1
+    }
    },
    "mr": {
     "n": "MR głowy",
     "h": 3,
     "t": "Pień mózgu prawidłowy.",
-    "daje": "mr"
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_brain"
+    }
    },
    "vc": {
     "n": "Pojemność życiowa (spirometria przy łóżku)",
@@ -1995,6 +2198,20 @@ window.PRZYPADKI_D = {
     "aktualizacja": "2026-06",
     "url": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism",
     "dostep": "2026-12-22"
+   },
+   {
+    "tytul": "Myasthenia Gravis",
+    "wydawca": "Patient.info (Professional)",
+    "aktualizacja": "2022-09",
+    "url": "https://patient.info/doctor/neurology/myasthenia-gravis-pro",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Electromyography and Nerve Conduction Studies",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-06",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electromyography-emg-and-nerve-conduction-studies",
+    "dostep": "2026-12-24"
    }
   ],
   "poziom": 4,
@@ -2030,7 +2247,52 @@ window.PRZYPADKI_D = {
     "t": "Kucharz na stołówce wyrzuca puszkę z wybrzuszonym wieczkiem.",
     "m": "Trucizna z jedzenia dosięgnęłaby każdego, kto jadł z tej puszki. A tu jedzą wszyscy, choruje jeden, i źrenice reagują prawidłowo."
    }
-  ]
+  ],
+  "wizyta": {
+   "n": "Mieszkanie Zawadów: kuchnia",
+   "img": "scene_kitchen",
+   "hit": "scene_kitchen",
+   "h": 2,
+   "t": "Danuta Zawada stawia herbatę. Na półce stoją rzędy słoików. Zieliński już szepcze: „Jad kiełbasiany”. Kliknij w przedmioty.",
+   "strefy": {
+    "sloiki": {
+     "n": "domowe przetwory",
+     "t": "Ogórki, grzyby, papryka. Wieczka wklęsłe, choć to nie daje pewności: toksyny nie widać i nie czuć. Ważniejsze, że z tych słoików od miesięcy jedzą wszyscy domownicy.",
+     "daje": "sloiki_ok"
+    },
+    "sloik": {
+     "n": "otwarty słoik",
+     "t": "Napoczęty wczoraj. „Jedliśmy oboje, i wnuki też”, mówi pani Danuta. „Nikomu nic nie jest.”",
+     "daje": "sloiki_ok"
+    },
+    "kalendarz": {
+     "n": "kalendarz",
+     "t": "Od listopada kółka tylko przy porannych zmianach. Wieczorne skreślone.",
+     "daje": "zmiana"
+    },
+    "talerz": {
+     "n": "talerz po kolacji",
+     "t": "Zupa krem i chleb bez skórki. „Bo wieczorem gryzienie go męczy”, mówi pani Danuta.",
+     "daje": "dysfagia"
+    },
+    "lodowka": {
+     "n": "lodówka",
+     "t": "Mleko, ser, wędlina ze sklepu. Na drzwiach lista zakupów pisana rano pewną ręką."
+    },
+    "kuchenka": {
+     "n": "kuchenka",
+     "t": "Garnek z zupą. Kuchenka gazowa z czystym, niebieskim płomieniem."
+    },
+    "okno": {
+     "n": "okno",
+     "t": "Jasne światło. Pani Danuta: „Zasłaniam mu firankę, bo mówi, że dwa okna to za dużo. A mamy jedno.”"
+    },
+    "kosz": {
+     "n": "kosz",
+     "t": "Obierki i torebki po herbacie. Żadnych opakowań po lekach."
+    }
+   }
+  }
  },
  "nph": {
   "id": "nph",
@@ -2153,6 +2415,13 @@ window.PRZYPADKI_D = {
     "src": "badanie przy łóżku",
     "pr": [
      "idiopatyczne_nadcisnienie"
+    ]
+   },
+   "buty": {
+    "t": "Podeszwy przetarte pod palcami: od dawna szura stopami",
+    "src": "obserwacja Kruka",
+    "za": [
+     "wodoglowie_normotensyjne"
     ]
    }
   },
@@ -2321,6 +2590,18 @@ window.PRZYPADKI_D = {
     "cisnienie": "prawidłowe",
     "plyn": "przejrzysty i bezbarwny",
     "upust": true
+   },
+   "rys": {
+    "sp": {
+     "seed": 59,
+     "mala": 0.2
+    },
+    "zg": {
+     "uklad": "sciesk",
+     "wsk": "zle",
+     "kolo": 0.2
+    },
+    "op": "Spirala płynna. W zegarze cyfry kończą się w dwóch trzecich tarczy, wskazówki pokazują dziesiątkę i jedenastkę."
    }
   },
   "exam": {
@@ -2348,7 +2629,17 @@ window.PRZYPADKI_D = {
     "daje": [
      "krwiak_nie",
      "tk"
-    ]
+    ],
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ax_hydro",
+     "w": [
+      64,
+      50,
+      20
+     ],
+     "tk": 1
+    }
    },
    "testy": {
     "n": "Krótki test poznawczy",
@@ -2428,6 +2719,13 @@ window.PRZYPADKI_D = {
     "aktualizacja": "2025-10",
     "url": "https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/hydrocephalus",
     "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "How to Assess Mental Status",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
+    "dostep": "2026-12-24"
    }
   ],
   "poziom": 4,
@@ -2462,7 +2760,19 @@ window.PRZYPADKI_D = {
     "t": "Hydraulik odkręca korek w zlewie i woda od razu ucieka.",
     "m": "Jeśli po upuście płynu chód się poprawi, będziesz wiedział, czego było za dużo."
    }
-  ]
+  ],
+  "zblizenie": {
+   "n": "Buty pana Stanisława",
+   "img": "close_shoes",
+   "w": [
+    31,
+    69,
+    13
+   ],
+   "t0": "Buty stoją przy łóżku podeszwami do góry.",
+   "t": "Kruk: „Obcas cały, a pod palcami dziura. Ten pan nie stawia stóp, tylko je przesuwa. I to nie od wczoraj.”",
+   "daje": "buty"
+  }
  },
  "pit": {
   "id": "pit",
@@ -2611,6 +2921,13 @@ window.PRZYPADKI_D = {
    "zapasc": {
     "t": "W nocy ciśnienie 80/50, trudny do dobudzenia",
     "src": "dyżur nocny",
+    "za": [
+     "apopleksja_przysadki"
+    ]
+   },
+   "sweter": {
+    "t": "Siedzi w grubym swetrze, choć na sali jest gorąco",
+    "src": "obserwacja Kruka",
     "za": [
      "apopleksja_przysadki"
     ]
@@ -2778,6 +3095,30 @@ window.PRZYPADKI_D = {
      "P": 0.25,
      "L": 0
     }
+   },
+   "rys": {
+    "sp": {
+     "seed": 61,
+     "drz": 0.08
+    },
+    "zg": {
+     "kolo": 0.35
+    },
+    "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze. Rysuje, kręcąc głową, żeby objąć wzrokiem całą kartkę."
+   },
+   "opony": {
+    "kark": 1,
+    "kernig": 1,
+    "brudz": 0
+   },
+   "pole": {
+    "typ": "skroniowe"
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "podbarwiony krwią",
+    "upust": false
    }
   },
   "exam": {
@@ -2804,7 +3145,8 @@ window.PRZYPADKI_D = {
   "bedmap": {
    "Ruchy gałek": {
     "nie odwodzi": "galki"
-   }
+   },
+   "Punkcja lędźwiowa": "lp"
   },
   "zlecenia": {
    "tk": {
@@ -2817,7 +3159,11 @@ window.PRZYPADKI_D = {
     "n": "Punkcja lędźwiowa",
     "h": 1,
     "t": "Płyn podbarwiony krwią. Rezydent triumfuje: „Krwotok podpajęczynówkowy!”.",
-    "daje": "lp"
+    "daje": "lp",
+    "obraz": {
+     "typ": "plyn",
+     "k": "krwisty"
+    }
    },
    "angio": {
     "n": "Angio-TK",
@@ -2829,7 +3175,16 @@ window.PRZYPADKI_D = {
     "n": "MR przysadki",
     "h": 2,
     "t": "Krwotok do guza przysadki. Guz unosi i uciska skrzyżowanie wzrokowe.",
-    "daje": "mr"
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_pituitary",
+     "w": [
+      62,
+      61,
+      10
+     ]
+    }
    },
    "hormony": {
     "n": "Kortyzol, TSH, hormony tarczycy",
@@ -2919,6 +3274,27 @@ window.PRZYPADKI_D = {
     "aktualizacja": "2025-12",
     "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/generalized-hypopituitarism",
     "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "How to Assess the Cranial Nerves",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Overview of Meningitis",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
    }
   ],
   "poziom": 4,
@@ -2956,7 +3332,19 @@ window.PRZYPADKI_D = {
     "t": "Kruk patrzy przez wizjer w drzwiach dyżurki. Widzi środek korytarza, boków nie.",
     "m": "Widzi środek, nie widzi boków, w obu oczach. Co leży tuż pod skrzyżowaniem dróg wzrokowych? Zbadaj pole widzenia."
    }
-  ]
+  ],
+  "zblizenie": {
+   "n": "Dłonie pana Jerzego",
+   "img": "close_hands",
+   "w": [
+    27,
+    88,
+    17
+   ],
+   "t0": "Dłonie stroiciela fortepianów leżą na kołdrze.",
+   "t": "Kruk: „Wszyscy patrzą na palce. A ja na rękaw. Gruba wełna, a na sali dwadzieścia sześć stopni. On marznie od dawna.”",
+   "daje": "sweter"
+  }
  },
  "tc": {
   "id": "tc",
@@ -3129,6 +3517,20 @@ window.PRZYPADKI_D = {
     ],
     "pr": [
      "neurocysticerkoza_solium"
+    ]
+   },
+   "paznokcie": {
+    "t": "Ziemia pod paznokciami: kopie w ogrodzie gołymi rękami",
+    "src": "obserwacja Kruka",
+    "za": [
+     "neurocysticerkoza_crassiceps"
+    ]
+   },
+   "truskawki": {
+    "t": "Truskawki i sałata rosną tam, gdzie biegają lisy i pies; je je prosto z grządki",
+    "src": "wizyta domowa",
+    "za": [
+     "neurocysticerkoza_crassiceps"
     ]
    }
   },
@@ -3344,6 +3746,33 @@ window.PRZYPADKI_D = {
     "cisnienie": "prawidłowe",
     "plyn": "przejrzysty; próbki do badań",
     "upust": false
+   },
+   "rys": {
+    "sp": {
+     "seed": 73,
+     "atak": 0.5,
+     "mala": 0.1
+    },
+    "zg": {
+     "uklad": "prawa",
+     "wsk": "zle",
+     "kolo": 0.6
+    },
+    "op": "Spirala chwiejna. W zegarze wszystkie cyfry stłoczone po prawej stronie tarczy."
+   },
+   "odr": {
+    "bic": {
+     "P": 2,
+     "L": 2
+    },
+    "sko": {
+     "P": 2,
+     "L": 2
+    },
+    "klonus": {
+     "P": 0,
+     "L": 1
+    }
    }
   },
   "exam": {
@@ -3373,13 +3802,27 @@ window.PRZYPADKI_D = {
     "n": "TK głowy",
     "h": 1,
     "t": "Komory poszerzone, bardziej po prawej. Miąższ mózgu bez zmian.",
-    "daje": "tk"
+    "daje": "tk",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ax_asym",
+     "w": [
+      56,
+      50,
+      20
+     ],
+     "tk": 1
+    }
    },
    "lp": {
     "n": "Punkcja lędźwiowa z badaniem płynu",
     "h": 2,
     "t": "Jałowe zapalenie opon: białko podwyższone, glukoza prawidłowa, więcej komórek, wśród nich 12% eozynofilów.",
-    "daje": "plyn_eo"
+    "daje": "plyn_eo",
+    "obraz": {
+     "typ": "plyn",
+     "k": "przejrzysty"
+    }
    },
    "krew": {
     "n": "Morfologia z rozmazem",
@@ -3391,7 +3834,16 @@ window.PRZYPADKI_D = {
     "n": "MR głowy i rdzenia z kontrastem",
     "h": 2,
     "t": "Poszerzone komory, wzmocnienie po kontraście jak w postaci podpajęczynówkowej. Torbieli nie widać. Rdzeń bez zmian.",
-    "daje": "mr"
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_tc",
+     "w": [
+      62,
+      50,
+      20
+     ]
+    }
    },
    "mikro": {
     "n": "Badania mikrobiologiczne płynu i krwi",
@@ -3551,7 +4003,84 @@ window.PRZYPADKI_D = {
     "aktualizacja": "2026-11",
     "url": "https://www.cdc.gov/cysticercosis/hcp/diagnosis-testing/index.html",
     "dostep": "2026-12-23"
+   },
+   {
+    "tytul": "How to Assess Reflexes",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
    }
-  ]
+  ],
+  "zblizenie": {
+   "n": "Paznokcie pani Zofii",
+   "img": "close_nails",
+   "w": [
+    84,
+    72,
+    34
+   ],
+   "t0": "Pani Zofia chowa dłonie pod koc. Kruk prosi, żeby je pokazała.",
+   "t": "Kruk: „Ziemia. Świeża. Pani grzebie w grządkach bez rękawic, a potem kroi chleb.”",
+   "daje": "paznokcie"
+  },
+  "wizyta": {
+   "n": "Ogród pani Zofii",
+   "img": "scene_garden",
+   "hit": "scene_garden",
+   "h": 2.5,
+   "t": "Dom stoi pod samym lasem. Córka otwiera furtkę, Burek wychodzi się przywitać. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "pies": {
+     "n": "Burek",
+     "t": "Wesoły, sierść w błocie. Córka: „Biega, gdzie chce. Wraca, jak zgłodnieje”.",
+     "daje": "pies"
+    },
+    "buda": {
+     "n": "buda",
+     "t": "W słomie resztki mysiego ogonka. Burek poluje.",
+     "daje": "myszy"
+    },
+    "siatka": {
+     "n": "dziura w siatce",
+     "t": "Siatka podkopana i wygięta od strony lasu. Na drucie wisi rudy włos, krótszy niż sierść Burka.",
+     "daje": "lisy"
+    },
+    "tropy": {
+     "n": "ślady na ścieżce",
+     "t": "Małe, wąskie tropy w jednej linii, od dziury w siatce prosto przez grządki. Lis.",
+     "daje": "lisy"
+    },
+    "truskawki": {
+     "n": "truskawki",
+     "t": "Niskie krzaczki tuż przy tropach. Córka: „Mama je prosto z krzaka, mówi, że mycie psuje smak”. Jaja tasiemca trafiają do człowieka przez usta.",
+     "daje": "truskawki"
+    },
+    "warzywa": {
+     "n": "sałata",
+     "t": "Rośnie przy samej ścieżce, którą chodzi lis.",
+     "daje": "truskawki"
+    },
+    "miska": {
+     "n": "miska na stole",
+     "t": "Owoce zebrane rano, niemyte."
+    },
+    "konewka": {
+     "n": "konewka",
+     "t": "Zwykła konewka z deszczówką."
+    },
+    "rekawice": {
+     "n": "rękawice",
+     "t": "Nowe, z metką. Nikt ich nie nosił."
+    }
+   }
+  }
  }
 };

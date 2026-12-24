@@ -553,7 +553,8 @@
       ],
       "frames": 1,
       "prompt": "close-up of a patient's face strip showing both open eyes and eyebrows, neutral skin, brown irises, front view, atlas style, light from top left",
-      "notes": "Tło popupEyes/popupIce; tęczówki i powieki dalej rysuje kod, żeby ruszały się z palcem."
+      "notes": "Tło popupEyes/popupIce; tęczówki i powieki dalej rysuje kod, żeby ruszały się z palcem.",
+      "generated_with": "pixellab create_image_pro (etap 17)"
     },
     {
       "id": "anim_eyes_gaze",
@@ -565,7 +566,7 @@
       ],
       "frames": 9,
       "prompt": "both eyes looking in 9 gaze directions (center, left, right, up, down, four diagonals), same face crop",
-      "notes": "Alternatywa: klatki kierunków spojrzenia zamiast rysowania kodem."
+      "notes": "Zrealizowane w etapie 17 z close_eyes_pair: gra przesuwa tęczówki na warstwach."
     },
     {
       "id": "anim_lid_droop",
@@ -577,7 +578,7 @@
       ],
       "frames": 6,
       "prompt": "upper eyelids slowly drooping over the eyes during sustained upgaze, fatigue, 6 frames",
-      "notes": "Męczliwość w miastenii."
+      "notes": "Zrealizowane w etapie 17 z close_eyes_pair: gra opuszcza powiekę na warstwie."
     },
     {
       "id": "face_front_exam",
@@ -589,7 +590,8 @@
       ],
       "frames": 1,
       "prompt": "frontal portrait of a middle-aged patient's face, neutral expression, plain dark background, atlas style, symmetric lighting from top left",
-      "notes": "Baza popupFace; mimika jako nakładki."
+      "notes": "Baza popupFace; mimika jako nakładki.",
+      "generated_with": "pixellab create_image_pro (etap 17)"
     },
     {
       "id": "anim_face_commands",
@@ -601,7 +603,8 @@
       ],
       "frames": 8,
       "prompt": "same face: raise eyebrows, squeeze eyes shut, show teeth, stick out tongue; healthy side moves, one side weak",
-      "notes": "Porażenie obwodowe i ośrodkowe jako dwie wersje."
+      "notes": "Porażenie obwodowe i ośrodkowe jako dwie wersje.",
+      "generated_with": "pixellab create_image_pro (etap 17)"
     },
     {
       "id": "anim_finger_nose",
@@ -613,7 +616,7 @@
       ],
       "frames": 8,
       "prompt": "side view of a seated patient touching their nose then the examiner's finger, arm extended, 8 frames",
-      "notes": "Próba palec–nos; dysmetria dokładana przez kod."
+      "notes": "Zrealizowane w etapie 17: fn_patient + ręka rysowana kodem, żeby podążała za myszą."
     },
     {
       "id": "gait_floor_top",
@@ -625,7 +628,8 @@
       ],
       "frames": 1,
       "prompt": "top-down view of a hospital corridor floor with a straight painted line, pale grey tiles",
-      "notes": "Tło chodu i próby Romberga."
+      "notes": "Tło chodu i próby Romberga.",
+      "generated_with": "pixellab create_image_pro (etap 17)"
     },
     {
       "id": "anim_gait_types",
@@ -637,7 +641,7 @@
       ],
       "frames": 8,
       "prompt": "elderly patient walking toward camera in hospital gown: normal, wide-based ataxic, short shuffling magnetic steps",
-      "notes": "Chód; 3 serie po 8 klatek."
+      "notes": "Zastąpione w etapie 17 przez anim_gait_normal, anim_gait_ataxic, anim_gait_shuffle (widok z boku)."
     },
     {
       "id": "body_sensory_map",
@@ -649,7 +653,8 @@
       ],
       "frames": 1,
       "prompt": "simple front view outline of a standing human body in underwear, neutral pose, arms slightly away from body, plain dark background, atlas style",
-      "notes": "Sylwetka do mapy czucia; maska stref zostaje proceduralna (lub art/masks/ przez hitmask.py)."
+      "notes": "Sylwetka do mapy czucia; maska stref zostaje proceduralna (lub art/masks/ przez hitmask.py).",
+      "generated_with": "pixellab create_image_pro (etap 17)"
     },
     {
       "id": "eye_slitlamp",
@@ -661,7 +666,8 @@
       ],
       "frames": 1,
       "prompt": "extreme close-up of a brown eye in darkness, cornea and limbus, as seen through a slit lamp, no beam",
-      "notes": "Tło lampy szczelinowej; pierścień Kaysera-Fleischera i wiązka nakłada kod."
+      "notes": "Tło lampy szczelinowej; pierścień Kaysera-Fleischera i wiązka nakłada kod.",
+      "generated_with": "pixellab create_image_pro (etap 17)"
     },
     {
       "id": "fundus_normal",
@@ -673,7 +679,8 @@
       ],
       "frames": 1,
       "prompt": "retina fundus photograph, orange-red background, sharp pale yellow optic disc on the right, branching red vessels, macula darker spot",
-      "notes": "Dno oka prawidłowe. Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina()."
+      "notes": "Dno oka prawidłowe. Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina().",
+      "generated_with": "pixellab create_image_pro (etap 17)"
     },
     {
       "id": "fundus_papilledema",
@@ -685,7 +692,8 @@
       ],
       "frames": 1,
       "prompt": "retina fundus view, swollen optic disc with blurred margins, vessels disappearing at disc edge, small flame hemorrhages",
-      "notes": "Tarcza zastoinowa (ten sam kadr co fundus_normal: inpainting tarczy). Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina()."
+      "notes": "Tarcza zastoinowa (ten sam kadr co fundus_normal: inpainting tarczy). Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina().",
+      "generated_with": "pixellab create_image_pro (etap 17)"
     },
     {
       "id": "fundus_atrophy",
@@ -697,7 +705,8 @@
       ],
       "frames": 1,
       "prompt": "retina fundus view, very pale white sharply outlined optic disc, thin vessels",
-      "notes": "Zanik nerwu wzrokowego (inpainting tarczy). Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina()."
+      "notes": "Zanik nerwu wzrokowego (inpainting tarczy). Próby 2026-12-23 (seed 1207, 1208): gałka z obwódką albo płaski schemat; zostaje siatkówka proceduralna w retina().",
+      "generated_with": "pixellab create_image_pro (etap 17)"
     },
     {
       "id": "back_lp",
@@ -709,7 +718,8 @@
       ],
       "frames": 1,
       "prompt": "patient lying on the left side seen from behind, curved lower back, spinous processes and iliac crests visible, schematic atlas style, no blood",
-      "notes": "Tło punkcji lędźwiowej; poziomy i igła rysuje kod."
+      "notes": "Tło punkcji lędźwiowej; poziomy i igła rysuje kod.",
+      "generated_with": "pixellab create_image_pro (etap 17)"
     },
     {
       "id": "char_kruk",
@@ -866,6 +876,562 @@
       ],
       "prompt": "surgical tunneling rod, lying diagonally, dark 1px outline, soft light from top-left, on a plain white background",
       "remove_bg": true
+    },
+    {
+      "id": "anim_gait_normal",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "prompt": "early 1990s VGA DOS adventure game sprite: elderly patient in a light blue hospital gown walking to the right, strict side profile, mid-stride, bare feet, arms relaxed, whole body from the top of the head to the feet with empty margin all around, dark 1px outline, no text",
+      "steps": [
+        {
+          "tool": "animate_image",
+          "prompt": "walking forward to the right at a normal steady pace, long even strides, arms swinging, loop"
+        }
+      ]
+    },
+    {
+      "id": "anim_gait_ataxic",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "animate_image",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "prompt": "walking to the right unsteadily, staggering, trunk swaying back and forth, arms lifted out for balance, irregular wide steps, loop"
+    },
+    {
+      "id": "anim_gait_shuffle",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "animate_image",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "prompt": "shuffling to the right with tiny short steps, feet stay flat and glued to the floor and barely slide, legs close together, stooped body, arms still, loop"
+    },
+    {
+      "id": "romberg_stand",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        48,
+        80
+      ],
+      "prompt": "early 1990s VGA DOS adventure game sprite: adult man with realistic body proportions (small head, long legs) in a knee-length light blue hospital gown, standing upright straight facing the viewer, legs together, bare feet touching side by side, arms hanging at his sides, eyes closed, calm, whole body from the top of the head to the feet with empty margin all around, dark 1px outline, no text"
+    },
+    {
+      "id": "anim_neck_flex",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        160,
+        96
+      ],
+      "frames": 5,
+      "prompt": "early 1990s VGA DOS game, medical illustration, strict side view: adult patient in a light blue hospital gown lying flat on their back on a white examination couch, head on the left side of the canvas resting flat on the couch without a pillow, face up, legs straight and flat pointing to the right, bare feet on the right, arms along the body, whole body visible from head to feet, large empty space above the patient, plain flat very dark navy background, dark 1px outline, no other people, no text",
+      "steps": [
+        {
+          "tool": "edit_image",
+          "prompt": "same patient on the same couch: two gloved examiner hands coming from the upper left lift the back of the patient's head so the neck is fully bent forward and the chin touches the chest. The legs stay completely straight and flat on the couch. Keep everything else identical."
+        },
+        {
+          "tool": "animate_image",
+          "prompt": "examiner hands lift the head and bend the neck forward, legs stay flat"
+        }
+      ]
+    },
+    {
+      "id": "anim_brudzinski",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "edit_image",
+      "size": [
+        160,
+        96
+      ],
+      "frames": 6,
+      "prompt": "same patient on the same couch: two gloved examiner hands coming from the upper left lift the patient's head only slightly off the couch, the neck is stiff, grimace of pain, and both hips and knees are strongly bent, knees raised up high in the air, feet flat on the couch. Keep everything else identical.",
+      "steps": [
+        {
+          "tool": "animate_image",
+          "prompt": "examiner hands lift the head slightly while the knees and hips bend and rise up"
+        }
+      ]
+    },
+    {
+      "id": "anim_kernig",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "edit_image",
+      "size": [
+        160,
+        96
+      ],
+      "frames": 6,
+      "prompt": "same patient on the same couch, head flat: one leg stays straight on the couch, the other leg is raised with the hip bent 90 degrees so the thigh points straight up, and the knee bent 90 degrees so the lower leg is horizontal pointing to the right; one gloved examiner hand holds the ankle. Keep everything else identical.",
+      "steps": [
+        {
+          "tool": "edit_image",
+          "prompt": "same patient on the same couch, head flat: one leg stays straight on the couch, the other leg is raised completely straight up toward the ceiling, vertical, knee fully extended, foot at the top; one gloved examiner hand holds the ankle. Keep everything else identical."
+        },
+        {
+          "tool": "animate_image",
+          "prompt": "the examiner's hand slowly straightens the raised leg at the knee until it points straight up"
+        }
+      ]
+    },
+    {
+      "id": "anim_biceps",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 3,
+      "prompt": "early 1990s VGA DOS game, medical illustration, close-up: a patient's bare relaxed arm bent at the elbow, upper arm on the left coming from a light blue hospital gown sleeve, forearm resting on a white couch pointing to the right, palm up, examiner's gloved thumb pressed on the biceps tendon in the elbow crease, an orange triangular rubber reflex hammer with a steel handle held in the air just above the thumb, plain flat very dark navy background, dark 1px outline, no text",
+      "steps": [
+        {
+          "tool": "animate_image",
+          "prompt": "the reflex hammer swings down and taps the thumb at the elbow crease, the forearm jerks upward bending at the elbow, then the forearm drops back and the hammer returns"
+        },
+        {
+          "tool": "edit_image",
+          "prompt": "the forearm has jerked up: the elbow is bent more, the forearm and hand are lifted off the couch and point to the right and slightly upward; upper arm, sleeve, gloved thumb, hammer and couch unchanged"
+        }
+      ]
+    },
+    {
+      "id": "anim_ankle",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 3,
+      "prompt": "early 1990s VGA DOS game, medical illustration, close-up side view: a patient's bare lower leg and foot, leg coming from the upper left, heel lower center, toes pointing right, ankle at a right angle, an orange triangular rubber reflex hammer with a steel handle held in the air just behind the Achilles tendon on the left, plain flat very dark navy background, dark 1px outline, no hands, no text",
+      "steps": [
+        {
+          "tool": "animate_image",
+          "prompt": "the reflex hammer moves right and taps the Achilles tendon, the foot jerks with the toes pointing down (plantar flexion), then the foot returns to the start position and the hammer moves back"
+        },
+        {
+          "tool": "edit_image",
+          "prompt": "the foot has jerked into plantar flexion: heel pulled up, the whole foot and all toes point steeply downward to the lower right like a ballet dancer, toes straight in line with the foot; lower leg and hammer unchanged"
+        }
+      ]
+    },
+    {
+      "id": "anim_clonus",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "edit_image",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 2,
+      "prompt": "remove the hammer completely; a gloved examiner hand coming from the lower right holds the ball of the foot from below and pushes the toes up, so the foot is bent upward at the ankle (dorsiflexion), leg unchanged",
+      "steps": [
+        {
+          "tool": "edit_image",
+          "prompt": "the gloved blue hand pushes the sole up so the whole foot is bent strongly upward at the ankle, toes higher than the heel and pointing to the upper right; heel stays low in the same place, lower leg unchanged"
+        }
+      ]
+    },
+    {
+      "id": "fn_patient",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        96,
+        96
+      ],
+      "prompt": "early 1990s VGA DOS adventure game sprite: middle-aged man in a light blue hospital gown sitting on a stool, strict side profile facing right, body on the left, head and nose clearly visible, both arms resting down in his lap, whole upper body down to the knees, dark 1px outline, soft light from top-left, no text"
+    },
+    {
+      "id": "anim_drink",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "edit_image",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 7,
+      "prompt": "same patient sitting on the same stool in the same place: his near arm is now raised and he drinks water from a clear glass held to his lips. Keep everything else identical.",
+      "steps": [
+        {
+          "tool": "animate_image",
+          "prompt": "drinking water, tilting the glass, swallowing, then lowering the glass a little"
+        }
+      ]
+    },
+    {
+      "id": "anim_choke",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "animate_image",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 7,
+      "prompt": "choking on water: lowers the glass, leans forward and coughs with the mouth open, shoulders shaking"
+    },
+    {
+      "id": "exam_spiro",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "edit_image",
+      "size": [
+        96,
+        96
+      ],
+      "prompt": "replace the glass: the patient now holds a small white handheld spirometer with a short round mouthpiece tube to his lips and blows into it, cheeks slightly puffed. Same pose, same stool, keep everything else identical."
+    },
+    {
+      "id": "exam_usg",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        200,
+        120
+      ],
+      "prompt": "early 1990s VGA DOS game medical illustration: on the left a patient's bare lower abdomen seen from the side slightly above, lying on a couch, covered with a blue sheet below the navel, on the right a small portable ultrasound machine with one large completely black empty square screen facing the viewer squarely, a thin cable coming from the machine, no hands, no probe, teal wall, dark outlines, soft light from top-left, no text"
+    },
+    {
+      "id": "exam_paper",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        160,
+        140
+      ],
+      "prompt": "early 1990s VGA DOS game illustration seen straight from above: a brown wooden clipboard with a steel clip at the top holding one large completely blank white sheet of paper that fills most of the canvas, lying on a light blue hospital blanket, edges perfectly straight, empty paper, no drawings, no lines, no hands, no text"
+    },
+    {
+      "id": "exam_cards",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_1_direction_object",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 16,
+      "prompt": "simple clear picture of one everyday object for a naming test card, dark 1px outline, soft light from top-left, early 1990s VGA style",
+      "notes": "Kolejność: klucz, grzebien, zegarek, parasol, kaktus, kotwica, krzeslo, nozyczki, okulary, banan, gitara, drabina, but, czajnik, rower, swieca"
+    },
+    {
+      "id": "scene_kitchen",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        320,
+        200
+      ],
+      "prompt": "early 1990s VGA DOS point-and-click adventure game scene: small Polish home kitchen, first person view slightly from above. A wooden shelf with a row of glass jars of home preserves (pickles, beets, meat in jars) with metal lids, one jar standing open on the kitchen table with a fork beside it, white fridge on the left, gas stove with a pot, window with a curtain, a trash bin with an empty jar by the wall, a wall calendar, muted greens and warm browns, dark outlines, soft light from top-left, no people, no text"
+    },
+    {
+      "id": "scene_garage",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        320,
+        200
+      ],
+      "prompt": "early 1990s VGA DOS point-and-click adventure game scene: small brick home garage in winter, first person view slightly from above. An old iron wood-burning stove with a stovepipe on the right, front of an old small car on the left, closed wooden garage door with a snow-covered little window, workbench with tools on the wall, a stack of firewood, a wooden chair with a blanket next to the stove, dark outlines, soft light from top-left, no people, no text"
+    },
+    {
+      "id": "scene_garden",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        320,
+        200
+      ],
+      "prompt": "early 1990s VGA DOS point-and-click adventure game scene: village vegetable garden at the edge of a forest, first person view slightly from above. A brown medium-sized hunting dog sitting by a wooden kennel on the left, vegetable beds with lettuce and strawberries in the middle, a line of small fox paw prints in the wet soil crossing the bed, a hole under a broken wire fence at the back, dark spruce forest behind, a metal watering can and garden gloves on the right, a small wooden table with a bowl of unwashed strawberries, overcast soft light from top-left, dark outlines, no people, no text",
+      "notes": "Lisie tropy dorysowane w tools/etap17_grafiki.py."
+    },
+    {
+      "id": "scene_office",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        320,
+        120
+      ],
+      "prompt": "early 1990s VGA DOS adventure game background, strictly frontal flat view: cozy old doctor's office at night, dark teal wall, one large completely empty rectangular cork board with a wooden frame hanging exactly in the center of the wall, a bookshelf with old medical books on the far left, a night window with a moon on the far right, a small side table with a chess board below the left edge of the cork board, dark wooden floor along the bottom, desk lamp glow, dark outlines, no people, no text, no papers on the board"
+    },
+    {
+      "id": "scene_emg",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        320,
+        200
+      ],
+      "prompt": "early 1990s VGA DOS adventure game scene: hospital electromyography lab, first person view slightly from above. A patient's bare forearm rests on a white pillow on a table in the foreground with small round surface electrodes on the hand and thin colored wires leading to an EMG machine cart, the machine has one large completely black empty rectangular screen facing the viewer squarely in the upper right part of the picture, teal wall, cabinet, stool, dark outlines, soft light from top-left, no face visible, no text"
+    },
+    {
+      "id": "scene_mri",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        320,
+        200
+      ],
+      "prompt": "early 1990s VGA DOS adventure game scene: hospital MRI room, first person view slightly from above. A large white ring-shaped MRI scanner, a patient in a light blue gown lying on the sliding table with the head going into the round bore, legs with a blanket toward the viewer, pale green walls, a control window with a dark glass on the right, soft light from top-left, dark outlines, no text"
+    },
+    {
+      "id": "scene_eeg",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        320,
+        200
+      ],
+      "prompt": "early 1990s VGA DOS adventure game scene: hospital EEG room, first person view slightly from above. On the left an adult patient sits in a reclining chair with eyes closed, wearing a soft EEG cap with many small round electrodes and a bundle of thin colored wires, on the right an EEG machine on a cart with one large completely black empty rectangular screen facing the viewer squarely, dim teal room, dark outlines, soft light from top-left, no text"
+    },
+    {
+      "id": "close_hands",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        160,
+        100
+      ],
+      "prompt": "early 1990s VGA DOS game close-up illustration: an elderly woman's two hands resting on a light blue hospital blanket, seen from above, wrinkled skin, five fingers on each hand, short fingernails with dark garden soil under the nails, a few long reddish animal hairs on the sleeve of a grey wool sweater, dark outlines, soft light from top-left, no text"
+    },
+    {
+      "id": "close_nails",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        160,
+        100
+      ],
+      "prompt": "early 1990s VGA DOS game extreme close-up illustration: fingertips of an elderly woman's hand seen from above, four large fingernails side by side filling most of the canvas, a clear dark black-brown line of garden soil under the edge of every nail, tiny crumbs of soil in the skin creases, two long reddish animal hairs lying across the fingers, light blue blanket behind, dark outlines, soft light from top-left, no text"
+    },
+    {
+      "id": "close_shoes",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        160,
+        100
+      ],
+      "prompt": "early 1990s VGA DOS game close-up illustration: a pair of old brown leather men's shoes lying on their side on a pale hospital floor so the soles face the viewer, the front part of both soles at the toes is heavily scuffed and worn through, heels almost intact, dark outlines, soft light from top-left, no feet, no text"
+    },
+    {
+      "id": "lab_csf",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        160,
+        100
+      ],
+      "frames": 5,
+      "prompt": "early 1990s VGA DOS game medical illustration: four identical glass laboratory test tubes with white caps standing side by side in a simple steel rack, each two-thirds filled with perfectly clear colorless water, large, frontal view, evenly spaced, plain flat very dark navy background, dark outlines, soft light from top-left, no labels, no text",
+      "notes": "Klatki: przejrzysty, krwisty, ksantochromia, metny, naklucie"
+    },
+    {
+      "id": "scan_mr_brain",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        128,
+        128
+      ],
+      "prompt": "T1-weighted MRI scan of a human brain, single midline sagittal slice, face pointing left, grayscale radiology image on a pure black background: skull outline, folded gray cortex, corpus callosum, brain stem, cerebellum at the lower right, top of the spinal cord, small normal pituitary gland in the bony saddle, accurate anatomy, no text, no letters",
+      "notes": "MR prawidłowy, przekrój strzałkowy"
+    },
+    {
+      "id": "scan_mr_pituitary",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "edit_image",
+      "size": [
+        128,
+        128
+      ],
+      "prompt": "add a pituitary tumor with bleeding: a round bright-white and gray mass rising out of the bony saddle (sella turcica) at the skull base, just behind the nasal sinus and in front of the brain stem, bulging upward toward the underside of the brain, with a horizontal fluid level inside. Keep everything else identical, grayscale MRI.",
+      "notes": "Krwotok do guza przysadki"
+    },
+    {
+      "id": "scan_ax_normal",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        128,
+        128
+      ],
+      "prompt": "MRI scan of a human brain, single axial slice at the level of the lateral ventricles, grayscale radiology image on a pure black background: oval head outline with thin bright scalp, folded gray cortex, white matter, two small symmetric slit-like dark lateral ventricles in the middle, accurate anatomy, symmetric, no text, no letters",
+      "notes": "Przekrój osiowy, prawidłowy"
+    },
+    {
+      "id": "scan_ax_hydro",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "edit_image",
+      "size": [
+        128,
+        128
+      ],
+      "prompt": "the lateral ventricles are clearly enlarged: both frontal horns wide, rounded and ballooned, black fluid, symmetric, the sulci at the top of the brain surface are tight. Keep the skull outline identical, grayscale scan.",
+      "notes": "Poszerzone komory"
+    },
+    {
+      "id": "scan_mr_tc",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "edit_image",
+      "size": [
+        128,
+        128
+      ],
+      "prompt": "MRI after contrast: both lateral ventricles clearly enlarged with wide rounded black horns, slightly larger on the left side of the image, and thin bright white enhancing lines following the brain surface in the grooves between the folds (leptomeningeal enhancement). Keep the skull outline identical, grayscale.",
+      "notes": "Komory szersze po prawej (lewa strona obrazu), wzmocnienie opon"
+    },
+    {
+      "id": "scan_ct_thymoma",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        128,
+        128
+      ],
+      "prompt": "CT scan of the human chest, single axial slice at the level of the aortic arch and pulmonary artery, grayscale radiology image on a pure black background: oval chest outline, two large black lungs left and right with thin gray vessels, central gray mediastinum with round bright contrast-filled aorta, white vertebra and spine at the bottom center, white ribs around, sternum at the top center, accurate anatomy, no text, no letters",
+      "steps": [
+        {
+          "tool": "edit_image",
+          "prompt": "add one well-defined oval solid gray soft-tissue mass in the anterior mediastinum: directly behind the sternum and in front of the bright round ascending aorta, slightly to one side, smooth edges, homogeneous medium gray, about twice the diameter of the aorta. Keep everything else identical, grayscale CT."
+        }
+      ],
+      "notes": "Grasiczak w śródpiersiu przednim"
+    },
+    {
+      "id": "scan_mr_lumbar",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        128,
+        128
+      ],
+      "prompt": "T2-weighted MRI scan of the lumbar spine, single midline sagittal slice, grayscale radiology image on a pure black background: vertical column of five rectangular gray vertebral bodies with bright discs between them, sacrum curving at the bottom, to the right of the vertebrae a long bright white vertical fluid-filled spinal canal with thin dark nerve root strands, the second lowest disc (L4/L5) is dark and bulges far to the right as a large round lump that completely squeezes the bright canal shut at that level, accurate anatomy, no text, no letters",
+      "notes": "Wypadnięty krążek L4/L5"
+    },
+    {
+      "id": "scan_mr_tn",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_image_pro",
+      "size": [
+        128,
+        128
+      ],
+      "prompt": "high-resolution T2 MRI scan, close-up axial slice at the level of the pons in the human brain, grayscale radiology image: rounded gray pons in the center, bright white cerebrospinal fluid around it, two thin straight gray trigeminal nerves leaving the pons symmetrically left and right through the bright fluid, on the left side of the image a small black curved artery loop touches the nerve right next to the pons, gray cerebellum below, dark temporal bones on both sides, accurate anatomy, no text",
+      "notes": "Pętla tętnicy przy prawym nerwie V (lewa strona obrazu)"
+    },
+    {
+      "id": "icon_water",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_1_direction_object",
+      "size": [
+        32,
+        32
+      ],
+      "prompt": "single medical tool icon lying diagonally, dark 1px outline, soft light from top-left, early 1990s VGA style"
+    },
+    {
+      "id": "icon_pencil",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_1_direction_object",
+      "size": [
+        32,
+        32
+      ],
+      "prompt": "single medical tool icon lying diagonally, dark 1px outline, soft light from top-left, early 1990s VGA style"
+    },
+    {
+      "id": "icon_spirometer",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_1_direction_object",
+      "size": [
+        32,
+        32
+      ],
+      "prompt": "single medical tool icon lying diagonally, dark 1px outline, soft light from top-left, early 1990s VGA style"
+    },
+    {
+      "id": "icon_usprobe",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_1_direction_object",
+      "size": [
+        32,
+        32
+      ],
+      "prompt": "single medical tool icon lying diagonally, dark 1px outline, soft light from top-left, early 1990s VGA style"
+    },
+    {
+      "id": "icon_cards",
+      "stage": 17,
+      "tool": "pixellab",
+      "model": "create_1_direction_object",
+      "size": [
+        32,
+        32
+      ],
+      "prompt": "single medical tool icon lying diagonally, dark 1px outline, soft light from top-left, early 1990s VGA style"
+    },
+    {
+      "id": "scan_ax_asym",
+      "stage": 17,
+      "tool": "recznie",
+      "size": [
+        128,
+        128
+      ],
+      "from": "scan_ax_hydro",
+      "notes": "Komory szersze po prawej stronie chorego (lewa strona obrazu)"
     }
   ]
 }

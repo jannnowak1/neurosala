@@ -55,6 +55,15 @@ def main():
             a = str(z.get('aktualizacja', ''))[:4]
             if a.isdigit() and rok - int(a) > MAX_LAT:
                 warn.append(f'{cid}: źródło z {a} r., sprawdź aktualność: {z.get("tytul")}')
+        adresy = {z.get('url') for z in zr}
+        for b in r.get('przy_lozku', []):
+            if b.get('zrodlo') not in adresy:
+                err.append(f'{cid}: badanie {b["b"]} bez źródła z listy zrodla')
+            im = (b.get('obraz') or {}).get('img')
+            if im and not (ROOT / f'assets/{im}.png').exists():
+                err.append(f'{cid}: badanie {b["b"]}: brak grafiki {im}')
+        if not any(b['b'] == 'rys' for b in r.get('przy_lozku', [])):
+            err.append(f'{cid}: brak spirali i zegara')
         for o in r.get('objawy', []):
             if o['id'] not in OBJ:
                 err.append(f'{cid}: nieznany objaw {o["id"]}')
@@ -101,8 +110,25 @@ def main():
                 dostepne.update(daje(x.get('daje')))
         for m in P.get('bedmap', {}).values():
             dostepne.update(m.values() if isinstance(m, dict) else daje(m))
-        for s in (P.get('wizyta') or {}).get('strefy', {}).values():
-            dostepne.update(daje(s.get('daje')))
+        for w in [P.get('wizyta'), *P.get('wizyty', [])]:
+            if not w:
+                continue
+            leg = ROOT / f'art/masks/{w["hit"]}.legend.json'
+            strefy = set(json.loads(leg.read_text(encoding='utf-8')).values()) if leg.exists() else set()
+            if strefy != set(w['strefy']):
+                err.append(f'{cid}: strefy wizyty „{w["n"]}” nie zgadzają się z maską: {strefy ^ set(w["strefy"])}')
+            if not (ROOT / f'assets/{w["img"]}.png').exists():
+                err.append(f'{cid}: brak grafiki {w["img"]}')
+            for s in w['strefy'].values():
+                dostepne.update(daje(s.get('daje')))
+        if P.get('zblizenie'):
+            dostepne.update(daje(P['zblizenie'].get('daje')))
+        for d in dostepne - set(ev):
+            err.append(f'{cid}: „daje” wskazuje nieznany dowód {d}')
+        for k, z in P.get('zlecenia', {}).items():
+            im = (z.get('obraz') or {}).get('img')
+            if im and not (ROOT / f'assets/{im}.png').exists():
+                err.append(f'{cid}: zlecenie {k}: brak grafiki {im}')
         for dz in P.get('dni', {}).values():
             dostepne.update(daje(dz.get('daje')))
         for w in P.get('wymaga', []):

@@ -756,6 +756,487 @@
    "h": 32,
    "model": "rd_core__default",
    "stage": 16
+  },
+  "close_eyes_pair": {
+   "file": "close_eyes_pair.png",
+   "size": [
+    160,
+    80
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "face_front_exam": {
+   "file": "face_front_exam.png",
+   "size": [
+    120,
+    100
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "body_sensory_map": {
+   "file": "body_sensory_map.png",
+   "size": [
+    120,
+    160
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "eye_slitlamp": {
+   "file": "eye_slitlamp.png",
+   "size": [
+    160,
+    96
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "fundus_normal": {
+   "file": "fundus_normal.png",
+   "size": [
+    200,
+    150
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "fn_patient": {
+   "file": "fn_patient.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "fundus_papilledema": {
+   "file": "fundus_papilledema.png",
+   "size": [
+    200,
+    150
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "fundus_atrophy": {
+   "file": "fundus_atrophy.png",
+   "size": [
+    200,
+    150
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "gait_floor_top": {
+   "file": "gait_floor_top.png",
+   "size": [
+    200,
+    100
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro",
+   "notes": "Widok z boku zamiast z góry: chory idzie po linii."
+  },
+  "back_lp": {
+   "file": "back_lp.png",
+   "size": [
+    200,
+    100
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "anim_face_commands": {
+   "file": "anim_face_commands.png",
+   "size": [
+    120,
+    100
+   ],
+   "frames": 5,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "anim_gait_normal": {
+   "file": "anim_gait_normal.png",
+   "size": [
+    64,
+    64
+   ],
+   "frames": 8,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "anim_gait_ataxic": {
+   "file": "anim_gait_ataxic.png",
+   "size": [
+    64,
+    64
+   ],
+   "frames": 8,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "anim_gait_shuffle": {
+   "file": "anim_gait_shuffle.png",
+   "size": [
+    64,
+    64
+   ],
+   "frames": 8,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "romberg_stand": {
+   "file": "romberg_stand.png",
+   "size": [
+    48,
+    80
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "anim_neck_flex": {
+   "file": "anim_neck_flex.png",
+   "size": [
+    160,
+    96
+   ],
+   "frames": 5,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "anim_brudzinski": {
+   "file": "anim_brudzinski.png",
+   "size": [
+    160,
+    96
+   ],
+   "frames": 6,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "anim_kernig": {
+   "file": "anim_kernig.png",
+   "size": [
+    160,
+    96
+   ],
+   "frames": 6,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "anim_biceps": {
+   "file": "anim_biceps.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 3,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "anim_ankle": {
+   "file": "anim_ankle.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 3,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "anim_clonus": {
+   "file": "anim_clonus.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 2,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "anim_drink": {
+   "file": "anim_drink.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 7,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "anim_choke": {
+   "file": "anim_choke.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 7,
+   "source": "pixellab create_image_pro + edit/animate_image"
+  },
+  "exam_spiro": {
+   "file": "exam_spiro.png",
+   "size": [
+    96,
+    96
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "exam_usg": {
+   "file": "exam_usg.png",
+   "size": [
+    200,
+    120
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "exam_paper": {
+   "file": "exam_paper.png",
+   "size": [
+    160,
+    140
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "scene_kitchen": {
+   "file": "scene_kitchen.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "scene_garage": {
+   "file": "scene_garage.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "scene_emg": {
+   "file": "scene_emg.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "scene_mri": {
+   "file": "scene_mri.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "scene_eeg": {
+   "file": "scene_eeg.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "scene_office": {
+   "file": "scene_office.png",
+   "size": [
+    320,
+    120
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "close_hands": {
+   "file": "close_hands.png",
+   "size": [
+    160,
+    100
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "close_nails": {
+   "file": "close_nails.png",
+   "size": [
+    160,
+    100
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "close_shoes": {
+   "file": "close_shoes.png",
+   "size": [
+    160,
+    100
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "scene_garden": {
+   "file": "scene_garden.png",
+   "size": [
+    320,
+    200
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro",
+   "notes": "Lisie tropy dorysowane w tools/etap17_grafiki.py."
+  },
+  "lab_csf": {
+   "file": "lab_csf.png",
+   "size": [
+    160,
+    100
+   ],
+   "frames": 5,
+   "source": "pixellab create_image_pro + edit/animate_image",
+   "notes": "Klatki: przejrzysty, krwisty, ksantochromia, metny, naklucie"
+  },
+  "scan_ct_thymoma": {
+   "file": "scan_ct_thymoma.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro",
+   "notes": "Grasiczak w śródpiersiu przednim"
+  },
+  "scan_mr_pituitary": {
+   "file": "scan_mr_pituitary.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro",
+   "notes": "Krwotok do guza przysadki"
+  },
+  "scan_mr_brain": {
+   "file": "scan_mr_brain.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro",
+   "notes": "MR prawidłowy, przekrój strzałkowy"
+  },
+  "scan_ax_normal": {
+   "file": "scan_ax_normal.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro",
+   "notes": "Przekrój osiowy, prawidłowy"
+  },
+  "scan_ax_hydro": {
+   "file": "scan_ax_hydro.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro",
+   "notes": "Poszerzone komory"
+  },
+  "scan_mr_tc": {
+   "file": "scan_mr_tc.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro",
+   "notes": "Komory szersze po prawej (lewa strona obrazu), wzmocnienie opon"
+  },
+  "scan_mr_tn": {
+   "file": "scan_mr_tn.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro",
+   "notes": "Pętla tętnicy przy prawym nerwie V (lewa strona obrazu)"
+  },
+  "scan_mr_lumbar": {
+   "file": "scan_mr_lumbar.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro",
+   "notes": "Wypadnięty krążek L4/L5"
+  },
+  "exam_cards": {
+   "file": "exam_cards.png",
+   "size": [
+    64,
+    64
+   ],
+   "frames": 16,
+   "source": "pixellab create_image_pro + edit/animate_image",
+   "notes": "Kolejność: klucz, grzebien, zegarek, parasol, kaktus, kotwica, krzeslo, nozyczki, okulary, banan, gitara, drabina, but, czajnik, rower, swieca"
+  },
+  "icon_water": {
+   "file": "icon_water.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "icon_pencil": {
+   "file": "icon_pencil.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "icon_spirometer": {
+   "file": "icon_spirometer.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "icon_usprobe": {
+   "file": "icon_usprobe.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "icon_cards": {
+   "file": "icon_cards.png",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "source": "pixellab create_image_pro"
+  },
+  "scan_ax_asym": {
+   "file": "scan_ax_asym.png",
+   "size": [
+    128,
+    128
+   ],
+   "frames": 1,
+   "source": "scan_ax_hydro, poprawka ręczna",
+   "notes": "Komory szersze po prawej stronie chorego (lewa strona obrazu)"
   }
  }
 }
