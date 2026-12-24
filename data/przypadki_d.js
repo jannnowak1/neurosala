@@ -15167,6 +15167,7 @@ window.PRZYPADKI_D = {
   ],
   "operacja": {
    "n": "Biopsja otwarta płata czołowego",
+   "sala": "oph_op",
    "kroki": [
     "Pani Helena podpisuje zgodę i prosi, żeby nie ruszać pierogów. Kuba pyta, czy to da się w ogóle ominąć.",
     "Kraniotomia nad prawym płatem czołowym. Nawigacja prowadzi do zmiany. Opona otwarta, kora spokojna, pod mikroskopem jaśniejszy fragment.",

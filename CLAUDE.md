@@ -155,6 +155,12 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 4. Grafiki: surowe pliki do `art/raw/e22/` albo `art/raw/e23/`, potem `python tools/grafiki_e22.py` lub `tools/grafiki_e23.py` (paleta, manifest, `ARTN`, `HDART`, schematyczne skany). Paleta nie ma zieleni liści: `zielen()` w `grafiki_e23.py` kieruje zielone piksele do zieleni z palety, żeby rośliny nie były brązowe.
 5. Nowa izba przyjęć wymaga wpisu w `ZOOMHD`, nowa wizyta: prostokątów w `tools/maski_512.py` i linii `<script src="assets/<scena>.hit.js">` w `index.html`.
 
+### Etap 23: operacja w „Lokatorze” (od 2026-12-25)
+1. Tryb sali `lar` (`oph_op`): własna sekwencja 18 kroków w tabeli `LAS` (narzędzie, widok, podpowiedź), obsługa w `larDown`/`larMove`/`larTick`, rysunek w `drawLar`. Skóra 320×208, reszta 512×332 z obrazów `lar_*` (`tools/grafiki_lar.py`, surowe w `art/raw/lar/`).
+2. Współrzędne (`LAB` okno kostne, `LAC` ognisko na korze, `LAO` jama, `LAS_` szalka) są w pikselach obrazu: po podmianie grafiki trzeba je sprawdzić.
+3. Larwę rysuje kod (`larWorm`), bo musi się ruszać i wysuwać za kleszczykami. Kwestie z głosem na sali: `larMow('kto','tekst')`, zbiera je `tools/glosy.py`.
+4. Nowy zabieg najlepiej budować tak samo: malowane widoki i tabela kroków zamiast dokładania wyjątków do silnika kraniotomii.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
