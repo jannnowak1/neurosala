@@ -342,6 +342,22 @@ window.CHOROBY = [
      "k": "wolne"
     }
    }
+  ],
+  "szkodzi": [
+   {
+    "id": "powrot",
+    "b": "Powrót do mieszkania przed usunięciem źródła",
+    "t": "Kto mieszka w tym samym miejscu, truje się tym samym gazem. Bez usunięcia źródła zatrucie wraca.",
+    "zrodlo": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/carbon-monoxide-poisoning"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Utrata przytomności kolejnego domownika",
+    "t": "Przy wyższych stężeniach dochodzi do omdlenia, drgawek i śpiączki.",
+    "rob": "Wynieść z pomieszczenia na świeże powietrze, wezwać pomoc, podać 100% tlen.",
+    "zrodlo": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/carbon-monoxide-poisoning"
+   }
   ]
  },
  {
@@ -779,6 +795,27 @@ window.CHOROBY = [
     "aktualizacja": "2025-06",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electroencephalography-eeg",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Benefits and Risks (MRI)",
+    "wydawca": "U.S. Food and Drug Administration",
+    "aktualizacja": "",
+    "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Neuroleptic Malignant Syndrome",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-11",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -809,6 +846,28 @@ window.CHOROBY = [
      "typ": "eeg",
      "k": "ostre"
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "mr_pobudzenie",
+    "b": "Rezonans u pobudzonej chorej bez anestezjologa",
+    "t": "W tunelu trzeba leżeć nieruchomo. Sedacja może spowolnić oddech i obniżyć ciśnienie, dlatego wymaga nadzoru.",
+    "zrodlo": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks"
+   },
+   {
+    "id": "neuroleptyk",
+    "b": "Kolejne dawki leku przeciwpsychotycznego",
+    "t": "Leki przeciwpsychotyczne mogą wywołać złośliwy zespół neuroleptyczny: gorączkę, sztywność mięśni, zaburzenia świadomości.",
+    "zrodlo": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Uogólniony napad drgawkowy",
+    "t": "Napady należą do typowych objawów tej choroby.",
+    "rob": "Ułożyć na boku, ochronić głowę, rozluźnić ubranie i liczyć czas. Nic nie wkładać do ust.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders"
    }
   ]
  },
@@ -1504,6 +1563,13 @@ window.CHOROBY = [
     "aktualizacja": "2025-06",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/electromyography-emg-and-nerve-conduction-studies",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Benefits and Risks (MRI)",
+    "wydawca": "U.S. Food and Drug Administration",
+    "aktualizacja": "",
+    "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -1572,6 +1638,28 @@ window.CHOROBY = [
      ],
      "tk": 1
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "mr_oddech",
+    "b": "Rezonans bez oceny oddechu",
+    "t": "W tunelu trzeba leżeć płasko i nieruchomo przez dłuższy czas, a dostęp do chorego jest ograniczony. Przy słabym oddychaniu i połykaniu najpierw mierzy się pojemność życiową.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis"
+   },
+   {
+    "id": "leki",
+    "b": "Magnez, aminoglikozydy",
+    "t": "Nasilają miastenię i mogą wywołać przełom.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Przełom miasteniczny",
+    "t": "Niewydolność oddechowa może przyjść nagle, czasem bez wyraźnej duszności.",
+    "rob": "Wspomóc oddech, zaintubować i podłączyć respirator na OIOM-ie; potem plazmafereza albo immunoglobuliny.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/myasthenia-gravis"
    }
   ]
  },
@@ -1688,6 +1776,13 @@ window.CHOROBY = [
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Benefits and Risks (MRI)",
+    "wydawca": "U.S. Food and Drug Administration",
+    "aktualizacja": "",
+    "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -1739,6 +1834,28 @@ window.CHOROBY = [
      "typ": "emg",
      "k": "wzrost"
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "mr_oddech",
+    "b": "Rezonans bez zabezpieczenia oddechu",
+    "t": "Porażenie mięśni maskuje duszność. Pojemność życiową mierzy się seryjnie, a przy jej spadku chory jest na OIOM-ie, nie w tunelu rezonansu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism"
+   },
+   {
+    "id": "wegiel",
+    "b": "Węgiel aktywowany do wypicia",
+    "t": "Przy zaburzeniach połykania grozi zachłyśnięciem: tylko przez zgłębnik i po zabezpieczeniu dróg oddechowych.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Niewydolność oddechowa",
+    "t": "Porażenie schodzi na przeponę. Chory nie wygląda na duszącego się, bo mięśnie twarzy i klatki też są porażone.",
+    "rob": "Wentylacja workiem, intubacja i respirator, antytoksyna bez czekania na wynik.",
+    "zrodlo": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/botulism"
    }
   ]
  },
@@ -2031,6 +2148,20 @@ window.CHOROBY = [
     "aktualizacja": "2025-12",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Contrast-Induced Acute Kidney Injury",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/nephrology/tubulointerstitial-diseases/contrast-induced-acute-kidney-injury",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -2087,6 +2218,22 @@ window.CHOROBY = [
      ],
      "tk": 1
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "kontrast",
+    "b": "Kontrast przy chorych nerkach",
+    "t": "Niewydolność nerek to czynnik ryzyka pokontrastowego uszkodzenia nerek. Jeśli da się obejść bez kontrastu, należy go unikać.",
+    "zrodlo": "https://www.msdmanuals.com/professional/nephrology/tubulointerstitial-diseases/contrast-induced-acute-kidney-injury"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Napad padaczkowy",
+    "t": "Przebyty uraz głowy może dać napady nawet po miesiącach lub latach.",
+    "rob": "Ułożyć na boku, ochronić głowę, rozluźnić ubranie. Nic nie wkładać do ust i nie przytrzymywać siłą.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders"
    }
   ]
  },
@@ -2192,6 +2339,13 @@ window.CHOROBY = [
     "aktualizacja": "2025-12",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Secondary Adrenal Insufficiency",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/secondary-adrenal-insufficiency",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -2242,6 +2396,28 @@ window.CHOROBY = [
      "typ": "plyn",
      "k": "krwisty"
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "lp_guz",
+    "b": "Punkcja lędźwiowa przed obrazem głowy",
+    "t": "Przy objawach ogniskowych najpierw robi się TK lub MR: guz w czaszce to przeciwwskazanie do punkcji, bo grozi wgłobieniem.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture"
+   },
+   {
+    "id": "sama_tarczyca",
+    "b": "Hormon tarczycy bez hydrokortyzonu",
+    "t": "Podany przed glikokortykosteroidem może wywołać przełom nadnerczowy.",
+    "zrodlo": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/secondary-adrenal-insufficiency"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Przełom nadnerczowy",
+    "t": "Bez kortyzolu ciśnienie spada, chory staje się podsypiający i wpada we wstrząs.",
+    "rob": "Od razu glikokortykosteroid dożylnie i płyny, bez czekania na wyniki.",
+    "zrodlo": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/secondary-adrenal-insufficiency"
    }
   ]
  },
@@ -2302,6 +2478,20 @@ window.CHOROBY = [
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-mental-status",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Syncope",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2024-08",
+    "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/syncope",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Volume Depletion",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-06",
+    "url": "https://www.msdmanuals.com/professional/nephrology/fluid-metabolism/volume-depletion",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -2320,6 +2510,22 @@ window.CHOROBY = [
       "op": "Spirala płynna, zegar kompletny, wskazówki ustawione dobrze."
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "odwodnienie",
+    "b": "Długie czekanie bez nawodnienia",
+    "t": "Chory, który nie pije z powodu bólu, się odwadnia; ciśnienie spada przy wstawaniu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/nephrology/fluid-metabolism/volume-depletion"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Omdlenie z odwodnienia",
+    "t": "Po wstaniu ciśnienie spada, chory blednie i traci przytomność.",
+    "rob": "Położyć płasko i unieść nogi. Sadzanie albo podtrzymywanie w pionie przedłuża niedokrwienie mózgu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/syncope"
    }
   ]
  },
@@ -2416,6 +2622,13 @@ window.CHOROBY = [
     "aktualizacja": "",
     "url": "https://www.baus.org.uk/trainees/cauda_equina_syndrome.aspx",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -2458,6 +2671,28 @@ window.CHOROBY = [
       "zaleg": 1
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "lp_blok",
+    "b": "Punkcja lędźwiowa",
+    "t": "Przy zablokowanym przepływie płynu w kanale kręgowym punkcja lędźwiowa jest przeciwwskazana.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture"
+   },
+   {
+    "id": "manipulacja",
+    "b": "Terapia manualna kręgosłupa",
+    "t": "Manipulacje kręgosłupa są opisaną przyczyną zespołu ogona końskiego; przy objawach alarmowych się ich nie wykonuje.",
+    "zrodlo": "https://patient.info/doctor/history-examination/cauda-equina-syndrome-pro"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Nagły niedowład stóp",
+    "t": "Ucisk może narastać w ciągu godzin. Zespół ogona końskiego to stan nagły.",
+    "rob": "Natychmiast wezwać neurochirurga i przygotować salę: opóźnienie grozi trwałymi zaburzeniami.",
+    "zrodlo": "https://patient.info/doctor/history-examination/cauda-equina-syndrome-pro"
    }
   ]
  },
@@ -2567,6 +2802,27 @@ window.CHOROBY = [
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Lumbar Puncture",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Helminthic Brain Infections",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-09",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/helminthic-brain-infections",
+    "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Overview of Coma and Impaired Consciousness",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/coma-and-impaired-consciousness/overview-of-coma-and-impaired-consciousness",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -2634,6 +2890,22 @@ window.CHOROBY = [
       20
      ]
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "lp_wod",
+    "b": "Punkcja lędźwiowa przed obrazem głowy",
+    "t": "Przed punkcją trzeba wykluczyć zmianę zajmującą miejsce i wodogłowie z zablokowanym odpływem płynu, bo punkcja grozi wtedy wgłobieniem.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Ostre wodogłowie z wgłobieniem",
+    "t": "Torbiele mogą zablokować przepływ płynu. Rośnie ciśnienie w czaszce, chory traci przytomność, źrenica się poszerza.",
+    "rob": "Zabezpieczyć drogi oddechowe, obniżać ciśnienie śródczaszkowe, natychmiast wezwać neurochirurga (drenaż komorowy).",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/coma-and-impaired-consciousness/overview-of-coma-and-impaired-consciousness"
    }
   ]
  },
