@@ -139,7 +139,7 @@ if (P / "rd_fundus_v0.png").exists():
 
 for name, raw, src, note in (
         ("scene_title", "rd_title_v0", "seed 17201 (wariant 0)", "Ilustracja w menu głównym."),
-        ("or_back", "rd_or_back2_v0", "seed 17208 (wariant 0)", "Pole operacji kręgosłupa; cel L4/L5 w (161,112)."),
+        ("or_back", "rd_or_back2_v1", "seed 17208 (wariant 1)", "Pole operacji kręgosłupa; cel L4/L5 w (161,112)."),
         ("or_spine", "rd_spine_v1", "seed 17205 (wariant 1)", "Okienko mikroskopu w operacji kręgosłupa, worek w (60,43).")):
     if (P / f"{raw}.png").exists():
         one(name, op(raw), src, note)

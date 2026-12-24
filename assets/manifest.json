@@ -737,11 +737,13 @@
   },
   "or_back": {
    "file": "or_back.png",
-   "w": 320,
-   "h": 208,
-   "model": "rd_pro__default",
-   "stage": 16,
-   "note": "plecy na stole, pole operacyjne lędźwiowe"
+   "size": [
+    320,
+    208
+   ],
+   "frames": 1,
+   "source": "retrodiffusion rd_pro__default seed 17208 (wariant 1)",
+   "notes": "Pole operacji kręgosłupa; cel L4/L5 w (161,112)."
   },
   "icon_teflon": {
    "file": "icon_teflon.png",
