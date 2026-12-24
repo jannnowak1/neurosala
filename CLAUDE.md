@@ -119,3 +119,11 @@ Z tabeli w projekcie: 1 (tlenek węgla), 9 (miastenia) i 12 (wodogłowie normote
 
 ### Etap 16: sala operacyjna, więcej realizmu
 Panel kroplówek i leków z własnymi ikonami, reakcje anestezjologa, EtCO₂ i ciśnienie śródczaszkowe na monitorze, błędy płynowe (np. 5% glukoza w urazie mózgu). Nowe procedury dla przypadków z tabeli (zastawka, mikrodekompresja, odbarczenie przysadki, odbarczenie kanału kręgowego).
+
+### Etap 17: grafiki badań w trybie detektywa
+1. Zaległe grafiki etapu 12 (`popupEyes`, `popupFace`, `popupFN`, `popupGait`, `popupSens`, `popupSlit`, `popupFundus`, `popupLP`) zamiast rysowania kodem. Mechanika bez zmian; ruchome warstwy (tęczówki, powieka, ręka w próbie palec–nos) dalej składa kod.
+2. Nowe badania z animacją: pola widzenia, objawy oponowe, odruch dwugłowy i skokowy z klonusem, próba Romberga, spirala i zegar, karty do nazywania, liczenie do 50 i spirometr, USG pęcherza, połykanie wody. W `data/choroby.js` pole `przy_lozku` (`b` badanie, `t` typowy wynik, `zrodlo`); każda choroba ma własną spiralę i zegar.
+3. Wyniki jako obrazy: pole `obraz` w zleceniu przypadku (`kObraz`: skan, EMG, EEG, płyn mózgowo-rdzeniowy).
+4. Sceny wizyt (`wizyta`, `wizyty`), zbliżenia do obserwacji Kruka (`zblizenie`), gabinet, pracownie.
+
+Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_data.py`. Skany i rysunki pacjentów są schematyczne, nie diagnostyczne.
