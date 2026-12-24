@@ -42,6 +42,40 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 | Neurocysticerkoza (Taenia solium) | `neurocysticerkoza_solium` | Infekcje | 2 | tak | jeszcze nie | tc | 2026-12-24 | 2026-10, 2026-09 | MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Idiopatyczne nadciśnienie śródczaszkowe | `idiopatyczne_nadcisnienie` | Napady i bóle głowy | 1 | tak | jeszcze nie | nph | 2026-12-24 | 2025-10 | MSD Manual Professional Edition |
 | Guz mózgu | `guz_mozgu` | Guzy | 2 | tak | jeszcze nie | co, nph, tc, tn | 2026-12-24 | 2026-11, 2026-05 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Przemijający napad niedokrwienny (TIA) | `tia` | Naczyniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-01 | MSD Manual Professional Edition |
+| Krwotok śródmózgowy | `krwotok_srodmozgowy` | Naczyniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-12 | MSD Manual Professional Edition |
+| Malformacja tętniczo-żylna mózgu | `malformacja_tetniczo_zylna` | Naczyniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-06 | MSD Manual Professional Edition |
+| Zespół odwracalnej tylnej encefalopatii (PRES) | `pres` | Naczyniowe | 2 | tak | jeszcze nie | — | 2026-12-24 | 2020-02, 2026-11 | Frontiers in Neurology, MSD Manual Professional Edition |
+| Zespół odwracalnego skurczu naczyń mózgowych (RCVS) | `rcvs` | Naczyniowe | 2 | tak | jeszcze nie | — | 2026-12-24 | , 2025-02 | Practical Neurology, MSD Manual Professional Edition |
+| Olbrzymiokomórkowe zapalenie tętnic | `olbrzymiokomorkowe_tetnic` | Naczyniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-09 | MSD Manual Professional Edition |
+| Zawał rdzenia kręgowego | `zawal_rdzenia` | Naczyniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-03 | MSD Manual Professional Edition |
+| Padaczka i napady padaczkowe | `padaczka` | Napady i bóle głowy | 2 | tak | jeszcze nie | — | 2026-12-24 | 2026-11, 2026-08 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Stan padaczkowy | `stan_padaczkowy` | Napady i bóle głowy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Napięciowy ból głowy | `napieciowy_bol_glowy` | Napady i bóle głowy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
+| Ból głowy z nadużywania leków | `bol_z_naduzywania_lekow` | Napady i bóle głowy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-07 | MSD Manual Professional Edition |
+| Popunkcyjny ból głowy i niskie ciśnienie płynu | `popunkcyjny_bol_glowy` | Napady i bóle głowy | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
+| Choroby ze spektrum NMO (NMOSD) | `nmosd` | Zapalne i demielinizacyjne | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-10 | MSD Manual Professional Edition |
+| Ostre rozsiane zapalenie mózgu i rdzenia (ADEM) | `adem` | Zapalne i demielinizacyjne | 3 | tak | jeszcze nie | — | 2026-12-24 | 2022-06, 2025-10, 2026-08 | Frontiers in Immunology, MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Ostre poprzeczne zapalenie rdzenia | `poprzeczne_zapalenie_rdzenia` | Zapalne i demielinizacyjne | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-03 | MSD Manual Professional Edition |
+| Limbiczne zapalenie mózgu (anty-LGI1) | `limbiczne_zapalenie_mozgu` | Zapalne i demielinizacyjne | 2 | tak | jeszcze nie | — | 2026-12-24 | 2022-01, 2026-11 | Frontiers in Neurology, MSD Manual Professional Edition |
+| Opryszczkowe zapalenie mózgu | `opryszczkowe_zapalenie_mozgu` | Infekcje | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-08 | MSD Manual Professional Edition |
+| Ropień mózgu | `ropien_mozgu` | Infekcje | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
+| Gruźlicze i przewlekłe zapalenie opon | `gruzlicze_zapalenie_opon` | Infekcje | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
+| Postępująca wieloogniskowa leukoencefalopatia (PML) | `pml` | Infekcje | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-07 | MSD Manual Professional Edition |
+| Toksoplazmoza mózgu | `toksoplazmoza_mozgu` | Infekcje | 2 | tak | jeszcze nie | — | 2026-12-24 | 2026-10, 2026-09 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Tężec | `tezec` | Infekcje | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-12 | MSD Manual Professional Edition |
+| Poliomyelitis | `polio` | Infekcje | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-04 | MSD Manual Professional Edition |
+| Wścieklizna | `wscieklizna` | Infekcje | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-09 | MSD Manual Professional Edition |
+| Ropień nadtwardówkowy kręgosłupa | `ropien_nadtwardowkowy_kregoslupa` | Infekcje | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-09 | MSD Manual Professional Edition |
+| Otępienie czołowo-skroniowe | `otepienie_czolowo_skroniowe` | Zwyrodnieniowe | 2 | tak | jeszcze nie | — | 2026-12-24 | 2025-02, 2026-11 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Otępienie z ciałami Lewy’ego | `otepienie_lewy` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
+| Choroba Parkinsona | `parkinson` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
+| Postępujące porażenie nadjądrowe (PSP) | `psp` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-03 | MSD Manual Professional Edition |
+| Zanik wieloukładowy (MSA) | `msa` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2025-05 | MSD Manual Professional Edition |
+| Choroba Huntingtona | `huntington` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
+| Stwardnienie zanikowe boczne (SLA) | `sla` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-05 | MSD Manual Professional Edition |
+| Choroba Creutzfeldta-Jakoba | `cjd` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-09 | MSD Manual Professional Edition |
+| Drżenie samoistne | `drzenie_samoistne` | Zwyrodnieniowe | 1 | tak | jeszcze nie | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
 
 ## Źródła
 
@@ -200,6 +234,116 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 **Guz mózgu**
 - [Overview of Central Nervous System Tumors](https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/overview-of-central-nervous-system-tumors), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
 - [Primary Brain Lymphomas](https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/primary-brain-lymphomas), MSD Manual Professional Edition, akt. 2026-05, dostęp 2026-12-24
+
+**Przemijający napad niedokrwienny (TIA)**
+- [Transient Ischemic Attack](https://www.msdmanuals.com/professional/neurologic-disorders/stroke/transient-ischemic-attack), MSD Manual Professional Edition, akt. 2026-01, dostęp 2026-12-24
+
+**Krwotok śródmózgowy**
+- [Intracerebral Hemorrhage](https://www.msdmanuals.com/professional/neurologic-disorders/stroke/intracerebral-hemorrhage), MSD Manual Professional Edition, akt. 2025-12, dostęp 2026-12-24
+
+**Malformacja tętniczo-żylna mózgu**
+- [Cerebral Arteriovenous Malformations (AVMs)](https://www.msdmanuals.com/professional/neurologic-disorders/stroke/cerebral-arteriovenous-malformations-avms), MSD Manual Professional Edition, akt. 2025-06, dostęp 2026-12-24
+
+**Zespół odwracalnej tylnej encefalopatii (PRES)**
+- [Posterior Reversible Encephalopathy Syndrome: Clinical Features and Outcome](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2020.00071/full), Frontiers in Neurology, akt. 2020-02, dostęp 2026-12-24
+- [Seizure Disorders](https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Zespół odwracalnego skurczu naczyń mózgowych (RCVS)**
+- [Reversible Cerebral Vasoconstriction Syndrome: Presentation, Diagnosis, and Treatment of a Complex Neurovascular Disorder](https://practicalneurology.com/diseases-diagnoses/headache-pain/headache-horizons-reversible-cerebral-vasoconstriction-syndrome-presentation-diagnosis-and-treatment-of-a-complex-neurovascular-disorder/32145/), Practical Neurology, akt. , dostęp 2026-12-24
+- [Approach to the Patient With Headache](https://www.msdmanuals.com/professional/neurologic-disorders/headache/approach-to-the-patient-with-headache), MSD Manual Professional Edition, akt. 2025-02, dostęp 2026-12-24
+
+**Olbrzymiokomórkowe zapalenie tętnic**
+- [Giant Cell Arteritis](https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis), MSD Manual Professional Edition, akt. 2026-09, dostęp 2026-12-24
+
+**Zawał rdzenia kręgowego**
+- [Spinal Cord Infarction](https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/spinal-cord-infarction), MSD Manual Professional Edition, akt. 2025-03, dostęp 2026-12-24
+
+**Padaczka i napady padaczkowe**
+- [Seizure Disorders](https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+- [Encephalitis](https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/encephalitis), MSD Manual Professional Edition, akt. 2026-08, dostęp 2026-12-24
+
+**Stan padaczkowy**
+- [Seizure Disorders](https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Napięciowy ból głowy**
+- [Tension-Type Headache](https://www.msdmanuals.com/professional/neurologic-disorders/headache/tension-type-headache), MSD Manual Professional Edition, akt. 2025-02, dostęp 2026-12-24
+
+**Ból głowy z nadużywania leków**
+- [Medication Overuse Headache](https://www.msdmanuals.com/professional/neurologic-disorders/headache/medication-overuse-headache), MSD Manual Professional Edition, akt. 2025-07, dostęp 2026-12-24
+
+**Popunkcyjny ból głowy i niskie ciśnienie płynu**
+- [Postlumbar Puncture and Other Low–Pressure Headaches](https://www.msdmanuals.com/professional/neurologic-disorders/headache/postlumbar-puncture-and-other-low-pressure-headaches), MSD Manual Professional Edition, akt. 2025-02, dostęp 2026-12-24
+
+**Choroby ze spektrum NMO (NMOSD)**
+- [Neuromyelitis Optica Spectrum Disorder (NMOSD)](https://www.msdmanuals.com/professional/neurologic-disorders/demyelinating-disorders/neuromyelitis-optica-spectrum-disorder-nmosd), MSD Manual Professional Edition, akt. 2025-10, dostęp 2026-12-24
+
+**Ostre rozsiane zapalenie mózgu i rdzenia (ADEM)**
+- [Clinical Presentation and Outcomes of Acute Disseminated Encephalomyelitis in Adults Worldwide: Systematic Review and Meta-Analysis](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2022.870867/full), Frontiers in Immunology, akt. 2022-06, dostęp 2026-12-24
+- [Overview of Demyelinating Disorders](https://www.msdmanuals.com/professional/neurologic-disorders/demyelinating-disorders/overview-of-demyelinating-disorders), MSD Manual Professional Edition, akt. 2025-10, dostęp 2026-12-24
+- [Encephalitis](https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/encephalitis), MSD Manual Professional Edition, akt. 2026-08, dostęp 2026-12-24
+
+**Ostre poprzeczne zapalenie rdzenia**
+- [Acute Transverse Myelitis](https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/acute-transverse-myelitis), MSD Manual Professional Edition, akt. 2025-03, dostęp 2026-12-24
+
+**Limbiczne zapalenie mózgu (anty-LGI1)**
+- [Clinical Features and Therapeutic Effects of Anti-leucine-rich Glioma Inactivated 1 Encephalitis: A Systematic Review](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.791014/full), Frontiers in Neurology, akt. 2022-01, dostęp 2026-12-24
+- [Hyponatremia](https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Opryszczkowe zapalenie mózgu**
+- [Encephalitis](https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/encephalitis), MSD Manual Professional Edition, akt. 2026-08, dostęp 2026-12-24
+
+**Ropień mózgu**
+- [Brain Abscess](https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/brain-abscess), MSD Manual Professional Edition, akt. 2026-10, dostęp 2026-12-24
+
+**Gruźlicze i przewlekłe zapalenie opon**
+- [Subacute and Chronic Meningitis](https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/subacute-and-chronic-meningitis), MSD Manual Professional Edition, akt. 2026-10, dostęp 2026-12-24
+
+**Postępująca wieloogniskowa leukoencefalopatia (PML)**
+- [Progressive Multifocal Leukoencephalopathy (PML)](https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/progressive-multifocal-leukoencephalopathy-pml), MSD Manual Professional Edition, akt. 2026-07, dostęp 2026-12-24
+
+**Toksoplazmoza mózgu**
+- [Toxoplasmosis](https://www.msdmanuals.com/professional/infectious-diseases/extraintestinal-protozoa/toxoplasmosis), MSD Manual Professional Edition, akt. 2026-10, dostęp 2026-12-24
+- [Helminthic Brain Infections](https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/helminthic-brain-infections), MSD Manual Professional Edition, akt. 2026-09, dostęp 2026-12-24
+
+**Tężec**
+- [Tetanus](https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/tetanus), MSD Manual Professional Edition, akt. 2025-12, dostęp 2026-12-24
+
+**Poliomyelitis**
+- [Poliomyelitis](https://www.msdmanuals.com/professional/infectious-diseases/enteroviruses/poliomyelitis), MSD Manual Professional Edition, akt. 2025-04, dostęp 2026-12-24
+
+**Wścieklizna**
+- [Rabies](https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/rabies), MSD Manual Professional Edition, akt. 2026-09, dostęp 2026-12-24
+
+**Ropień nadtwardówkowy kręgosłupa**
+- [Spinal Epidural Abscess](https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/spinal-epidural-abscess), MSD Manual Professional Edition, akt. 2025-09, dostęp 2026-12-24
+
+**Otępienie czołowo-skroniowe**
+- [Frontotemporal Dementia (FTD)](https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/frontotemporal-dementia-ftd), MSD Manual Professional Edition, akt. 2025-02, dostęp 2026-12-24
+- [Dementia](https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/dementia), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
+
+**Otępienie z ciałami Lewy’ego**
+- [Dementia with Lewy Bodies and Parkinson Disease Dementia](https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/dementia-with-lewy-bodies-and-parkinson-disease-dementia), MSD Manual Professional Edition, akt. 2025-02, dostęp 2026-12-24
+
+**Choroba Parkinsona**
+- [Parkinson Disease](https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease), MSD Manual Professional Edition, akt. 2026-10, dostęp 2026-12-24
+
+**Postępujące porażenie nadjądrowe (PSP)**
+- [Progressive Supranuclear Palsy (PSP)](https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/progressive-supranuclear-palsy-psp), MSD Manual Professional Edition, akt. 2026-03, dostęp 2026-12-24
+
+**Zanik wieloukładowy (MSA)**
+- [Multiple System Atrophy](https://www.msdmanuals.com/professional/neurologic-disorders/autonomic-nervous-system/multiple-system-atrophy), MSD Manual Professional Edition, akt. 2025-05, dostęp 2026-12-24
+
+**Choroba Huntingtona**
+- [Huntington Disease](https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/huntington-disease), MSD Manual Professional Edition, akt. 2026-10, dostęp 2026-12-24
+
+**Stwardnienie zanikowe boczne (SLA)**
+- [Amyotrophic Lateral Sclerosis (ALS) and Other Motor Neuron Diseases (MNDs)](https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/amyotrophic-lateral-sclerosis-als-and-other-motor-neuron-diseases-mnds), MSD Manual Professional Edition, akt. 2026-05, dostęp 2026-12-24
+
+**Choroba Creutzfeldta-Jakoba**
+- [Creutzfeldt-Jakob Disease (CJD)](https://www.msdmanuals.com/professional/neurologic-disorders/prion-diseases/creutzfeldt-jakob-disease-cjd), MSD Manual Professional Edition, akt. 2026-09, dostęp 2026-12-24
+
+**Drżenie samoistne**
+- [Tremor](https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/tremor), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
 
 ## Wynik sprawdzenia
 
