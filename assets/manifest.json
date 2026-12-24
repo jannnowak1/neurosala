@@ -2164,6 +2164,447 @@
     128
    ],
    "source": "kod: tools/grafiki_e22.py"
+  },
+  "epi_bor": {
+   "file": "epi_bor.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "epi_cys": {
+   "file": "epi_cys.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "epi_ins": {
+   "file": "epi_ins.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "epi_kil": {
+   "file": "epi_kil.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "epi_kzm": {
+   "file": "epi_kzm.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "epi_oph": {
+   "file": "epi_oph.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "epi_zyl": {
+   "file": "epi_zyl.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "er_bor": {
+   "file": "er_bor.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "er_cys": {
+   "file": "er_cys.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "er_ins": {
+   "file": "er_ins.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "er_kil": {
+   "file": "er_kil.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "er_kzm": {
+   "file": "er_kzm.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "er_oph": {
+   "file": "er_oph.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "er_zyl": {
+   "file": "er_zyl.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_bor_lesniczy": {
+   "file": "port_bor_lesniczy.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_bor_pacjent": {
+   "file": "port_bor_pacjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_bor_zona": {
+   "file": "port_bor_zona.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_cys_koordynator": {
+   "file": "port_cys_koordynator.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_cys_pacjent": {
+   "file": "port_cys_pacjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_cys_wspollokatorka": {
+   "file": "port_cys_wspollokatorka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_ins_dyspozytor": {
+   "file": "port_ins_dyspozytor.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_ins_maz": {
+   "file": "port_ins_maz.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_ins_pacjentka": {
+   "file": "port_ins_pacjentka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_kil_inspicjent": {
+   "file": "port_kil_inspicjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_kil_pacjent": {
+   "file": "port_kil_pacjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_kil_zona": {
+   "file": "port_kil_zona.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_kzm_maz": {
+   "file": "port_kzm_maz.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_kzm_pacjentka": {
+   "file": "port_kzm_pacjentka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_kzm_sasiadka": {
+   "file": "port_kzm_sasiadka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_oph_herpetolog": {
+   "file": "port_oph_herpetolog.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_oph_pacjentka": {
+   "file": "port_oph_pacjentka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_oph_wnuk": {
+   "file": "port_oph_wnuk.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_zyl_matka": {
+   "file": "port_zyl_matka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_zyl_pacjentka": {
+   "file": "port_zyl_pacjentka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "port_zyl_trener": {
+   "file": "port_zyl_trener.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "scene_bor": {
+   "file": "scene_bor.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "scene_cys": {
+   "file": "scene_cys.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "scene_ins": {
+   "file": "scene_ins.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "scene_kil": {
+   "file": "scene_kil.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "scene_kzm": {
+   "file": "scene_kzm.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "scene_oph": {
+   "file": "scene_oph.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "scene_zyl": {
+   "file": "scene_zyl.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 22)"
+  },
+  "scan_tk_zatoka": {
+   "file": "scan_tk_zatoka.png",
+   "frames": 1,
+   "size": [
+    128,
+    128
+   ],
+   "source": "kod: tools/grafiki_e23.py"
+  },
+  "scan_mrv": {
+   "file": "scan_mrv.png",
+   "frames": 1,
+   "size": [
+    128,
+    128
+   ],
+   "source": "kod: tools/grafiki_e23.py"
+  },
+  "scan_mr_zanik": {
+   "file": "scan_mr_zanik.png",
+   "frames": 1,
+   "size": [
+    128,
+    128
+   ],
+   "source": "kod: tools/grafiki_e23.py"
+  },
+  "scan_mr_cys": {
+   "file": "scan_mr_cys.png",
+   "frames": 1,
+   "size": [
+    128,
+    128
+   ],
+   "source": "kod: tools/grafiki_e23.py"
+  },
+  "scan_tk_cys": {
+   "file": "scan_tk_cys.png",
+   "frames": 1,
+   "size": [
+    128,
+    128
+   ],
+   "source": "kod: tools/grafiki_e23.py"
+  },
+  "scan_mr_czolo": {
+   "file": "scan_mr_czolo.png",
+   "frames": 1,
+   "size": [
+    128,
+    128
+   ],
+   "source": "kod: tools/grafiki_e23.py"
+  },
+  "scan_eus_trzustka": {
+   "file": "scan_eus_trzustka.png",
+   "frames": 1,
+   "size": [
+    128,
+    128
+   ],
+   "source": "kod: tools/grafiki_e23.py"
   }
  }
 }
