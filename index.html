@@ -109,6 +109,8 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .evc.nowy{background:#ffe0a0}
 .evc.sel{outline:3px solid var(--ye);outline-offset:1px}
 .evc.ghost{position:fixed;z-index:99;width:180px;pointer-events:none;opacity:.9;cursor:grabbing}
+.kzes{margin-top:12px}.krez{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.rh{border-left:3px solid #58aec4;padding:0 0 4px 8px;margin:6px 0}.rh p{margin:2px 0}.rh.out{border-color:#585878;opacity:.7}.rh.out>b{text-decoration:line-through}
 .rez{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;margin-bottom:8px}
 .rez canvas{width:48px;height:64px;image-rendering:pixelated;background:#0f3c3c;border:2px solid #000}
 .rez p{margin:2px 0 4px}
@@ -1987,10 +1989,10 @@ function kNext(){const P=K.P,out=[],na=K.diff==='nauka',known=kAllEv();if(!P||K.
  if(miss.length){const z=Object.entries(P.zlecenia||{}).find(([k,z])=>!K.ordered[k]&&[].concat(z.daje||[]).some(d=>miss.includes(d)));if(z)out.push(na?`Zleć: ${z[1].n}. Bez tego nie ma rozpoznania.`:'Brakuje kluczowego badania. Przejrzyj ZLECENIA.')}
  const L_=K.lok||{};if(P.lok&&(kLv()===1||na)&&known.length>=5){if(!L_.gdzie)out.unshift('METODA KRUKA → 1. GDZIE? Kliknij na mapie miejsce, które tłumaczy wszystkie objawy.');else if(!L_.co)out.push('METODA KRUKA → 2. CO? Jaki proces?');else if(!L_.pilne)out.push('METODA KRUKA → 3. JAK PILNE?')}
  if(kFlashAvail()>=0&&(kLv()>=3||na))out.push('Kruk ma ochotę na kawę: „Przerwa na kawę” da przebłysk.');
- if(K.hyps.length<2)out.push('Kliknij „Dodaj hipotezę z kartoteki” i wybierz 2–3 choroby. Potem przeciągaj pod nie dowody ze skrzynki: do pola ZA albo PRZECIW.');
+ if(K.hyps.length<2)out.push('Powieś na tablicy 3–5 hipotez do porównania: weź je z panelu ZESPÓŁ albo z kartoteki. Potem przeciągaj pod nie dowody ze skrzynki: do pola ZA albo PRZECIW.');
  else if(K.box.length>3)out.push(`W skrzynce leży ${K.box.length} dowodów. Przypnij je pod hipotezy; obaloną hipotezę skreśl.`);
  if(!miss.length&&K.hyps.length>=2)out.push(na&&K.hyps.some(h=>h.id===K.dz)?`Masz mocne dowody. Kliknij „To jest to” przy hipotezie „${hypName(K.dz)}”.`:'Jeśli tablica przekonuje, kliknij „To jest to” przy najlepszej hipotezie.');
- if(!K.briefs&&out.length<2)out.push('Utknąłeś? Zwołaj odprawę: rezydenci podsuną hipotezy.');
+ if(!K.briefs&&out.length<2)out.push('Utknąłeś? Zwołaj odprawę: zespół przejrzy tablicę.');
  return out.slice(0,4)}
 function kTipPanel(){if(!K.P||K.done)return'';const na=K.diff==='nauka',on=na||K.tipAt===K.min,cost=K.diff==='spec'?10:5;
  return `<div class="panel ktip"><div class="ttl"><span>CO TERAZ?</span><button class="btn" id="kTut" style="min-height:26px;padding:0 8px;font-size:13px">Jak grać?</button></div><div class="pb">${on?`<ul>${kNext().map(t=>`<li>${t}</li>`).join('')||'<li>Działaj według tablicy.</li>'}</ul>`:`<button class="btn" id="kTip">Podpowiedź Kruka (−${cost} pkt)</button>${K.tips?` <span class="mut">użyto: ${K.tips}</span>`:''}`}</div></div>`}
@@ -2341,7 +2343,7 @@ function kruCase(dz){const D=CHB[dz],ord=['zawsze','czesto','czasem','rzadko'],o
  [...new Set(fake)].slice(0,2).forEach(o=>add({t:cap1(OBJ[o]),src:'objaw',obj:o}));
  return {dz,ev,later,box:shuf(Object.keys(ev)),intro:`Ćwiczenie przy tablicy. Na oddział przyjęto chorego, którego nikt nie umie rozpoznać. W skrzynce leży to, co dotąd zebrał zespół. Kolejne objawy mogą pojawić się w następnych dniach.`,zrodla:D.zrodla}}
 function kruNew(dz){const ids=Object.keys(CHB);dz=dz||ids[Math.floor(Math.random()*ids.length)];const c=kruCase(dz);
- K={...c,hyps:[],pins:{},sel:null,day:1,h:8,briefs:0,props:[],help:false,struckDz:false,olsn:false,done:null,say:KRUK_LINES[0],chess:0};screen='kruk';render();scrollTo(0,0)}
+ K={...c,hyps:[],pins:{},sel:null,day:1,h:8,briefs:0,struckDz:false,olsn:false,done:null,say:KRUK_LINES[0],chess:0};screen='kruk';render();scrollTo(0,0)}
 /* relacja dowodu z hipotezą: za / brak / nieznane (hipoteza spoza bazy nie ma listy objawów) */
 function kRel(eid,h){const e=K.ev[eid];if(e.za||e.pr||(!e.obj&&!e.only))return (e.za||[]).includes(h)?'za':(e.pr||[]).includes(h)?'pr':'nieznane';if(e.only)return e.only===h?'za':'brak';const r=CHB[h];if(!r)return 'nieznane';return r.objawy.some(o=>o.id===e.obj)?'za':'brak'}
 function kW(eid,h){const e=K.ev[eid];if(e.za||e.pr||(!e.obj&&!e.only))return (e.za||[]).includes(h)?2:0;if(e.only)return e.only===h?3:0;const r=CHB[h],o=r&&r.objawy.find(x=>x.id===e.obj);return o?W8[o.czestosc]||1:0}
@@ -2361,21 +2363,33 @@ function kCheckOlsn(){if(K.olsn||!K.pins[K.dz])return;const H=K.hyps.find(x=>x.i
 /* olśnienie: Kruk urywa w pół zdania i odwraca się do tablicy; punkty dostaje gracz */
 function kOlsnScene(good){let t=0;const lines=good.slice(0,3).map(e=>'• '+K.ev[e].t);
  animBox('OLŚNIENIE',`Kruk: „…i dlatego trzeba będzie zlecić jeszcze— Chwileczkę.” Odwraca się do tablicy i długo patrzy na kolumnę „${hypName(K.dz)}”. To ty to połączyłeś:<br>${lines.join('<br>')}`,'Punkty za olśnienie należą do ciebie, nie do Kruka.',[['Dalej','go']],320,120,'default',(c,dt)=>{t+=dt;kScene(c,{turn:t>1.1,flash:t>1.1&&t<1.5})},ev=>{if(ev==='go'){closeM();render()}});SND.play('pick')}
-/* odprawa: każdy rezydent proponuje hipotezę zgodnie ze swoim charakterem i komentuje tablicę */
-function kBrief(){if(K.done)return;K.briefs++;const d0=K.day;kHours(1);const ev=kAllEv(),cand=[...new Set([...Object.keys(CHB),...K.hyps.map(h=>h.id)])].filter(h=>!(K.hyps.find(x=>x.id===h)||{}).x);
- const fit=(h,onlyObj)=>ev.reduce((s,e)=>s+(onlyObj&&K.ev[e].only?0:kW(e,h)),0),best=(list,onlyObj)=>list.map(h=>[h,fit(h,onlyObj)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1])[0];
- const why=h=>ev.filter(e=>kRel(e,h)==='za').slice(0,2).map(e=>K.ev[e].t.toLowerCase()).join(' i ');
- const P=[],bad=kBad();
- {const b=best(cand,true);const tst=b&&CHB[b[0]]?Object.keys(CHB[b[0]].badania)[0]:null;
-  P.push({who:'nowicka',h:b&&b[0],t:b?`Po kolei. Najwięcej objawów tłumaczy mi ${hypName(b[0])}: ${why(b[0])}. Zleciłabym ${tst?BADN[tst]||tst.replace(/_/g,' '):'podstawowe badania'} i dopiero wtedy dyskutowała.`+(bad.length?` I jeszcze jedno: „${K.ev[bad[0][0]].t}” ${bad[0][2]==='za'?'nie przemawia za hipotezą':'nie przemawia przeciw hipotezie'} „${hypName(bad[0][1])}”.${K.ev[bad[0][0]].pul?' '+K.ev[bad[0][0]].pul:''}`:''):'Za mało danych, żeby cokolwiek proponować. Zbadajmy chorego porządnie.'})}
- {const b=best(cand.filter(h=>CHB[h]&&['naczyniowe','plyn'].includes(CHB[h].kategoria)));
-  P.push({who:'zielinski',h:b&&b[0],t:b?`Nie mamy czasu na teorie. Jeśli to ${hypName(b[0])}, każda godzina się liczy: ${why(b[0])||'obraz pasuje'}. Obrazowanie dziś, nie jutro.`:'Nic tu nie wygląda na sprawę dla neurochirurga. Ale gdyby chory się pogorszył, wołajcie mnie od razu.'})}
- {const b=best(cand.filter(h=>CHB[h]&&['zakazenia','toksyny'].includes(CHB[h].kategoria)));
-  P.push({who:'lis',h:b&&b[0],t:b?`A pytał ktoś o zwierzęta, jedzenie i wyjazdy? Stawiam na ${hypName(b[0])}. Pasuje ${why(b[0])||'więcej, niż się wydaje'}.`:'Nie widzę tu niczego zakaźnego ani zatrucia. Co mnie, przyznaję, trochę martwi.'})}
- K.props=P;K.chess++;if(K.day===d0)K.say=KRUK_LINES[(K.briefs)%KRUK_LINES.length];render()}
+/* zespół: hipotezy do porównania (3–5 na przypadek) dochodzą etapami: na starcie po jednej od każdego, potem po zebraniu dowodów
+   i po wynikach (pole `odprawa` przypadku: kto, h, t, spr, etap albo wym). W ćwiczeniu lista powstaje z `mylona_z`. */
+function kTeamAll(){if(K.P&&K.P.odprawa)return K.P.odprawa;if(!K.roz){const sh=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),l=[K.dz,...sh(CHB[K.dz].mylona_z).slice(0,4)];
+  for(const h of Object.keys(CHB).map(h=>[h,kAllEv().reduce((s,e)=>s+kW(e,h),0)]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]))if(l.length<6&&!l.includes(h))l.push(h);
+  K.roz=sh(l).map((h,i)=>({kto:['nowicka','zielinski','lis'][i%3],h,etap:i<3?1:2}))}return K.roz}
+const kNewEv=()=>kAllEv().filter(e=>!(K.P?K.P.dowody[e]||{}:{start:1}).start).length;
+const kEtap=()=>K.P?(Object.keys(K.ordered||{}).length?3:kNewEv()>=3?2:1):K.day>1||K.briefs?2:1;
+function kTeam(){const ev=kAllEv(),et=kEtap();K.zesp=K.zesp||{};const n0=Object.keys(K.zesp).length;
+ const L=kTeamAll().filter(x=>K.zesp[x.h]||(x.etap<=et||(x.wym||[]).some(e=>ev.includes(e))));let now=0;L.forEach(x=>{if(!K.zesp[x.h]){K.zesp[x.h]=n0?et+1:1;now++}});
+ if(et>(K.etapZ||0)){K.etapZ=et;if(K.diff!=='spec')kWyc()}
+ if(n0&&now&&!K.done&&!K.say.includes('Zespół ma nowe'))K.say+=' Zespół ma nowe hipotezy: porównaj je na tablicy z resztą.';
+ return L.map(x=>({...x,nowa:K.zesp[x.h]>1&&!K.hyps.some(h=>h.id===x.h),pr:ev.filter(e=>(K.ev[e].pr||[]).includes(x.h)),za:ev.filter(e=>kRel(e,x.h)==='za')}))}
+function kTeamHtml(){const T=kTeam(),spr=K.diff==='nauka'||K.briefs>0,left=T.filter(x=>!kOut(x)&&!K.hyps.some(h=>h.id===x.h));
+ return '<div class="krez">'+Object.keys(REZ).map(w=>{const l=T.filter(x=>x.kto===w);return `<div class="rez"><canvas data-rspr="${w}" width="48" height="64"></canvas><div><b style="color:${REZ[w].col}">${REZ[w].n}</b> <span class="mut">${REZ[w].r}</span>${l.map(x=>{const on=K.hyps.some(h=>h.id===x.h),out=kOut(x);
+   const t=x.t||(x.za.length?'Pasuje: '+x.za.slice(0,2).map(e=>K.ev[e].t.toLowerCase()).join(' i ')+'.':'Bywa mylona z tym, co widzimy. Warto mieć ją do porównania.');
+   return `<div class="rh${out?' out':''}">${x.nowa&&!out?'<span class="ok">★ NOWE </span>':''}<b>${hypName(x.h)}</b><p>${out?`Wycofuję się. Przeciw: „${K.ev[x.pr[0]].t}”.`:t}</p>${!out&&spr&&x.spr?`<p class="mut">Jak sprawdzić: ${x.spr}</p>`:''}${on?'<span class="mut">✓ na tablicy</span>':out?'':`<button class="btn" data-kprop="${x.h}">Powieś na tablicy</button>`}</div>`}).join('')||'<p class="mut">Na razie słucha.</p>'}</div></div>`}).join('')+'</div>'
+  +(left.length>1?`<button class="btn pri" id="kAllH">Powieś wszystkie do porównania (${left.length})</button>`:'')+`<p class="mut" style="margin:6px 0 0">Nowe pomysły przychodzą same, gdy zbierzesz dowody i wyniki. Odprawa: zespół przegląda tablicę, wskazuje źle przypięty dowód, mówi, jak sprawdzić hipotezy, i wycofuje obalone (pierwsza bez straty punktów).</p>`}
+/* kto wycofał się ze swojej hipotezy: przy nowym etapie i na odprawie (Specjalista tylko na odprawie, Nauka od razu) */
+function kWyc(){const ev=kAllEv();K.wyc=kTeamAll().map(x=>x.h).filter(h=>ev.some(e=>(K.ev[e].pr||[]).includes(h)))}
+const kOut=x=>x.pr.length>0&&(K.diff==='nauka'||(K.wyc||[]).includes(x.h));
+/* odprawa na żądanie: godzina dyżuru za przegląd tablicy */
+function kBrief(){if(K.done)return;K.briefs++;K.chess++;kWyc();const d0=K.day;kHours(1);const b=kBad()[0];
+ if(K.day===d0)K.say=b?`Nowicka ma rację: „${K.ev[b[0]].t}” ${b[2]==='za'?'nie przemawia za hipotezą':'nie przemawia przeciw hipotezie'} „${hypName(b[1])}”.${K.ev[b[0]].pul?' '+K.ev[b[0]].pul:''}`:K.hyps.length<2?'Tablica prawie pusta. Powieś 3–5 hipotez, inaczej nie ma czego porównywać.':'Zespół przejrzał tablicę: dowody wiszą dobrze. '+KRUK_LINES[K.briefs%KRUK_LINES.length];
+ render()}
 function kHours(n){K.h-=n;K.min=(K.min||0)+n*60;if(K.h<=0){K.day++;K.h=K.P?KD().h:8;if(K.P){const Dn=(K.P.dni||{})[K.day];if(Dn){K.say=Dn.t;(Dn.daje||[]).forEach(e=>kGive(e))}else K.say='Nowy dzień. Chory bez większych zmian, ale czas leci.';return}const nx=K.later.shift();if(nx){const id='e'+(Object.keys(K.ev).length+1);K.ev[id]={...nx,nowy:true};K.box.push(id);K.say=`Nowy dzień. W nocy pojawił się nowy objaw: ${nx.t.toLowerCase()}.`}else K.say='Nowy dzień. Chory bez większych zmian, ale czas leci.'}}
 function kFinal(id){if(K.done)return;const ok_=id===K.dz,bad=kBad();let pts=0;
- if(ok_)pts=Math.max(10,100+(K.lokP||0)-5*(K.lokW||0)+(K.olsn?50:0)-10*K.briefs-15*bad.length-(K.struckDz?30:0)-20*(K.day-1)-(K.help?25:0));
+ if(ok_)pts=Math.max(10,100+(K.lokP||0)-5*(K.lokW||0)+(K.olsn?50:0)-10*Math.max(0,K.briefs-1)-15*bad.length-(K.struckDz?30:0)-20*(K.day-1));
  K.done={id,ok:ok_,pts,bad:bad.length,stage:K.P?'leczenie':'epilog'};if(ok_&&!K.P){save.kruk=Math.max(save.kruk||0,pts);persist()}render();scrollTo(0,0)}
 /* scena gabinetu: tablica odzwierciedla stan, Kruk z termosem, szachownica, rezydenci na odprawie */
 function kScene(c,o={}){pr(c,'#0f3c3c',0,0,320,120);img(c,'scene_office');if(o.flash){pr(c,'#ffd800',122,16,76,42)}
@@ -2383,7 +2397,7 @@ function kScene(c,o={}){pr(c,'#0f3c3c',0,0,320,120);img(c,'scene_office');if(o.f
   p.za.slice(0,7).forEach((e,j)=>pr(c,'#3cff5a',x+1,28+j*4,5,3));p.pr.slice(0,7).forEach((e,j)=>pr(c,'#ff5a4e',x+7,28+j*4,5,3))});
  pr(c,(K&&K.chess%2)?'#f2f2e4':'#14142a',22+(K?K.chess%4:0)*8,78,2,5);
  const tt=o.t||0,sip=tt%9<2?Math.floor((tt%9)*6):0;if(ok('char_kruk')){c.save();c.translate(60,0);if(o.turn){c.translate(64,0);c.scale(-1,1)}frame(c,'char_kruk',64,96,o.turn?0:Math.min(11,sip),0,10);c.restore()}else{pell(c,'#f2f2e4',92,70,13,28);pell(c,'#e2b496',92,30,8,9);pr(c,'#116466',86,48,12,26)}
- const R=['nowicka','zielinski','lis'];const talk=K&&K.props.length&&!o.turn?R[Math.floor(tt/3)%3]:null;R.forEach((k,i)=>{const x=176+i*44;if(ok(REZ[k].spr))frame(c,REZ[k].spr,48,64,talk===k?1+Math.floor(tt*6)%4:0,x+10,40);else{pell(c,REZ[k].col,x+30,80,9,18);pell(c,'#e2b496',x+30,54,6,7)}})}
+ const R=['nowicka','zielinski','lis'];const talk=K&&K.zesp&&!o.turn?R[Math.floor(tt/3)%3]:null;R.forEach((k,i)=>{const x=176+i*44;if(ok(REZ[k].spr))frame(c,REZ[k].spr,48,64,talk===k?1+Math.floor(tt*6)%4:0,x+10,40);else{pell(c,REZ[k].col,x+30,80,9,18);pell(c,'#e2b496',x+30,54,6,7)}})}
 let kT=0,kLoopOn=false;
 function kLoop(){if(kLoopOn)return;kLoopOn=true;let lt=performance.now();const f=ts=>{const cv=$('kcv');if(screen!=='kruk'||!cv){kLoopOn=false;return}
   kT+=Math.min(.1,(ts-lt)/1000);lt=ts;const c=cv.getContext('2d');c.imageSmoothingEnabled=false;kScene(c,{t:kT});requestAnimationFrame(f)};requestAnimationFrame(f)}
@@ -2394,26 +2408,26 @@ function renderKruk(){const el=$('kruk');if(!K){kruNew();return}
   <div class="klec">${L.map(id=>{const x=P.leczenie.find(y=>y.id===id);return `<label><input type="checkbox" data-kle="${x.id}"> ${x.t}${x.op?' <span class="mut">(operacja)</span>':''}</label>`}).join('')}</div>
   <div class="row"><button class="btn pri" id="kTreat">Zatwierdź leczenie</button></div></div></div></div>`;return}
  if(K.done){const D=CHB[K.dz],d=K.done,tr=d.tr;el.innerHTML=`<div class="kk1"><div class="panel"><div class="ttl" style="background:${d.ok?'var(--gr)':'var(--ye)'}"><span>${d.ok?'ROZPOZNANIE TRAFNE':'ROZPOZNANIE CHYBIONE'}</span><span>${d.ok?d.pts+' pkt':'0 pkt'}</span></div><div class="pb">
-  <p>${d.ok?`Postawiłeś rozpoznanie: <b>${D.nazwa}</b>.`:`Postawiłeś: <b>${hypName(d.id)}</b>. Chory miał: <b>${D.nazwa}</b>.`} Dni: ${K.day}. Odprawy: ${K.briefs}. Błędnie przypięte dowody: ${d.bad}.${K.olsn?' Olśnienie: tak (+50).':''}${K.struckDz?' Skreśliłeś po drodze właściwą hipotezę (−30).':''}${K.help?' Rozpoznanie podsunął zespół (−25).':''}</p>
+  <p>${d.ok?`Postawiłeś rozpoznanie: <b>${D.nazwa}</b>.`:`Postawiłeś: <b>${hypName(d.id)}</b>. Chory miał: <b>${D.nazwa}</b>.`} Dni: ${K.day}. Odprawy: ${K.briefs}. Błędnie przypięte dowody: ${d.bad}.${K.olsn?' Olśnienie: tak (+50).':''}${K.struckDz?' Skreśliłeś po drodze właściwą hipotezę (−30).':''}</p>
   ${d.op?`<p><b>Operacja:</b> ${d.op.t.toLowerCase()}, ${d.op.sc} pkt za zabieg.</p>`:''}${d.epi?`<h4>Epilog</h4><p>${d.epi}</p>`:''}${tr?`<h4>Twoje leczenie</h4><ul>${K.P.leczenie.filter(x=>d.lecz.includes(x.id)||x.ok>0).map(x=>`<li class="${x.ok<0?'lbad':d.lecz.includes(x.id)?(x.ok>0?'lok':''):'lbad'}">${d.lecz.includes(x.id)?'✓':'✗ brak:'} ${x.t}${x.ok<0||!d.lecz.includes(x.id)?' — '+x.wyj:''}</li>`).join('')}</ul>${tr.req.length?`<p class="lbad">Zabrakło przed decyzją: ${tr.req.map(e=>'„'+K.ev[e].t+'”').join(', ')}.</p>`:''}${K.harm?`<p class="lbad">Zbędne badania inwazyjne albo szkodliwe: −${5*K.harm} pkt.</p>`:''}${d.late?`<p class="lbad">Za późno: to był pilny przypadek, a decyzja zapadła dopiero ${K.day}. dnia (−30 pkt).</p>`:''}${K.tips?`<p class="mut">Podpowiedzi Kruka: ${K.tips} (−${K.tips*(K.diff==='spec'?10:5)} pkt).</p>`:''}`:''}
   <p>${D.skrot}</p><h4>Leczenie</h4><ul>${D.leczenie.dobre.map(x=>`<li>${x}</li>`).join('')}</ul><h4>Pułapki</h4><ul>${D.pulapki.map(x=>`<li>${x}</li>`).join('')}</ul>
   ${kBad().length?`<h4>Błędy na tablicy</h4><ul>${kBad().map(b=>`<li>„${K.ev[b[0]].t}” ${b[2]==='za'?'za hipotezą':'przeciw hipotezie'} „${hypName(b[1])}”${K.ev[b[0]].pul?': '+K.ev[b[0]].pul:''}</li>`).join('')}</ul>`:''}<h4>Źródła</h4><ul>${[...D.zrodla,...((K.P&&K.P.zrodla)||[])].filter((z,i,a)=>a.findIndex(y=>y.url===z.url)===i).map(z=>`<li><a href="${z.url}" target="_blank" rel="noopener">${z.tytul}</a> (${z.wydawca})</li>`).join('')}</ul>
   <div class="row"><button class="btn" data-encn="${D.nazwa}">Hasło w encyklopedii</button><button class="btn pri" id="kNew">${K.P?'Jeszcze raz':'Nowe ćwiczenie'}</button><button class="btn" id="kMenu">Menu</button></div></div></div></div>`;return}
- const opts=[...Object.keys(CHB),...Object.keys(INNE)].sort((a,b)=>hypName(a).localeCompare(hypName(b),'pl')).map(id=>`<option value="${id}">${hypName(id)}</option>`).join('');
+ const team=kTeamHtml();const opts=[...Object.keys(CHB),...Object.keys(INNE)].sort((a,b)=>hypName(a).localeCompare(hypName(b),'pl')).map(id=>`<option value="${id}">${hypName(id)}</option>`).join('');
  el.innerHTML=`<div class="kk"><div class="kmain">
   ${kLokPanel()}<div class="panel"><div class="ttl"><span>TABLICA RÓŻNICOWA</span><span>dzień ${K.day} · zostało ${kH()} dyżuru</span></div><div class="pb">
    <div class="board" id="board">${K.hyps.length?K.hyps.map(h=>`<div class="hyp${h.x?' x':''}"><h4><img class="hmini" src="${neuroImg(GDZ[h.id]||[])}" alt="" width="15" height="20">${hypName(h.id)}</h4><div class="hb"><button class="btn" data-kbaza="${h.id}" title="Porównaj z bazą chorób i źródłami">Baza</button><button class="btn" data-khs="${h.id}">${h.x?'Przywróć':'Skreśl'}</button><button class="btn" data-khd="${h.id}" title="Zdejmij z tablicy">Zdejmij</button>${ENC.some(e=>e[1]===hypName(h.id))?`<button class="btn" data-encn="${hypName(h.id)}">Hasło</button>`:''}<button class="btn pri" data-khf="${h.id}">To jest to</button></div>
     <div class="dz za" data-dz="${h.id}:za" role="button" tabindex="0" aria-label="Za hipotezą ${hypName(h.id)}"><span class="dzl">ZA</span>${K.pins[h.id].za.map(e=>kCard(e,1)).join('')}</div>
-    <div class="dz pr" data-dz="${h.id}:pr" role="button" tabindex="0" aria-label="Przeciw hipotezie ${hypName(h.id)}"><span class="dzl">PRZECIW</span>${K.pins[h.id].pr.map(e=>kCard(e,1)).join('')}</div></div>`).join(''):'<p class="mut" style="color:#14142a">Tablica jest pusta. Kliknij „Dodaj hipotezę z kartoteki” poniżej.</p>'}</div>
+    <div class="dz pr" data-dz="${h.id}:pr" role="button" tabindex="0" aria-label="Przeciw hipotezie ${hypName(h.id)}"><span class="dzl">PRZECIW</span>${K.pins[h.id].pr.map(e=>kCard(e,1)).join('')}</div></div>`).join(''):'<p class="mut" style="color:#14142a">Tablica jest pusta. Powieś hipotezy zespołu (panel poniżej) albo wybierz własne z kartoteki.</p>'}</div>
    <div class="row" style="flex-wrap:wrap;margin-top:8px"><button class="btn pri" id="kKart">＋ Dodaj hipotezę z kartoteki</button><span class="mut">${K.hyps.length}/5 na tablicy</span></div>
-   <p class="mut" style="margin:6px 0 0">Przeciągnij dowód ze skrzynki pod hipotezę: do pola ZA albo PRZECIW. Bez myszy: kliknij dowód, potem pole. Kliknięcie przypiętego dowodu odkłada go do skrzynki.</p></div></div>
+   <p class="mut" style="margin:6px 0 0">Przeciągnij dowód ze skrzynki pod hipotezę: do pola ZA albo PRZECIW. Bez myszy: kliknij dowód, potem pole. Kliknięcie przypiętego dowodu odkłada go do skrzynki.</p></div></div><div class="panel kzes"><div class="ttl"><span>ZESPÓŁ: HIPOTEZY</span><span>odprawy: ${K.briefs}</span></div><div class="pb">${team}
+   <div class="row" style="flex-wrap:wrap"><button class="btn pri" id="kBrief">Odprawa (1 h)</button><button class="btn" id="kNew">${K.P?'Od nowa':'Nowe ćwiczenie'}</button><button class="btn" id="kMenu">Menu</button></div></div></div>
   </div><div class="kside">
   <div class="panel"><div class="ttl"><span>GABINET DOC. IGNACEGO KRUKA</span></div><canvas id="kcv" width="320" height="120" aria-label="Gabinet: Kruk z termosem, tablica, szachownica i trójka rezydentów"></canvas><div class="pb"><p class="ksay"><b>Kruk:</b> ${K.say}</p></div></div>
   <div class="panel"><div class="ttl"><span>SKRZYNKA DOWODÓW</span><span>${K.box.length}</span></div><div class="pb box dz" data-dz="box">${K.box.map(e=>kCard(e)).join('')||'<p class="mut">Pusta: wszystko jest na tablicy.</p>'}</div></div>
   ${kTipPanel()}${K.P?`<div class="panel"><div class="ttl"><span>ŚLEDZTWO</span><span>${K.P.tytul}</span></div><div class="pb kinv">${Object.entries(K.P.osoby).map(([k,o])=>`<button class="btn" data-ktalk="${k}">Rozmowa: ${o.n} <span class="mut">(${o.rola})</span><span class="pt">${kPersonTag(k)}</span></button>`).join('')}${kPlaces().map((w,i)=>`<button class="btn" data-kvisit="${i}">Wizyta: ${w.n} ${K.vis[i]===K.day?'(już tu dziś byłeś)':'('+w.h+' h)'}</button>`).join('')}${K.P.zblizenie?`<button class="btn" data-kzbl="1">Popatrz jak Kruk: ${K.P.zblizenie.n.toLowerCase()}</button>`:''}<button class="btn" data-kbed="1">Badanie przy łóżku (kwadrans za badanie)</button><button class="btn${kFlashAvail()>=0&&(kLv()>=3||K.diff==='nauka')?' glow':''}" data-kflash="1">Przerwa na kawę z Krukiem (½ h): może przyjdzie przebłysk</button>${K.P.zlecenia?`<div class="lbl" style="margin:6px 0 0">ZLECENIA</div>${Object.entries(K.P.zlecenia).map(([k,z])=>`<button class="btn${K.ordered[k]?' done':''}" data-kord="${k}"${K.ordered[k]?' disabled':''}>${K.ordered[k]?'✓ ':''}${z.n} (${z.h} h)</button>`).join('')}`:''}<p class="mut" style="margin:4px 0 0">Każde nowe pytanie zajmuje kwadrans, przedstawienie dowodu też.</p></div></div>`:''}
   <div class="panel"><div class="ttl"><span>PACJENT</span>${K.P?`<span>${K.P.pacjent.n}, ${K.P.pacjent.wiek} ${lat(K.P.pacjent.wiek)}</span>`:''}</div><div class="pb"><p style="margin:0">${K.intro}</p></div></div>
-  <div class="panel"><div class="ttl"><span>ODPRAWA</span><span>${K.briefs}</span></div><div class="pb">${K.props.map(p=>`<div class="rez"><canvas data-rspr="${p.who}" width="48" height="64"></canvas><div><b style="color:${REZ[p.who].col}">${REZ[p.who].n}</b> <span class="mut">${REZ[p.who].r}</span><p>${p.t}</p>${p.h&&!K.hyps.some(x=>x.id===p.h)?`<button class="btn" data-kprop="${p.h}">Przypnij: ${hypName(p.h)}</button>`:''}</div></div>`).join('')||'<p class="mut" style="margin:0">Zwołaj zespół, gdy utkniesz. Każdy z trojga rezydentów myśli inaczej i każdy czasem się myli.</p>'}
-   <div class="row" style="flex-wrap:wrap"><button class="btn pri" id="kBrief">Odprawa (1 h)</button><button class="btn" id="kNew">${K.P?'Od nowa':'Nowe ćwiczenie'}</button><button class="btn" id="kMenu">Menu</button></div></div></div>
+  
  </div></div>`;
  const c=$('kcv').getContext('2d');c.imageSmoothingEnabled=false;kScene(c,{t:kT});kLoop();
  el.querySelectorAll('canvas[data-coi]').forEach(cv=>coIcon(cv.getContext('2d'),cv.dataset.coi));
@@ -2421,7 +2435,7 @@ function renderKruk(){const el=$('kruk');if(!K){kruNew();return}
 /* ---------- etap 14: przypadki z danych, rozmowy, przedstawianie dowodów, wizyta domowa ---------- */
 const PD=window.PRZYPADKI_D||{};
 function kruStart(cid){const P=PD[cid];if(!P)return;const ev={};for(const [k,e] of Object.entries(P.dowody))ev[k]={...e};
- K={cid,P,dz:P.dz,ev,later:[],box:Object.keys(P.dowody).filter(k=>P.dowody[k].start),intro:P.intro+' '+P.kruk,zrodla:P.zrodla,hyps:[],pins:{},sel:null,day:1,diff,h:KDIFF[diff].h,min:0,ordered:{},harm:0,briefs:0,props:[],help:false,struckDz:false,olsn:false,done:null,say:KRUK_LINES[0],chess:0,flags:{},asked:{},shown:{},vis:{}};
+ K={cid,P,dz:P.dz,ev,later:[],box:Object.keys(P.dowody).filter(k=>P.dowody[k].start),intro:P.intro+' '+P.kruk,zrodla:P.zrodla,hyps:[],pins:{},sel:null,day:1,diff,h:KDIFF[diff].h,min:0,ordered:{},harm:0,briefs:0,struckDz:false,olsn:false,done:null,say:KRUK_LINES[0],chess:0,flags:{},asked:{},shown:{},vis:{}};
  screen='kruk';BCTX=null;render();scrollTo(0,0);kAdmission()}
 /* nowy dowód trafia do skrzynki (raz); zwraca true, gdy był nowy */
 function kGive(id){if(!id||!K.ev[id]||kAllEv().includes(id))return false;K.ev[id].nowy=true;K.box.push(id);return true}
@@ -2530,7 +2544,7 @@ function kInit(){const el=$('kruk');
   if(d.ev){if(d.pinned&&K.sel!==d.ev){kToBox(d.ev)}else K.sel=K.sel===d.ev?null:d.ev;renderKruk();return}
   if(!b){const z=t.closest('[data-dz]');if(z&&K.sel){kDropAt(K.sel,z);renderKruk()}return}
   if(d.khs){kStrike(d.khs);renderKruk();return}if(d.khd){kDelHyp(d.khd);renderKruk();return}if(d.khf){kFinal(d.khf);return}
-  if(d.kprop){kAddHyp(d.kprop);if(d.kprop===K.dz)K.help=true;renderKruk();return}
+  if(d.kprop){kAddHyp(d.kprop);renderKruk();return}if(b.id==='kAllH'){kTeam().filter(x=>!kOut(x)&&!K.hyps.some(h=>h.id===x.h)).slice(0,5-K.hyps.length).forEach(x=>kAddHyp(x.h));renderKruk();return}
   if(b.id==='kTreat'){kTreat();return}if(d.kbed){kBed();return}if(d.kord){kOrder(d.kord);return}if(b.id==='kAdd'){kAddHyp($('kHyp').value);renderKruk();return}if(b.id==='kBrief'){kBrief();return}if(b.id==='kTut'){kTut();return}if(b.id==='kKart'){kKart();return}if(d.kbaza){kBaza(d.kbaza);return}if(d.kflash){kFlash();return}if(d.klok){if(!b.disabled)kLok(d.klok);return}if(b.id==='kTip'){K.tips=(K.tips||0)+1;K.tipAt=K.min;SND.play('pick');render();return}if(d.ktalk){kTalk(d.ktalk);return}if(d.kvisit){kVisit(+d.kvisit);return}if(d.kzbl){kZbliz();return}if(b.id==='kNew'){autosave();const P=K.P,c=K.cid;gAsk(gKey(),()=>P?kruStart(c):kruNew());return}if(b.id==='kMenu'){goMenu()}});
  el.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-dz]')&&K&&K.sel){e.preventDefault();kDropAt(K.sel,e.target);renderKruk()}});
  el.addEventListener('pointerdown',e=>{const b=e.target.closest('.evc');if(!b||!K)return;kDrag={id:b.dataset.ev,x:e.clientX,y:e.clientY,moved:false,g:null,src:b}});

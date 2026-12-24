@@ -153,6 +153,26 @@ def main():
             g = GDZ.get(P.get('dz'), [])
             if g and not set(L.get('gdzie', [])) & set(g):
                 err.append(f'{cid}: lok.gdzie {L.get("gdzie")} nie zgadza się z GDZIE[{P.get("dz")}]={g}')
+        od = P.get('odprawa', [])
+        if not 5 <= len(od) <= 7:
+            err.append(f'{cid}: odprawa ma {len(od)} hipotez, powinno być 5-7 (naraz na tablicy mieści się 5)')
+        if P.get('dz') not in [x.get('h') for x in od]:
+            err.append(f'{cid}: w odprawie brakuje właściwego rozpoznania')
+        for et in (1, 2):
+            if {x.get('kto') for x in od if x.get('etap') == et} != {'nowicka', 'zielinski', 'lis'}:
+                err.append(f'{cid}: w etapie {et} każdy rezydent ma dać nową hipotezę')
+        for x in od:
+            przeciw = any(x.get('h') in e.get('pr', []) for e in ev.values())
+            if przeciw == (x.get('h') == P.get('dz')):
+                err.append(f'{cid}: {x.get("h")}: fałszywą hipotezę musi obalać jakiś dowód, a właściwej żaden')
+        for x in od:
+            if x.get('h') not in CH and x.get('h') not in INNE:
+                err.append(f'{cid}: odprawa wskazuje nieznaną chorobę {x.get("h")}')
+            if not x.get('t') or not x.get('spr') or not x.get('etap'):
+                err.append(f'{cid}: niepełny wpis odprawy {x.get("h")}')
+            for e in x.get('wym', []):
+                if e not in ev:
+                    err.append(f'{cid}: odprawa wymaga nieznanego dowodu {e}')
         for i, pb in enumerate(P.get('przeblyski', [])):
             for e in pb.get('wym', []):
                 if e not in ev:
