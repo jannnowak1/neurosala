@@ -360,7 +360,11 @@ const VOICE=(()=>{const ss=window.speechSynthesis;let vs=[],q=[],cur=null;const 
  /* rola: [mężczyzna, ton, tempo, numer głosu, żeby dwie osoby tej samej płci brzmiały inaczej] */
  const P={patient:[1,.94,.9,0],patientF:[0,.97,.92,0],anest:[1,1,1.05,1],nurse:[0,1.04,1.04,1],doctor:[0,1,1,0],kruk:[1,.9,.93,0],m:[1,.98,1,0],f:[0,1.02,1.02,0]};
  const pick=(m,k)=>{const r=vs.slice().sort((a,b)=>sc(b,m)-sc(a,m)),top=r.filter(v=>sc(v,m)>=sc(r[0],m)-14&&sc(v,m)>-5);return top.length?top[k%top.length]:r[0]};
- const chunks=t=>(t.replace(/\s+/g,' ').match(/[^.!?…]+[.!?…]*[”"]?\s*/g)||[t]).map(c=>c.trim()).filter(Boolean);
+ /* WYMOWA: słowa, które syntezatory czytają źle. Pisownia tylko dla mowy, tekst na ekranie bez zmian.
+    „rz” w marznąć/zmarznąć to r + z, nie „ż”. Dopisuj tu kolejne pary [wyrażenie, zapis do mowy]. */
+ const PRON=[[/(\b(?:za|z|prze|od|po|o)?)mar(z)(n|ł|l)/gi,'$1mar-$2$3']];
+ const pron=t=>PRON.reduce((a,[re,to])=>a.replace(re,to),t);
+ const chunks=t=>(pron(t).replace(/\s+/g,' ').match(/[^.!?…]+[.!?…]*[”"]?\s*/g)||[t]).map(c=>c.trim()).filter(Boolean);
  function next(){const c=q.shift();if(!c){cur=null;SND.bed(0);return}const u=new SpeechSynthesisUtterance(c.t);u.lang='pl-PL';u.voice=c.v;u.pitch=c.p;u.rate=c.r;u.volume=1;
   u.onend=u.onerror=()=>{if(cur===u)setTimeout(()=>{if(cur===u)next()},c.g)};cur=u;ss.speak(u)}
  return{say(t,who='doctor',k){if(!t||!SND.on||!ss)return;if(!vs.length)load();if(!vs.length)return;this.stop();const p=P[who]||P.doctor,v=pick(p[0],k==null?p[3]:k),
@@ -2117,10 +2121,12 @@ function popupSpiro(){const o=BED('odd');if(!coop())return noCo('pojemności ży
    if(t>2.2&&!ds.d){ds.d=1;bedDone(o.vc==='niska'?'Pojemność życiowa wyraźnie obniżona: zagraża niewydolność oddechowa, a saturacja spada dopiero późno. Zawiadom oddział intensywnej terapii i powtarzaj pomiar.':'Pojemność życiowa przy łóżku prawidłowa. Przy osłabieniu mięśni pomiar trzeba powtarzać.','Spirometr',o.vc==='niska'?'pojemność życiowa obniżona':'pojemność życiowa prawidłowa')}}},
   ev=>{if(ev==='licz'||ev==='dm'){m=ev;n=0;t=0;SND.play('rustle')}});return null}
 /* USG PĘCHERZA po mikcji. pech {zaleg 0|1} */
-function popupUSG(){const z=BED('pech').zaleg;let px=92,py=70,g=0,on=0,t=0,dn=0;
+function popupUSG(){const z=BED('pech').zaleg;let px=92,py=70,g=0,on=0,t=0,dn=0,scr=null;
  animBox('USG: PĘCHERZ PO ODDANIU MOCZU','Złap głowicę i przyłóż ją do podbrzusza. Przytrzymaj, aż obraz się ustali.','Płyn w USG jest czarny. Pytanie brzmi: ile moczu zostało?',[],200,120,'grab',(c,dt,st)=>{t+=dt;img(c,'exam_usg');
+  /* maska ekranu aparatu: czarne piksele grafiki w obszarze monitora; obraz USG rysujemy tylko na nich */
+  if(!scr)try{const d=c.getImageData(136,20,48,42).data;let n=0;scr=new Uint8Array(48*42);for(let i=0;i<scr.length;i++){scr[i]=d[i*4]<16&&d[i*4+1]<16&&d[i*4+2]<24?1:0;n+=scr[i]}if(n<300)scr=null}catch(e){scr=new Uint8Array(48*42).fill(1)/* gra z dysku (file://): przeglądarka blokuje odczyt pikseli, zostaje sam wycinek */}
   const at=Math.hypot(px-34,py-62)<17;on=at&&(g||on>0)?on+dt:0;
-  if(at){const cx=164,cy=41,rx=z?17:6,ry=z?11:4;for(let y=23;y<57;y++)for(let x=143;x<186;x++){if(Math.abs(x-cx)>5+(y-22)*.55)continue;const e=((x-cx)/rx)**2+((y-cy)/ry)**2,h=(x*73+y*151+Math.floor(t*8)*37)%97;pr(c,e<1?BK.ink:e<1.35?BK.gy3:h<30?BK.gy:h<55?BK.dk:h<62?BK.gy2:BK.bg,x,y,1,1)}}else ptxt(c,'brak',154,44,BK.gy2);
+  if(at){const cx=160,cy=42,rx=z?14:5,ry=z?9:3;for(let y=26;y<56;y++)for(let x=140;x<180;x++){if(Math.abs(x-cx)>2+(y-26)*.6)continue;if(scr&&!scr[(y-20)*48+(x-136)])continue;const e=((x-cx)/rx)**2+((y-cy)/ry)**2,h=(x*73+y*151+Math.floor(t*8)*37)%97;pr(c,e<1?BK.ink:e<1.35?BK.gy3:h<30?BK.gy:h<55?BK.dk:h<62?BK.gy2:BK.bg,x,y,1,1)}}else ptxt(c,'brak',154,44,BK.gy2);
   img(c,'icon_usprobe',px-8,py-28);
   if(on>1.4&&!dn){dn=1;bedDone(z?'Po próbie oddania moczu pęcherz nadal duży i pełny: zaleganie ponad 200 ml. Przy bólu krzyża zwiększa to prawdopodobieństwo zespołu ogona końskiego.':'Po oddaniu moczu pęcherz prawie pusty. Samo małe zaleganie nie wyklucza zespołu ogona końskiego.','USG pęcherza',z?'duże zaleganie moczu':'bez istotnego zalegania')}},
   (ev,st)=>{if(ev==='down'){g=1;px=st.x;py=st.y;SND.play('rustle')}if(ev==='move'&&st.down){px=Math.max(6,Math.min(194,st.x));py=Math.max(24,Math.min(116,st.y))}if(ev==='up')g=0});return null}

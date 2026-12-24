@@ -3177,7 +3177,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Panie doktorze, w głowie mi huknęło jak pęknięta struna basowa. A teraz widzę dwa pana.",
+      "t": "Panie doktorze, w głowie mi huknęło jak pęknięta struna basowa. A teraz widzę pana podwójnie.",
       "op": [
        {
         "t": "Jak pan widział przed dzisiejszym dniem?",
