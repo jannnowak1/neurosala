@@ -172,6 +172,12 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 3. Worek oponowy to osobna warstwa (`spi_worek` na `spi_tlo`), którą `opWorek` przesuwa razem z korzeniami. Komory na przekroju powiększa `tools/grafiki_op3.py` (`komory`).
 4. Źródła: MedlinePlus (zastawka), Mayfield i RJAH (krążek). Nacięcia żółtego więzadła i końcowej kontroli elewatorem te źródła nie opisują.
 
+### Etap 26: klasyczne operacje krwiaków (od 2026-12-25)
+1. Krwiaki (`edh`, `asdh`, `csdh` i kraniotomie bez trybu) zachowują własny silnik z dowolnym wyborem miejsca otworów i strony. Po założeniu haków pole rysuje `drawKl` w malowanym widoku 512×332; `KLP` przelicza punkt gry (800×520) na obraz, `fieldPt` odwrotnie. `KLO` to owal kości na `kl_kosc`: po podmianie grafiki trzeba go sprawdzić. Dla lewej strony obraz jest odbijany.
+2. Drenaż komorowy (`evd`) działa na `SEQ`, z krokami wspólnymi z zastawką.
+3. Płukanie przewlekłego krwiaka widać w przekroju (`KLW`, `kl_przekroj` + warstwa `kl_krwiak`).
+4. Grafiki: `tools/grafiki_op4.py`. Test: `review/test/klas.py`.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady

@@ -2875,6 +2875,56 @@
    ],
    "seed": 2510,
    "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+  },
+  "kl_kosc": {
+   "file": "kl_kosc.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2601,
+   "source": "retrodiffusion rd_pro (etap 26): tools/grafiki_op4.py"
+  },
+  "kl_opona": {
+   "file": "kl_opona.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2602,
+   "source": "retrodiffusion rd_pro (etap 26): tools/grafiki_op4.py"
+  },
+  "kl_skrzep": {
+   "file": "kl_skrzep.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2605,
+   "source": "retrodiffusion rd_pro (etap 26): tools/grafiki_op4.py"
+  },
+  "kl_przekroj": {
+   "file": "kl_przekroj.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2604,
+   "source": "retrodiffusion rd_pro (etap 26): tools/grafiki_op4.py"
+  },
+  "kl_krwiak": {
+   "file": "kl_krwiak.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2604,
+   "source": "retrodiffusion rd_pro (etap 26): tools/grafiki_op4.py"
   }
  }
 }
