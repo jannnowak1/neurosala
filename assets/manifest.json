@@ -3304,6 +3304,86 @@
     74
    ],
    "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_oczy": {
+   "file": "bad_oczy.png",
+   "size": [
+    256,
+    128
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
+  },
+  "bad_tecz": {
+   "file": "bad_tecz.png",
+   "size": [
+    29,
+    29
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
+  },
+  "bad_lampa": {
+   "file": "bad_lampa.png",
+   "size": [
+    256,
+    154
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
+  },
+  "bad_kolano": {
+   "file": "bad_kolano.png",
+   "size": [
+    2048,
+    256
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
+  },
+  "bad_mlot": {
+   "file": "bad_mlot.png",
+   "size": [
+    1024,
+    256
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
+  },
+  "bad_dwugl": {
+   "file": "bad_dwugl.png",
+   "size": [
+    1536,
+    256
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
+  },
+  "bad_skok": {
+   "file": "bad_skok.png",
+   "size": [
+    1280,
+    256
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
+  },
+  "bad_klon": {
+   "file": "bad_klon.png",
+   "size": [
+    512,
+    256
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
+  },
+  "bad_podesz": {
+   "file": "bad_podesz.png",
+   "size": [
+    2048,
+    384
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
+  },
+  "bad_reka": {
+   "file": "bad_reka.png",
+   "size": [
+    2048,
+    384
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
   }
  }
 }
