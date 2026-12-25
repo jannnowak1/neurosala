@@ -188,6 +188,9 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 2. Portret dr Zaręby `char_mentor` 128×128 (5 min), ikony `ico_*` 64×64, sylwetka `map_body` 240×320 malowana w całości: `drawNeuro` podświetla okolicę mieszaniem kolorów, kształty okolic dalej są w kodzie i muszą pasować do obrazu.
 3. Zespół na sali (`scene_team` 320×192, klatki 128×192). Wszystko składa `tools/grafiki_reszta.py`; `grafiki_gab.py` i `grafiki_tm.py` robią stare, mniejsze wersje. Podgląd: `review/test/gab2.py`, `mapa.py`.
 
+### Narzędzia pod wskaźnikiem (od 2026-12-25)
+`LTIP` w `index.html` podaje dla każdej ikony narzędzia, gdzie na niej jest czubek (i czy ją odbić), żeby wypadł w środku krzyżyka. Nowe narzędzie na sali albo podmieniona ikona = nowy wpis. Podgląd: `review/test/kursor.py` (wszystkie operacje), `czubek.py` (wszystkie narzędzia i portrety w epilogach).
+
 ### Pracownie, skany i skóra głowy (od 2026-12-25)
 1. `tools/grafiki_reszta.py`: `scene_mri/eeg/emg/lightbox` 512×320 (w `HDART`), `scene_or` 512×320, `or_skin`, `or_skin_hair`, `or_tss` 512×332, `or_pas` (pas obłożenia nad głową przy krwiakach), zespół na sali, wszystkie skany 256×256.
 2. Pole operacyjne ma jeden układ 512×332 także na skórze: `LAT`, `LAP`, `MVT`, `MVP`, `KOT`, `KOP`, `DRE` i odległości `d` są w pikselach obrazu.
