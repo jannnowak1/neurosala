@@ -59,7 +59,12 @@ def kwestie(obs):
     # personel na sali: kwestie stałe; te składane w locie czyta przeglądarka
     for kto, t in re.findall(r"s\.mentor=[^;]*?'(Anestezjolog|Pielęgniarka): „([^”'$]+)”", src):
         o.append(('zespol', 'anest' if kto == 'Anestezjolog' else 'nurse', t, ''))
-    o += [('zespol', 'anest', t, '') for t in re.findall(r"ANS\('([^']+)'\)", src)]
+    # ANS(...) bywa wyborem między dwiema kwestiami: bierzemy każdą, a składanych w locie nie wolno dodawać
+    for arg in re.findall(r"ANS\((.*?)\)[;}]", src):
+        if '`' in arg or re.search(r"[+]\s*'|'\s*[+]", arg):
+            raise SystemExit(f'Kwestia anestezjologa składana w locie, nie da się jej nagrać: {arg[:80]}')
+        o += [('zespol', 'anest', t, '') for t in re.findall(r"'([^']+)'", arg)]
+    o += [('zespol', 'anest' if k == 'Anestezjolog' else 'nurse', t, '') for k, t in re.findall(r"'(Anestezjolog|Pielęgniarka): „([^”'$+]+)”'", src)]
     o += [('zespol', 'nurse', f'Stop! Planowana strona jest {a}, a pole przygotowane po {b}.', '')
           for a, b in (('lewa', 'prawej'), ('prawa', 'lewej'))]
     o += [('zespol' if k == 'kruk' else 'oph', k, t, 'przeblysk' if k == 'kruk' else '') for k, t in re.findall(r"larMow\('(\w+)','([^']+)'\)", src)]
@@ -85,6 +90,16 @@ def mow(vid, tekst):
             time.sleep(2 ** proba)
 
 
+def wersje():
+    """?v= przy plikach danych: przeglądarka po aktualizacji nie łączy nowej gry ze starym spisem nagrań"""
+    import hashlib
+    p = ROOT / 'index.html'
+    s = p.read_bytes().decode('utf-8')
+    n = re.sub(r'(<script src=")(data/\w+\.js)(?:\?v=\w*)?(">)', lambda m: m[1] + m[2] + '?v=' + hashlib.md5((ROOT / m[2]).read_bytes().replace(b'\r', b'')).hexdigest()[:8] + m[3], s)
+    if n != s:
+        p.write_bytes(n.encode('utf-8'))
+
+
 def main():
     obs = json.loads((ROOT / 'tools/glosy_obsada.json').read_text(encoding='utf-8'))
     zad, kto, bledy = [], {}, []
@@ -106,6 +121,7 @@ def main():
     brak = [z for z in zad if not z[2].exists()]
     print(f'{len(zad)} kwestii, do nagrania {len(brak)}, {sum(len(z[1]) for z in brak)} znaków')
     if '--generuj' not in sys.argv:
+        wersje()
         return
     RAW.mkdir(parents=True, exist_ok=True)
     GRA.mkdir(parents=True, exist_ok=True)
@@ -129,9 +145,11 @@ def main():
     spis = sorted(f.stem for f in GRA.glob('*.mp3'))
     (ROOT / 'data/glosy.js').write_text('/* spis nagrań z assets/glosy/, tworzy tools/glosy.py */\nwindow.GLOSY={'
         + ','.join(f'"{x}":1' for x in spis) + '};\n', encoding='utf-8')
+    wersje()
     print(len(spis), 'nagrań w grze,', sum(f.stat().st_size for f in GRA.glob('*.mp3')) // 1024, 'KB')
     if bledy:
         raise SystemExit('\n'.join(['BŁĘDY:', *bledy]))
 
 
-main()
+if __name__ == '__main__':
+    main()

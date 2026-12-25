@@ -94,7 +94,7 @@ Trzech wykładowców (prof. Wiesław Krajewski: stara sala, lampa naftowa, kreda
 Encyklopedia z tagami przypadków: zakładka „Ten przypadek”, linki z karty pacjenta i wykładów, „zobacz też”, wyszukiwarka. Wykłady do każdego przypadku, wykładowca dobrany do tematu.
 
 ### Etap 18: dramat, głosy i ryzyko (od 2026-12-24)
-1. **Głosy.** Grają nagrania (etap 21), okna ustawień głosów już nie ma. Głos przeglądarki to tylko zapas dla kwestii bez nagrania. Słowa, które syntezator czyta źle, dopisuj do słownika `PRON`, a trudne wyrazy do `TRUDNE` (strona testowa `index.html#wymowa`).
+1. **Głosy.** Grają nagrania (etap 21), okna ustawień głosów już nie ma. Głosu przeglądarki w rozgrywce nie ma (tylko strona `#wymowa`): kwestia bez nagrania jest niema i trafia do `VOICE.brak`. Słowa, które syntezator czyta źle, dopisuj do słownika `PRON`, a trudne wyrazy do `TRUDNE` (strona testowa `index.html#wymowa`).
 2. **Poziomy w trybie detektywa** (`KDIFF`): Nauka bez konsekwencji; Rezydent (`risk: 1`) — złe badanie albo zwłoka pogarsza stan chorego; Specjalista (`risk: 2`) — chory może umrzeć, a w trakcie badania pojawia się nagły objaw z kilkoma sekundami na jedną właściwą czynność.
 3. **Dane.** Każde szkodliwe badanie i każdy nagły objaw ma wpis w `data/choroby.js` (`szkodzi`, `nagle`) ze źródłem z listy `zrodla` tej choroby. W przypadku: `zlecenia.*.ryz` (z `zanim`: dowody, które zabezpieczają badanie), `nagly`, `zwloka`, `leczenie[].smierc`, `niesmiertelny`.
 4. **Epilogi.** `sceny.{dobry,zly,smierc}` = grafika (`img`), efekt (`fx`: snieg, kurz, lampa, noc, cisza) i dialog `d: [[kto, tekst]]`; `kto` to `kruk`, `tekst`, rezydent, `pac` albo id osoby z przypadku. Zły i śmiertelny epilog poważny, bez drastyczności.
@@ -143,7 +143,7 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 5. Pacjent w izbie przyjęć zawsze w kadrze z góry, głowa u góry na osi, stopy odkryte: inaczej siatka części ciała nie pasuje.
 
 ### Etap 21: nagrane głosy (od 2026-12-24)
-1. Wszystkie stałe kwestie mają nagrania z ElevenLabs (model v3): `assets/glosy/<skrót tekstu>.mp3`, spis w `data/glosy.js`. Gra odtwarza zwykłe pliki, więc działa u każdego bez klucza. Czego nie nagrano (teksty składane w locie), czyta głos przeglądarki.
+1. Wszystkie stałe kwestie mają nagrania z ElevenLabs (model v3): `assets/glosy/<skrót tekstu>.mp3`, spis w `data/glosy.js`. Gra odtwarza zwykłe pliki, więc działa u każdego bez klucza. Kwestii mówionych nie składa się w locie (liczby pokazuje monitor), bo nie da się ich nagrać; `glosy.py` zatrzyma się na takiej kwestii anestezjologa. `glosy.py` dopisuje też `?v=` do plików danych w `index.html`: uruchom go po każdej zmianie w `data/`, inaczej przeglądarka może trzymać stary plik.
 2. **Po każdej zmianie kwestii albo nowym przypadku:** `python tools/glosy.py` (szacunek), potem `--generuj`. Zmiana jednej litery w kwestii zmienia skrót i wymaga nowego nagrania.
 3. Obsada: `tools/glosy_obsada.json`, każda postać ma własny głos. Rodzime polskie głosy, bez podrabiania prawdziwych osób. Dźwięk czysty, tylko z wyrównaną głośnością (decyzja Jana).
 4. Klucz tylko w zmiennej `ELEVENLABS_API_KEY`, nigdy w grze ani w repo. Oryginały w `art/raw/glosy/`, poza repo.
