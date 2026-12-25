@@ -320,10 +320,11 @@ function snap(ctx,w,h){let im;try{im=ctx.getImageData(0,0,w,h)}catch(e){return}c
   const q=ART[p];d[i]=q[0];d[i+1]=q[1];d[i+2]=q[2];d[i+3]=255}ctx.putImageData(im,0,0)}
 const IMG={};let artLeft=0;
 const ARTN=['scene_team','kl_przekroj','kl_krwiak','kl_kosc','kl_opona','kl_skrzep','shu_mozg','shu_cialo','shu_brzuch','shu_zastawka','spi_rtg','spi_plecy','spi_luk','spi_tlo','spi_worek','spi_dysk','tss_nos','tss_zatoka','tss_siodlo','tss_guz','tss_plytka','mvd_kosc','mvd_kat','mvd_plytka','mvd_teflon','lar_kosc','lar_kora','lar_ognisko','lar_szalka','lar_opona','ico_naczyniowe','ico_guz','ico_zapalenie','ico_toksyna','ico_autoimmun','ico_ucisk','ico_plyn','ico_natychmiast','ico_dzis','ico_planowo','map_body','scene_title','port_ces_pacjent','port_ces_brat','port_ces_zona','port_tn_pacjentka','port_tn_corka','port_tn_dentysta','port_co_maz','port_co_corka','port_co_sasiad','port_mg_pacjent','port_mg_zona','port_mg_kierownik','port_nph_corka','port_nph_zona','port_nph_siostra','port_pit_pacjent','port_pit_zona','port_pit_kierowniczka','port_tc_pacjentka','port_tc_corka','port_tc_weterynarz','port_tc_neurolog','scene_er','scene_hall','scene_or','scene_icu','scene_lecture','scene_lightbox','or_skin','or_skin_hair','or_tex_bone','or_tex_muscle','or_dura','or_flap','or_burrhole','or_burrhole_blood','or_plate','or_raney','or_staple','or_tack','or_clots',
- 'anim_pupil_left','anim_pupil_right','anim_penlight','anim_arm_drop','anim_hammer','anim_babinski','anim_plantar_normal','anim_mma_bleed','char_mentor','char_professor','char_nurse','char_anesthetist','char_radiologist','char_vascular','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath',
- 'close_eyes_pair','face_front_exam','anim_face_commands','body_sensory_map','eye_slitlamp','fundus_normal','fundus_papilledema','fundus_atrophy','scene_fn','fn_body','fn_arm','fn_examiner','gait_floor_top','back_lp','anim_gait_normal','anim_gait_ataxic','anim_gait_shuffle','romberg_stand','anim_neck_flex','anim_brudzinski','anim_kernig','anim_biceps','anim_ankle','anim_clonus','anim_drink','anim_choke','exam_spiro','exam_usg','exam_paper','exam_cards','lab_csf','icon_finger','icon_pencil','icon_usprobe','icon_ice','scene_kitchen','scene_garage','scene_garden','scene_emg','scene_mri','scene_eeg','scene_office','scene_coffee','close_kruk','exam_chest','or_mvd','or_tss','close_hands','close_nails','close_shoes','scan_ct_thymoma','scan_mr_pituitary','scan_mr_brain','scan_ax_normal','scan_ax_hydro','scan_ax_asym','scan_mr_tc','scan_mr_tn','scan_mr_lumbar',
+ 'anim_pupil_left','anim_pupil_right','anim_penlight','anim_mma_bleed','char_mentor','char_professor','char_nurse','char_anesthetist','char_radiologist','char_vascular','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath',
+ 'face_front_exam','anim_face_commands','body_sensory_map','fundus_normal','fundus_papilledema','fundus_atrophy','scene_fn','fn_body','fn_arm','fn_examiner','gait_floor_top','back_lp','anim_gait_normal','anim_gait_ataxic','anim_gait_shuffle','romberg_stand','anim_neck_flex','anim_brudzinski','anim_kernig','anim_drink','anim_choke','exam_spiro','exam_usg','exam_paper','exam_cards','lab_csf','icon_finger','icon_pencil','icon_usprobe','icon_ice','scene_kitchen','scene_garage','scene_garden','scene_emg','scene_mri','scene_eeg','scene_office','scene_coffee','close_kruk','exam_chest','or_mvd','or_tss','close_hands','close_nails','close_shoes','scan_ct_thymoma','scan_mr_pituitary','scan_mr_brain','scan_ax_normal','scan_ax_hydro','scan_ax_asym','scan_mr_tc','scan_mr_tn','scan_mr_lumbar',
  /* etap 18 */ 'scan_usg_jajnik','scene_cellar','scene_dorm','scene_kitchen_co','close_jar','port_bot_pacjent','port_bot_zona','port_bot_tesciowa','port_bot_realizator','port_nmdar_pacjentka','port_nmdar_matka','port_nmdar_kinga','port_nmdar_psychiatra','port_co_pac','port_nph_pac','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_bot','epi_nmdar','epi_noc','epi_korytarz','epi_puste','epi_okno','epi_oiom','epi_schody','kryzys_oddech','kryzys_telefon','epi_szy','epi_wer','epi_wil','er_young_m','port_szy_masazysta','port_szy_maz','port_szy_pacjentka','port_wer_chirurg','port_wer_pacjent','port_wer_zona','port_wil_majster','port_wil_matka','port_wil_pacjent','scan_mr_wernicke','scan_angio_szyja','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','port_bor_lesniczy','port_bor_pacjent','port_bor_zona','port_cys_koordynator','port_cys_pacjent','port_cys_wspollokatorka','port_ins_dyspozytor','port_ins_maz','port_ins_pacjentka','port_kil_inspicjent','port_kil_pacjent','port_kil_zona','port_kzm_maz','port_kzm_pacjentka','port_kzm_sasiadka','port_oph_herpetolog','port_oph_pacjentka','port_oph_wnuk','port_zyl_matka','port_zyl_pacjentka','port_zyl_trener','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl','scan_tk_zatoka','scan_mrv','scan_mr_zanik','scan_mr_cys','scan_tk_cys','scan_mr_czolo','scan_eus_trzustka',
- /* badania przy łóżku */ 'bad_twarz_m','bad_twarz_k','bad_twarz_sm','bad_twarz_sk','bad_twarz_por','bad_chod_m','bad_chod_k','bad_chod_sm','bad_chod_sk','bad_chod_szur','bad_chod_pol','bad_romb_m','bad_romb_k','bad_romb_sm','bad_romb_sk','bad_pije_m','bad_spiro_m','bad_cialo_m','bad_pije_sm','bad_spiro_sm','bad_cialo_sm','bad_klatka_m','bad_pije_k','bad_spiro_k','bad_cialo_k','bad_pije_sk','bad_spiro_sk','bad_cialo_sk','bad_klatka_k','fn_body_s','bad_tlo','bad_tlo1','bad_podl','anim_neck_flex_m','anim_kernig_m','anim_brudzinski_m','bad_steto','bad_wacik','bad_usg','bad_dlon','bad_spirometr','bad_karta'];
+ /* badania przy łóżku */ 'bad_twarz_m','bad_twarz_k','bad_twarz_sm','bad_twarz_sk','bad_twarz_por','bad_chod_m','bad_chod_k','bad_chod_sm','bad_chod_sk','bad_chod_szur','bad_chod_pol','bad_romb_m','bad_romb_k','bad_romb_sm','bad_romb_sk','bad_pije_m','bad_spiro_m','bad_cialo_m','bad_pije_sm','bad_spiro_sm','bad_cialo_sm','bad_klatka_m','bad_pije_k','bad_spiro_k','bad_cialo_k','bad_pije_sk','bad_spiro_sk','bad_cialo_sk','bad_klatka_k','fn_body_s','bad_tlo','bad_tlo1','bad_podl','anim_neck_flex_m','anim_kernig_m','anim_brudzinski_m','bad_steto','bad_wacik','bad_usg','bad_dlon','bad_spirometr','bad_karta',
+ 'bad_kolano','bad_mlot','bad_dwugl','bad_skok','bad_klon','bad_podesz','bad_reka','bad_oczy','bad_tecz','bad_lampa'];
 const ICON={graft:'graft',klej:'glue',endo:'endoscope',teflon:'teflon',kleszcz:'rongeur',zastaw:'shunt_valve',tunel:'tunneler',dren:'drain',marker:'marker',skalpel:'scalpel',raney:'raney',haki:'retractor',perf:'perforator',krani:'craniotome',elew:'elevator',ssak:'suction',irr:'irrigation',bip:'bipolar',mono:'monopolar',nici:'suture',plyt:'plates',zszyw:'stapler',glos:'voice',reka:'hand',latarka:'penlight',mlotek:'hammer',steto:'stethoscope',palec:'finger',lod:'ice',igla:'pin_fork',wziernik:'ophthalmoscope',lampa:'slitlamp',punkcja:'lp_needle',rys:'pencil',karty:'cards',spiro:'spirometer',usg:'usprobe',woda:'water'};
 const ok=n=>IMG[n]&&IMG[n].complete&&IMG[n].naturalWidth>0;
 function loadArt(){ARTN.forEach(n=>{if(IMG[n])return;const im=new Image();artLeft++;im.onload=im.onerror=()=>{if(--artLeft===0)artReady()};im.src='assets/'+n+'.png';IMG[n]=im})}
@@ -859,6 +860,8 @@ const kogo=()=>{const d=BCTX&&BCTX.demo,p=d||(!BCTX&&!s)?null:BCTX?K.P.pacjent:C
 const TL=(c,w,h,x=60,y=0)=>{if(!ok('bad_tlo')){pr(c,BK.bg,0,0,w,h);return}const q=Math.max(1,w/160,h/120);c.drawImage(IMG.bad_tlo,q>1?0:Math.min(x,320-w*2),q>1?0:Math.min(y,240-h*2),w*2/q,h*2/q,0,0,w,h)};
 const TL1=(c,w,h,x=20,y=20)=>{if(!ok('bad_tlo1')){pr(c,BK.bg,0,0,w,h);return}x=Math.min(x,160-w);y=Math.min(y,120-h);c.drawImage(IMG.bad_tlo1,x,y,w,h,0,0,w,h)};
 const f2=(c,n,fw,fh,i,x,y)=>{if(ok(n))c.drawImage(IMG[n],(i%8)*fw,Math.floor(i/8)*fh,fw,fh,x,y,fw/2,fh/2)};
+/* klatka i z arkusza (8 w rzędzie) na całe okienko w x h; odb = odbicie w poziomie */
+const klat=(c,n,fw,fh,i,w,h,odb)=>{if(!ok(n)){pr(c,BK.bg,0,0,w,h);return}c.save();if(odb){c.translate(w,0);c.scale(-1,1)}c.drawImage(IMG[n],(i%8)*fw,Math.floor(i/8)*fh,fw,fh,0,0,w,h);c.restore()};
 /* napis na ciemnej plakietce, wyśrodkowany na cx; zostaje w płótnie szerokości W */
 function plk(c,tx,cx,y,col=BK.wh,W=160){c.font='14px VT323';const w=Math.ceil(c.measureText(tx).width)+8,x=Math.max(1,Math.min(W-w-1,Math.round(cx-w/2)));pr(c,BK.ink,x,y,w,13);pr(c,BK.dk,x+1,y+1,w-2,11);ptxt(c,tx,x+4,y+10,col)}
 /* dymek chorego: linie tekstu, ogonek w lewo */
@@ -903,19 +906,26 @@ function popupArm(sd,weak,txt=''){let done=0,f=8,mode='rest',hold=0;const fps=we
   else if(mode==='lift'){f-=dt*12;if(f<=0){f=0;mode='hold';hold=.6}}
   else if(mode==='hold'){hold-=dt;if(hold<=0)mode='fall'}
   else if(mode==='fall'){f+=dt*fps;if(f>=8){f=8;mode='rest';SND.play('thud');if(!done){done=1;poBad(txt||(weak?Sd+' ręka opada szybko i bezwładnie: niedowład.':Sd+' ręka opada powoli, chory ją kontroluje.'))}}}
-  c.fillStyle='#14142a';c.fillRect(0,0,160,120);frame(c,'anim_arm_drop',160,120,Math.round(f),0,0)},
-  ev=>{if(ev==='down'){mode='drag';SND.play('rustle')}if(ev==='up'&&mode==='drag'){if(f<7){mode='hold';hold=.15}else{f=8;mode='rest'}}if(ev==='btn'&&mode==='rest'){mode='lift';SND.play('rustle')}});return true}
-function popupKnee(sd,brisk,txt=''){let f=-1,done=0;const Sd=sd==='L'?'Lewy':'Prawy';
+  klat(c,'bad_reka',256,192,Math.round(f),160,120)},
+  ev=>{if(ev==='down'){mode='drag';SND.play('rustle')}if(ev==='up'&&mode==='drag'){if(f<7){mode='hold';hold=.15}else{f=8;mode='rest'}}if(ev==='btn'&&mode==='rest'){mode='lift';SND.play('rustle')}},1.6);return true}
+/* kolano: bad_kolano to podudzie wychylone o KAT stopni, bad_mlot to osobna warstwa młoteczka (0 zamach ... 3 uderzenie); wyrzut A zgodny z opisem w przypadku */
+const KAT=[-5,0,6,12,19,27,35,43];
+function popupKnee(sd,brisk,txt=''){let t=-1,done=0,hit=0;const Sd=sd==='L'?'Lewy':'Prawy',A=/kolanow\S* zniesion/i.test(txt)?0:/kolanow\S* osłabion/i.test(txt)?7:brisk?43:/kolanow\S* żyw[ye]/i.test(txt)?31:19,T=brisk?2.6:1.5;
  animBox('MŁOTECZEK: '+Sd.toUpperCase()+' ODRUCH KOLANOWY','Uderz i patrz, jak wysoko unosi się podudzie.',
-  'Kliknij w obrazek: uderzenie młoteczkiem w więzadło rzepki.','Uderz młoteczkiem',96,96,'pointer',(c,dt)=>{
-  if(f>=0){const pf=f;f+=dt*(brisk?14:8);if(pf<3&&f>=3)SND.play('kick');if(f>=7){f=-1;if(!done){done=1;poBad(txt||(brisk?Sd+' odruch kolanowy wyraźnie żywszy niż po drugiej stronie: wzmożone odruchy po stronie niedowładu.':Sd+' odruch kolanowy prawidłowy.'))}}}TL1(c,96,96,30,0);frame(c,'anim_hammer',96,96,f<0?0:Math.floor(f),0,0)},
-  ev=>{if((ev==='down'||ev==='btn')&&f<0){f=0;SND.play('tock')}});return true}
+  'Kliknij w obrazek: uderzenie młoteczkiem w więzadło rzepki.','Uderz młoteczkiem',96,96,'pointer',(c,dt)=>{let a=0,m=0;
+  if(t>=0){t+=dt;m=t<.18?Math.min(3,Math.floor(t/.05)):t<.26?3:Math.max(0,3-Math.floor((t-.26)/.05));
+   if(t>=.16&&!hit){hit=1;SND.play('tock')}const u=t-.24;
+   if(u>0){a=u<.2?A*Math.sin(u/.2*Math.PI/2):A*Math.exp(-(u-.2)*(brisk?1.6:3))*Math.cos((u-.2)*(brisk?5.2:6.5));if(u<dt)SND.play('kick')}
+   if(t>=1&&!done){done=1;poBad(txt||(brisk?Sd+' odruch kolanowy wyraźnie żywszy niż po drugiej stronie: wzmożone odruchy po stronie niedowładu.':Sd+' odruch kolanowy prawidłowy.'))}
+   if(t>T){t=-1;a=0;m=0}}
+  let k=0;KAT.forEach((v,i)=>{if(Math.abs(v-a)<Math.abs(KAT[k]-a))k=i});klat(c,'bad_kolano',256,256,k,96,96);klat(c,'bad_mlot',256,256,m,96,96)},
+  ev=>{if((ev==='down'||ev==='btn')&&t<0){t=0;hit=0}},8/3);return true}
 function popupSole(sd,bab,txt=''){let f=-1,done=0;
  animBox('MŁOTECZEK: ODRUCH PODESZWOWY, STOPA '+(sd==='L'?'LEWA':'PRAWA'),'Patrz na paluch: w górę czy w dół?',
   'Przytrzymaj przycisk i pociągnij trzonkiem młoteczka po bocznym brzegu podeszwy.',[['Pociągnij po podeszwie','btn'],['Ścięgno Achillesa, klonus','ach']],128,96,'crosshair',(c,dt,st)=>{
-  if(f>=0){f=Math.min(6.99,f+dt*8);if(f>=6.9&&!done){done=1;poBad(txt||(bab?'Paluch unosi się do góry, palce rozchodzą się wachlarzowato: objaw Babińskiego dodatni.':'Palce zginają się w dół: odruch podeszwowy prawidłowy.'))}}c.fillStyle='#14142a';c.fillRect(0,0,128,96);frame(c,bab?'anim_babinski':'anim_plantar_normal',128,96,f<0?0:Math.floor(f),0,0);
+  if(f>=0){f=Math.min(6.99,f+dt*8);if(f>=6.9&&!done){done=1;poBad(txt||(bab?'Paluch unosi się do góry, palce rozchodzą się wachlarzowato: objaw Babińskiego dodatni.':'Palce zginają się w dół: odruch podeszwowy prawidłowy.'))}}klat(c,'bad_podesz',256,192,(bab?0:8)+(f<0?0:Math.floor(f)),128,96);
   if(st.down){c.fillStyle='#ffd800';c.fillRect(Math.round(st.x)-1,Math.round(st.y)-1,3,3)}},
-  (ev,st)=>{if(ev==='ach'){popupReflex('sko',sd);return}if(ev==='down')f=-1;if((ev==='move'&&st.down&&st.path>40&&f<0)||ev==='btn'){f=0;SND.play('scratch')}});return true}
+  (ev,st)=>{if(ev==='ach'){popupReflex('sko',sd);return}if(ev==='down')f=-1;if((ev==='move'&&st.down&&st.path>40&&f<0)||ev==='btn'){f=0;SND.play('scratch')}},2);return true}
 /* ======================= BADANIA PRZY ŁÓŻKU (etap 12) ======================= */
 /* Wyniki bierze z C().bed; czego przypadek nie poda, jest prawidłowe. Strony: 'P' prawa, 'L' lewa (pacjenta; na obrazku P po lewej).
    oczy: oczoplas 0|'poziomy'|'pionowy', porazenie null|{oko,kier:'bok'|'przysrodek'|'gora'|'dol'}, opad {P,L} 0..1, mecz 0..1 (męczliwość),
@@ -946,14 +956,17 @@ function eyeDraw(c,cx,cy,rx,ry,ix,iy,ir,pp,lid){pell(c,BK.wh,cx,cy,rx,ry);pell(c
   pr(c,BK.sk,cx-rx-7,y,rx+7-w,1);pr(c,BK.sk,cx+w+1,y,rx+7-w,1);if(y<ly)pr(c,BK.lid,cx-w,y,2*w+1,1);else if(y===ly){pr(c,BK.sk3,cx-w,y,2*w+1,1);for(let x=cx-w+2;x<cx+w;x+=3)pr(c,BK.ink,x,y+1,1,1)}}
  const yb=cy+ry;pr(c,BK.sk2,cx-rx+4,yb+1,2*rx-7,1)}
 
-/* para oczu na grafice close_eyes_pair: rysunek daje twarz i powieki, kod przesuwa tęczówki i opuszcza powieki w szparze powiekowej.
-   EYEAP: wiersze szpary [y, x od, x do]; e = {P:{ix,iy,lid,pp},L:{...}}, lid 0..1 */
-const EYEAP={P:[[37,32,47],[38,29,50],[39,29,50],[40,28,51],[41,28,51],[42,28,51],[43,27,52],[44,28,51],[45,29,50],[46,29,50],[47,32,47]],
- L:[[37,111,126],[38,110,129],[39,109,130],[40,108,130],[41,107,130],[42,107,130],[43,106,131],[44,107,130],[45,108,129],[46,108,129],[47,111,126]]};
-function eyePair(c,e){img(c,'close_eyes_pair');for(const sd of['P','L']){const v=e[sd],cx=(sd==='P'?40:119)+v.ix,cy=42+v.iy,ly=36+Math.round(Math.max(0,v.lid)*11);
- for(const [y,a,b] of EYEAP[sd]){const row=(col,r)=>{const d=r*r+r*.6-(y-cy)**2;if(d<0)return;const w=Math.floor(Math.sqrt(d)),x0=Math.max(a,cx-w),x1=Math.min(b,cx+w);if(x1>=x0)pr(c,col,x0,y,x1-x0+1,1)};
-  if(y<=ly){pr(c,y===ly?BK.ink:y===ly-1?BK.sk3:BK.sk2,a,y,b-a+1,1);continue}
-  pr(c,y===37?'#c8b890':'#ece2c8',a,y,b-a+1,1);row(BK.ink,7);row('#5a3a24',6);row('#6b4a32',5);row(BK.ink,v.pp);if(y>=cy-3&&y<=cy-2&&cx-3>=a&&cx-2<=b)pr(c,BK.wh,cx-3,y,2,1)}}}
+/* para oczu (bad_oczy 256x128, tęczówka bad_tecz): kod przesuwa tęczówki i opuszcza powieki w szparze powiekowej.
+   SZP (z tools/grafiki_bad2.py): [pierwsza kolumna, [góra, dół, ile czarnych rzęs nad szparą] na kolumnę];
+   e = {P:{ix,iy,lid,pp},L:{...}}: ix, iy w pikselach okienka 160x80, lid 0..1 */
+const SZP={P:[44,[[68,70,0],[66,71,10],[65,72,9],[64,73,8],[64,74,8],[63,74,7],[63,74,9],[59,75,5],[59,75,4],[59,76,4],[59,76,4],[59,76,6],[58,78,4],[58,78,4],[58,78,4],[58,78,4],[58,78,5],[58,79,4],[58,79,4],[58,79,4],[58,79,4],[58,79,4],[58,79,4],[58,78,4],[58,78,4],[58,78,5],[58,78,3],[58,77,3],[58,77,3],[59,77,3],[59,77,3],[59,77,3],[59,75,2],[59,74,1],[64,74,6],[65,74,6],[65,73,6],[66,73,6],[67,72,6],[68,71,6],[69,71,6],[70,71,6]]],L:[171,[[68,71,7],[66,72,6],[65,73,6],[64,73,5],[64,74,5],[64,74,6],[59,74,2],[59,75,3],[59,75,3],[59,76,3],[59,76,3],[58,76,3],[58,76,3],[58,78,3],[58,78,5],[58,78,4],[58,78,3],[58,78,4],[58,78,5],[58,78,4],[58,78,4],[58,76,4],[58,76,4],[58,76,5],[58,76,4],[58,76,4],[58,76,4],[58,76,4],[59,76,6],[59,76,4],[59,76,4],[59,75,4],[59,75,5],[63,74,9],[64,74,8],[64,73,8],[65,73,9],[66,72,10],[67,71,11],[69,70,0]]]};
+function eyePair(c,e){if(!ok('bad_oczy')||!ok('bad_tecz'))return;c.save();c.setTransform(1,0,0,1,0,0);c.drawImage(IMG.bad_oczy,0,0);
+ for(const sd of['P','L']){const v=e[sd],[x0,K]=SZP[sd],cx=(sd==='P'?64:190)+Math.round(v.ix*1.6),cy=66+Math.round(v.iy*1.6),l=Math.max(0,Math.min(1,v.lid));
+  c.save();c.beginPath();K.forEach(([a,b],i)=>c.rect(x0+i,a,1,b-a+1));c.clip();c.drawImage(IMG.bad_tecz,cx-14,cy-14);pell(c,BK.ink,cx,cy,v.pp*1.7,v.pp*1.7);pr(c,BK.wh,cx-7,cy-7,3,4);pr(c,BK.wh,cx-4,cy-3,2,1);c.restore();
+  if(l>.02)K.forEach(([a,b,n],i)=>{const x=x0+i,y=a+Math.round((b-a+1)*l),m=Math.min(i,K.length-1-i);
+   pr(c,BK.sk2,x,a-n,1,y-a+n);if(n>2)pr(c,BK.sk3,x,a-n,1,1);if(y-a>5)pr(c,m>7?'#d6a38c':BK.sk2,x,a+1,1,Math.max(0,Math.round((y-a)*.55)));
+   pr(c,BK.sk3,x,y-3,1,1);pr(c,BK.ink,x,y-2,1,m>3?3:2);if(i%4===1&&m>3)pr(c,BK.ink,x,y+1,1,2)})}
+ c.restore()}
 
 /* PALEC na oczy: wodzenie wzrokiem (porażenia, oczopląs, podwójne widzenie) i męczliwość przy długim patrzeniu w górę */
 function popupEyes(){const o=BED('oczy'),co=coop(),pal=o.porazenie;let fx=80,fy=40,upT=0,t=0,mv=0,fat=0;const seen={};
@@ -975,12 +988,12 @@ function popupEyes(){const o=BED('oczy'),co=coop(),pal=o.porazenie;let fx=80,fy=
    if(o.oczoplas==='poziomy'&&Math.abs(gx)>.55){const ph=(t*2.4)%1;ex-=Math.sign(gx)*.22*(ph<.82?ph/.82:(1-ph)/.18)}
    if(o.oczoplas==='pionowy'&&Math.abs(gy)>.45){const ph=(t*2.4)%1;ey-=Math.sign(gy)*.3*(ph<.82?ph/.82:(1-ph)/.18)}
    const lid=Math.min(.8,(o.opad[e]||0)+(o.horner===e?.18:0)+(o.mecz||0)*Math.min(1,upT/60)*.6);
-   EY[e]={ix:Math.round(ex*7),iy:Math.round(ey*3),pp:o.horner===e?2:3,lid}}
+   EY[e]={ix:ex*7,iy:ey*3,pp:o.horner===e?2:3,lid}}
   eyePair(c,EY);ptxt(c,'P',4,12,BK.sk3);ptxt(c,'L',150,12,BK.sk3);
   if(co)img(c,'icon_finger',fx-21,fy-2);
   if(co&&st.down&&gy<-.6&&upT>1)plk(c,'patrzy w górę: '+Math.round(upT)+' s',80,66);if(dip&&co)plk(c,'„Widzę podwójnie!”',80,1,BK.pink);
   if(!mv&&co&&seen.l&&seen.r&&seen.u&&seen.d){mv=1;out()}if(!fat&&co&&upT>=60){fat=1;out()}},
-  ev=>{if(ev==='c'){fx=80;fy=40}});
+  ev=>{if(ev==='c'){fx=80;fy=40}},1.6);
  if(!co)bedDone('Chory nie wodzi wzrokiem za palcem, bo nie spełnia poleceń. Gałki ustawione w osi.');return null}
 
 /* LÓD na opadniętą powiekę przez 2 minuty (w grze 1 s = 20 s) */
@@ -993,7 +1006,7 @@ function popupIce(){const o=BED('oczy'),e=(o.opad.L||0)+(o.horner==='L'?.18:0)>(
    bedDone(o.lod?'Po 2 minutach z lodem powieka unosi się o kilka milimetrów: próba z lodem dodatnia. Przemawia za miastenią (czułość około 80%), ale rozpoznanie potwierdzają przeciwciała albo EMG.':'Po 2 minutach z lodem powieka opada tak samo: próba z lodem ujemna.','Próba z lodem',o.lod?'dodatnia':'ujemna')}
   eyePair(c,{[e]:{ix:0,iy:0,pp:3,lid:on?1:lid},[oth]:{ix:0,iy:0,pp:3,lid:on?1:(o.opad[oth]||0)}});img(c,'icon_ice',px-2,py-2);
   const left=Math.max(0,120-iceT);if(iceT>0&&!done){plk(c,left>0?'trzymaj lód: '+Math.floor(left/60)+':'+String(Math.floor(left%60)).padStart(2,'0'):'zdejmij lód',80,63);pr(c,BK.dk,40,76,80,3);pr(c,BK.cy,40,76,80*Math.min(1,iceT/120),3)}},
-  (ev,st)=>{if(ev==='down'&&Math.hypot(st.x-(px+14),st.y-(py+14))<18){drag=1;SND.play('rustle')}if(ev==='move'&&drag&&st.down){px=Math.max(0,Math.min(132,st.x-14));py=Math.max(0,Math.min(60,st.y-10))}if(ev==='up')drag=0});
+  (ev,st)=>{if(ev==='down'&&Math.hypot(st.x-(px+14),st.y-(py+14))<18){drag=1;SND.play('rustle')}if(ev==='move'&&drag&&st.down){px=Math.max(0,Math.min(132,st.x-14));py=Math.max(0,Math.min(60,st.y-10))}if(ev==='up')drag=0},1.6);
  return null}
 
 /* PALEC na twarz: polecenia (brwi, oczy, zęby, język); obwodowe porażenie obejmuje czoło, ośrodkowe tylko dolną część twarzy */
@@ -1110,17 +1123,17 @@ function popupSens(){const cz=BED('czucie'),V=gcsParts(bG())[1];if(V<4)return 'C
  return null}
 
 /* LAMPA SZCZELINOWA: wąska wiązka po rogówce; pierścień Kaysera-Fleischera widać tylko w świetle szczeliny */
-function popupSlit(){const kf=BED('lampa').kf;let sL=0,sR=0,done=0;
- /* oko jasne i przygaszone (rastrem, bez nowych kolorów); pierścień na obwodzie tęczówki: środek (81,46), promień 22 */
- const mk=dim=>{const cv=document.createElement('canvas');cv.width=160;cv.height=96;const c=cv.getContext('2d');img(c,'eye_slitlamp');
-  if(!dim&&kf)for(let y=36;y<=68;y++)for(let x=58;x<=105;x++){const r=Math.hypot(x-81.5,y-46);if(r>17.5&&r<21.5)pr(c,(x+y)%2&&r<19?BK.or2:BK.br,x,y,1,1)}
-  if(dim)for(let y=0;y<96;y++)for(let x=0;x<160;x++)if(x%2||y%2)pr(c,BK.ink,x,y,1,1);return cv},LIT=mk(0),DIM=mk(1),scene=(c,br)=>c.drawImage(br?LIT:DIM,0,0);
+function popupSlit(){const kf=BED('lampa').kf,LX=130.5,LY=74;let sL=0,sR=0,done=0;
+ /* oko jasne i przygaszone (rastrem, bez nowych kolorów); pierścień na obwodzie tęczówki: środek (LX,LY) w pikselach grafiki */
+ const mk=dim=>{const cv=document.createElement('canvas');cv.width=256;cv.height=154;const c=cv.getContext('2d');img(c,'bad_lampa');
+  if(!dim&&kf)for(let y=46;y<=110;y++)for(let x=92;x<=168;x++){const r=Math.hypot(x-LX,y-LY);if(r>28&&r<33.5)pr(c,(x+y)%2&&r<30.5?BK.or2:BK.br,x,y,1,1)}
+  if(dim)for(let y=0;y<154;y++)for(let x=0;x<256;x++)if(x%2||y%2)pr(c,BK.ink,x,y,1,1);return cv},LIT=mk(0),DIM=mk(1),scene=(c,br)=>c.drawImage(br?LIT:DIM,0,0,160,96.25);
  animBox('LAMPA SZCZELINOWA: ROGÓWKA','…','Przytrzymaj przycisk i przesuwaj wąską wiązkę światła po oku, także po samym brzegu rogówki z obu stron.',[],160,96,'none',(c,dt,st)=>{
   pr(c,BK.ink,0,0,160,96);scene(c,0);
   if(st.down){const bx=Math.round(st.x)-1;c.save();c.beginPath();c.rect(bx,0,3,96);c.clip();scene(c,1);c.restore();pr(c,BK.wh,bx+1,0,1,4);
    if(bx>=57&&bx<=65)sL=1;if(bx>=97&&bx<=106)sR=1;
    if(sL&&sR&&!done){done=1;bedDone(kf?'W wiązce światła na obwodzie rogówki widać złotobrązowy pierścień: pierścień Kaysera-Fleischera, złogi miedzi w błonie Descemeta. Przemawia za chorobą Wilsona.':'Rogówka przejrzysta, bez pierścienia na obwodzie.','Lampa szczelinowa',kf?'pierścień Kaysera-Fleischera':'bez zmian')}}
-  else plk(c,'przytrzymaj: światło',80,81)},()=>{});
+  else plk(c,'przytrzymaj: światło',80,81)},()=>{},1.6);
  return null}
 
 /* OFTALMOSKOP: okienko wziernika wędruje po siatkówce; trzeba odszukać tarczę nerwu wzrokowego */
@@ -2517,17 +2530,16 @@ function popupFields(typ,txt){typ=typ===undefined?BED('pole').typ:typ;if(!coop()
    if(['P','L'].every(e=>Object.keys(tested[e]).length===4)){if(!fin){fin=1;exOut(txt,R[typ],'Pole widzenia')}}
    else $('anT').textContent=`Oko ${eye==='P'?'prawe':'lewe'}: ${resp.toLowerCase()} (${L?'po twojej lewej':'po twojej prawej'}). Zbadane ćwiartki: ${Object.keys(tested.P).length+Object.keys(tested.L).length} z 8.`},2);return true}
 /* ODRUCHY: dwugłowy (C5–C6) i ze ścięgna Achillesa (S1), klonus. 0 zniesiony, 1 prawidłowy, 2 wzmożony */
-function popupReflex(kind,sd,txt){const o=BED('odr'),br=((o[kind]||{})[sd]),lv=br===undefined?1:br,kl=((o.klonus||{})[sd])||0,sko=kind==='sko',n=sko?'anim_ankle':'anim_biceps',Nm=sko?'Odruch skokowy':'Odruch dwugłowy',S_=sd==='L'?'lewy':'prawy';
+function popupReflex(kind,sd,txt){const o=BED('odr'),br=((o[kind]||{})[sd]),lv=br===undefined?1:br,kl=((o.klonus||{})[sd])||0,sko=kind==='sko',n=sko?'bad_skok':'bad_dwugl',Nm=sko?'Odruch skokowy':'Odruch dwugłowy',S_=sd==='L'?'lewy':'prawy';
  let t=-1,m='hit',hold=0,dk=0,dh=0,ph=0;const W=['zniesiony','prawidłowy','wzmożony'][lv];
  const R=`${Nm} ${S_}: ${W}. ${sko?'Sprawdza korzeń S1.':'Sprawdza korzenie C5 i C6.'}${lv===0?' Porównaj z drugą stroną i z innymi odruchami.':lv===2?' Odruchy wzmożone wskazują na uszkodzenie powyżej, w mózgu albo rdzeniu.':''}`;
  animBox('MŁOTECZEK: '+Nm.toUpperCase()+' '+(sd==='L'?'LEWY':'PRAWY'),sko?'Kliknij: uderzenie młoteczkiem w ścięgno Achillesa.':'Twój kciuk leży na ścięgnie mięśnia dwugłowego. Kliknij: uderzenie w kciuk.',sko?'Klonus: wybierz przycisk, potem przytrzymaj stopę zgiętą do góry.':'Patrz na przedramię: ma lekko drgnąć ku górze.',sko?[['Uderz młoteczkiem','btn'],['Klonus','klon'],['Podeszwa','pod']]:[['Uderz młoteczkiem','btn']],96,96,'pointer',(c,dt,st)=>{
-  TL1(c,96,96,30,0);
   if(m==='klon'){let i=0;if(st.down){hold+=dt;ph+=dt;i=kl?(Math.floor(ph*11)%2?0:1):1;if(kl&&Math.floor(ph*5.5)!==Math.floor((ph-dt)*5.5))SND.play('tock');if(hold>1.4&&!dk){dk=1;bedDone(kl?'Stopa rytmicznie podskakuje, dopóki ją trzymasz: utrzymujący się klonus. Świadczy o uszkodzeniu górnego neuronu ruchowego.':'Stopa zostaje spokojna: bez klonusu.','Klonus '+sd,kl?'utrzymujący się':'brak')}}else hold=0;
-   sheet(c,'anim_clonus',96,96,i,0,0,sd==='L');return}
-  let i=0;if(t>=0){t+=dt;const D=lv===2?.75:.42;i=t<.1?1:t<D?(lv===0?1:lv===2?(t<.4||t>.5?2:1):2):0;if(t>.1&&!dh){dh=1;if(lv)SND.play('kick');exOut(txt,R,Nm+' '+sd,W)}if(t>D)t=-1}
-  sheet(c,n,96,96,i,0,0,sd==='L')},
+   klat(c,'bad_klon',256,256,i,96,96,sd==='L');return}
+  let i=0;if(t>=0){t+=dt;const D=lv===2?1.05:.75,u=t-.16,top=sko?(lv===2?4:3):lv===2?5:4,p=sko?2:3;i=t<.07?(sko?0:1):t<.16?p-1:t>=D?0:lv===0?(u<.12?p-1:sko?0:1):u<.05?p:u<D-.32?Math.min(top,p+1+(u>.12?1:0)):u<D-.24?p:sko?0:1;if(t>.16&&!dh){dh=1;if(lv)SND.play('kick');exOut(txt,R,Nm+' '+sd,W)}if(t>D)t=-1}
+  klat(c,n,256,256,i,96,96,sd==='L')},
   ev=>{if(ev==='klon'){m='klon';hold=0;$('anT').textContent='Szybko zegnij stopę ku górze i trzymaj: przytrzymaj przycisk myszy na obrazku.';return}if(ev==='pod'){popupSole(sd,/dodatni/.test(String(((s||{}).chart||{})['Babiński']||''))&&!BCTX);return}
-   if(ev==='btn'&&m==='klon'){m='hit';return}if((ev==='down'||ev==='btn')&&m==='hit'&&t<0){t=0;SND.play('tock')}});return true}
+   if(ev==='btn'&&m==='klon'){m='hit';return}if((ev==='down'||ev==='btn')&&m==='hit'&&t<0){t=0;dh=0;SND.play('tock')}},8/3);return true}
 /* OŁÓWEK: spirala i zegar. Parametry (BED rys):
    sp {drz 0..1 drżenie, os: drżenie w jednej osi, atak 0..1 niezborność, mala 0..1 zmniejszanie, slab 0..1 kreska słabnie, seed}
    zg {uklad: dobry|prawa|sciesk|polowa|poza|powtorz, wsk: dobre|zle|brak, drz, kolo 0..1 krzywe koło}, op: opis wyniku */
