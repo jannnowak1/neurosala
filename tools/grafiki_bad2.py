@@ -73,6 +73,22 @@ def kolano():
     H = Image.new('RGBA', (300, 256)); h0 = warstwa(a, ml); H.paste(h0.crop((250, 0, 251, 256)).resize((50, 256), 0), (250, 0)); H.paste(h0.crop((0, 0, 251, 256)), (0, 0))
     OUT['bad_mlot'] = arkusz([obrot(H, k, (205, 100), dx, dy).crop((0, 0, 256, 256)) for k, dx, dy in ((0, 0, 0), (8, 4, 9), (18, 9, 18), (27, 12, 27))])
 
+def zapisz(OUT, skad, bez=('bad_dwugl', 'bad_tecz')):
+    """Paletyzacja, zapis do assets/ i manifest; żółtawe światło na skórze wraca do odcieni skóry (poza grafikami z listy bez)."""
+    TMP.mkdir(exist_ok=True)
+    for n, im in OUT.items(): im.save(TMP / f'{n}.png')
+    subprocess.run([sys.executable, str(R / 'tools/palettize.py'), *[str(TMP / f'{n}.png') for n in OUT], '-o', str(TMP / 'pal'), '--dither', 'none'], check=True, stdout=subprocess.DEVNULL)
+    mf = A / 'manifest.json'; man = json.loads(mf.read_text(encoding='utf-8')); suma = 0
+    for n in OUT:
+        im = Image.open(TMP / f'pal/{n}.png').convert('RGBA'); a = np.array(im); src = np.array(OUT[n]).astype(int)[..., :3].sum(2)
+        for zolty in ((0xd9, 0xc3, 0x9a), (0xc8, 0xb8, 0x90)):  # żółtawe światło na skórze -> odcień skóry
+            if n in bez or n == 'bad_oczy' and zolty[0] == 0xc8: continue
+            q = (a[..., :3] == zolty).all(2); a[q] = (0xe2, 0xb4, 0x96, 255); a[q & (src > 610)] = (0xf2, 0xd4, 0xbc, 255)
+        im = Image.fromarray(a).convert('P', palette=Image.ADAPTIVE, colors=255) if (a[..., 3] == 255).all() else Image.fromarray(a); im.save(A / f'{n}.png', optimize=True); suma += (A / f'{n}.png').stat().st_size
+        man['assets'][n] = {**man['assets'].get(n, {}), 'file': f'{n}.png', 'size': list(im.size), 'source': 'pixellab edit_image/animate_image: ' + skad}
+    mf.write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding='utf-8', newline='\r\n')
+    print(len(OUT), 'grafik,', suma // 1024, 'KB')
+
 def oczy():
     """Twarz bez tęczówek, sama tęczówka i szpary powiekowe (kolumny: x, góra, dół, ile czarnych rzęs nad szparą) do narysowania powieki."""
     a = np.array(o('k_oczy')); i = a.astype(int); r, g, b = i[..., 0], i[..., 1], i[..., 2]; Y, X = np.mgrid[:128, :256]; dane = {}
@@ -142,17 +158,5 @@ def main():
                 if r > b + 22 and r < 190: j = (r + g + b) // 3 + 40; p[xx, yy] = (j, j, j + 8, 255)
     OUT['bad_podesz'] = arkusz(kl)
     OUT['bad_reka'] = arkusz([posciel(o(f'a_r1_{i}')) for i in range(5)] + [posciel(o(f'a_r2_{i}')) for i in range(1, 5)])
-    TMP.mkdir(exist_ok=True)
-    for n, im in OUT.items(): im.save(TMP / f'{n}.png')
-    subprocess.run([sys.executable, str(R / 'tools/palettize.py'), *[str(TMP / f'{n}.png') for n in OUT], '-o', str(TMP / 'pal'), '--dither', 'none'], check=True, stdout=subprocess.DEVNULL)
-    mf = A / 'manifest.json'; man = json.loads(mf.read_text(encoding='utf-8')); suma = 0
-    for n in OUT:
-        im = Image.open(TMP / f'pal/{n}.png').convert('RGBA'); a = np.array(im); src = np.array(OUT[n]).astype(int)[..., :3].sum(2)
-        for zolty in ((0xd9, 0xc3, 0x9a), (0xc8, 0xb8, 0x90)):  # żółtawe światło na skórze -> odcień skóry
-            if n in ('bad_dwugl', 'bad_tecz') or n == 'bad_oczy' and zolty[0] == 0xc8: continue
-            q = (a[..., :3] == zolty).all(2); a[q] = (0xe2, 0xb4, 0x96, 255); a[q & (src > 610)] = (0xf2, 0xd4, 0xbc, 255)
-        im = Image.fromarray(a).convert('P', palette=Image.ADAPTIVE, colors=255) if (a[..., 3] == 255).all() else Image.fromarray(a); im.save(A / f'{n}.png', optimize=True); suma += (A / f'{n}.png').stat().st_size
-        man['assets'][n] = {**man['assets'].get(n, {}), 'file': f'{n}.png', 'size': list(im.size), 'source': 'pixellab edit_image/animate_image: tools/grafiki_bad2.py'}
-    mf.write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding='utf-8', newline='\r\n')
-    print(len(OUT), 'grafik,', suma // 1024, 'KB')
+    zapisz(OUT, 'tools/grafiki_bad2.py')
 if __name__ == '__main__': main()

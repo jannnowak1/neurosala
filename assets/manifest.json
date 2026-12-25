@@ -1055,30 +1055,30 @@
   "close_hands": {
    "file": "close_hands.png",
    "size": [
-    160,
-    100
+    256,
+    160
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17110 (wariant 1)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py",
    "notes": "Dłonie pana Jerzego, ślad: gruby sweter."
   },
   "close_nails": {
    "file": "close_nails.png",
    "size": [
-    160,
-    100
+    256,
+    160
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
   },
   "close_shoes": {
    "file": "close_shoes.png",
    "size": [
-    160,
-    100
+    256,
+    160
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
   },
   "scene_garden": {
    "file": "scene_garden.png",
@@ -1848,11 +1848,11 @@
   "close_jar": {
    "file": "close_jar.png",
    "size": [
-    160,
-    100
+    256,
+    160
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18027",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py",
    "notes": "Szuflada w dyżurce"
   },
   "port_bot_pacjent": {
@@ -3384,6 +3384,190 @@
     384
    ],
    "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
+  },
+  "bad_lez_m": {
+   "file": "bad_lez_m.png",
+   "size": [
+    2048,
+    462
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_lez_k": {
+   "file": "bad_lez_k.png",
+   "size": [
+    2048,
+    462
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_lez_sm": {
+   "file": "bad_lez_sm.png",
+   "size": [
+    2048,
+    462
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_lez_sk": {
+   "file": "bad_lez_sk.png",
+   "size": [
+    2048,
+    462
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_oko": {
+   "file": "bad_oko.png",
+   "size": [
+    256,
+    154
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_dno": {
+   "file": "bad_dno.png",
+   "size": [
+    1200,
+    300
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_prob": {
+   "file": "bad_prob.png",
+   "size": [
+    1600,
+    200
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_plecy": {
+   "file": "bad_plecy.png",
+   "size": [
+    400,
+    200
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_gabusg": {
+   "file": "bad_gabusg.png",
+   "size": [
+    400,
+    240
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_fnscena": {
+   "file": "bad_fnscena.png",
+   "size": [
+    384,
+    288
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_fnbad": {
+   "file": "bad_fnbad.png",
+   "size": [
+    214,
+    62
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_fncialo": {
+   "file": "bad_fncialo.png",
+   "size": [
+    640,
+    272
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_fnreka": {
+   "file": "bad_fnreka.png",
+   "size": [
+    288,
+    384
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_palec": {
+   "file": "bad_palec.png",
+   "size": [
+    96,
+    96
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_palec2": {
+   "file": "bad_palec2.png",
+   "size": [
+    48,
+    48
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_lod": {
+   "file": "bad_lod.png",
+   "size": [
+    64,
+    64
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_latarka": {
+   "file": "bad_latarka.png",
+   "size": [
+    224,
+    112
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_usg2": {
+   "file": "bad_usg2.png",
+   "size": [
+    128,
+    128
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_dlon2": {
+   "file": "bad_dlon2.png",
+   "size": [
+    128,
+    80
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_karty": {
+   "file": "bad_karty.png",
+   "size": [
+    1024,
+    256
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_kartka": {
+   "file": "bad_kartka.png",
+   "size": [
+    320,
+    280
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_spirom": {
+   "file": "bad_spirom.png",
+   "size": [
+    128,
+    200
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_karta2": {
+   "file": "bad_karta2.png",
+   "size": [
+    148,
+    148
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
   }
  }
 }

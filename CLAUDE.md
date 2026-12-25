@@ -189,7 +189,7 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 3. Tak samo zrobieni są anestezjolog i pielęgniarka w okienku ZESPÓŁ na sali (`scene_team` 160×96): `tools/grafiki_tm.py`.
 
 ### Próba palec–nos (od 2026-12-25)
-Pacjent to `fn_body` (tułów bez bliższej ręki, klatka 2 to pacjentka) i `fn_arm` (ramię, przedramię, rękaw w skali ×4, obracane w grze w barku i łokciu). Punkty w `FNP`, rysunek `fnPac`; lewa ręka to odbicie całej sceny. Ta sama postać jest w liczeniu do 50. Grafiki: `tools/grafiki_fn.py`, podgląd: `review/test/fn.py`.
+Pacjent to `bad_fncialo` (tułów bez bliższej ręki: m, k, sm, sk) i `bad_fnreka` (ramię, przedramię, rękaw w skali ×4, obracane w grze w barku i łokciu). Punkty w `FNP`, rysunek `fnPac`; lewa ręka to odbicie całej sceny. Ta sama postać jest w liczeniu do 50. Grafiki: `tools/grafiki_bad3.py`, podgląd: `review/test/fn.py`.
 
 ### Termin w pilnych przypadkach (od 2026-12-25)
 `kTerm` pokazuje nad tablicą, ile zostało do końca dnia `pilne` (albo do dnia przed `zwloka.od`). Każda czynność zabierająca czas idzie przez `kStop(godziny, czynność)`, która pyta, gdy przekroczyłaby termin. Nową czynność kosztującą czas podłącz tak samo.
@@ -210,6 +210,9 @@ Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zo
 5. Zbliżenia (kolano, dwugłowy, skokowy, klonus, podeszwa, ręka, oczy, lampa) mają 256 pikseli szerokości i rysuje je `klat` na całe okienko; składa je `tools/grafiki_bad2.py` (surowe w `art/raw/hd2/`). Kolano: `bad_kolano` to podudzie obrócone o `KAT` stopni, `bad_mlot` to osobna warstwa młoteczka, wysokość wyrzutu liczy kod. Oczy: `bad_oczy` bez tęczówek, `bad_tecz`, szpary powiekowe w `SZP` (wypisuje je skrypt do `szpary.json`; po zmianie grafiki przepisz je do `index.html`).
 6. Najtaniej w PixelLab: cztery klatki kluczowe na jednym arkuszu 512x512 w `edit_image`, potem `animate_image` od pierwszej do ostatniej klatki.
 7. Testy: `review/test/bad.py <katalog> [m|k|sm|sk]` (zrzuty wszystkich badań) i `review/test/dow.py` (dowody w każdym przypadku).
+
+8. Leżanka, źrenice, dno oka, punkcja, probówki, USG, palec–nos, karty, kartka, spirometr i zbliżenia Kruka (`close_*`, w `HDART`): `tools/grafiki_bad3.py` (surowe w `art/raw/hd2/`). `wr` rysuje całą grafikę w prostokącie układu okienka. Źrenice: `bad_oko` nie ma źrenicy, wielkość i odblask rysuje kod w `popupPupils`. Leżanka `bad_lez_<postać>`: klatki 0–6 kark, 8–14 Brudziński, 16–21 Kernig.
+9. Porażenie twarzy w nowym przypadku: domalowane są tylko obustronne obwodowe (`sm`) i ośrodkowe po prawej (`sk`); inne składa się z połówek i widać szew na ustach.
 
 ## Czwarta faza: wiedza (od 2026-12-24)
 

@@ -320,15 +320,16 @@ function snap(ctx,w,h){let im;try{im=ctx.getImageData(0,0,w,h)}catch(e){return}c
   const q=ART[p];d[i]=q[0];d[i+1]=q[1];d[i+2]=q[2];d[i+3]=255}ctx.putImageData(im,0,0)}
 const IMG={};let artLeft=0;
 const ARTN=['scene_team','kl_przekroj','kl_krwiak','kl_kosc','kl_opona','kl_skrzep','shu_mozg','shu_cialo','shu_brzuch','shu_zastawka','spi_rtg','spi_plecy','spi_luk','spi_tlo','spi_worek','spi_dysk','tss_nos','tss_zatoka','tss_siodlo','tss_guz','tss_plytka','mvd_kosc','mvd_kat','mvd_plytka','mvd_teflon','lar_kosc','lar_kora','lar_ognisko','lar_szalka','lar_opona','ico_naczyniowe','ico_guz','ico_zapalenie','ico_toksyna','ico_autoimmun','ico_ucisk','ico_plyn','ico_natychmiast','ico_dzis','ico_planowo','map_body','scene_title','port_ces_pacjent','port_ces_brat','port_ces_zona','port_tn_pacjentka','port_tn_corka','port_tn_dentysta','port_co_maz','port_co_corka','port_co_sasiad','port_mg_pacjent','port_mg_zona','port_mg_kierownik','port_nph_corka','port_nph_zona','port_nph_siostra','port_pit_pacjent','port_pit_zona','port_pit_kierowniczka','port_tc_pacjentka','port_tc_corka','port_tc_weterynarz','port_tc_neurolog','scene_er','scene_hall','scene_or','scene_icu','scene_lecture','scene_lightbox','or_skin','or_skin_hair','or_tex_bone','or_tex_muscle','or_dura','or_flap','or_burrhole','or_burrhole_blood','or_plate','or_raney','or_staple','or_tack','or_clots',
- 'anim_pupil_left','anim_pupil_right','anim_penlight','anim_mma_bleed','char_mentor','char_professor','char_nurse','char_anesthetist','char_radiologist','char_vascular','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath',
- 'face_front_exam','anim_face_commands','body_sensory_map','fundus_normal','fundus_papilledema','fundus_atrophy','scene_fn','fn_body','fn_arm','fn_examiner','gait_floor_top','back_lp','anim_gait_normal','anim_gait_ataxic','anim_gait_shuffle','romberg_stand','anim_neck_flex','anim_brudzinski','anim_kernig','anim_drink','anim_choke','exam_spiro','exam_usg','exam_paper','exam_cards','lab_csf','icon_finger','icon_pencil','icon_usprobe','icon_ice','scene_kitchen','scene_garage','scene_garden','scene_emg','scene_mri','scene_eeg','scene_office','scene_coffee','close_kruk','exam_chest','or_mvd','or_tss','close_hands','close_nails','close_shoes','scan_ct_thymoma','scan_mr_pituitary','scan_mr_brain','scan_ax_normal','scan_ax_hydro','scan_ax_asym','scan_mr_tc','scan_mr_tn','scan_mr_lumbar',
+ 'anim_mma_bleed','char_mentor','char_professor','char_nurse','char_anesthetist','char_radiologist','char_vascular','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath',
+ 'face_front_exam','anim_face_commands','body_sensory_map','gait_floor_top','anim_gait_normal','anim_gait_ataxic','anim_gait_shuffle','romberg_stand','anim_drink','anim_choke','exam_spiro','icon_finger','icon_pencil','icon_usprobe','icon_ice','scene_kitchen','scene_garage','scene_garden','scene_emg','scene_mri','scene_eeg','scene_office','scene_coffee','close_kruk','exam_chest','or_mvd','or_tss','close_hands','close_nails','close_shoes','scan_ct_thymoma','scan_mr_pituitary','scan_mr_brain','scan_ax_normal','scan_ax_hydro','scan_ax_asym','scan_mr_tc','scan_mr_tn','scan_mr_lumbar',
  /* etap 18 */ 'scan_usg_jajnik','scene_cellar','scene_dorm','scene_kitchen_co','close_jar','port_bot_pacjent','port_bot_zona','port_bot_tesciowa','port_bot_realizator','port_nmdar_pacjentka','port_nmdar_matka','port_nmdar_kinga','port_nmdar_psychiatra','port_co_pac','port_nph_pac','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_bot','epi_nmdar','epi_noc','epi_korytarz','epi_puste','epi_okno','epi_oiom','epi_schody','kryzys_oddech','kryzys_telefon','epi_szy','epi_wer','epi_wil','er_young_m','port_szy_masazysta','port_szy_maz','port_szy_pacjentka','port_wer_chirurg','port_wer_pacjent','port_wer_zona','port_wil_majster','port_wil_matka','port_wil_pacjent','scan_mr_wernicke','scan_angio_szyja','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','port_bor_lesniczy','port_bor_pacjent','port_bor_zona','port_cys_koordynator','port_cys_pacjent','port_cys_wspollokatorka','port_ins_dyspozytor','port_ins_maz','port_ins_pacjentka','port_kil_inspicjent','port_kil_pacjent','port_kil_zona','port_kzm_maz','port_kzm_pacjentka','port_kzm_sasiadka','port_oph_herpetolog','port_oph_pacjentka','port_oph_wnuk','port_zyl_matka','port_zyl_pacjentka','port_zyl_trener','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl','scan_tk_zatoka','scan_mrv','scan_mr_zanik','scan_mr_cys','scan_tk_cys','scan_mr_czolo','scan_eus_trzustka',
- /* badania przy łóżku */ 'bad_twarz_m','bad_twarz_k','bad_twarz_sm','bad_twarz_sk','bad_twarz_por','bad_chod_m','bad_chod_k','bad_chod_sm','bad_chod_sk','bad_chod_szur','bad_chod_pol','bad_romb_m','bad_romb_k','bad_romb_sm','bad_romb_sk','bad_pije_m','bad_spiro_m','bad_cialo_m','bad_pije_sm','bad_spiro_sm','bad_cialo_sm','bad_klatka_m','bad_pije_k','bad_spiro_k','bad_cialo_k','bad_pije_sk','bad_spiro_sk','bad_cialo_sk','bad_klatka_k','fn_body_s','bad_tlo','bad_tlo1','bad_podl','anim_neck_flex_m','anim_kernig_m','anim_brudzinski_m','bad_steto','bad_wacik','bad_usg','bad_dlon','bad_spirometr','bad_karta',
- 'bad_kolano','bad_mlot','bad_dwugl','bad_skok','bad_klon','bad_podesz','bad_reka','bad_oczy','bad_tecz','bad_lampa'];
+ /* badania przy łóżku */ 'bad_twarz_m','bad_twarz_k','bad_twarz_sm','bad_twarz_sk','bad_twarz_por','bad_chod_m','bad_chod_k','bad_chod_sm','bad_chod_sk','bad_chod_szur','bad_chod_pol','bad_romb_m','bad_romb_k','bad_romb_sm','bad_romb_sk','bad_pije_m','bad_spiro_m','bad_cialo_m','bad_pije_sm','bad_spiro_sm','bad_cialo_sm','bad_klatka_m','bad_pije_k','bad_spiro_k','bad_cialo_k','bad_pije_sk','bad_spiro_sk','bad_cialo_sk','bad_klatka_k','bad_tlo','bad_tlo1','bad_podl','bad_steto','bad_wacik',
+ 'bad_kolano','bad_mlot','bad_dwugl','bad_skok','bad_klon','bad_podesz','bad_reka','bad_oczy','bad_tecz','bad_lampa',
+ 'bad_lez_m','bad_lez_k','bad_lez_sm','bad_lez_sk','bad_oko','bad_dno','bad_plecy','bad_prob','bad_gabusg','bad_fnscena','bad_fncialo','bad_fnreka','bad_fnbad','bad_palec','bad_palec2','bad_lod','bad_latarka','bad_usg2','bad_dlon2','bad_karty','bad_kartka','bad_spirom','bad_karta2'];
 const ICON={graft:'graft',klej:'glue',endo:'endoscope',teflon:'teflon',kleszcz:'rongeur',zastaw:'shunt_valve',tunel:'tunneler',dren:'drain',marker:'marker',skalpel:'scalpel',raney:'raney',haki:'retractor',perf:'perforator',krani:'craniotome',elew:'elevator',ssak:'suction',irr:'irrigation',bip:'bipolar',mono:'monopolar',nici:'suture',plyt:'plates',zszyw:'stapler',glos:'voice',reka:'hand',latarka:'penlight',mlotek:'hammer',steto:'stethoscope',palec:'finger',lod:'ice',igla:'pin_fork',wziernik:'ophthalmoscope',lampa:'slitlamp',punkcja:'lp_needle',rys:'pencil',karty:'cards',spiro:'spirometer',usg:'usprobe',woda:'water'};
 const ok=n=>IMG[n]&&IMG[n].complete&&IMG[n].naturalWidth>0;
 function loadArt(){ARTN.forEach(n=>{if(IMG[n])return;const im=new Image();artLeft++;im.onload=im.onerror=()=>{if(--artLeft===0)artReady()};im.src='assets/'+n+'.png';IMG[n]=im})}
-const HDART=new Set(['epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot','epi_szy','epi_wer','epi_wil','er_young_m','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
+const HDART=new Set(['close_hands','close_nails','close_jar','close_shoes','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot','epi_szy','epi_wer','epi_wil','er_young_m','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
 const hdS=n=>n&&HDART.has(n)&&ok(n)?1.6:1;
 const img=(c,n,x=0,y=0)=>{if(!ok(n))return;const I=IMG[n];if(HDART.has(n))c.drawImage(I,Math.round(x),Math.round(y),Math.round(I.naturalWidth/1.6),Math.round(I.naturalHeight/1.6));else c.drawImage(I,Math.round(x),Math.round(y))};
 /* wycinki pacjenta w grafikach 512x320 (piksele grafiki): g głowa, n nogi, z źrenica */
@@ -862,6 +863,8 @@ const TL1=(c,w,h,x=20,y=20)=>{if(!ok('bad_tlo1')){pr(c,BK.bg,0,0,w,h);return}x=M
 const f2=(c,n,fw,fh,i,x,y)=>{if(ok(n))c.drawImage(IMG[n],(i%8)*fw,Math.floor(i/8)*fh,fw,fh,x,y,fw/2,fh/2)};
 /* klatka i z arkusza (8 w rzędzie) na całe okienko w x h; odb = odbicie w poziomie */
 const klat=(c,n,fw,fh,i,w,h,odb)=>{if(!ok(n)){pr(c,BK.bg,0,0,w,h);return}c.save();if(odb){c.translate(w,0);c.scale(-1,1)}c.drawImage(IMG[n],(i%8)*fw,Math.floor(i/8)*fh,fw,fh,0,0,w,h);c.restore()};
+/* cała grafika n w prostokącie w x h układu okienka */
+const wr=(c,n,x,y,w,h)=>{if(ok(n))c.drawImage(IMG[n],x,y,w,h)};
 /* napis na ciemnej plakietce, wyśrodkowany na cx; zostaje w płótnie szerokości W */
 function plk(c,tx,cx,y,col=BK.wh,W=160){c.font='14px VT323';const w=Math.ceil(c.measureText(tx).width)+8,x=Math.max(1,Math.min(W-w-1,Math.round(cx-w/2)));pr(c,BK.ink,x,y,w,13);pr(c,BK.dk,x+1,y+1,w-2,11);ptxt(c,tx,x+4,y+10,col)}
 /* dymek chorego: linie tekstu, ogonek w lewo */
@@ -873,13 +876,19 @@ const poBad=tx=>{const e=$('anT');if(e)e.textContent=tx};
 /* etap 12: cfg.horner = strona zespołu Hornera (węższa źrenica, lekko opadnięta powieka, wolniejsze rozszerzanie w półmroku),
    cfg.argyll = źrenice Argylla Robertsona (wąskie, bez reakcji na światło, z reakcją na zbliżanie) */
 function popupPupils(cfg={},txt=''){const bad=cfg.bad||null,zla=x=>bad===x||!!cfg.obie,fixed=!!cfg.fixed,hor=cfg.horner||null,ar=!!cfg.argyll;let fR=2,fL=2,lit=0,near=0,dark=0,dT=0;
- const an=x=>zla(x)?'anim_pupil_right':'anim_pupil_left',sp=x=>ar?0:zla(x)?(fixed?0:8):12,
+ const sp=x=>ar?0:zla(x)?(fixed?0:8):12,
   rest=x=>zla(x)?0:(hor===x?4.5:2)+(ar?3.5:0),nearOK=x=>!(zla(x)&&fixed),
   ds=x=>ar?'wąska, nie reaguje na światło, zwęża się przy patrzeniu na zbliżający się palec':zla(x)?(fixed?'szeroka, nie reaguje na światło':'szersza, zwęża się leniwie i niepełnie'):hor===x?'węższa, powieka nad nią lekko opadnięta; w półmroku rozszerza się wolniej':'zwęża się żywo',
   ex=ar?' To źrenice Argylla Robertsona: rozkojarzenie reakcji na światło i na zbliżanie, typowe dla kiły układu nerwowego.':hor?` Węższa źrenica i opadnięta powieka po stronie ${hor==='L'?'lewej':'prawej'}: zespół Hornera. Bolesny zespół Hornera wymaga pilnej diagnostyki naczyń szyi.`:'';
  const NAZ={P:'Prawe',L:'Lewe'},opis=`Prawe oko: ${ds('P')}. Lewe oko: ${ds('L')}.${ex}`;let litT=0,nearT=0,etap=0,cal=0;
- /* opadnięta powieka: pas między brwią a rzęsami rozciągnięty kolumnami w dół, więc brew i rzęsy zostają */
- const cap=(c,n,i)=>{for(let x=38;x<=122;x++){const u=1-((x-80)/43)**2;if(u<=0)continue;const q=Math.sqrt(u),d=Math.round(9*q),y0=Math.round(14+((x-80)/40)**2*7),y1=Math.round(53-26*q);if(d>0&&y1>y0)c.drawImage(IMG[n],(i%8)*160+x,Math.floor(i/8)*96+y0,1,y1-y0,x,y0,1,y1-y0+d)}};
+ /* oko 256x154 (bad_oko bez źrenicy): f 0 szeroka ... 9 wąska; opadnięta powieka to pas między brwią a rzęsami rozciągnięty kolumnami w dół */
+ const O1=document.createElement('canvas'),O2=document.createElement('canvas');O1.width=O2.width=256;O1.height=O2.height=154;
+ const RAS=document.createElement('canvas');RAS.width=512;RAS.height=154;{const g=RAS.getContext('2d');g.fillStyle=BK.bg;for(let y=0;y<154;y++)for(let x=y%2;x<512;x+=2)g.fillRect(x,y,1,1)}
+ const oko=(c,x0,odb,f,opad)=>{if(!ok('bad_oko'))return;const g=O1.getContext('2d'),r=f<2?20-3.5*f:13-(f-2)*1.05;g.drawImage(IMG.bad_oko,0,0);
+  g.fillStyle=BK.ink;for(let y=-21;y<=21;y++){const w=Math.sqrt(Math.max(0,r*r-y*y));if(w>.4)g.fillRect(Math.round(130.5-w),74+y,Math.round(2*w),1)}
+  /* odblask zawsze po tej samej stronie obu oczu */const hx=odb?256-122:114;g.fillStyle=BK.wh;g.fillRect(hx,57,8,8);g.fillRect(hx+1,56,6,10);g.fillRect(hx+10,67,4,4);
+  let src=O1;if(opad){const h=O2.getContext('2d');h.drawImage(O1,0,0);for(let x=61;x<=195;x++){const u=1-((x-128)/69)**2;if(u<=0)continue;const q=Math.sqrt(u),d=Math.round(15*q),a=Math.round(23+((x-128)/64)**2*11),b=Math.round(85-42*q);if(d>0&&b>a)h.drawImage(O1,x,a,1,b-a,x,a,1,b-a+d)}src=O2}
+  c.save();if(odb){c.translate(320,0);c.scale(-1,1);x0=0}c.drawImage(src,x0,0,160,96.25);c.restore()};
  const wynik=()=>{if(cal)return;cal=1;if(cfg.po)cfg.po(opis);else poBad(txt||opis)};
  animBox('LATARKA: ŹRENICE','Poświeć na każde oko i porównaj, jak szybko zwężają się źrenice.',
   'Przytrzymaj przycisk myszy nad okiem: latarka świeci. Sprawdź też reakcję na zbliżanie palca i źrenice w półmroku.',[['Poświeć latarką','btn'],['Zbliż palec do nosa','near'],['Półmrok','dark']],320,96,'none',(c,dt,st)=>{
@@ -890,14 +899,12 @@ function popupPupils(cfg={},txt=''){const bad=cfg.bad||null,zla=x=>bad===x||!!cf
   const tg=x=>on&&sp(x)?(zla(x)?6:9):near>0&&nearOK(x)?Math.max(rest(x),7):dark?(zla(x)&&fixed?0:hor===x?(dT<2.5?rest(x):3):0):rest(x),
    rt=(x,f)=>tg(x)>f?(on?sp(x)/6:3):(hor===x&&dark?.6:3);
   fR+=(tg('P')-fR)*Math.min(1,dt*rt('P',fR));fL+=(tg('L')-fL)*Math.min(1,dt*rt('L',fL));
-  const fi=f=>Math.max(0,Math.min(9,Math.floor(f)));
-  pr(c,BK.bg,0,0,320,96);frame(c,an('P'),160,96,fi(fR),0,0);if(hor==='P'&&ok(an('P')))cap(c,an('P'),fi(fR));
-  c.save();c.translate(320,0);c.scale(-1,1);frame(c,an('L'),160,96,fi(fL),0,0);if(hor==='L'&&ok(an('L')))cap(c,an('L'),fi(fL));c.restore();
-  if(dark)for(let y=0;y<96;y++)for(let x=y%2;x<320;x+=2)pr(c,BK.bg,x,y,1,1);
+  pr(c,BK.bg,0,0,320,96);oko(c,0,0,fR,hor==='P');oko(c,0,1,fL,hor==='L');
+  if(dark)c.drawImage(RAS,0,0,320,96.25);
   c.font='16px VT323';c.fillStyle='#40e0ff';c.fillText('P',5,14);c.fillText('L',307,14);if(dark)plk(c,'półmrok',160,81,BK.wh,320);
-  if(near>0&&ok('icon_finger')){const fy=Math.round(96-Math.min(1,(1.8-near)*1.5)*62);c.drawImage(IMG.icon_finger,0,0,32,32,160-42,fy,64,64)}
-  const vis=st.x>-50,x=vis?st.x:250,y=vis?st.y:46;if(!dark&&(vis||lit>0))frame(c,'anim_penlight',48,48,on?1:0,x-9,y-8)},
-  ev=>{if(ev==='btn')lit=1.6;if((ev==='down'&&!dark)||ev==='btn')SND.play('light');if(ev==='near'){near=1.8;SND.play('rustle')}if(ev==='dark'){dark=!dark;dT=0;SND.play('click')}});return true}
+  if(near>0){const fy=Math.round(96-Math.min(1,(1.8-near)*1.5)*62);wr(c,'bad_palec',160-37,fy,60,60)}
+  const vis=st.x>-50,x=vis?st.x:250,y=vis?st.y:46;if(!dark&&(vis||lit>0)){if(ok('bad_latarka'))c.drawImage(IMG.bad_latarka,on?112:0,0,112,112,x-21,y-20,70,70)}},
+  ev=>{if(ev==='btn')lit=1.6;if((ev==='down'&&!dark)||ev==='btn')SND.play('light');if(ev==='near'){near=1.8;SND.play('rustle')}if(ev==='dark'){dark=!dark;dT=0;SND.play('click')}},1.6);return true}
 /* ręka: unieś i puść; ręka z niedowładem opada szybciej */
 function popupArm(sd,weak,txt=''){let done=0,f=8,mode='rest',hold=0;const fps=weak?18:6,Sd=sd==='L'?'Lewa':'Prawa';
  animBox('RĘKA: '+(sd==='L'?'LEWA':'PRAWA')+' KOŃCZYNA GÓRNA','Patrz, jak szybko ręka opada, i porównaj ją z drugą.',
@@ -990,7 +997,7 @@ function popupEyes(){const o=BED('oczy'),co=coop(),pal=o.porazenie;let fx=80,fy=
    const lid=Math.min(.8,(o.opad[e]||0)+(o.horner===e?.18:0)+(o.mecz||0)*Math.min(1,upT/60)*.6);
    EY[e]={ix:ex*7,iy:ey*3,pp:o.horner===e?2:3,lid}}
   eyePair(c,EY);ptxt(c,'P',4,12,BK.sk3);ptxt(c,'L',150,12,BK.sk3);
-  if(co)img(c,'icon_finger',fx-21,fy-2);
+  if(co)wr(c,'bad_palec2',fx-19,fy-1,30,30);
   if(co&&st.down&&gy<-.6&&upT>1)plk(c,'patrzy w górę: '+Math.round(upT)+' s',80,66);if(dip&&co)plk(c,'„Widzę podwójnie!”',80,1,BK.pink);
   if(!mv&&co&&seen.l&&seen.r&&seen.u&&seen.d){mv=1;out()}if(!fat&&co&&upT>=60){fat=1;out()}},
   ev=>{if(ev==='c'){fx=80;fy=40}},1.6);
@@ -1004,7 +1011,7 @@ function popupIce(){const o=BED('oczy'),e=(o.opad.L||0)+(o.horner==='L'?.18:0)>(
   const on=Math.hypot(px+14-tx,py+14-42)<16;if(on&&!done)iceT+=dt*20;
   if(!on&&iceT>=120&&!done){done=1;if(o.lod)lid=Math.max(0,lid-.32);
    bedDone(o.lod?'Po 2 minutach z lodem powieka unosi się o kilka milimetrów: próba z lodem dodatnia. Przemawia za miastenią (czułość około 80%), ale rozpoznanie potwierdzają przeciwciała albo EMG.':'Po 2 minutach z lodem powieka opada tak samo: próba z lodem ujemna.','Próba z lodem',o.lod?'dodatnia':'ujemna')}
-  eyePair(c,{[e]:{ix:0,iy:0,pp:3,lid:on?1:lid},[oth]:{ix:0,iy:0,pp:3,lid:on?1:(o.opad[oth]||0)}});img(c,'icon_ice',px-2,py-2);
+  eyePair(c,{[e]:{ix:0,iy:0,pp:3,lid:on?1:lid},[oth]:{ix:0,iy:0,pp:3,lid:on?1:(o.opad[oth]||0)}});wr(c,'bad_lod',px-6,py-6,40,40);
   const left=Math.max(0,120-iceT);if(iceT>0&&!done){plk(c,left>0?'trzymaj lód: '+Math.floor(left/60)+':'+String(Math.floor(left%60)).padStart(2,'0'):'zdejmij lód',80,63);pr(c,BK.dk,40,76,80,3);pr(c,BK.cy,40,76,80*Math.min(1,iceT/120),3)}},
   (ev,st)=>{if(ev==='down'&&Math.hypot(st.x-(px+14),st.y-(py+14))<18){drag=1;SND.play('rustle')}if(ev==='move'&&drag&&st.down){px=Math.max(0,Math.min(132,st.x-14));py=Math.max(0,Math.min(60,st.y-10))}if(ev==='up')drag=0},1.6);
  return null}
@@ -1033,25 +1040,25 @@ function popupFace(){const f=BED('twarz'),jz=BED('jezyk'),co=coop();let act='',a
  if(!co)bedDone(f.typ==='obwodowe'?'Chory nie spełnia poleceń. W spoczynku kącik ust po jednej stronie opada.':'Chory nie spełnia poleceń. W spoczynku twarz symetryczna.');return null}
 
 /* PALEC na dłoń: próba palec–nos, dysmetria i drżenie zamiarowe */
-/* siedzący pacjent z ruchomą bliższą ręką: fn_body (klatka 1 to pacjentka), fn_arm ×4 (ramię, przedramię z dłonią, rękaw), obrót w barku i łokciu.
+/* siedzący pacjent z ruchomą bliższą ręką: bad_fncialo (m, k, sm, sk), bad_fnreka ×4 (ramię, przedramię z dłonią, rękaw), obrót w barku i łokciu.
    Punkty w pikselach sceny 192×144: B bark, długości ramienia i przedramienia, N nos, K dłoń na kolanie */
 const FNP={B:[50,53],L1:32,L2:34.4,N:[73,37],K:[88,84]},FNC=document.createElement('canvas'),FNO=document.createElement('canvas');
 const fnKob=()=>BCTX&&BCTX.demo?false:BCTX&&K&&K.P?/a$/i.test(K.P.pacjent.n.split(' ')[0]):s&&C().pat.sex!=='m';
 function fnPac(c,x,y){const [bx,by]=FNP.B,W=192,H=144;let dx=x-bx,dy=y-by,d=Math.hypot(dx,dy)||1;const m=FNP.L1+FNP.L2-.6;if(d>m){dx*=m/d;dy*=m/d;d=m}
  const a=Math.atan2(dy,dx)+Math.acos(Math.max(-1,Math.min(1,(d*d+FNP.L1**2-FNP.L2**2)/(2*d*FNP.L1)))),ex=bx+Math.cos(a)*FNP.L1,ey=by+Math.sin(a)*FNP.L1,b=Math.atan2(by+dy-ey,bx+dx-ex);
- const FB=kogo()[0]==='s'&&ok('fn_body_s')?'fn_body_s':'fn_body';if(ok(FB))c.drawImage(IMG[FB],fnKob()?80:0,0,80,136,22,6,80,136);if(!ok('fn_arm'))return;
- for(const q of[FNC,FNO])if(q.width!==W){q.width=W;q.height=H}const g=FNC.getContext('2d'),o=FNO.getContext('2d');
- const czesc=(q,i,px,py,r)=>{q.save();q.imageSmoothingEnabled=false;q.translate(px,py);q.rotate(r);q.scale(.25,.25);q.drawImage(IMG.fn_arm,0,i*128,288,128,-58,-58,288,128);q.restore()};
- g.clearRect(0,0,W,H);czesc(g,0,bx,by,a-Math.atan2(2,32));czesc(g,1,ex,ey,b-Math.atan2(-5,34));
+ if(ok('bad_fncialo'))c.drawImage(IMG.bad_fncialo,['m','k','sm','sk'].indexOf(kogo())*160,0,160,272,22,6,80,136);if(!ok('bad_fnreka'))return;
+ for(const q of[FNC,FNO])if(q.width!==W*2){q.width=W*2;q.height=H*2}const g=FNC.getContext('2d'),o=FNO.getContext('2d');
+ const czesc=(q,i,px,py,r)=>{q.save();if(q===g)q.scale(2,2);q.imageSmoothingEnabled=false;q.translate(px,py);q.rotate(r);q.scale(.25,.25);q.drawImage(IMG.bad_fnreka,0,i*128,288,128,-58,-58,288,128);q.restore()};
+ g.clearRect(0,0,W*2,H*2);czesc(g,0,bx,by,a-Math.atan2(2,32));czesc(g,1,ex,ey,b-Math.atan2(-5,34));
  /* kontur wokół całej ręki, tak jak na reszcie postaci */
- o.globalCompositeOperation='source-over';o.clearRect(0,0,W,H);for(const [i,j] of[[1,0],[-1,0],[0,1],[0,-1]])o.drawImage(FNC,i,j);o.globalCompositeOperation='source-in';o.fillStyle='#3b0709';o.fillRect(0,0,W,H);
- c.drawImage(FNO,0,0);c.drawImage(FNC,0,0);czesc(c,2,bx,by,a-Math.atan2(2,32))}
+ o.globalCompositeOperation='source-over';o.clearRect(0,0,W*2,H*2);for(const [i,j] of[[1,0],[-1,0],[0,1],[0,-1]])o.drawImage(FNC,i,j);o.globalCompositeOperation='source-in';o.fillStyle='#3b0709';o.fillRect(0,0,W*2,H*2);
+ c.drawImage(FNO,0,0,W,H);c.drawImage(FNC,0,0,W,H);czesc(c,2,bx,by,a-Math.atan2(2,32))}
 function popupFN(sd){const m=BED('mozdzek'),d=(m.pn||{})[sd]||0,co=coop(),Sd=sd==='L'?'Lewa':'Prawa',W=192,le=sd==='L',[bx,by]=FNP.B;let tx=110,ty=48,an=-1,tr=[],done=0,ms=0;
  const txt=d>.3?`${Sd} ręka: ruch niezgrabny, drżenie narasta tuż przed celem, palec mija cel (dysmetria). Objaw móżdżkowy po stronie ${stn(sd)}.`:`${Sd} ręka: ruch płynny, trafia w cel.`;
  animBox('PALEC: PRÓBA PALEC–NOS, '+(le?'LEWA':'PRAWA')+' RĘKA','…',co?'Przeciągnij swój palec tam, gdzie chory ma sięgnąć, potem poproś: „Proszę dotknąć mojego palca, a potem nosa”.':'Chory nie spełnia poleceń.',[['Dotknij palca i nosa','go']],W,144,'crosshair',(c,dt,st)=>{
   /* lewa ręka: ta sama scena w odbiciu, żeby bliżej nas była właściwa strona */
   if(st.down&&an<0){tx=Math.max(98,Math.min(116,le?W-st.x:st.x));ty=Math.max(26,Math.min(84,st.y));const q=Math.hypot(tx-bx,ty-by),M=FNP.L1+FNP.L2-2;if(q>M){tx=bx+(tx-bx)*M/q;ty=by+(ty-by)*M/q}tr=[]}
-  c.save();if(le){c.translate(W,0);c.scale(-1,1)}img(c,'scene_fn');
+  c.save();if(le){c.translate(W,0);c.scale(-1,1)}wr(c,'bad_fnscena',0,0,192,144);
   let [x,y]=FNP.K;const [nx,ny]=FNP.N,[kx,ky]=FNP.K;
   if(an>=0){an+=dt*.6;const P=[[kx,ky],[tx-1,ty],[nx,ny],[tx-1,ty],[nx,ny],[kx,ky]],i=Math.min(4,Math.floor(an)),ph=Math.min(1,an-i),A=P[i],Z=P[i+1],u=Math.min(1,ph/.86),e=u<.5?2*u*u:1-2*(1-u)**2,cel=i<4;
    /* między palcem a nosem dłoń idzie lekkim łukiem w dół */
@@ -1060,8 +1067,8 @@ function popupFN(sd){const m=BED('mozdzek'),d=(m.pn||{})[sd]||0,co=coop(),Sd=sd=
    if(i>0&&cel){tr.push([x,y]);if(tr.length>400)tr.shift()}
    if(cel&&ph>.84&&ms!==i+1){ms=i+1;SND.play('tock')}
    if(an>=5){an=-1;ms=0;[x,y]=FNP.K;if(!done){done=1;bedDone(txt,'Palec–nos '+sd,d>.3?'dysmetria':'prawidłowo')}}}
-  img(c,'fn_examiner',tx-3,ty-1);fnPac(c,x,y);tr.forEach((p,i)=>{if(i%3===0)pr(c,an>=0?BK.cy:BK.gy,p[0],p[1],1,1)});c.restore()},
-  ev=>{if(ev==='go'&&co&&an<0){an=0;tr=[];SND.play('rustle')}});
+  wr(c,'bad_fnbad',tx-5,ty-1,107,31);fnPac(c,x,y);tr.forEach((p,i)=>{if(i%3===0)pr(c,an>=0?BK.cy:BK.gy,p[0],p[1],1,1)});c.restore()},
+  ev=>{if(ev==='go'&&co&&an<0){an=0;tr=[];SND.play('rustle')}},2);
  if(!co)bedDone('Chory nie spełnia poleceń: próby palec–nos nie ocenisz.');return null}
 
 /* PALEC na stopy: chód po linii (z boku, ślady stóp) i próba Romberga */
@@ -1137,15 +1144,15 @@ function popupSlit(){const kf=BED('lampa').kf,LX=130.5,LY=74;let sL=0,sR=0,done=
  return null}
 
 /* OFTALMOSKOP: okienko wziernika wędruje po siatkówce; trzeba odszukać tarczę nerwu wzrokowego */
-function retina(t){const cv=document.createElement('canvas');cv.width=200;cv.height=150;const c=cv.getContext('2d');pr(c,BK.or,0,0,200,150);
- img(c,t==='zastoinowa'?'fundus_papilledema':t==='zanik'?'fundus_atrophy':'fundus_normal');
+function retina(t){const cv=document.createElement('canvas');cv.width=400;cv.height=300;const c=cv.getContext('2d');c.scale(2,2);pr(c,BK.or,0,0,200,150);
+ if(ok('bad_dno'))c.drawImage(IMG.bad_dno,t==='zastoinowa'?400:t==='zanik'?800:0,0,400,300,0,0,200,150);
  if(t==='zastoinowa')[[122,62,4],[121,85,3],[135,54,3],[157,58,4],[160,87,4],[144,95,3]].forEach(h=>{pr(c,BK.rd2,h[0],h[1],h[2],2);pr(c,BK.rd,h[0]+1,h[1],h[2]-2,1)});return cv}
 function popupFundus(){const t=BED('dno').tarcza,R=retina(t);let onT=0,done=0;
  const T={prawidlowa:'Tarcza nerwu wzrokowego ostro odgraniczona, różowożółta, naczynia prawidłowe.',zastoinowa:'Tarcza nerwu wzrokowego uniesiona, granice zatarte, naczynia giną na jej brzegu, obok drobne wylewy: tarcza zastoinowa. Świadczy o przewlekle podwyższonym ciśnieniu śródczaszkowym.',zanik:'Tarcza blada, ostro odgraniczona: zanik nerwu wzrokowego.'}[t];
  animBox('OFTALMOSKOP: DNO OKA','…','Prowadź wziernik myszą po siatkówce i odszukaj tarczę nerwu wzrokowego (jasną plamę, z której wychodzą naczynia).',[],160,120,'none',(c,dt,st)=>{
   pr(c,BK.ink,0,0,160,120);if(st.x<-50){plk(c,'najedź wziernikiem na oko',80,53);return}
-  const rx=st.x/160*200,ry=st.y/120*150;c.save();c.beginPath();c.arc(Math.round(st.x),Math.round(st.y),30,0,7);c.clip();c.drawImage(R,Math.round(st.x-rx),Math.round(st.y-ry));c.restore();
-  if(Math.hypot(rx-142,ry-74)<15){onT+=dt;if(onT>.8&&!done){done=1;bedDone(T,'Dno oka',T)}}else onT=0},()=>{});
+  const rx=st.x/160*200,ry=st.y/120*150;c.save();c.beginPath();c.arc(Math.round(st.x),Math.round(st.y),30,0,7);c.clip();c.drawImage(R,Math.round(st.x-rx),Math.round(st.y-ry),200,150);c.restore();
+  if(Math.hypot(rx-142,ry-74)<15){onT+=dt;if(onT>.8&&!done){done=1;bedDone(T,'Dno oka',T)}}else onT=0},()=>{},2);
  return null}
 
 /* PUNKCJA LĘDŹWIOWA: poziom, wkłucie (przytrzymanie), płyn, ciśnienie; przy efekcie masy grozi wgłobieniem */
@@ -1153,12 +1160,12 @@ const CSFK=['przejrzysty','krwisty','ksantochromia','metny'],csfKind=x=>/ksanto|
 function popupLP(){const lp=BED('lp');let ph='place',dep=0,pop=0,ix=0,drip=0,man=0,took=0,trauma=0;const CK=csfKind(lp.plyn),CC={krwisty:BK.rd,ksantochromia:BK.ochre,metny:'#a8b8a0'}[CK]||BK.ice;
  const SP=[['L2/L3',36],['L3/L4',79],['L4/L5',121],['L5/S1',164]],hi=()=>{const e=$('anT');return t=>{if(e)e.textContent=t}};
  animBox('PUNKCJA LĘDŹWIOWA','Chory leży na boku, plecy wygięte w łuk. Kliknij przestrzeń międzykręgową na wysokości linii grzebieni biodrowych.','Linia przerywana łączy grzebienie biodrowe.',[['Pobierz płyn do badań','pob'],['Upuść 40 ml (test upustowy)','ups']],200,100,'crosshair',(c,dt,st)=>{
-  img(c,'back_lp');for(let i=0;i<5;i++)ptxt(c,['L2','L3','L4','L5','S1'][i],[8,53,95,138,180][i],72,BK.sk3);
+  wr(c,'bad_plecy',0,0,200,100);for(let i=0;i<5;i++)ptxt(c,['L2','L3','L4','L5','S1'][i],[8,53,95,138,180][i],72,BK.sk3);
   for(let y=0;y<100;y+=6)pr(c,BK.sk3,100,y,1,3);
   if(ph==='place'&&st.x>-50){const q=SP.find(q=>Math.abs(q[1]-st.x)<12);if(q){pr(c,BK.ye,q[1]-5,47,11,1);pr(c,BK.ye,q[1],42,1,11)}}
   if(ph!=='place'){const L=Math.round(40-dep*.6);pr(c,BK.ink,ix-1,47-L,3,L);pr(c,BK.gy3,ix,47-L,1,L);pr(c,BK.ink,ix-4,41-L,9,7);pr(c,BK.cy,ix-3,42-L,7,5);pr(c,BK.sk3,ix-2,47,5,1);ptxt(c,'głębokość '+Math.round(dep)+' mm',4,96,BK.ink)}
   if(ph==='needle'&&st.down){dep+=dt*14;if(dep>=40&&!pop){pop=1;SND.play('tock')}if(dep>54){dep=0;pop=0;trauma=1;hi()('Za głęboko: w igle krew z nakłutego splotu żylnego (nakłucie krwawe). Igła wycofana, spróbuj jeszcze raz i puść tuż po „pyknięciu”.')}}
-  if(ph==='in'){drip+=dt;const hy=48-Math.round(40-dep*.6);pr(c,CC,ix+4,hy+(drip*22)%34,2,3);const tg=lp.cisnienie==='podwyższone'?.85:.45;man+=(tg-man)*Math.min(1,dt*.8);if(took){pr(c,BK.bg,0,0,200,100);frame(c,'lab_csf',160,100,trauma&&CK==='przejrzysty'?4:CSFK.indexOf(CK),4,0);for(let i=0;i<4;i++)ptxt(c,String(i+1),44+i*26,98,BK.gy3)}
+  if(ph==='in'){drip+=dt;const hy=48-Math.round(40-dep*.6);pr(c,CC,ix+4,hy+(drip*22)%34,2,3);const tg=lp.cisnienie==='podwyższone'?.85:.45;man+=(tg-man)*Math.min(1,dt*.8);if(took){pr(c,BK.bg,0,0,200,100);{const i=trauma&&CK==='przejrzysty'?4:CSFK.indexOf(CK);if(ok('bad_prob'))c.drawImage(IMG.bad_prob,i*320,0,320,200,4,0,160,100)};for(let i=0;i<4;i++)ptxt(c,String(i+1),44+i*26,98,BK.gy3)}
    /* manometr: szklana rurka z podziałką i kranikiem, płyn podnosi się do ciśnienia otwarcia */
    const h=Math.round(man*70);pr(c,BK.ink,180,3,11,84);pr(c,BK.gy3,181,4,9,82);pr(c,BK.ink,183,5,5,79);pr(c,CC===BK.rd?BK.pink:BK.ice2,183,84-h,5,h);pr(c,BK.wh,183,84-h,5,1);pr(c,BK.wh,184,6,1,78);
    for(let i=0;i<=10;i++)pr(c,BK.ink,i%5?188:186,14+i*7,i%5?2:4,1);pr(c,BK.ink,176,86,19,6);pr(c,BK.cy,177,87,17,4);pr(c,BK.wh,184,85,3,8);if(!took)plk(c,'manometr',150,2,BK.wh,176)}},
@@ -1172,7 +1179,7 @@ function popupLP(){const lp=BED('lp');let ph='place',dep=0,pop=0,ix=0,drip=0,man
     say_('Płyn kapie. Na manometrze odczytaj ciśnienie otwarcia, potem pobierz płyn albo upuść 40 ml.');return}
    if(ev==='pob'&&ph==='in'&&!took){took=1;bAdv(5);bedDone(`Ciśnienie otwarcia ${lp.cisnienie}. Płyn ${lp.plyn}. Próbki do laboratorium: cytoza, białko, glukoza, w razie potrzeby posiew i badania swoiste.${trauma&&CK==='przejrzysty'?' Krew rzednie od pierwszej probówki do czwartej: to nakłucie krwawe, a nie krwotok.':''}`,'Punkcja lędźwiowa',`ciśnienie ${lp.cisnienie}; płyn ${lp.plyn}`);return}
    if(ev==='ups'&&ph==='in'){if(bS().flags.tapT!==undefined){say_('Test upustowy już wykonany.');return}bS().flags.tapT=bS().t;bAdv(10);bedDone(`Upuszczono 40 ml płynu (ciśnienie otwarcia ${lp.cisnienie}). Chód oceń ponownie po kilku godzinach: poprawa nie zawsze przychodzi od razu.`,'Test upustowy','upuszczono 40 ml o '+fmt(bS().t))}
-   if((ev==='pob'||ev==='ups')&&ph!=='in')say_('Najpierw wybierz poziom i wkłuj igłę do przestrzeni z płynem.')});
+   if((ev==='pob'||ev==='ups')&&ph!=='in')say_('Najpierw wybierz poziom i wkłuj igłę do przestrzeni z płynem.')},2);
  return null}
 
 /* generyczne badania: używane, gdy przypadek nie definiuje własnego klucza w exam */
@@ -2507,13 +2514,10 @@ function popupNeck(stiff,txt,m0){const o={...BED('opony')};if(stiff!==undefined)
   const lim=m==='kernig'?(o.kernig?.6:1):m==='kark'?(o.kark?.45:1):1;let w=0;if(st.down){w=Math.max(0,Math.min(1,(st.y0-st.y)/40));f=Math.min(w,lim)}else f=Math.max(0,f-dt*2.2);
   if(st.down&&w>lim+.1&&!pain){pain=1;SND.play('thud')}if(!st.down)pain=0;
   if(w>.9&&!done[m]){done[m]=1;exOut(m==='kark'?txt:'',R[m](),{kark:'Sztywność karku',kernig:'Objaw Kerniga',brudz:'Objaw Brudzińskiego'}[m],{kark:o.kark?'obecna':'brak',kernig:o.kernig?'dodatni':'ujemny',brudz:o.brudz?'dodatni':'ujemny'}[m])}
-  TL1(c,160,96,0,0);const ml=kogo()[0]==='s'?'':'_m';
-  if(m==='kernig')frame(c,'anim_kernig'+ml,160,96,Math.min(5,Math.floor(f*5.99)),0,0);
-  else if(m==='brudz'&&o.brudz)frame(c,'anim_brudzinski'+ml,160,96,Math.min(5,Math.floor(f*5.99)),0,0);
-  else frame(c,'anim_neck_flex'+ml,160,96,Math.min(4,Math.floor(f*4.99)),0,0);
+  klat(c,'bad_lez_'+kogo(),256,154,m==='kernig'?16+Math.min(5,Math.floor(f*5.99)):m==='brudz'&&o.brudz?8+Math.min(6,Math.floor(f*6.99)):Math.min(6,Math.floor(f*6.99)),160,96);
   if(pain){const x=m==='kernig'?104:44,b=Math.floor(performance.now()/160)%2;ptxt(c,'!',x,40-b,BK.pink);ptxt(c,'!',x+6,36+b,BK.pink)}
   pr(c,BK.dk,4,88,60,5);pr(c,o[m==='kark'?'kark':m]&&pain?BK.pink:BK.gr,4,88,Math.round(60*f),5)},
-  ev=>{if(H[ev]){m=ev;f=0;pain=0;$('anT').textContent=H[m]}else if(ev==='down')SND.play('rustle')});return true}
+  ev=>{if(H[ev]){m=ev;f=0;pain=0;$('anT').textContent=H[m]}else if(ev==='down')SND.play('rustle')},1.6);return true}
 /* POLE WIDZENIA: konfrontacja w czterech ćwiartkach, każde oko osobno. typ: null | 'skroniowe' | 'polowicze_P' | 'polowicze_L' (strona pola pacjenta) */
 function popupFields(typ,txt){typ=typ===undefined?BED('pole').typ:typ;if(!coop()&&!txt)return noCo('pola widzenia');
  let cover='L',mx=130,my=30,wig=0,resp='',fin=0,t=0;const tested={P:{},L:{}},Q=kogo();
@@ -2521,7 +2525,7 @@ function popupFields(typ,txt){typ=typ===undefined?BED('pole').typ:typ;if(!coop()
  animBox('RĘKA: POLE WIDZENIA (KONFRONTACJA)','Chory zasłania jedno oko i patrzy na twój nos. Kliknij w każdym z czterech rogów, żeby poruszyć palcami.','Zbadaj cztery ćwiartki przy każdym oku. Przycisk zmienia zasłonięte oko.',[['Zasłoń drugie oko','sw']],160,110,'none',(c,dt,st)=>{
   t+=dt;if(st.x>-50){mx=st.x;my=st.y}if(wig>0)wig-=dt;TL(c,160,110,0,0);f2(c,'bad_twarz_'+Q,240,200,0,20,10);
   const ex=cover==='P'?68:92;pell(c,BK.ink,ex,51,10,9);pell(c,BK.gy3,ex,51,9,8);pell(c,BK.wh,ex-2,48,4,3);pr(c,BK.ink,ex-1,60,4,24);pr(c,BK.or2,ex,60,2,23);
-  const L=mx<80,o=wig>0?Math.round(Math.sin(t*38)*2):0;if(ok('icon_finger')){c.save();c.translate(Math.round(mx),Math.round(my));if(!L)c.scale(-1,1);c.drawImage(IMG.icon_finger,0,0,32,32,-26+o,-4,40,40);c.restore()}
+  const L=mx<80,o=wig>0?Math.round(Math.sin(t*38)*2):0;if(ok('bad_palec')){c.save();c.translate(Math.round(mx),Math.round(my));if(!L)c.scale(-1,1);c.drawImage(IMG.bad_palec,-29+o,-3,48,48);c.restore()}
   if(resp){const w=resp==='Widzę!'?40:58,bx=Math.max(2,Math.min(156-w,80-w/2));pr(c,BK.ink,bx,92,w,14);pr(c,resp==='Widzę!'?BK.gr:BK.pink,bx+1,93,w-2,12);ptxt(c,resp,bx+4,103,BK.bg)}
   for(const [sd,x] of[['P',4],['L',142]]){pr(c,BK.ink,x-3,79,20,29);pr(c,BK.dk,x-2,80,18,27);[['gl',0,0],['gp',1,0],['dl',0,1],['dp',1,1]].forEach(([q,a,b])=>{const v=tested[sd][q];pr(c,v===undefined?BK.gy:v?BK.gr:BK.rd,x+a*7,92+b*7,6,6)});ptxt(c,sd,x+4,89,BK.gy3)}},
   (ev,st)=>{if(ev==='sw'){cover=cover==='L'?'P':'L';resp='';return}if(ev!=='down')return;wig=.6;SND.play('click');
@@ -2553,7 +2557,7 @@ function popupDraw(){const d=BED('rys'),sp={drz:0,atak:0,mala:0,slab:0,seed:3,..
  const ang=h=>-Math.PI/2+h*Math.PI/6,HD=zg.wsk==='brak'?[]:zg.wsk==='zle'?[[ang(11),15],[ang(10),21]]:[[ang(11.17),14],[ang(2),21]];
  let m='sp',p=-1;const ds={};
  animBox('OŁÓWEK: SPIRALA I ZEGAR','Poproś o narysowanie spirali, potem zegara ze wskazówkami ustawionymi na dziesięć po jedenastej.','Patrz na płynność kreski, a przy zegarze na układ cyfr i wskazówki.',[['Spirala','sp'],['Zegar','zg']],160,140,'default',(c,dt)=>{
-  img(c,'exam_paper');if(p>=0&&p<1){p=Math.min(1,p+dt/(m==='sp'?3.2:4));if(Math.floor(p*24)!==Math.floor((p-dt/3.2)*24))SND.play('scratch')}
+  wr(c,'bad_kartka',0,0,160,140);if(p>=0&&p<1){p=Math.min(1,p+dt/(m==='sp'?3.2:4));if(Math.floor(p*24)!==Math.floor((p-dt/3.2)*24))SND.play('scratch')}
   if(p<0)return;let tip=null;const line=(a,q,col=BK.bg)=>{const n=Math.floor(a.length*Math.min(1,q));c.fillStyle=col;/* ciągła kreska: odcinki między kolejnymi punktami, co pół piksela */
    for(let i=1;i<n;i++){const [x0,y0,g0]=a[i-1],[x1,y1,g1]=a[i];if(!g1||!g0&&!sp.slab)continue;const k=Math.ceil(Math.max(Math.abs(x1-x0),Math.abs(y1-y0))*2)||1;for(let j=0;j<=k;j++)c.fillRect(Math.round((x0+(x1-x0)*j/k)*2)/2,Math.round((y0+(y1-y0)*j/k)*2)/2,1,1)}if(n)tip=a[n-1]};
   if(m==='sp')line(S1,p);else{line(C1,p/.35);const k=Math.floor(Math.max(0,(p-.35)/.45)*NUM.length);c.textAlign='center';NUM.slice(0,k).forEach(q=>ptxt(c,String(q[2]),Math.round(q[0]),Math.round(q[1])+4,BK.bg));c.textAlign='left';if(k&&k<=NUM.length)tip=NUM[k-1]||tip;
@@ -2567,8 +2571,8 @@ function popupCards(){const af=BED('mowa').afazja;if(gcsParts(bG())[1]<4)return 
  const pick=shuf([...KARTY.keys()]).slice(0,6),bad=af?shuf([0,1,2,3,4,5]).slice(0,4):[];let i=-1,t=0,wait=0,good=0,fin=0;
  const next=()=>{i++;t=0;wait=1;SND.play('rustle')};
  animBox('KARTY: NAZYWANIE PRZEDMIOTÓW','Pokaż sześć kart. Po każdej odpowiedzi oceń: czy chory nazwał przedmiot?','Opis zamiast nazwy to błąd nazywania.',[['Pokaż kartę','next'],['Nazwa poprawna','ok'],['Brak nazwy','zle']],160,112,'default',(c,dt)=>{t+=dt;TL1(c,160,112,0,0);pr(c,BK.or2,0,84,160,28);pr(c,BK.br,0,84,160,2);
-  if(i<0||fin){for(let k=0;k<4;k++){pr(c,BK.ink,38+k*2,7+k*2,76,76);if(k<3)pr(c,BK.wh,39+k*2,8+k*2,74,74)}img(c,'bad_karta',45,14);return}
-  const x=44+Math.round(Math.max(0,1-t*4)*110);pr(c,BK.ink,x-1,5,74,74);pr(c,BK.wh,x,6,72,72);frame(c,'exam_cards',64,64,pick[i],x+4,10);
+  if(i<0||fin){for(let k=0;k<4;k++){pr(c,BK.ink,38+k*2,7+k*2,76,76);if(k<3)pr(c,BK.wh,39+k*2,8+k*2,74,74)}wr(c,'bad_karta2',45,14,74,74);return}
+  const x=44+Math.round(Math.max(0,1-t*4)*110);pr(c,BK.ink,x-1,5,74,74);pr(c,BK.wh,x,6,72,72);f2(c,'bad_karty',128,128,pick[i],x+4,10);
   if(t>.9){const q=KARTY[pick[i]],s_='„'+(bad.includes(i)?q[1]:cap1(q[0]))+'”';c.font='14px VT323';const w=Math.ceil(c.measureText(s_).width);pr(c,BK.ink,78-w/2,89,w+8,16);pr(c,BK.wh,79-w/2,90,w+6,14);ptxt(c,s_,Math.round(82-w/2),101,BK.bg)}},
   ev=>{if(fin)return;if(ev==='next'){if(!wait)next();return}if((ev!=='ok'&&ev!=='zle')||!wait||t<.9)return;const w=bad.includes(i);if((ev==='zle')===w){good++;SND.play('ok')}else SND.play('bad');
    $('anT').textContent=(w?`To opis, nie nazwa. Na karcie: ${KARTY[pick[i]][0]}.`:'Nazwa poprawna.')+` Karta ${i+1} z 6.`;wait=0;
@@ -2587,19 +2591,19 @@ function popupSpiro(){const o=BED('odd');if(!coop())return noCo('pojemności ży
    if(n>=50&&!ds.l){ds.l=1;bedDone(o.glos?'Doliczył do 50, ale pod koniec głos cichnie i robi się nosowy: męczliwość mięśni gardła. Kontroluj oddech i połykanie.':'Liczy do 50 równym, wyraźnym głosem.','Liczenie do 50',o.glos?'głos cichnie i robi się nosowy':'prawidłowe')}}
   if(m==='dm'){const g=o.vc==='niska'?.3:.86,u=Math.min(1,t/1.8),l=g*(1-(1-u)**3);
    /* spirometr z bliska: żółty pływak z grafiki unosi się z wydechem */
-   if(ok('bad_spirometr')){const I=IMG.bad_spirometr,X=94,Y0=0,d=Math.round(l*48);c.drawImage(I,X,Y0);c.drawImage(I,31,44,17,11,X+31,Y0+56,17,11);c.drawImage(I,31,56,17,11,X+31,Y0+56-d,17,11)}
+   if(ok('bad_spirom')){const I=IMG.bad_spirom,X=94,Y0=0,d=Math.round(l*96)/2;c.drawImage(I,X,Y0,64,100);c.drawImage(I,62,88,34,22,X+31,Y0+56,17,11);c.drawImage(I,62,112,34,22,X+31,Y0+56-d,17,11)}
    if(t>2.2&&!ds.d){ds.d=1;bedDone(o.vc==='niska'?'Pojemność życiowa wyraźnie obniżona: zagraża niewydolność oddechowa, a saturacja spada dopiero późno. Zawiadom oddział intensywnej terapii i powtarzaj pomiar.':'Pojemność życiowa przy łóżku prawidłowa. Przy osłabieniu mięśni pomiar trzeba powtarzać.','Spirometr',o.vc==='niska'?'pojemność życiowa obniżona':'pojemność życiowa prawidłowa')}}},
   ev=>{if(ev==='licz'||ev==='dm'){m=ev;n=0;t=0;SND.play('rustle')}},2);return null}
 /* USG PĘCHERZA po mikcji. pech {zaleg 0|1} */
 function popupUSG(){const z=BED('pech').zaleg;let px=92,py=84,g=0,on=0,t=0,dn=0,scr=null;
- animBox('USG: PĘCHERZ PO ODDANIU MOCZU','Złap głowicę i przyłóż ją do podbrzusza. Przytrzymaj, aż obraz się ustali.','Płyn w USG jest czarny. Pytanie brzmi: ile moczu zostało?',[],200,120,'grab',(c,dt,st)=>{t+=dt;img(c,'exam_usg');
+ animBox('USG: PĘCHERZ PO ODDANIU MOCZU','Złap głowicę i przyłóż ją do podbrzusza. Przytrzymaj, aż obraz się ustali.','Płyn w USG jest czarny. Pytanie brzmi: ile moczu zostało?',[],200,120,'grab',(c,dt,st)=>{t+=dt;wr(c,'bad_gabusg',0,0,200,120);
   /* maska ekranu aparatu: czarne piksele grafiki w obszarze monitora; obraz USG rysujemy tylko na nich */
-  if(!scr)try{const d=c.getImageData(136,20,48,42).data;let n=0;scr=new Uint8Array(48*42);for(let i=0;i<scr.length;i++){scr[i]=d[i*4]<16&&d[i*4+1]<16&&d[i*4+2]<24?1:0;n+=scr[i]}if(n<300)scr=null}catch(e){scr=new Uint8Array(48*42).fill(1)/* gra z dysku (file://): przeglądarka blokuje odczyt pikseli, zostaje sam wycinek */}
+  if(!scr)try{const d=c.getImageData(272,40,96,84).data;let n=0;scr=new Uint8Array(96*84);for(let i=0;i<scr.length;i++){scr[i]=d[i*4]<16&&d[i*4+1]<16&&d[i*4+2]<24?1:0;n+=scr[i]}if(n<1200)scr=null}catch(e){scr=new Uint8Array(96*84).fill(1)/* gra z dysku (file://): przeglądarka blokuje odczyt pikseli, zostaje sam wycinek */}
   const at=Math.hypot(px-34,py-62)<17;on=at&&(g||on>0)?on+dt:0;
-  if(at){const cx=160,cy=42,rx=z?14:5,ry=z?9:3;for(let y=26;y<56;y++)for(let x=140;x<180;x++){if(Math.abs(x-cx)>2+(y-26)*.6)continue;if(scr&&!scr[(y-20)*48+(x-136)])continue;const e=((x-cx)/rx)**2+((y-cy)/ry)**2,h=(x*73+y*151+Math.floor(t*8)*37)%97;pr(c,e<1?BK.ink:e<1.35?BK.gy3:h<30?BK.gy:h<55?BK.dk:h<62?BK.gy2:BK.bg,x,y,1,1)}}else ptxt(c,'brak',154,44,BK.gy2);
-  img(c,'bad_usg',px-13,py-58);
+  if(at){const cx=160,cy=42,rx=z?14:5,ry=z?9:3;c.save();c.setTransform(1,0,0,1,0,0);for(let Y=52;Y<112;Y++)for(let X=280;X<360;X++){const x=X/2,y=Y/2;if(Math.abs(x-cx)>2+(y-26)*.6)continue;if(scr&&!scr[(Y-40)*96+(X-272)])continue;const e=((x-cx)/rx)**2+((y-cy)/ry)**2,h=(X*73+Y*151+Math.floor(t*8)*37)%97;pr(c,e<1?BK.ink:e<1.25?BK.gy3:h<30?BK.gy:h<55?BK.dk:h<62?BK.gy2:BK.bg,X,Y,1,1)}c.restore()}else ptxt(c,'brak',154,44,BK.gy2);
+  wr(c,'bad_usg2',px-13,py-58,64,64);
   if(on>1.4&&!dn){dn=1;bedDone(z?'Po próbie oddania moczu pęcherz nadal duży i pełny: zaleganie ponad 200 ml. Przy bólu krzyża zwiększa to prawdopodobieństwo zespołu ogona końskiego.':'Po oddaniu moczu pęcherz prawie pusty. Samo małe zaleganie nie wyklucza zespołu ogona końskiego.','USG pęcherza',z?'duże zaleganie moczu':'bez istotnego zalegania')}},
-  (ev,st)=>{if(ev==='down'){g=1;px=st.x;py=st.y;SND.play('rustle')}if(ev==='move'&&st.down){px=Math.max(6,Math.min(194,st.x));py=Math.max(24,Math.min(116,st.y))}if(ev==='up')g=0});return null}
+  (ev,st)=>{if(ev==='down'){g=1;px=st.x;py=st.y;SND.play('rustle')}if(ev==='move'&&st.down){px=Math.max(6,Math.min(194,st.x));py=Math.max(24,Math.min(116,st.y))}if(ev==='up')g=0},2);return null}
 /* POŁYKANIE WODY. polyk.typ: null | 'kaszel' (od pierwszego łyku) | 'meczliwy' (dopiero po kilku) */
 function popupWater(){const ty=BED('polyk').typ;if(!coop())return 'Chory nie współpracuje: nie podawaj nic doustnie.';let n=0,t=-1,m='',fin=0;const W='bad_pije_'+kogo();
  animBox('WODA: PRÓBA POŁYKANIA','Chory siedzi prosto. Podawaj po łyku wody i czekaj, czy zakaszle.','Pięć łyków. Kaszel albo „mokry” głos kończy próbę.',[['Podaj łyk','lyk']],120,96,'default',(c,dt)=>{TL(c,120,96,30,40);if(t>=0)t+=dt;
@@ -2625,13 +2629,13 @@ function kObraz(o,title,txt,okf){const T=title.toUpperCase();txt=txt||'';
  else if(o.typ==='eeg'){let t=0;const v=(ch,u)=>o.k==='wolne'?Math.sin(u*2*Math.PI*2.2+ch*.5)*5+Math.sin(u*2*Math.PI*1.3+ch)*3:o.k==='ostre'?Math.sin(u*2*Math.PI*9+ch)*1.2+(q=>ch<1||ch>4?0:q<.07?-10*(1-Math.abs(q-.035)/.035):q<.25?3.5*Math.sin((q-.07)/.18*Math.PI):0)((u*.9)%1):Math.sin(u*2*Math.PI*10+ch*.4)*(1.6+1.6*Math.abs(Math.sin(u*.8+ch*.2)));
   animBox(T,txt||'…','Zapis przesuwa się w lewo. Porównaj szybkość i wysokość fal.',[],320,200,'default',(c,dt)=>{t+=dt;img(c,'scene_eeg');const plot=(x,y,w,h,n,sc,sec)=>{pr(c,BK.ink,x,y,w,h);for(let i=0;i<n;i++){const m=y+(i+.5)*h/n;let py=null;for(let q=0;q<w;q++){const yy=m+v(i,t+q/w*sec)*sc;pr(c,BK.gr,x+q,py===null?yy:Math.min(py,yy),1,py===null?1:Math.max(1,Math.abs(py-yy)));py=yy}}};
    plot(226,45,56,37,4,.3,1.2);pr(c,BK.gy3,2,122,316,76);plot(4,124,312,72,6,.8,3)},()=>{})}
- else if(o.typ==='plyn'){let t=0;animBox(T,txt,'Cztery probówki w kolejności pobrania.',[],160,100,'default',(c,dt)=>{t+=dt;pr(c,BK.bg,0,0,160,100);const y=Math.round(Math.max(0,1-t*3)*100);frame(c,'lab_csf',160,100,o.k==='naklucie'?4:Math.max(0,CSFK.indexOf(o.k)),0,y);for(let i=0;i<4;i++)ptxt(c,String(i+1),40+i*26,99+y,BK.gy3)},()=>{})}
+ else if(o.typ==='plyn'){let t=0;animBox(T,txt,'Cztery probówki w kolejności pobrania.',[],160,100,'default',(c,dt)=>{t+=dt;pr(c,BK.bg,0,0,160,100);const y=Math.round(Math.max(0,1-t*3)*100);if(ok('bad_prob'))c.drawImage(IMG.bad_prob,(o.k==='naklucie'?4:Math.max(0,CSFK.indexOf(o.k)))*320,0,320,200,0,y,160,100);for(let i=0;i<4;i++)ptxt(c,String(i+1),40+i*26,99+y,BK.gy3)},()=>{},2)}
  if(okf)$('mX').onclick=okf;return true}
 /* zbliżenie: co zauważył Kruk. P.zblizenie {n,img,t0,w:[x,y,r],t,daje} */
 function kZbliz(){const Z=K.P.zblizenie;let f=0,t=0;animBox(Z.n.toUpperCase(),Z.t0,'Kruk patrzy tam, gdzie inni nie patrzą. Kliknij szczegół, który coś mówi.',[],160,100,'none',(c,dt,st)=>{t+=dt;img(c,Z.img);
   if(f&&Math.floor(t*3)%2)for(let a=0;a<32;a+=2)pr(c,BK.ye,Z.w[0]+Math.cos(a/32*6.283)*Z.w[2],Z.w[1]+Math.sin(a/32*6.283)*Z.w[2],1,1);
   if(st.x>-50){const x=Math.round(st.x),y=Math.round(st.y);for(let a=0;a<40;a++)pr(c,BK.ink,x+Math.cos(a/40*6.283)*11,y+Math.sin(a/40*6.283)*11,2,2);for(let a=0;a<40;a++)pr(c,BK.gy3,x+Math.cos(a/40*6.283)*10,y+Math.sin(a/40*6.283)*10,1,1);ln2(c,BK.or2,x+8,y+8,x+15,y+15,3)}},
-  (ev,st)=>{if(ev!=='down'||f)return;if(Math.hypot(st.x-Z.w[0],st.y-Z.w[1])>Z.w[2]+4){SND.play('click');$('anT').textContent='Kruk: „To widzę. Ale nic z tego nie wynika.”';return}f=1;SND.play('ok');let g='';if(Z.daje&&kGive(Z.daje))g=` Nowy dowód w skrzynce: „${K.ev[Z.daje].t}”.`;$('anT').textContent=Z.t+g});$('mX').onclick=()=>{closeM();render()}}
+  (ev,st)=>{if(ev!=='down'||f)return;if(Math.hypot(st.x-Z.w[0],st.y-Z.w[1])>Z.w[2]+4){SND.play('click');$('anT').textContent='Kruk: „To widzę. Ale nic z tego nie wynika.”';return}f=1;SND.play('ok');let g='';if(Z.daje&&kGive(Z.daje))g=` Nowy dowód w skrzynce: „${K.ev[Z.daje].t}”.`;$('anT').textContent=Z.t+g},1.6);$('mX').onclick=()=>{closeM();render()}}
 /* pokaz badania w bazie chorób: ten sam mechanizm, wynik typowy dla choroby (choroby.js: przy_lozku) */
 const BADL={pole:['Pole widzenia',()=>popupFields()],opony:['Objawy oponowe',()=>popupNeck()],dwuglowy:['Odruch dwugłowy',()=>popupReflex('bic','P')],skokowy:['Odruch skokowy i klonus',()=>popupReflex('sko','P')],romberg:['Próba Romberga',()=>popupGait(true)],chod:['Chód',()=>popupGait()],rys:['Spirala i zegar',()=>popupDraw()],karty:['Nazywanie z kart',()=>popupCards()],licz:['Liczenie do 50 i spirometr',()=>popupSpiro()],usg:['USG pęcherza',()=>popupUSG()],woda:['Połykanie wody',()=>popupWater()],emg:['EMG'],eeg:['EEG'],skan:['Obraz TK / MR'],plyn:['Płyn mózgowo-rdzeniowy']};
 function kDemo(id,i){const D=CHB[id],b=D.przy_lozku[i],back=()=>{BCTX=null;kBaza(id)};BCTX={demo:id,c:{bed:b.bed||{},exam:{}},gcs:15,st:{flags:{},f:{},t:0},adv(){},done:m=>{const e=$('anT');if(e)e.textContent=m+' '+b.t}};
@@ -2668,7 +2672,7 @@ function popupTemp(lv,txt){let on=0,done=0;const F='bad_twarz_'+kogo(),cv=docume
   const ok_=Math.min(1,on/1.4),h=Math.round((lv===2?.88:lv===1?.62:.42)*ok_*62),X=122;
   pr(c,BK.ink,X+1,4,8,1);pr(c,BK.ink,X,5,10,74);pell(c,BK.ink,X+4.5,84,8,8);pr(c,BK.ice,X+1,5,8,74);pell(c,BK.ice,X+4.5,84,7,7);pr(c,BK.wh,X+1,6,2,72);pr(c,BK.ink,X+4,10,3,66);pell(c,BK.rd2,X+4.5,84,5,5);pell(c,BK.rd,X+4,83,3,3);pr(c,BK.pink,X+2,81,2,2);
   pr(c,BK.rd,X+4,76-h,3,h+4);pr(c,BK.pink,X+4,76-h,1,h+4);for(let i=0;i<=12;i++)pr(c,BK.ink,X+7,12+i*5,i%4?1:2,.5);pr(c,BK.gr,X-3,46,3,1);ptxt(c,'37',X-15,50,BK.gr);
-  const v=st.x>-50;if(ok('bad_dlon'))c.drawImage(IMG.bad_dlon,Math.round((v?st.x:92)-22),Math.round((v?st.y:78)-16));
+  const v=st.x>-50;wr(c,'bad_dlon2',Math.round((v?st.x:92)-22),Math.round((v?st.y:78)-16),64,40);
   if(on>1.4&&!done){done=1;$('anT').textContent=txt}},()=>{},2);return true}
 /* ======================= ETAP 19: INSTRUKCJE ZABIEGÓW JAKO KRÓTKIE WYKŁADY ======================= */
 const OPN={crani:['Kraniotomia i usunięcie krwiaka','prof','Nóż jednobiegunowy na oponie to błąd: przy oponie tylko bipolar. Przy krwiaku nadtwardówkowym opony nie otwieramy, przy podtwardówkowym trzeba. Przed założeniem płata 4 szwy podwieszające albo szczelny szew opony, potem 3 płytki.'],
