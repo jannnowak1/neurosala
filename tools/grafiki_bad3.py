@@ -6,6 +6,7 @@ bad_dno      400x300: 0 prawidłowe, 1 tarcza zastoinowa, 2 zanik; bad_plecy 400
 bad_prob     320x200: 0 przejrzysty, 1 krwisty, 2 ksantochromia, 3 mętny, 4 nakłucie krwawe; bad_gabusg 400x240
 bad_fnscena  384x288; bad_fncialo 160x272: m, k, sm, sk (bez bliższej ręki); bad_fnreka 288x384 jak fn_arm; bad_fnbad 214x62
 close_* 256x160 (zbliżenia Kruka); bad_karty 128x128, 16 kart; bad_kartka 320x280, bad_spirom 128x200, bad_karta2 148x148, bad_usg2 128x128, bad_dlon2 128x80
+bad_olowek, bad_zaslonka, bad_igla, bad_mano, bad_termo, bad_lupa: przedmioty rysowane 1:1
 bad_palec 96x96, bad_palec2 48x48, bad_lod 64x64, bad_latarka 112x112: 0 zgaszona, 1 świeci
 """
 import math
@@ -75,6 +76,28 @@ def probowki():
         m = plyn & (np.abs(X - (84, 136, 186, 238)[k]) < 15); b[m, :3] = np.clip(sz[m][:, None] * np.array(c), 0, 255)
     kl.append(b); OUT['bad_prob'] = arkusz([Image.fromarray(x) for x in kl])
 
+def bez_brzegu(im, prog=16):
+    """Szare tło tylko od krawędzi (siwe włosy zostają), potem okruchy."""
+    a = np.array(im); tlo = np.abs(a[..., :3].astype(int) - (106, 116, 124)).max(2) <= prog; H, W = tlo.shape; st = [(y, x) for y in range(H) for x in range(W) if y in (0, H-1) or x in (0, W-1)]; seen = np.zeros_like(tlo)
+    while st:
+        y, x = st.pop()
+        if 0 <= y < H and 0 <= x < W and tlo[y, x] and not seen[y, x]: seen[y, x] = True; st += [(y+1, x), (y-1, x), (y, x+1), (y, x-1)]
+    a[seen] = 0; return Image.fromarray(a)
+
+def porazenia():
+    """bad_twarz_por: 0-3 z grafiki_bad.py, dalej po 6 na postać (m, k, sm, sk): obwodowe L spoczynek, brwi, oczy, zęby; ośrodkowe L spoczynek, zęby."""
+    st = Image.open(RAW.parents[1].parent / 'assets/bad_twarz_por.png').convert('RGBA'); kl = [st.crop((i * 240, 0, i * 240 + 240, 200)) for i in range(4)]
+    c = lambda n, j: bez_brzegu(o(n).crop((8 + j % 2 * 256, 28 + j // 2 * 256, 248 + j % 2 * 256, 228 + j // 2 * 256)))
+    for q, n, j in (('m', 'p_os1', 0), ('k', 'p_os1', 2), ('sm', 'p_os2', 0), ('sk', 'p_os2', 2)): kl += [c(f'p_{q}', i) for i in range(4)] + [c(n, j), c(n, j + 1)]
+    OUT['bad_twarz_por'] = arkusz(kl)
+
+def narzedzia():
+    s = o('p_narz'); w = lambda *b: bez_szarego(s.crop(b), 11, 12)
+    p = np.array(s.crop((8, 8, 68, 64))); i = p[..., :3].astype(int); Y, X = np.mgrid[:56, :60]
+    p[(np.abs(i - (106, 116, 124)).max(2) <= 11) | ((Y > 36) & (i[..., 0] - i[..., 2] < 32) & ~((X > 12) & (X < 21) & (Y < 52) & (i.sum(2) < 330)))] = 0
+    OUT['bad_olowek'] = bez_szarego(Image.fromarray(p)); OUT['bad_zaslonka'] = w(92, 14, 132, 104); OUT['bad_igla'] = w(150, 4, 172, 112)
+    OUT['bad_mano'], OUT['bad_termo'], OUT['bad_lupa'] = w(188, 6, 232, 194), w(8, 72, 44, 250), w(74, 146, 140, 210)
+
 def main():
     for q in ('m', 'k', 'sm', 'sk'):
         kl = [o(f'n_{q}_{i}') for i in range(7)] + [o(f'n_{q}_0')] + [o(f'b_{q}_{i}') for i in range(7)] + [o(f'n_{q}_0')] + [o(f'l_{q}_2')] + [o(f'r_{q}_{i}') for i in range(5)]
@@ -96,5 +119,6 @@ def main():
     OUT['bad_usg2'] = bez_szarego(z.crop((30, 350, 158, 478))); OUT['bad_dlon2'] = bez_szarego(z.crop((260, 370, 388, 450)))
     k = o('o_kar'); OUT['bad_karty'] = arkusz([k.crop((i % 4 * 128, i // 4 * 128, i % 4 * 128 + 128, i // 4 * 128 + 128)) for i in range(16)])
     k = o('o_prz'); OUT['bad_kartka'] = k.crop((0, 0, 320, 280)); OUT['bad_spirom'] = bez_szarego(k.crop((360, 20, 488, 220))); OUT['bad_karta2'] = k.crop((20, 330, 168, 478))
-    zapisz(OUT, 'tools/grafiki_bad3.py', ('bad_karty', 'bad_kartka', 'bad_spirom', 'bad_karta2', 'close_jar', 'close_shoes', 'bad_dno', 'bad_gabusg', 'bad_oko', 'bad_fnscena', 'bad_latarka', 'bad_prob'))
+    porazenia(); narzedzia()
+    zapisz(OUT, 'tools/grafiki_bad3.py', ('bad_olowek', 'bad_mano', 'bad_termo', 'bad_lupa', 'bad_zaslonka', 'bad_igla', 'bad_karty', 'bad_kartka', 'bad_spirom', 'bad_karta2', 'close_jar', 'close_shoes', 'bad_dno', 'bad_gabusg', 'bad_oko', 'bad_fnscena', 'bad_latarka', 'bad_prob'))
 if __name__ == '__main__': main()

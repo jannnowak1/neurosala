@@ -3004,10 +3004,10 @@
   "bad_twarz_por": {
    "file": "bad_twarz_por.png",
    "size": [
-    960,
-    200
+    1920,
+    800
    ],
-   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
   },
   "bad_chod_m": {
    "file": "bad_chod_m.png",
@@ -3566,6 +3566,54 @@
    "size": [
     148,
     148
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_olowek": {
+   "file": "bad_olowek.png",
+   "size": [
+    60,
+    56
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_zaslonka": {
+   "file": "bad_zaslonka.png",
+   "size": [
+    40,
+    90
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_igla": {
+   "file": "bad_igla.png",
+   "size": [
+    22,
+    108
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_mano": {
+   "file": "bad_mano.png",
+   "size": [
+    44,
+    188
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_termo": {
+   "file": "bad_termo.png",
+   "size": [
+    36,
+    178
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "bad_lupa": {
+   "file": "bad_lupa.png",
+   "size": [
+    66,
+    64
    ],
    "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
   }
