@@ -146,10 +146,13 @@ def main():
             err.append(f'{cid}: brak dobrej opcji leczenia')
         # zalecenie wspomagające (pom): nie decyduje o epilogu, ale ma własną scenę
         lk = P.get('leczenie', [])
-        if not any(x.get('ok', 0) > 0 and not x.get('pom') for x in lk):
+        # (kzm: leczenia przyczynowego nie ma, więc wszystko jest wspomagające)
+        if cid != 'kzm' and not any(x.get('ok', 0) > 0 and not x.get('pom') for x in lk):
             err.append(f'{cid}: brak kluczowej opcji leczenia (wszystkie mają pom)')
         for x in lk:
-            b = x.get('brak') or {}
+            b = x.get('brak') or x.get('skutek') or {}
+            if x.get('maly') and (x.get('ok', 0) >= 0 or x.get('smierc') or not x.get('skutek')):
+                err.append(f'{cid}: leczenie {x["id"]}: maly wymaga ok < 0, sceny „skutek” i braku pola smierc')
             if x.get('pom') and (x.get('ok', 0) <= 0 or not b.get('d')):
                 err.append(f'{cid}: leczenie {x["id"]}: pom wymaga ok > 0 i sceny „brak”')
             if b and not (ROOT / f'assets/{b.get("img")}.png').exists():

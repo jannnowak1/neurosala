@@ -1079,12 +1079,16 @@ window.PRZYPADKI_D = {
    {
     "id": "opio",
     "t": "Większa dawka opioidu",
+    "maly": true,
+    "skutek": {"img": "er_old_f", "d": [["tekst", "Drugi dzień."], ["corka", "Mama jest senna i skołowana. A napady ma dalej."], ["kruk", "Opioid uśpił wszystko oprócz bólu. Odstawiamy i czekamy na operację."]]},
     "ok": -1,
     "wyj": "Zwykłe leki przeciwbólowe i opioidy w tej chorobie nie działają."
    },
    {
     "id": "zab",
     "t": "Usunąć kolejny ząb",
+    "maly": true,
+    "skutek": {"img": "epi_korytarz", "d": [["tekst", "Telefon z gabinetu dentystycznego."], ["dentysta", "Usunąłem, skoro szpital kazał. Był zdrowy, tak jak poprzednie."], ["kruk", "Operację zleciliśmy właściwą, a ząb poszedł na dokładkę. Nie odrośnie. Nasz podpis pod nim też nie zniknie."]]},
     "ok": -1,
     "wyj": "Zęby były zdrowe. Ból pochodzi z nerwu, nie z zęba."
    }
@@ -1995,6 +1999,8 @@ window.PRZYPADKI_D = {
    {
     "id": "abx",
     "t": "Antybiotyk na wszelki wypadek",
+    "maly": true,
+    "skutek": {"img": "er_mid_f", "d": [["tekst", "Drugi dzień."], ["nowicka", "Po co jej antybiotyk? Nie ma zakażenia."], ["kruk", "Na wszelki wypadek. To najbardziej zaraźliwa choroba na tym oddziale. Odstawiamy."]]},
     "ok": -1,
     "wyj": "Nie ma zakażenia bakteryjnego. Antybiotyk niczego tu nie leczy."
    }
@@ -2835,6 +2841,8 @@ window.PRZYPADKI_D = {
    {
     "id": "piry",
     "t": "Pirydostygmina",
+    "pom": true,
+    "brak": {"img": "er_mid_m", "d": [["tekst", "Pierwszy wieczór na oddziale. Kolacja stygnie."], ["zona", "Powieki znowu mu opadły, a zupy nie może przełknąć. Miał dostać coś na te mięśnie."], ["kruk", "Leczymy chorobę, a o człowieku przy kolacji nikt nie pomyślał. Pirydostygmina. Dziś, nie po obchodzie."], ["tekst", "Po leku pan Zawada kończy kolację sam. Stracił jeden wieczór, którego nie musiał stracić."]]},
     "ok": 1,
     "wyj": "Inhibitor cholinoesterazy łagodzi objawy."
    },
@@ -2847,6 +2855,8 @@ window.PRZYPADKI_D = {
    {
     "id": "tymek",
     "t": "Tymektomia: skierować do torakochirurga",
+    "pom": true,
+    "brak": {"img": "epi_korytarz", "d": [["tekst", "Dzień wypisu."], ["nowicka", "W wypisie jest guz w śródpiersiu. Nie ma ani słowa, kto ma go usunąć."], ["kruk", "Znaleźliśmy guz i odłożyliśmy go na półkę. Piękna kolekcja. Proszę dzwonić do torakochirurga, zanim pacjent dojdzie do windy."], ["tekst", "Termin konsultacji trafia do wypisu."]]},
     "ok": 1,
     "wyj": "Przy grasiczaku tymektomia jest wskazana u wszystkich chorych."
    },
@@ -2859,6 +2869,8 @@ window.PRZYPADKI_D = {
    {
     "id": "anty",
     "t": "Antytoksyna botulinowa",
+    "maly": true,
+    "skutek": {"img": "er_mid_m", "d": [["tekst", "Wieczór. Kurier z chłodziarką."], ["nowicka", "Przyjechała antytoksyna. Na jad kiełbasiany, którego tu nie ma."], ["kruk", "Gdzieś ktoś może jej dziś naprawdę potrzebować. Proszę nie podawać i odesłać. Z przeprosinami."]]},
     "ok": -1,
     "wyj": "To nie botulizm: objawy trwają od jesieni, nikt inny nie choruje, źrenice reagują."
    },
@@ -5178,6 +5190,8 @@ window.PRZYPADKI_D = {
    {
     "id": "pies",
     "t": "Odrobaczyć Burka i odrobaczać go regularnie",
+    "pom": true,
+    "brak": {"img": "scene_garden", "d": [["tekst", "Dwa tygodnie później. Ogród pani Zofii."], ["corka", "Burek przyniósł mysz. Położył pod drzwiami, jak zawsze."], ["kruk", "Leczymy panią Zofię, a o psie nikt nie pamiętał. Jaja mogą dalej trafiać do ogrodu. Ten telefon powinienem był wykonać dwa tygodnie temu."], ["weterynarz", "Przyjadę jutro. I wpiszę go na stałe do kalendarza."]]},
     "ok": 1,
     "wyj": "Autorzy opisu zalecają regularne odrobaczanie psów."
    },
@@ -5196,6 +5210,8 @@ window.PRZYPADKI_D = {
    {
     "id": "abx",
     "t": "Antybiotyk jak w bakteryjnym zapaleniu opon",
+    "maly": true,
+    "skutek": {"img": "er_old_f", "d": [["tekst", "Trzeci dzień."], ["lis", "Posiewy jałowe, a antybiotyk dalej leci."], ["kruk", "Bakterii nie ma, a pasożyt antybiotyku nie zauważył. Zauważył go tylko żołądek pani Zofii. Odstawiamy."]]},
     "ok": -1,
     "wyj": "Zapalenie jest jałowe: glukoza prawidłowa, badania mikrobiologiczne ujemne."
    },
@@ -6321,6 +6337,8 @@ window.PRZYPADKI_D = {
    {
     "id": "oddech",
     "t": "Monitorowanie oddechu i pojemności życiowej, OIOM przy pogorszeniu",
+    "pom": true,
+    "brak": {"img": "epi_oiom", "d": [["tekst", "Pierwsza noc po antytoksynie."], ["nowicka", "Nikt nie zlecił pomiarów pojemności życiowej. Zmierzyłam sama. Spada."], ["kruk", "Antytoksyna zatrzymuje truciznę. Nie cofa tego, co trucizna już zrobiła. Proszę mierzyć dalej i dzwonić na OIOM."], ["tekst", "Pan Paweł trafia pod respirator w porę. Tym razem dzięki komuś, kto nie czekał na zlecenie."]]},
     "ok": 1,
     "wyj": "Niewydolność oddechowa jest głównym zagrożeniem i może przyjść nagle."
    },
@@ -8468,6 +8486,8 @@ window.PRZYPADKI_D = {
    {
     "id": "odwyk",
     "t": "Skierowanie na terapię uzależnień",
+    "maly": true,
+    "skutek": {"img": "epi_korytarz", "d": [["tekst", "Tydzień później."], ["matka", "Przyszło wezwanie na terapię uzależnień. On nie pije, panie docencie!"], ["kruk", "Nie pije. My to wiedzieliśmy, a skierowanie i tak wyszło. Odwołuję je i przepraszam syna. Osobiście, nie pismem."]]},
     "ok": -1,
     "wyj": "Alkoholu nie było ani we krwi, ani w wywiadzie. Był tylko w opinii szkoły."
    }
@@ -9217,6 +9237,8 @@ window.PRZYPADKI_D = {
    {
     "id": "udarowy",
     "t": "Oddział udarowy i częsta ocena neurologiczna",
+    "pom": true,
+    "brak": {"img": "er_mid_f", "d": [["tekst", "Pierwsza noc. Zwykła sala na końcu korytarza."], ["maz", "Siedzę i patrzę, czy ona się równo uśmiecha. Nikt inny nie patrzy."], ["kruk", "Robi pan to, co powinien robić oddział udarowy. Nie zleciliśmy go. Żonę przenosimy teraz, a pan idzie spać."], ["tekst", "Na oddziale udarowym ktoś zagląda do niej przez całą noc. Mija spokojnie."]]},
     "ok": 1,
     "wyj": "Ból często wyprzedza udar. Te dni trzeba spędzić tam, gdzie ktoś zauważy pierwszą minutę."
    },
@@ -9994,12 +10016,16 @@ window.PRZYPADKI_D = {
    {
     "id": "magnez",
     "t": "Pozostałe witaminy z grupy B, magnez, nawodnienie i elektrolity",
+    "pom": true,
+    "brak": {"img": "er_mid_m", "d": [["tekst", "Drugi dzień leczenia."], ["nowicka", "Tiamina idzie. Magnezu, elektrolitów ani reszty witamin nikt nie zlecił."], ["kruk", "Bez magnezu tiamina stoi pod drzwiami i puka. Proszę jej otworzyć."], ["tekst", "Kroplówkę uzupełniono. Poprawa przyszła, tylko później, niż mogła."]]},
     "ok": 1,
     "wyj": "Bez magnezu tiamina nie działa jak trzeba."
    },
    {
     "id": "chirurgia",
     "t": "Kontrola u chirurga i tiamina także po wypisie",
+    "pom": true,
+    "brak": {"img": "epi_korytarz", "d": [["tekst", "Dzień wypisu."], ["zona", "Kiedy mamy przyjść? I co z tymi wymiotami? Tu nic nie jest napisane."], ["kruk", "Naprawiliśmy głowę, a żołądek odesłaliśmy do domu bez adresu. Proszę usiąść. Tiamina zostaje, a do chirurga dzwonię przy państwu."], ["chirurg", "Zobaczę go w tym tygodniu."]]},
     "ok": 1,
     "wyj": "Trzeba znaleźć przyczynę wymiotów. Po operacji żołądka tiaminę podaje się jeszcze przez pół roku."
    },
@@ -10858,6 +10884,8 @@ window.PRZYPADKI_D = {
    {
     "id": "rok",
     "t": "Antybiotyk przez rok, dla pewności",
+    "maly": true,
+    "skutek": {"img": "epi_korytarz", "d": [["tekst", "Kontrola po leczeniu."], ["zona", "Mąż ma brać antybiotyk do przyszłego roku? Brzuch go już od niego boli."], ["kruk", "Ktoś chciał mieć pewność. Pewność ma skutki uboczne. Kurs był pełny, kończymy."]]},
     "ok": -1,
     "wyj": "Przedłużanie leczenia nie pomaga, nawet gdy zmęczenie utrzymuje się miesiącami."
    },
@@ -11622,6 +11650,8 @@ window.PRZYPADKI_D = {
    {
     "id": "objawowe",
     "t": "Leczenie podtrzymujące: płyny, gorączka, nadzór oddechu i napadów",
+    "pom": true,
+    "brak": {"img": "er_kzm", "d": [["tekst", "Druga noc. Gorączka rośnie."], ["maz", "Jest rozpalona i od południa nic nie wypiła. Kogo mam wołać?"], ["nowicka", "Płynów ani nadzoru nie ma w zleceniach. Podłączam."], ["kruk", "Na wirusa leku nie ma, więc nikt nie napisał nic. A to, czego nie napisano, było całym leczeniem."]]},
     "ok": 1,
     "wyj": "Na KZM nie ma swoistego leku. Dobra opieka jest całym leczeniem."
    },
@@ -11667,6 +11697,8 @@ window.PRZYPADKI_D = {
    {
     "id": "szczepionka",
     "t": "Podać szczepionkę przeciw KZM, skoro nie była szczepiona",
+    "maly": true,
+    "skutek": {"img": "er_kzm", "d": [["tekst", "Ranek. Pielęgniarka z ampułką."], ["nowicka", "Przyszła szczepionka. Pani Lidia jest już zakażona."], ["kruk", "Parasol po burzy. Elegancki, ale nikogo nie wysuszy. Proszę oddać do apteki."]]},
     "ok": -1,
     "wyj": "Szczepionka zapobiega. Tu zakażenie już trwa."
    },
@@ -12455,6 +12487,8 @@ window.PRZYPADKI_D = {
    {
     "id": "hormony",
     "t": "Odstawić hormony, nawodnić, zbadać skłonność do zakrzepów",
+    "pom": true,
+    "brak": {"img": "er_zyl", "d": [["tekst", "Trzeci dzień. Na szafce leży otwarty listek tabletek."], ["matka", "Bierze je dalej. Nikt nie mówił, żeby przestała."], ["kruk", "Leczymy zakrzep, a obok leży jego współautor. Tabletki odstawiamy dzisiaj. Do tego płyny i badania krzepnięcia."], ["pacjentka", "Zapiszę sobie. Dużymi literami."]]},
     "ok": 1,
     "wyj": "Tabletki, odwodnienie i rodzina: trzy przyczyny naraz. Dwie można usunąć dzisiaj."
    },
@@ -14050,6 +14084,8 @@ window.PRZYPADKI_D = {
    {
     "id": "jedz",
     "t": "Do operacji: częste posiłki, w nocy też, i lek hamujący wydzielanie insuliny (diazoksyd)",
+    "pom": true,
+    "brak": {"img": "er_ins", "d": [["tekst", "Kilka nocy przed operacją. Czwarta rano."], ["nowicka", "Pani Weronika jest mokra od potu i nie wie, gdzie jest. Cukier bardzo niski."], ["kruk", "Zaplanowaliśmy operację i zapomnieliśmy o kolacji. Glukoza teraz. Potem jedzenie, w nocy też, i lek, który przytrzyma insulinę."], ["tekst", "Po glukozie pani Weronika odpowiada całym zdaniem. Od tej nocy przy łóżku stoi kanapka."]]},
     "ok": 1,
     "wyj": "Do czasu zabiegu nie wolno jej głodować. Nocne jedzenie nie było słabością, tylko leczeniem."
    },
@@ -14097,6 +14133,8 @@ window.PRZYPADKI_D = {
    {
     "id": "psych",
     "t": "Psychoterapia napadów czynnościowych",
+    "maly": true,
+    "skutek": {"img": "er_ins", "d": [["tekst", "Po pierwszej sesji."], ["maz", "Terapeuta pytał ją o dzieciństwo, a jej drżały ręce. Zjadła cukierka i przeszło."], ["kruk", "Cukierek postawił trafniejsze rozpoznanie niż nasze skierowanie. Sesje odwołujemy."]]},
     "ok": -1,
     "wyj": "Glukoza spada naprawdę. Rozmowa jej nie podniesie."
    }
@@ -14821,6 +14859,8 @@ window.PRZYPADKI_D = {
    {
     "id": "oslona",
     "t": "Najpierw lek przeciwpadaczkowy i steroid",
+    "pom": true,
+    "brak": {"img": "er_cys", "d": [["tekst", "Pierwszy wieczór leczenia."], ["wspollokatorka", "Znowu miał napad. Krótki, ale miał."], ["nowicka", "Leku przeciwpadaczkowego i steroidu nie ma w zleceniach."], ["kruk", "Zajęliśmy się lokatorem, a dom się trząsł. Najpierw mózg. Pasożyt poczeka kilka dni."]]},
     "ok": 1,
     "wyj": "Leczy się napady i obrzęk. Pasożyt może poczekać kilka dni, mózg nie."
    },
@@ -16415,6 +16455,8 @@ window.PRZYPADKI_D = {
    {
     "id": "wegiel",
     "t": "Węgiel aktywowany",
+    "maly": true,
+    "skutek": {"img": "er_met", "d": [["tekst", "Oddział intensywnej terapii."], ["nowicka", "Podaliśmy węgiel. Metanol nawet go nie zauważył."], ["kruk", "Węgiel nie wiąże alkoholi. Zyskaliśmy czarną pościel. Dalej już tylko odtrutka i dializa."]]},
     "ok": -1,
     "wyj": "Węgiel nie wiąże alkoholi."
    }
@@ -17254,6 +17296,8 @@ window.PRZYPADKI_D = {
    {
     "id": "zab",
     "t": "Usunąć bolące zęby trzonowe",
+    "maly": true,
+    "skutek": {"img": "er_gca", "d": [["tekst", "Tydzień później."], ["pacjentka", "Zęby wyrwali, a żuchwa bolała dalej. Przeszło dopiero po steroidzie."], ["kruk", "Zęby były zdrowe, chora była tętnica. Pani zapłaciła za nasz pośpiech dwoma trzonowcami. Przepraszam."]]},
     "ok": -1,
     "wyj": "Zęby są zdrowe. Boli niedokrwiony mięsień żuchwy."
    }
@@ -18045,6 +18089,8 @@ window.PRZYPADKI_D = {
    {
     "id": "igg",
     "t": "Immunoglobuliny jak w zespole Guillaina-Barrégo",
+    "maly": true,
+    "skutek": {"img": "er_n2o", "d": [["tekst", "Drugi dzień."], ["lis", "Immunoglobuliny zamówione. Na chorobę, której on nie ma."], ["kruk", "Drogie lekarstwo na cudze rozpoznanie. Zwracamy, zanim ktoś je podłączy."]]},
     "ok": -1,
     "wyj": "Tamta choroba biegnie w dni, odbiera odruchy i nie daje objawu Babińskiego."
    }
@@ -18841,6 +18887,8 @@ window.PRZYPADKI_D = {
    {
     "id": "paliat",
     "t": "Opieka paliatywna: leczenie zrywów, spokój, cisza, dom",
+    "pom": true,
+    "brak": {"img": "er_cjd", "d": [["tekst", "Kilka dni później."], ["maz", "W nocy szarpie nią całą. Boi się każdego trzaśnięcia drzwiami."], ["kruk", "Powiedzieliśmy prawdę i wyszliśmy. Przyczyny nie wyleczymy. Zrywy i lęk leczyć umiemy, tylko nikt tego nie zapisał."], ["tekst", "Po lekach pani profesor przesypia noc. Pan Jerzy też."]]},
     "ok": 1,
     "wyj": "Leczenia przyczynowego nie ma. Leczenie objawów jest i zmienia wszystko, co jeszcze zostało."
    },

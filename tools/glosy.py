@@ -53,7 +53,7 @@ def kwestie(obs):
         for sc, s in p.get('sceny', {}).items():
             o += [(c, k, t, sc) for k, t in s.get('d', []) if k != 'tekst']
         for x in p.get('leczenie', []):
-            o += [(c, k, t, 'zly') for k, t in x.get('brak', {}).get('d', []) if k != 'tekst']
+            o += [(c, k, t, 'zly') for k, t in x.get('brak', {}).get('d', []) + x.get('skutek', {}).get('d', []) if k != 'tekst']
     src = (ROOT / 'index.html').read_text(encoding='utf-8')
     o += [('zespol', 'kruk', t, 'przeblysk') for t in re.findall(r"rest\?'(Za mało wiem[^']+)':'(Wszystko już[^']+)'", src)[0]]
     # personel na sali: kwestie stałe; te składane w locie czyta przeglądarka
