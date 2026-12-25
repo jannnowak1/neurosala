@@ -186,6 +186,7 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 ### Gabinet Kruka (od 2026-12-25)
 1. `scene_office` ma 320×120, bez `HDART`. Kruk i rezydenci to sprite'y 64×96 w jednej skali, stopy w klatce na y=90; miejsca na podłodze w `KMIEJ`, cień `cien`, tablica na tle x 107–212, y 13–67.
 2. Nowa postać: styl i proporcje z `char_kruk` (PixelLab `create_image_pro` ze `style_image`), bez dużych głów. Grafiki: `tools/grafiki_gab.py`.
+3. Tak samo zrobieni są anestezjolog i pielęgniarka w okienku ZESPÓŁ na sali (`scene_team` 160×96): `tools/grafiki_tm.py`.
 
 ## Czwarta faza: wiedza (od 2026-12-24)
 
