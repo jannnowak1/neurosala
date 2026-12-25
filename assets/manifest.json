@@ -635,36 +635,36 @@
    "file": "char_nowicka.png",
    "atlas": "char_nowicka.json",
    "size": [
-    48,
-    64
+    64,
+    96
    ],
-   "frames": 5,
+   "frames": 8,
    "fps": 6,
-   "source": "pixellab create_image_pro seed 13002 (kandydat 2) + animate_image seed 13102",
+   "source": "pixellab create_image_pro seed 13202 (styl: char_kruk) + animate_image seed 13212: tools/grafiki_gab.py",
    "notes": "Dr Barbara Nowicka, mówi. Klatka 0 = spoczynek."
   },
   "char_zielinski": {
    "file": "char_zielinski.png",
    "atlas": "char_zielinski.json",
    "size": [
-    48,
-    64
+    64,
+    96
    ],
-   "frames": 5,
+   "frames": 8,
    "fps": 6,
-   "source": "pixellab create_image_pro seed 13003 (kandydat 4) + animate_image seed 13103",
+   "source": "pixellab create_image_pro seed 13203 (styl: char_kruk) + animate_image seed 13213: tools/grafiki_gab.py",
    "notes": "Dr Tomasz Zieliński, mówi niecierpliwie."
   },
   "char_lis": {
    "file": "char_lis.png",
    "atlas": "char_lis.json",
    "size": [
-    48,
-    64
+    64,
+    96
    ],
-   "frames": 5,
+   "frames": 8,
    "fps": 6,
-   "source": "pixellab create_image_pro seed 13004 (kandydat 3) + animate_image seed 13104",
+   "source": "pixellab create_image_pro seed 13204 (styl: char_kruk) + animate_image seed 13214: tools/grafiki_gab.py",
    "notes": "Dr Zuzanna Lis, mówi z uniesioną ręką."
   },
   "scene_home_bath": {
@@ -1045,13 +1045,12 @@
   },
   "scene_office": {
    "file": "scene_office.png",
-   "size": [
-    512,
-    192
-   ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
-   "notes": "Pole tablicy: 124,18 do 196,56."
+   "size": [
+    320,
+    120
+   ],
+   "source": "retrodiffusion rd_pro__default 320x120 (wariant 0): tools/grafiki_gab.py"
   },
   "close_hands": {
    "file": "close_hands.png",

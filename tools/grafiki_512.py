@@ -13,7 +13,7 @@ SCENY = ['epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_
          'epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc',
          'kryzys_oddech','kryzys_telefon',
          'er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m',
-         'scene_er','scene_title','scene_hall','scene_icu','scene_office',
+         'scene_er','scene_title','scene_hall','scene_icu',
          'scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen']
 PORTRETY = {  # port_<id>  ->  plik w art/raw/hd/pal
  'port_ces_pacjent':'p_ces_pacjent','port_ces_brat':'p_ces_brat','port_ces_zona':'p_ces_zona_b',
