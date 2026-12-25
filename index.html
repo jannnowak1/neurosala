@@ -96,10 +96,10 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 
 <style>
 #kruk{max-width:1600px;margin:0 auto;padding:8px clamp(8px,2vw,18px) 40px}
-.kk{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:12px;align-items:start}
+.kk{display:grid;grid-template-columns:minmax(0,1fr) clamp(380px,30vw,516px);gap:12px;align-items:start}
 .kk1{max-width:900px;margin:0 auto}
 .kside{display:flex;flex-direction:column;gap:10px}.kside .panel{margin:0}
-#kcv{width:100%;display:block;image-rendering:pixelated;background:#000}
+#kcv{width:100%;display:block;image-rendering:auto;background:#000}
 .ksay{margin:0;font-size:19px}.ksay b{color:var(--ye)}
 .board{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;background:#9c5a2a;border:4px solid #3b2a1f;padding:8px;min-height:220px}
 .hyp{background:#f2f2e4;color:#14142a;padding:6px;box-shadow:3px 3px 0 #3b2a1f;display:flex;flex-direction:column;gap:5px}
@@ -119,8 +119,8 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .evc.ghost{position:fixed;z-index:99;width:180px;pointer-events:none;opacity:.9;cursor:grabbing}
 .kzes{margin-top:12px}.krez{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
 .rh{border-left:3px solid #58aec4;padding:0 0 4px 8px;margin:6px 0}.rh p{margin:2px 0}.rh.out{border-color:#585878;opacity:.7}.rh.out>b{text-decoration:line-through}
-.rez{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;margin-bottom:8px}
-.rez canvas{width:48px;height:64px;image-rendering:pixelated;background:#0f3c3c;border:2px solid #000}
+.rez{display:grid;grid-template-columns:81px minmax(0,1fr);gap:8px;margin-bottom:8px}
+.rez canvas{width:81px;height:106px;box-sizing:border-box;image-rendering:pixelated;background:#0f3c3c;border:2px solid #000}
 .rez p{margin:2px 0 4px}
 .kinv{display:flex;flex-direction:column;gap:5px}.kinv .btn.done{color:#585878}.kinv .btn .mut{color:#3b3b5a}
 .kbed{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:10px;align-items:start}.kbed canvas{width:100%;image-rendering:pixelated;background:#000}
@@ -135,7 +135,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .topt{display:flex;flex-direction:column;gap:5px;margin:6px 0}.topt .btn{text-align:left;margin:0}.topt .btn.done{color:#14142a;background:#7f9a8c}.topt .btn .ok{color:#0a6a1e;font-size:1.5em;line-height:0}
 .cbtn .mut,.mstep .mut{color:#2e2e4e}.mstep.done .mut{color:#14142a}.kmet .mrow{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.mstep{display:flex;gap:6px;align-items:center;text-align:left;min-height:52px}.mstep img,.mstep canvas,.kcard img,.hmini,.cbtn canvas,.tstep img{image-rendering:pixelated}.mstep.done{border-color:var(--gr)}.pilbox{display:inline-block;width:24px;height:24px;border:2px solid #000}
 .nmap{display:grid;grid-template-columns:300px 1fr;gap:10px;align-items:start}.nmap canvas{width:300px;height:400px;image-rendering:pixelated;cursor:crosshair;border:2px solid #2e3e5e}.nleg{display:flex;flex-direction:column;gap:3px}.nleg .btn{text-align:left;min-height:28px;font-size:15px}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px}.cbtn{display:flex;gap:8px;align-items:center;text-align:left;min-height:56px}.gcont{border-left:6px solid #1d8a3a}.gcont .num{color:var(--gr)}.cbtn canvas{width:64px;height:64px;border:2px solid #000}.mstep canvas{width:32px;height:32px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px}.cbtn{display:flex;gap:8px;align-items:center;text-align:left;min-height:56px}.gcont{border-left:6px solid #1d8a3a}.gcont .num{color:var(--gr)}.cbtn canvas{width:64px;height:64px;border:2px solid #000}.mstep canvas{width:32px;height:32px}.mstep canvas,.cbtn canvas,.nmap canvas{image-rendering:auto}
 .kfil{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px}.kfil .btn{min-height:28px;font-size:14px;padding:0 6px}.kfil .btn.on{background:var(--ye);color:#14142a}.kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px;max-height:52vh;overflow:auto}.kcard{display:flex;gap:6px;align-items:center;text-align:left;background:#fff3b0;color:#14142a;border:2px solid #14142a;box-shadow:3px 3px 0 rgba(0,0,0,.45);padding:4px;font:16px/1.1 var(--vt);cursor:pointer}.kcard .mut{color:#585878}.kcard.off{opacity:.4}.kcard.on{background:#c8f0c8}.kcard:hover:not([disabled]){transform:translate(-1px,-1px);box-shadow:4px 4px 0 rgba(0,0,0,.5)}.hmini{vertical-align:middle;margin-right:4px}
 .evc.glow,.btn.glow{outline:3px solid #ffd800;animation:gl 0.8s steps(2) infinite}@keyframes gl{50%{outline-color:#ff8a20}}.hyp h4 button{all:unset;cursor:pointer;display:block;width:100%}.hyp h4 button:focus-visible{outline:3px solid var(--ye)}.hyp.act{outline:4px solid var(--ye);outline-offset:-1px}
 .evc.hz{outline:3px solid #1d8a3a;animation:hz 1s steps(2) 8}.evc.hp{outline:3px solid #d4141a;animation:hp 1s steps(2) 8}.evc.hn{outline:2px dashed #7a5a2a}@keyframes hz{50%{outline-color:#8af0a0;background:#d0f8d0}}@keyframes hp{50%{outline-color:#ffb0a0;background:#ffd8d0}}
@@ -185,8 +185,8 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .scene{width:min(100%,calc((100vh - 250px)*1.6));min-width:min(100%,560px);display:block;margin:0 auto 8px}
 .grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:5px}
 .grid2 .btn{font-size:14px}
-.mentor{display:grid;grid-template-columns:68px minmax(0,1fr);gap:10px}
-.mentor canvas{width:68px;height:68px;background:#2a4a8a;border:2px solid #000}
+.mentor{display:grid;grid-template-columns:100px minmax(0,1fr);gap:10px}
+.mentor canvas{width:100px;height:100px;box-sizing:border-box;image-rendering:auto;background:#2a4a8a;border:2px solid #000}
 .mentor p{margin:0}
 .mentor b{font:700 15px var(--px);color:var(--cy)}
 .lecbtn{width:100%;text-align:center;margin-top:10px;background:var(--ye)}
@@ -320,7 +320,7 @@ function snap(ctx,w,h){let im;try{im=ctx.getImageData(0,0,w,h)}catch(e){return}c
   const q=ART[p];d[i]=q[0];d[i+1]=q[1];d[i+2]=q[2];d[i+3]=255}ctx.putImageData(im,0,0)}
 const IMG={};let artLeft=0;
 const ARTN=['scene_team','kl_przekroj','kl_krwiak','kl_kosc','kl_opona','kl_skrzep','shu_mozg','shu_cialo','shu_brzuch','shu_zastawka','spi_rtg','spi_plecy','spi_luk','spi_tlo','spi_worek','spi_dysk','tss_nos','tss_zatoka','tss_siodlo','tss_guz','tss_plytka','mvd_kosc','mvd_kat','mvd_plytka','mvd_teflon','lar_kosc','lar_kora','lar_ognisko','lar_szalka','lar_opona','ico_naczyniowe','ico_guz','ico_zapalenie','ico_toksyna','ico_autoimmun','ico_ucisk','ico_plyn','ico_natychmiast','ico_dzis','ico_planowo','map_body','scene_title','port_ces_pacjent','port_ces_brat','port_ces_zona','port_tn_pacjentka','port_tn_corka','port_tn_dentysta','port_co_maz','port_co_corka','port_co_sasiad','port_mg_pacjent','port_mg_zona','port_mg_kierownik','port_nph_corka','port_nph_zona','port_nph_siostra','port_pit_pacjent','port_pit_zona','port_pit_kierowniczka','port_tc_pacjentka','port_tc_corka','port_tc_weterynarz','port_tc_neurolog','scene_er','scene_hall','scene_or','scene_icu','scene_lecture','scene_lightbox','or_skin','or_skin_hair','or_pas','or_tex_bone','or_tex_muscle','or_dura','or_flap','or_burrhole','or_burrhole_blood','or_plate','or_raney','or_staple','or_tack','or_clots',
- 'anim_mma_bleed','char_mentor','lek_prof','char_nurse','char_anesthetist','lek_rad','lek_vas','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath',
+ 'anim_mma_bleed','char_mentor','lek_prof','char_nurse','char_anesthetist','lek_rad','lek_vas','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_nowicka','char_zielinski','char_lis','scene_home_bath',
  'face_front_exam','anim_face_commands','body_sensory_map','gait_floor_top','anim_gait_normal','anim_gait_ataxic','anim_gait_shuffle','romberg_stand','anim_drink','anim_choke','exam_spiro','icon_finger','icon_pencil','icon_usprobe','icon_ice','scene_kitchen','scene_garage','scene_garden','scene_emg','scene_mri','scene_eeg','scene_office','scene_coffee','kruk_kawa','kruk_zbliz','exam_chest','or_mvd','or_tss','close_hands','close_nails','close_shoes','scan_ct_thymoma','scan_mr_pituitary','scan_mr_brain','scan_ax_normal','scan_ax_hydro','scan_ax_asym','scan_mr_tc','scan_mr_tn','scan_mr_lumbar',
  /* etap 18 */ 'scan_usg_jajnik','scene_cellar','scene_dorm','scene_kitchen_co','close_jar','port_bot_pacjent','port_bot_zona','port_bot_tesciowa','port_bot_realizator','port_nmdar_pacjentka','port_nmdar_matka','port_nmdar_kinga','port_nmdar_psychiatra','port_co_pac','port_nph_pac','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_bot','epi_nmdar','epi_noc','epi_korytarz','epi_puste','epi_okno','epi_oiom','epi_schody','kryzys_oddech','kryzys_telefon','epi_szy','epi_wer','epi_wil','er_young_m','port_szy_masazysta','port_szy_maz','port_szy_pacjentka','port_wer_chirurg','port_wer_pacjent','port_wer_zona','port_wil_majster','port_wil_matka','port_wil_pacjent','scan_mr_wernicke','scan_angio_szyja','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','port_bor_lesniczy','port_bor_pacjent','port_bor_zona','port_cys_koordynator','port_cys_pacjent','port_cys_wspollokatorka','port_ins_dyspozytor','port_ins_maz','port_ins_pacjentka','port_kil_inspicjent','port_kil_pacjent','port_kil_zona','port_kzm_maz','port_kzm_pacjentka','port_kzm_sasiadka','port_oph_herpetolog','port_oph_pacjentka','port_oph_wnuk','port_zyl_matka','port_zyl_pacjentka','port_zyl_trener','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl','scan_tk_zatoka','scan_mrv','scan_mr_zanik','scan_mr_cys','scan_tk_cys','scan_mr_czolo','scan_eus_trzustka',
  /* badania przy łóżku */ 'bad_twarz_m','bad_twarz_k','bad_twarz_sm','bad_twarz_sk','bad_twarz_por','bad_chod_m','bad_chod_k','bad_chod_sm','bad_chod_sk','bad_chod_szur','bad_chod_pol','bad_romb_m','bad_romb_k','bad_romb_sm','bad_romb_sk','bad_pije_m','bad_spiro_m','bad_cialo_m','bad_pije_sm','bad_spiro_sm','bad_cialo_sm','bad_klatka_m','bad_pije_k','bad_spiro_k','bad_cialo_k','bad_pije_sk','bad_spiro_sk','bad_cialo_sk','bad_klatka_k','bad_tlo','bad_tlo1','bad_podl','bad_steto','bad_wacik',
@@ -329,7 +329,7 @@ const ARTN=['scene_team','kl_przekroj','kl_krwiak','kl_kosc','kl_opona','kl_skrz
 const ICON={graft:'graft',klej:'glue',endo:'endoscope',teflon:'teflon',kleszcz:'rongeur',zastaw:'shunt_valve',tunel:'tunneler',dren:'drain',marker:'marker',skalpel:'scalpel',raney:'raney',haki:'retractor',perf:'perforator',krani:'craniotome',elew:'elevator',ssak:'suction',irr:'irrigation',bip:'bipolar',mono:'monopolar',nici:'suture',plyt:'plates',zszyw:'stapler',glos:'voice',reka:'hand',latarka:'penlight',mlotek:'hammer',steto:'stethoscope',palec:'finger',lod:'ice',igla:'pin_fork',wziernik:'ophthalmoscope',lampa:'slitlamp',punkcja:'lp_needle',rys:'pencil',karty:'cards',spiro:'spirometer',usg:'usprobe',woda:'water'};
 const ok=n=>IMG[n]&&IMG[n].complete&&IMG[n].naturalWidth>0;
 function loadArt(){ARTN.forEach(n=>{if(IMG[n])return;const im=new Image();artLeft++;im.onload=im.onerror=()=>{if(--artLeft===0)artReady()};im.src='assets/'+n+'.png';IMG[n]=im})}
-const HDART=new Set(['scene_mri','scene_eeg','scene_emg','scene_lightbox','scene_coffee','close_hands','close_nails','close_jar','close_shoes','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot','epi_szy','epi_wer','epi_wil','er_young_m','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
+const HDART=new Set(['scene_office','scene_mri','scene_eeg','scene_emg','scene_lightbox','scene_coffee','close_hands','close_nails','close_jar','close_shoes','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot','epi_szy','epi_wer','epi_wil','er_young_m','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
 const hdS=n=>n&&HDART.has(n)&&ok(n)?1.6:1;
 const img=(c,n,x=0,y=0)=>{if(!ok(n))return;const I=IMG[n];if(HDART.has(n))c.drawImage(I,Math.round(x),Math.round(y),Math.round(I.naturalWidth/1.6),Math.round(I.naturalHeight/1.6));else c.drawImage(I,Math.round(x),Math.round(y))};
 /* wycinki pacjenta w grafikach 512x320 (piksele grafiki): g głowa, n nogi, z źrenica */
@@ -1984,15 +1984,20 @@ const COS=[['naczyniowe','Naczyniowe','krwawienie, zator','#e02020'],['guz','Guz
 const PIL=[['natychmiast','Natychmiast','minuty i godziny','#e02020'],['dzis','Dziś','w ciągu doby','#ffd800'],['planowo','Planowo','dni i tygodnie','#3cff5a']];
 function ln2(c,col,x0,y0,x1,y1,w=1){const n=Math.max(Math.abs(x1-x0),Math.abs(y1-y0));for(let i=0;i<=n;i++){const t=n?i/n:0;c.fillStyle=col;c.fillRect(Math.round(x0+(x1-x0)*t-(w-1)/2),Math.round(y0+(y1-y0)*t-(w-1)/2),w,w)}}
 /* schemat układu nerwowego 120×160; mask: kolory stref do trafiania kliknięciem */
-function drawNeuro(c,o={}){const M=o.mask,F=(id,col)=>M?`rgb(${(NREG.findIndex(r=>r[0]===id)+1)*20},0,0)`:o.lit&&[].concat(o.lit).includes(id)?(o.ok?'#3cff5a':'#ffd800'):o.hov===id?'#f2f2e4':o.dim?'#4a4a6a':col,W=M?5:1;
- c.imageSmoothingEnabled=false;pr(c,M?'#000':'#0e1626',0,0,120,160);
- const b=F('uklad','#2e2e4e'),art=!M&&!o.dim&&ok('map_body');if(art){pell(c,'#2a7a92',60,24,23,22);if(b!=='#2e2e4e'){c.globalAlpha=.55}}pell(c,b,60,24,22,21);pr(c,b,53,42,14,8);if(art)c.globalAlpha=1;if(art){img(c,'map_body');if(b!=='#2e2e4e'){const q=document.createElement('canvas');q.width=120;q.height=160;const d=q.getContext('2d');img(d,'map_body');d.globalCompositeOperation='source-atop';d.fillStyle=b;d.fillRect(0,0,120,160);c.globalAlpha=.6;c.drawImage(q,0,0)}}else{pr(c,b,36,48,48,62);pr(c,b,22,50,13,52);pr(c,b,85,50,13,52);pr(c,b,40,108,18,50);pr(c,b,62,108,18,50)}c.globalAlpha=1;
- if(!M){if(!art)pr(c,'#585878',36,48,48,1);pell(c,'#f2f2e4',52,33,2,1);pell(c,'#f2f2e4',68,33,2,1)}
- const z=F('zlacze','#a83030');pell(c,z,32,76,M?6:4,M?12:10);pell(c,z,88,76,M?6:4,M?12:10);pell(c,z,49,132,M?6:4,M?14:11);pell(c,z,71,132,M?6:4,M?14:11);
+const PR0=pr,PE0=pell,LN0=ln2;
+function drawNeuro(c,o={}){const k=o.k||1,pr=(c,q,x,y,w,h)=>PR0(c,q,x*k,y*k,w*k,h*k),pell=(c,q,x,y,a,b)=>PE0(c,q,x*k,y*k,a*k,b*k),ln2=(c,q,x,y,X,Y,w=1)=>LN0(c,q,x*k,y*k,X*k,Y*k,w*k),M=o.mask,F=(id,col)=>o.only?(o.only===id?o.kol:'rgba(0,0,0,0)'):M?`rgb(${(NREG.findIndex(r=>r[0]===id)+1)*20},0,0)`:o.lit&&[].concat(o.lit).includes(id)?(o.ok?'#3cff5a':'#ffd800'):o.hov===id?'#f2f2e4':o.dim?'#4a4a6a':col,W=M?5:1;
+ c.imageSmoothingEnabled=false;
+ /* malowana sylwetka 240x320; wybraną okolicę barwi mieszanie kolorów (bez odczytu pikseli, więc działa też z dysku) */
+ if(!M&&!o.dim&&!o.only&&ok('map_body')){c.drawImage(IMG.map_body,0,0,120*k,160*k);const hl=(id,kol)=>{const q=document.createElement('canvas');q.width=120*k;q.height=160*k;const d=q.getContext('2d');if(id==='uklad'){d.drawImage(IMG.map_body,0,0,q.width,q.height);d.globalCompositeOperation='multiply';d.fillStyle=kol;d.fillRect(0,0,q.width,q.height)}else drawNeuro(d,{k,only:id,kol});c.save();if(id==='uklad'){c.globalCompositeOperation='color-dodge';c.drawImage(q,0,0)}else if(['rdzen','ogon','nerwy','obwod','przysadka'].includes(id)){c.globalAlpha=.85;c.drawImage(q,0,0)}else{c.globalCompositeOperation='color';c.drawImage(q,0,0);c.globalCompositeOperation='overlay';c.globalAlpha=.75;c.drawImage(q,0,0)}c.restore()};
+  if(o.hov)hl(o.hov,['rdzen','ogon'].includes(o.hov)?'#40e0ff':'#f2f2e4');[].concat(o.lit||[]).forEach(id=>hl(id,o.ok?'#3cff5a':'#ffd800'));return}
+ if(!o.only)pr(c,M?'#000':'#0e1626',0,0,120,160);
+ const b=F('uklad','#2e2e4e');pell(c,b,60,24,22,21);pr(c,b,53,42,14,8);pr(c,b,36,48,48,62);pr(c,b,22,50,13,52);pr(c,b,85,50,13,52);pr(c,b,40,108,18,50);pr(c,b,62,108,18,50);
+ if(!M&&!o.only){pr(c,'#585878',36,48,48,1);pell(c,'#f2f2e4',52,33,2,1);pell(c,'#f2f2e4',68,33,2,1)}
+ const z=F('zlacze','#a83030');if(o.only){pell(c,z,33,77,3,10);pell(c,z,87,77,3,10)}else{pell(c,z,32,76,M?6:4,M?12:10);pell(c,z,88,76,M?6:4,M?12:10)};pell(c,z,49,132,M?6:4,M?14:11);pell(c,z,71,132,M?6:4,M?14:11);
  const ob=F('obwod','#d8b030');ln2(c,ob,40,52,30,100,W);ln2(c,ob,80,52,90,100,W);ln2(c,ob,54,112,48,156,W);ln2(c,ob,66,112,72,156,W);
  const og=F('ogon','#f4cc8c');[[52,114],[57,116],[63,116],[68,114]].forEach(([x,y])=>ln2(c,og,60,98,x,y,M?4:1));
  pr(c,F('rdzen','#f2f2e4'),M?57:59,48,M?7:3,50);
- const m=F('mozg','#c88a8a');pell(c,m,60,17,17,11);if(!M&&!o.dim){ln2(c,'#a86a72',48,14,56,10);ln2(c,'#a86a72',64,12,72,17);ln2(c,'#a86a72',50,21,58,19);pr(c,'#a86a72',60,7,1,20)}
+ const m=F('mozg','#c88a8a');pell(c,m,60,17,17,11);if(!M&&!o.dim&&!o.only){ln2(c,'#a86a72',48,14,56,10);ln2(c,'#a86a72',64,12,72,17);ln2(c,'#a86a72',50,21,58,19);pr(c,'#a86a72',60,7,1,20)}
  pell(c,F('komory','#40e0ff'),60,17,M?8:6,M?4:3);
  pr(c,F('pien','#b07076'),M?55:57,34,M?10:6,14);pell(c,F('pien','#b07076'),68,40,M?7:6,M?5:4);
  pell(c,F('przysadka','#e080b0'),60,31,M?4:2,M?3:2);
@@ -2000,7 +2005,7 @@ function drawNeuro(c,o={}){const M=o.mask,F=(id,col)=>M?`rgb(${(NREG.findIndex(r
 const NIMG={};function neuroImg(r,ok){const k=r+(ok?'1':'');if(NIMG[k])return NIMG[k];const cv=document.createElement('canvas');cv.width=120;cv.height=160;drawNeuro(cv.getContext('2d'),{lit:r,dim:true,ok});return NIMG[k]=cv.toDataURL()}
 let NMASK=null;function neuroHit(x,y){if(!NMASK){const cv=document.createElement('canvas');cv.width=120;cv.height=160;const c=cv.getContext('2d');drawNeuro(c,{mask:true});NMASK=c.getImageData(0,0,120,160).data}
  const i=(Math.floor(y)*120+Math.floor(x))*4,r=NMASK[i];if(!r)return null;return (NREG[Math.round(r/20)-1]||[])[0]||null}
-function coIcon(c,id){if(ok('ico_'+id)){c.canvas.width=c.canvas.height=32;c.imageSmoothingEnabled=false;pr(c,'#0e1626',0,0,32,32);img(c,'ico_'+id);return}pr(c,'#0e1626',0,0,24,24);const C=(COS.find(x=>x[0]===id)||[])[3]||'#fff';
+function coIcon(c,id){if(ok('ico_'+id)){c.canvas.width=c.canvas.height=64;pr(c,'#0e1626',0,0,64,64);c.drawImage(IMG['ico_'+id],0,0);return}pr(c,'#0e1626',0,0,24,24);const C=(COS.find(x=>x[0]===id)||[])[3]||'#fff';
  if(id==='naczyniowe'){pell(c,'#000',12,15,7,7);pell(c,C,12,15,6,6);for(let i=0;i<7;i++)pr(c,C,12-Math.floor(i/2),3+i,1+i,1)}
  else if(id==='guz'){pell(c,'#000',12,12,9,8);pell(c,C,12,12,8,7);pell(c,'#d0a0e0',9,9,2,2)}
  else if(id==='zapalenie'){for(let i=0;i<16;i++)pr(c,i<8?'#ffd800':C,12-Math.floor(i/2),4+i,1+i,1);pr(c,'#ffd800',10,14,4,6)}
@@ -2023,12 +2028,12 @@ function kLok(k,msg){const P=K.P,L=K.lok||{},na=K.diff==='nauka'||kLv()===1,hint
  const Q={gdzie:'Zanim zgadniesz chorobę, powiedz mi, GDZIE to jest. Jedno miejsce, które tłumaczy wszystkie objawy.',co:'Wiesz gdzie. Teraz: jaki proces? Co tam się dzieje?',pilne:'I ostatnie: ile mamy czasu?'}[k];
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>METODA KRUKA: ${({gdzie:'1. GDZIE?',co:'2. CO?',pilne:'3. JAK PILNE?'})[k]}</span><span>${kCzas()}</span></div><div class="pb">
  <p class="ksay"><b>Kruk:</b> ${Q}</p>${hint&&!L[k]?`<p class="mut">Wskazówka: ${P.lok.wsk[k]}</p>`:''}
- ${k==='gdzie'?`<div class="nmap"><canvas id="nmap" width="120" height="160" aria-label="Mapa układu nerwowego: kliknij miejsce uszkodzenia"></canvas><div><p id="nlab" class="lbl">najedź na mapę</p><div class="nleg">${NREG.map(r=>`<button class="btn" data-nreg="${r[0]}">${r[1]}</button>`).join('')}</div></div></div>`
+ ${k==='gdzie'?`<div class="nmap"><canvas id="nmap" width="240" height="320" aria-label="Mapa układu nerwowego: kliknij miejsce uszkodzenia"></canvas><div><p id="nlab" class="lbl">najedź na mapę</p><div class="nleg">${NREG.map(r=>`<button class="btn" data-nreg="${r[0]}">${r[1]}</button>`).join('')}</div></div></div>`
   :`<div class="cgrid">${(k==='co'?COS:PIL).map(x=>`<button class="btn cbtn" data-kans="${x[0]}" style="border-left:6px solid ${x[3]}"><canvas data-coi="${x[0]}" width="24" height="24"></canvas><span><b>${x[1]}</b><br><span class="mut">${x[2]}</span></span></button>`).join('')}</div>`}
  <p id="kLokR" aria-live="polite">${msg||''}</p><div class="row">${L[k]&&k!=='pilne'?`<button class="btn pri" data-klok="${k==='gdzie'?'co':'pilne'}">Dalej: ${k==='gdzie'?'CO?':'JAK PILNE?'}</button>`:''}<button class="btn${L[k]&&k==='pilne'?' pri':''}" id="kLX">Wróć do gabinetu</button></div></div>`;openM();
  document.querySelectorAll('#mbox canvas[data-coi]').forEach(cv=>coIcon(cv.getContext('2d'),cv.dataset.coi));
  const ans=v=>{if(L[k])return;kStop(.25,()=>kLok(k,kLokRes(k,v)))};
- if(k==='gdzie'){const cv=$('nmap'),c=cv.getContext('2d');let hov=null;const draw=()=>drawNeuro(c,{lit:L.gdzie,ok:!!L.gdzie,hov}),pt=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width*120,(e.clientY-r.top)/r.height*160]};draw();
+ if(k==='gdzie'){const cv=$('nmap'),c=cv.getContext('2d');let hov=null;const draw=()=>drawNeuro(c,{k:2,lit:L.gdzie,ok:!!L.gdzie,hov}),pt=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width*120,(e.clientY-r.top)/r.height*160]};draw();
   cv.onpointermove=e=>{const h=neuroHit(...pt(e));if(h!==hov){hov=h;draw();$('nlab').textContent=h?NREGN[h]:'najedź na mapę'}};
   cv.onpointerdown=e=>{const h=neuroHit(...pt(e));if(h)ans(h)};
   document.querySelectorAll('[data-nreg]').forEach(b=>{b.onclick=()=>ans(b.dataset.nreg);b.onmouseenter=()=>{hov=b.dataset.nreg;draw()}})}
@@ -2787,7 +2792,7 @@ function lecList(){const cur=s&&screen==='game'?lecFor():null;$('mbox').classNam
 
 /* ======================= WIDOKI WSPÓLNE ======================= */
 let mentorSaid='',staffSaid='',talkT=0,hallT=0,teamT=0;
-function drawMentor(cv,f=0){if(!cv)return;if(!ok('char_mentor')){sprite(cv,'zar');return}if(cv.width!==64){cv.width=64;cv.height=64}const c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.clearRect(0,0,64,64);frame(c,'char_mentor',64,64,f,0,0)}
+function drawMentor(cv,f=0){if(!cv)return;if(!ok('char_mentor')){sprite(cv,'zar');return}if(cv.width!==128){cv.width=128;cv.height=128}const c=cv.getContext('2d');c.clearRect(0,0,128,128);frame(c,'char_mentor',128,128,f,0,0)}
 function mentorCard(){const inf=x=>x>=99?'∞':x,auto=D().auto;const ht=nextHint().t;const t=auto&&ht?ht:s.mentor;
  setTimeout(()=>{drawMentor($('mspr'));if(t!==mentorSaid){mentorSaid=t;talkT=performance.now()+1800}if(s.mentor!==staffSaid){staffSaid=s.mentor;const m=/^(Anestezjolog|Pielęgniarka): „([^”]+)”/.exec(s.mentor||'');if(m)VOICE.say(m[2],m[1]==='Anestezjolog'?'anest':'nurse')}},0);
  const html=`<div class="panel"><div class="pb"><div class="mentor"><canvas id="mspr"></canvas><div><b>dr Halina Zaręba</b> <span class="mut">· ${D().n} · błędy ${s.mistakes} · powikłania ${Math.round(s.harm)} · wykłady ${s.lectures}</span><p>${t}</p>${auto&&s.mentor&&s.mentor!==t?`<p class="mut" style="margin-top:4px">${s.mentor}</p>`:''}</div></div>
@@ -2857,7 +2862,7 @@ function kCheckOlsn(){if(K.olsn||!K.pins[K.dz])return;const H=K.hyps.find(x=>x.i
  if(good.length>=3){K.olsn=true;kOlsnScene(good)}}
 /* olśnienie: Kruk urywa w pół zdania i odwraca się do tablicy; punkty dostaje gracz */
 function kOlsnScene(good){let t=0;const lines=good.slice(0,3).map(e=>'• '+K.ev[e].t);
- animBox('OLŚNIENIE',`Kruk: „…i dlatego trzeba będzie zlecić jeszcze— Chwileczkę.” Odwraca się do tablicy i długo patrzy na kolumnę „${hypName(K.dz)}”. To ty to połączyłeś:<br>${lines.join('<br>')}`,'Punkty za olśnienie należą do ciebie, nie do Kruka.',[['Dalej','go']],320,120,'default',(c,dt)=>{t+=dt;kScene(c,{turn:1,tyl:t<=1.1,flash:t>1.1&&t<1.7})},ev=>{if(ev==='go'){closeM();render()}});SND.play('pick')}
+ animBox('OLŚNIENIE',`Kruk: „…i dlatego trzeba będzie zlecić jeszcze— Chwileczkę.” Odwraca się do tablicy i długo patrzy na kolumnę „${hypName(K.dz)}”. To ty to połączyłeś:<br>${lines.join('<br>')}`,'Punkty za olśnienie należą do ciebie, nie do Kruka.',[['Dalej','go']],320,120,'default',(c,dt)=>{t+=dt;kScene(c,{turn:1,tyl:t<=1.1,flash:t>1.1&&t<1.7})},ev=>{if(ev==='go'){closeM();render()}},1.6);SND.play('pick')}
 /* zespół: hipotezy do porównania (3–5 na przypadek) dochodzą etapami: na starcie po jednej od każdego, potem po zebraniu dowodów
    i po wynikach (pole `odprawa` przypadku: kto, h, t, spr, etap albo wym). W ćwiczeniu lista powstaje z `mylona_z`. */
 function kTeamAll(){if(K.P&&K.P.odprawa)return K.P.odprawa;if(!K.roz){const sh=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),l=[K.dz,...sh(CHB[K.dz].mylona_z.filter(h=>CHB[h])).slice(0,4)];
@@ -2879,7 +2884,7 @@ const kEncBtn=h=>`<button class="btn" data-encn="${hypName(h)}">W encyklopedii</
 function kTeamHtml(){const T=kTeam(),n=kWait().length,news=kNews(),spr=K.diff==='nauka'||K.briefs>0,left=T.filter(x=>!kOut(x)&&!K.hyps.some(h=>h.id===x.h));
  const bar=`<div class="row" style="flex-wrap:wrap;margin:0"><button class="btn pri${news?' glow':''}" id="kBrief">${n?`★ ODPRAWA: ${n===1?'nowa hipoteza':'nowe hipotezy ('+n+')'}`:news?'★ ODPRAWA: ktoś zmienia zdanie':'Odprawa: sprawdźcie tablicę (1 h)'}</button><button class="btn" id="kZop" aria-expanded="${!!K.zopen}">${K.zopen?'Schowaj uzasadnienia':'Pokaż uzasadnienia'}</button></div>`;
  if(!K.zopen)return bar+`<p class="mut" style="margin:6px 0 0">${news?'Zespół ma coś nowego. To nic nie kosztuje.':`Hipotezy zespołu wiszą na tablicy${left.length?`; ${left.length} czeka w uzasadnieniach`:''}. Nowe pojawią się, gdy zbierzesz dowody i wyniki.`}</p>`;
- return bar+'<div class="krez" style="margin-top:10px">'+Object.keys(REZ).map(w=>{const l=T.filter(x=>x.kto===w);return `<div class="rez"><canvas data-rspr="${w}" width="48" height="64"></canvas><div><b style="color:${REZ[w].col}">${REZ[w].n}</b> <span class="mut">${REZ[w].r}</span>${l.map(x=>{const on=K.hyps.some(h=>h.id===x.h),out=kOut(x);
+ return bar+'<div class="krez" style="margin-top:10px">'+Object.keys(REZ).map(w=>{const l=T.filter(x=>x.kto===w);return `<div class="rez"><canvas data-rspr="${w}" width="77" height="102"></canvas><div><b style="color:${REZ[w].col}">${REZ[w].n}</b> <span class="mut">${REZ[w].r}</span>${l.map(x=>{const on=K.hyps.some(h=>h.id===x.h),out=kOut(x);
    const t=x.t||(x.za.length?'Pasuje: '+x.za.slice(0,2).map(e=>K.ev[e].t.toLowerCase()).join(' i ')+'.':'Bywa mylona z tym, co widzimy. Warto mieć ją do porównania.');
    return `<div class="rh${out?' out':''}">${x.nowa&&!out?'<span class="ok">★ NOWE </span>':''}<b>${hypName(x.h)}</b><p>${out?`Wycofuję się. Przeciw: „${K.ev[x.pr[0]].t}”.`:t}</p>${!out&&spr&&x.spr?`<p class="mut">Jak sprawdzić: ${x.spr}</p>`:''}${on?'<span class="mut">✓ na tablicy</span> ':out?'':`<button class="btn" data-kprop="${x.h}">Powieś na tablicy</button> `}${kEncBtn(x.h)}</div>`}).join('')||'<p class="mut">Na razie słucha.</p>'}</div></div>`}).join('')+'</div>'
   +(left.length>1?`<button class="btn pri" id="kAllH">Powieś wszystkie do porównania (${left.length})</button>`:'')+`<p class="mut" style="margin:6px 0 0">Świecąca ODPRAWA jest darmowa: zespół dowiesza nowe hipotezy i wycofuje obalone. Gdy nie ma nic nowego, odprawa trwa godzinę: zespół wskazuje źle przypięty dowód i mówi, jak sprawdzić hipotezy (pierwsza taka bez straty punktów).</p>`}
@@ -2916,15 +2921,17 @@ function kFinal(id){if(K.done)return;const ok_=id===K.dz,bad=kBad();let pts=0;
 /* scena gabinetu: tablica odzwierciedla stan, Kruk z termosem, szachownica, rezydenci na odprawie */
 /* cień pod stopami: x to środek, y to linia stóp */
 const cien=(c,x,y,r=17)=>{c.fillStyle='rgba(8,8,24,.45)';[[-2,.8],[-1,1],[0,1.08],[1,1],[2,.7]].forEach(([d,k])=>{const w=Math.round(r*k);c.fillRect(Math.round(x-w+d+2),y+d,w*2,1)})};
-/* tablica na tle: x 107-212, y 13-67; wszyscy stoją na podłodze (stopy w klatce na y=90) */
+/* tablica na tle: x 107-212, y 13-67; wszyscy stoją na podłodze (układ 320x120) */
 const KMIEJ={nowicka:[187,113],zielinski:[215,109],lis:[243,114]};
 function kScene(c,o={}){pr(c,'#0f3c3c',0,0,320,120);bgi(c,'scene_office');
  if(o.flash){c.save();c.globalCompositeOperation='lighter';c.fillStyle='rgba(255,190,40,.38)';c.fillRect(107,13,106,55);c.restore();c.strokeStyle='#ffd800';c.lineWidth=2;c.strokeRect(106,12,108,57)}
  const hs=K?K.hyps:[];hs.slice(0,5).forEach((h,i)=>{const x=110+i*12;pr(c,'#14142a',x+1,18,10,7);pr(c,h.x?'#9090a8':'#f2f2e4',x,17,10,7);pr(c,'#d4141a',x+4,16,2,2);if(h.x)pr(c,'#d4141a',x,20,10,1);const p=K.pins[h.id];
   p.za.slice(0,7).forEach((e,j)=>pr(c,'#3cff5a',x,27+j*4,4,3));p.pr.slice(0,7).forEach((e,j)=>pr(c,'#ff5a4e',x+6,27+j*4,4,3))});
  pr(c,(K&&K.chess%2)?'#f2f2e4':'#14142a',10+(K?K.chess%4:0)*8,81,2,5);
- const tt=o.t||0,sip=tt%9<2?Math.floor((tt%9)*6):0;cien(c,80,114);if(ok('char_kruk')){c.save();c.translate(80,24);if(o.tyl)c.scale(-1,1);frame(c,'char_kruk',64,96,o.turn?0:Math.min(11,sip),-36,0);c.restore()}
- const R=['nowicka','zielinski','lis'],talk=K&&K.zesp&&!o.turn?R[Math.floor(tt/3)%3]:null;['zielinski','nowicka','lis'].forEach(k=>{const [x,y]=KMIEJ[k];cien(c,x,y,16);if(ok(REZ[k].spr))frame(c,REZ[k].spr,64,96,talk===k?1+Math.floor(tt*6)%7:0,x-32,y-90)})}
+ /* postacie w pikselach płótna 512x192: Kruk z przerwy na kawę (kruk_kawa) i rezydenci 128x160, stopy w klatce na y=153 */
+ const tt=o.t||0,u=tt%9,sip=o.turn?0:u<.9?Math.floor(u*10):u<1.7?8:u<2.6?8-Math.floor((u-1.7)*10):0,G=c.getTransform().a/1.6,P=(n,i,w,h,x,y)=>{if(!ok(n))return;c.save();c.setTransform(G,0,0,G,0,0);c.drawImage(IMG[n],i%8*w,Math.floor(i/8)*h,w,h,x,y,w,h);c.restore()};
+ cien(c,80,114);if(o.tyl){c.save();c.translate(160,0);c.scale(-1,1)}{const T=c.getTransform();if(ok('kruk_kawa')){c.save();c.setTransform(T.a/1.6,0,0,T.d/1.6,T.e,T.f);c.drawImage(IMG.kruk_kawa,sip%8*112,Math.floor(sip/8)*160,112,160,66,36,112,160);c.restore()}}if(o.tyl)c.restore();
+ const R=['nowicka','zielinski','lis'],talk=K&&K.zesp&&!o.turn?R[Math.floor(tt/3)%3]:null;['zielinski','nowicka','lis'].forEach(k=>{const [x,y]=KMIEJ[k];cien(c,x,y,16);P(REZ[k].spr,talk===k?8-Math.abs(Math.floor(tt*8)%16-8):0,128,160,Math.round(x*1.6)-64,Math.round(y*1.6)-152)})}
 let kT=0,kLoopOn=false;
 function kLoop(){if(kLoopOn)return;kLoopOn=true;let lt=performance.now();const f=ts=>{const cv=$('kcv');if(screen!=='kruk'||!cv){kLoopOn=false;return}
   kT+=Math.min(.1,Math.max(0,(ts-lt)/1000));lt=ts;const c=cv.getContext('2d');c.imageSmoothingEnabled=false;kScene(c,{t:kT});requestAnimationFrame(f)};requestAnimationFrame(f)}
@@ -2959,7 +2966,7 @@ function renderKruk(){const el=$('kruk');if(!K){kruNew();return}
  </div></div>`;
  const c=scCv($('kcv'),320,120,hdS('scene_office'));kScene(c,{t:kT});kLoop();
  el.querySelectorAll('canvas[data-coi]').forEach(cv=>coIcon(cv.getContext('2d'),cv.dataset.coi));
- el.querySelectorAll('[data-rspr]').forEach(cv=>{const x=cv.getContext('2d'),k=cv.dataset.rspr;x.imageSmoothingEnabled=false;if(ok(REZ[k].spr))x.drawImage(IMG[REZ[k].spr],(K.briefs%2)*192+8,13,48,64,0,0,48,64);else{pell(x,REZ[k].col,24,46,10,18);pell(x,'#e2b496',24,18,7,8)}})}
+ el.querySelectorAll('[data-rspr]').forEach(cv=>{const x=cv.getContext('2d'),k=cv.dataset.rspr;x.imageSmoothingEnabled=false;if(ok(REZ[k].spr))x.drawImage(IMG[REZ[k].spr],(K.briefs%2)*512+26,30,77,102,0,0,77,102);else{pell(x,REZ[k].col,24,46,10,18);pell(x,'#e2b496',24,18,7,8)}})}
 /* ---------- etap 14: przypadki z danych, rozmowy, przedstawianie dowodów, wizyta domowa ---------- */
 const PD=window.PRZYPADKI_D||{};
 function kruStart(cid){const P=PD[cid];if(!P)return;const ev={};for(const [k,e] of Object.entries(P.dowody))ev[k]={...e};
@@ -3159,7 +3166,7 @@ function kEpilog(){const d=K.done,k=d.dead?'smierc':d.dobry?'dobry':'zly',S=(K.P
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"${k==='dobry'?'':' style="background:#585878;color:#f2f2e4"'}><span>EPILOG</span><span>${K.P.tytul}</span></div><div class="pb"><canvas id="epCv" width="320" height="200" style="width:100%;image-rendering:pixelated" role="img" aria-label="Scena epilogu"></canvas>
   <div class="epd"><canvas id="epP" width="144" height="144" style="width:72px;height:72px" aria-hidden="true"></canvas><p id="epT" aria-live="polite"></p></div><div class="row"><button class="btn" id="epS">Pomiń</button><button class="btn pri" id="epN">Dalej</button></div></div>`;openM();
  const c=scCv($('epCv'),320,200,hdS(S.img)),q=$('epP').getContext('2d');q.imageSmoothingEnabled=false;
- const line=()=>{ch=0;const [w,t]=S.d[i],O=kKto(w);pr(q,'#0f3c3c',0,0,144,144);$('epP').style.visibility=O.img||O.spr?'visible':'hidden';if(O.img&&ok(O.img)){const Z=O.z||[0,0,IMG[O.img].naturalWidth,IMG[O.img].naturalHeight];q.drawImage(IMG[O.img],...Z,0,0,144,144)}else if(O.spr&&ok(O.spr))q.drawImage(IMG[O.spr],17,12,32,32,0,0,144,144);
+ const line=()=>{ch=0;const [w,t]=S.d[i],O=kKto(w);pr(q,'#0f3c3c',0,0,144,144);$('epP').style.visibility=O.img||O.spr?'visible':'hidden';if(O.img&&ok(O.img)){const Z=O.z||[0,0,IMG[O.img].naturalWidth,IMG[O.img].naturalHeight];q.drawImage(IMG[O.img],...Z,0,0,144,144)}else if(O.spr&&ok(O.spr))q.drawImage(IMG[O.spr],40,30,48,48,0,0,144,144);
   $('epT').innerHTML=(O.n?`<b>${O.n}:</b> `:'')+'<span id="epL"></span>';$('epN').textContent=i+1<S.d.length?'Dalej':'Koniec';if(O.v)VOICE.say(t,...O.v);else VOICE.stop()};
  const fin=()=>{VOICE.stop();closeM();render()};$('epS').onclick=fin;$('epN').onclick=()=>{const t=S.d[i][1];if(ch<t.length){ch=t.length;return}if(++i<S.d.length)line();else fin()};$('epN').focus();
  const tick=()=>{if($('epCv')!==c.canvas||$('modal').hidden)return;f++;pr(c,BK.bg,0,0,320,200);bgi(c,S.img);(EPFX[S.fx]||EPFX.cisza)(c,f);if(k!=='dobry'){c.globalAlpha=.18;pr(c,'#14142a',0,0,320,200);c.globalAlpha=1}

@@ -184,9 +184,9 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 3. Rysunek sam dopasowuje się do tablicy (`figBox`). Grafiki: `tools/grafiki_wykl.py`, podgląd: `review/test/wykl.py`.
 
 ### Gabinet Kruka (od 2026-12-25)
-1. `scene_office` ma 320×120, bez `HDART`. Kruk i rezydenci to sprite'y 64×96 w jednej skali, stopy w klatce na y=90; miejsca na podłodze w `KMIEJ`, cień `cien`, tablica na tle x 107–212, y 13–67.
-2. Nowa postać: styl i proporcje z `char_kruk` (PixelLab `create_image_pro` ze `style_image`), bez dużych głów. Grafiki: `tools/grafiki_gab.py`.
-3. Tak samo zrobieni są anestezjolog i pielęgniarka w okienku ZESPÓŁ na sali (`scene_team` 320×192, klatki 128×192): `tools/grafiki_reszta.py`.
+1. `scene_office` ma 512×192 (w `HDART`), układ logiczny 320×120. Kruk to `kruk_kawa` (ta sama postać co w przerwie na kawę), rezydenci `char_*` mają klatki 128×160, stopy na y=153; miejsca na podłodze w `KMIEJ`, cień `cien`, tablica na tle x 107–212, y 13–67.
+2. Portret dr Zaręby `char_mentor` 128×128 (5 min), ikony `ico_*` 64×64, sylwetka `map_body` 240×320 malowana w całości: `drawNeuro` podświetla okolicę mieszaniem kolorów, kształty okolic dalej są w kodzie i muszą pasować do obrazu.
+3. Zespół na sali (`scene_team` 320×192, klatki 128×192). Wszystko składa `tools/grafiki_reszta.py`; `grafiki_gab.py` i `grafiki_tm.py` robią stare, mniejsze wersje. Podgląd: `review/test/gab2.py`, `mapa.py`.
 
 ### Pracownie, skany i skóra głowy (od 2026-12-25)
 1. `tools/grafiki_reszta.py`: `scene_mri/eeg/emg/lightbox` 512×320 (w `HDART`), `scene_or` 512×320, `or_skin`, `or_skin_hair`, `or_tss` 512×332, `or_pas` (pas obłożenia nad głową przy krwiakach), zespół na sali, wszystkie skany 256×256.
@@ -222,7 +222,7 @@ Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zo
 9. Porażenia twarzy (`bad_twarz_por`) są domalowane dla wszystkich czterech postaci: obwodowe i ośrodkowe po lewej, po prawej ich odbicie; obustronne obwodowe ma tylko `sm`. Klatki 0–3 składa `grafiki_bad.py`, resztę dokłada `grafiki_bad3.py`, więc po pierwszym uruchom też drugi. Przedmioty (igła, manometr, termometr, ołówek, zasłonka, lupa) to osobne grafiki, a poziom płynu i rtęci rysuje kod.
 
 ### Przerwa na kawę (od 2026-12-25)
-`kFlash`: korytarz `scene_coffee` 512×192 (w `HDART`), Kruk `kruk_kawa` 112×160 i zbliżenie `kruk_zbliz` 256×192, po 9 klatek. Grafiki: `tools/grafiki_bad3.py`, podgląd: `review/test/kawa.py`. W gabinecie Kruk to nadal `char_kruk`.
+`kFlash`: korytarz `scene_coffee` 512×192 (w `HDART`), Kruk `kruk_kawa` 112×160 i zbliżenie `kruk_zbliz` 256×192, po 9 klatek. Grafiki: `tools/grafiki_bad3.py`, podgląd: `review/test/kawa.py`. W gabinecie jest ta sama postać.
 
 ## Czwarta faza: wiedza (od 2026-12-24)
 

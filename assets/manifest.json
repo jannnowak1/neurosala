@@ -369,12 +369,12 @@
    "file": "char_mentor.png",
    "atlas": "char_mentor.json",
    "size": [
-    64,
-    64
+    128,
+    128
    ],
    "frames": 5,
    "fps": 8,
-   "source": "pixellab create_image_pro seed 6001 (kandydat 5) + animate_image seed 7005",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Dr Halina Zaręba, mówienie. Klatka 0 = usta zamknięte."
   },
   "char_professor": {
@@ -393,7 +393,7 @@
    "file": "char_nurse.png",
    "atlas": "char_nurse.json",
    "size": [
-    128,
+    1024,
     192
    ],
    "frames": 8,
@@ -404,7 +404,7 @@
    "file": "char_anesthetist.png",
    "atlas": "char_anesthetist.json",
    "size": [
-    128,
+    1024,
     192
    ],
    "frames": 8,
@@ -635,36 +635,36 @@
    "file": "char_nowicka.png",
    "atlas": "char_nowicka.json",
    "size": [
-    64,
-    96
+    128,
+    160
    ],
-   "frames": 8,
+   "frames": 9,
    "fps": 6,
-   "source": "pixellab create_image_pro seed 13202 (styl: char_kruk) + animate_image seed 13212: tools/grafiki_gab.py",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Dr Barbara Nowicka, mówi. Klatka 0 = spoczynek."
   },
   "char_zielinski": {
    "file": "char_zielinski.png",
    "atlas": "char_zielinski.json",
    "size": [
-    64,
-    96
+    128,
+    160
    ],
-   "frames": 8,
+   "frames": 9,
    "fps": 6,
-   "source": "pixellab create_image_pro seed 13203 (styl: char_kruk) + animate_image seed 13213: tools/grafiki_gab.py",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Dr Tomasz Zieliński, mówi niecierpliwie."
   },
   "char_lis": {
    "file": "char_lis.png",
    "atlas": "char_lis.json",
    "size": [
-    64,
-    96
+    128,
+    160
    ],
-   "frames": 8,
+   "frames": 9,
    "fps": 6,
-   "source": "pixellab create_image_pro seed 13204 (styl: char_kruk) + animate_image seed 13214: tools/grafiki_gab.py",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Dr Zuzanna Lis, mówi z uniesioną ręką."
   },
   "scene_home_bath": {
@@ -1047,10 +1047,10 @@
    "file": "scene_office.png",
    "frames": 1,
    "size": [
-    320,
-    120
+    512,
+    192
    ],
-   "source": "retrodiffusion rd_pro__default 320x120 (wariant 0): tools/grafiki_gab.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "close_hands": {
    "file": "close_hands.png",
@@ -1538,111 +1538,111 @@
   "ico_naczyniowe": {
    "file": "ico_naczyniowe.png",
    "size": [
-    32,
-    32
+    64,
+    64
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_craft__item seed 17401 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Ikona w panelu METODA KRUKA."
   },
   "ico_guz": {
    "file": "ico_guz.png",
    "size": [
-    32,
-    32
+    64,
+    64
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_craft__item seed 17402 (wariant 1)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Ikona w panelu METODA KRUKA."
   },
   "ico_zapalenie": {
    "file": "ico_zapalenie.png",
    "size": [
-    32,
-    32
+    64,
+    64
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_craft__item seed 17403 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Ikona w panelu METODA KRUKA."
   },
   "ico_toksyna": {
    "file": "ico_toksyna.png",
    "size": [
-    32,
-    32
+    64,
+    64
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_craft__item seed 17404 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Ikona w panelu METODA KRUKA."
   },
   "ico_autoimmun": {
    "file": "ico_autoimmun.png",
    "size": [
-    32,
-    32
+    64,
+    64
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_craft__item seed 17405 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Ikona w panelu METODA KRUKA."
   },
   "ico_ucisk": {
    "file": "ico_ucisk.png",
    "size": [
-    32,
-    32
+    64,
+    64
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_craft__item seed 17406 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Ikona w panelu METODA KRUKA."
   },
   "ico_plyn": {
    "file": "ico_plyn.png",
    "size": [
-    32,
-    32
+    64,
+    64
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_craft__item seed 17407 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Ikona w panelu METODA KRUKA."
   },
   "ico_natychmiast": {
    "file": "ico_natychmiast.png",
    "size": [
-    32,
-    32
+    64,
+    64
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_craft__item seed 17408 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Ikona w panelu METODA KRUKA."
   },
   "ico_dzis": {
    "file": "ico_dzis.png",
    "size": [
-    32,
-    32
+    64,
+    64
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_craft__item seed 17409 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Ikona w panelu METODA KRUKA."
   },
   "ico_planowo": {
    "file": "ico_planowo.png",
    "size": [
-    32,
-    32
+    64,
+    64
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_craft__item seed 17410 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Ikona w panelu METODA KRUKA."
   },
   "map_body": {
    "file": "map_body.png",
    "size": [
-    120,
-    160
+    240,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17209 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Tułów mapy układu nerwowego; nerwy przyciemnione, żółty to zaznaczenie."
   },
   "epi_ces": {
