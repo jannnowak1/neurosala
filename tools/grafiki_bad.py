@@ -9,6 +9,7 @@ bad_pije_<p>    192x192, 0-8 łyk, 9-13 kaszel; bad_spiro_<p> 192x192
 bad_cialo_<p>   240x320; bad_klatka_<m|k> 320x200; bad_tlo 320x240, bad_podl 400x200
 """
 import json, pathlib, re, shutil, subprocess, sys
+import numpy as np
 from PIL import Image, ImageFilter
 R = pathlib.Path(__file__).resolve().parent.parent
 RAW, A, TMP = R / 'art/raw/bad', R / 'assets', R / 'art/raw/bad/out'
@@ -132,6 +133,12 @@ def sciana(im):
             if g > b + 5 and r + g + b > 300: p[x, y] = (0x6a, 0x74, 0x7c, 255)
     return im
 
+def skora(im):
+    """Żółtawe światło po paletyzacji (plama na czole) wraca do odcieni skóry."""
+    a = np.array(im.convert('RGBA'))
+    for z, na in (((0xd9, 0xc3, 0x9a), (0xf2, 0xd4, 0xbc)), ((0xc8, 0xb8, 0x90), (0xe2, 0xb4, 0x96))): a[(a[..., :3] == z).all(2), :3] = na
+    return Image.fromarray(a)
+
 def main():
     por = {'brwi': {q: [f'a_brw_{q}_{i}' for i in (1, 2, 3, 4)] for q in ('m', 'k', 'sm', 'sk')},
            'oczy': {'m': ['a_brwi_m_2', 'a_brwi_m_3', 'a_brwi_m_3', 'a_brwi_m_3'], 'k': [f'a_oczy_k_{i}' for i in (1, 2, 3, 4)], 'sm': [f'a_oczy_sm_{i}' for i in (1, 2, 3, 4)], 'sk': ['a_oczy_sk_1', 'a_oczy_sk_2', 'a_oczy_sk_2', 'a_oczy_sk_2']},
@@ -188,11 +195,9 @@ def main():
     subprocess.run([sys.executable, str(R / 'tools/palettize.py'), *[str(TMP / f'{n}.png') for n in OUT], '-o', str(TMP / 'pal'), '--dither', 'none'], check=True, stdout=subprocess.DEVNULL)
     mf = A / 'manifest.json'; man = json.loads(mf.read_text(encoding='utf-8')); suma = 0
     for n in OUT:
-        im = Image.open(TMP / f'pal/{n}.png'); im.save(A / f'{n}.png', optimize=True); suma += (A / f'{n}.png').stat().st_size
+        im = Image.open(TMP / f'pal/{n}.png'); im = skora(im) if n.startswith(('bad_twarz', 'bad_klatka', 'bad_cialo')) else im; im.save(A / f'{n}.png', optimize=True); suma += (A / f'{n}.png').stat().st_size
         man['assets'][n] = {**man['assets'].get(n, {}), 'file': f'{n}.png', 'size': list(im.size), 'source': 'pixellab edit_image/animate_image: tools/grafiki_bad.py'}
     mf.write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding='utf-8', newline='\r\n')
-    h = R / 'index.html'; t = h.read_text(encoding='utf-8', newline=''); i = t.index('const ARTN=['); j = t.index('];', i); now = [n for n in OUT if f"'{n}'" not in t[i:j]]
-    if now: h.write_text(t[:j] + ',\n /* badania przy łóżku */ ' + ','.join(f"'{n}'" for n in now) + t[j:], encoding='utf-8', newline='')
-    print(len(OUT), 'grafik,', suma // 1024, 'KB, nowe w ARTN:', len(now))
+    print(len(OUT), 'grafik,', suma // 1024, 'KB (do ARTN w index.html dopisz tylko używane)')
 ROWER = 'rower_0'
 if __name__ == '__main__': main()
