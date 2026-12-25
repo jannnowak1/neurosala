@@ -188,6 +188,11 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 2. Nowa postać: styl i proporcje z `char_kruk` (PixelLab `create_image_pro` ze `style_image`), bez dużych głów. Grafiki: `tools/grafiki_gab.py`.
 3. Tak samo zrobieni są anestezjolog i pielęgniarka w okienku ZESPÓŁ na sali (`scene_team` 160×96): `tools/grafiki_tm.py`.
 
+### Cofanie (od 2026-12-25)
+1. Klasyczne przypadki: `snapshot(nazwa)` woła się **przed** zmianą stanu (zlecenie, decyzja, zalecenie na OIOM-ie, błąd); `undo` wraca o krok, najwyżej 5 kroków. Limit z `DIFF.undos`: Nauka bez limitu, Rezydent 3, Specjalista 0.
+2. Gabinet Kruka: rozpoznanie cofa się bez kosztu do chwili zatwierdzenia leczenia (`kBackBoard`), ostatnie zlecenie cofa `kUndo` (czas, stan, dowody), dopóki nic innego nie zajęło czasu.
+3. OIOM kończy się przyciskiem „Zakończ leczenie i zobacz wynik”, nie sam po ostatniej odpowiedzi.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
