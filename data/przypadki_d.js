@@ -18003,7 +18003,7 @@ window.PRZYPADKI_D = {
     "ok": 1,
     "pom": true,
     "brak": {
-     "img": "epi_schody",
+     "img": "epi_klatka",
      "d": [
       [
        "tekst",
@@ -18304,7 +18304,7 @@ window.PRZYPADKI_D = {
     ]
    },
    "zly": {
-    "img": "epi_schody",
+    "img": "epi_klatka",
     "fx": "cisza",
     "d": [
      [

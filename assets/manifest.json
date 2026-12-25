@@ -3934,6 +3934,15 @@
     96
    ],
    "source": "retrodiffusion rd_pro__default (medal)"
+  },
+  "epi_klatka": {
+   "file": "epi_klatka.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
   }
  }
 }
