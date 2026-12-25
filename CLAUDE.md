@@ -207,6 +207,11 @@ Pacjent to `bad_fncialo` (tułów bez bliższej ręki: m, k, sm, sk) i `bad_fnre
 ### Rozmowy (od 2026-12-25)
 Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zostaje na ekranie (`kPyt`), pytania pogłębiające pojawiają się pod zadanym, więc odnośniki powrotne do `s` w danych nie są pokazywane.
 
+### Leczenie wspomagające i licznik przy łóżku (od 2026-12-25)
+1. Zły epilog daje tylko brak leczenia **kluczowego** (`ok: 1`). Zalecenie, którego pominięcie nie tłumaczy złego epilogu, ma `pom: true` i własną scenę `brak: {img, fx, d}` (skutek i naprawa przez zespół), graną przed dobrym epilogiem. Punkty przepadają tak samo. Pilnuje tego `check_data.py`.
+2. `kBedCz` pokazuje pozostały czas i koszt ostatniego badania, także w okienku badania. Czas przy łóżku zabieraj tylko przez `kBedMin(minuty)` albo `bAdv`. Kontekst `BCTX` znika po wyjściu od łóżka i na wizycie.
+3. Podgląd: `review/test/epi_pom.py`, `czas.py`; tryby `pom` i `klucz` w `t2.js`.
+
 ### Cofanie (od 2026-12-25)
 1. Klasyczne przypadki: `snapshot(nazwa)` woła się **przed** zmianą stanu (zlecenie, decyzja, zalecenie na OIOM-ie, błąd); `undo` wraca o krok, najwyżej 5 kroków. Limit z `DIFF.undos`: Nauka bez limitu, Rezydent 3, Specjalista 0.
 2. Gabinet Kruka: rozpoznanie cofa się bez kosztu do chwili zatwierdzenia leczenia (`kBackBoard`), ostatnie zlecenie cofa `kUndo` (czas, stan, dowody), dopóki nic innego nie zajęło czasu.
@@ -226,6 +231,21 @@ Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zo
 
 ### Przerwa na kawę (od 2026-12-25)
 `kFlash`: korytarz `scene_coffee` 512×192 (w `HDART`), Kruk `kruk_kawa` 112×160 i zbliżenie `kruk_zbliz` 256×192, po 9 klatek. Grafiki: `tools/grafiki_bad3.py`, podgląd: `review/test/kawa.py`. W gabinecie jest ta sama postać.
+
+### Etap 27: dziesięć kolejnych przypadków, partia A (od 2026-12-26)
+1. Gotowe: `met` (metanol), `gca` (olbrzymiokomórkowe zapalenie tętnic), `n2o` (niedobór B12 po podtlenku azotu), `cjd` (choroba Creutzfeldta-Jakoba). Razem 23. Plan partii B i C: `docs/BUDZET-10-PRZYPADKOW.md`. Grafiki: `tools/grafiki_e27.py` (surowe w `art/raw/e27/`), przejścia: `review/test/run2.py`, zrzuty: `review/test/e27.py`.
+2. Nowe typy tarczy na dnie oka: `przekrwiona`, `blada_obrzek`.
+
+### Głos Kruka (od 2026-12-26)
+Kruk jest sarkastyczny i mocny (życzenie Jana). Drwi z papierów, pośpiechu, rutyny i zespołu, **nigdy z cierpiącego chorego**. W złych i śmiertelnych epilogach jest poważny. Każda kwestia w gabinecie i na przerwie na kawę niesie prawdziwą wskazówkę, a docinek może odwoływać się tylko do faktów z przypadku. Bez powiedzonek z seriali.
+
+### Medale za oszczędną diagnostykę (od 2026-12-26)
+1. `kProg(P)` liczy próg z danych: badania dające dowody z `wymaga`, to, co musi je poprzedzać (`ryz.zanim`), plus 4 na badanie neurologiczne. Złoto do progu, srebro do +2, brąz do +5; szkodliwe badanie zostawia najwyżej brąz. Medal tylko za dobry epilog i komplet `wymaga`. Premia 30, 20, 10 pkt.
+2. Liczą się badania przy łóżku i zlecenia, nie rozmowy ani wizyty. Zlecenie, które jest leczeniem albo zgłoszeniem, dostaje `bezl: 1`.
+3. Najlepszy medal zapisuje `save.med` i pokazuje menu. W klasycznych przypadkach o błędach mówi kolor gwiazdek. Grafiki: `tools/grafiki_medal.py`, test: `review/test/medal.py`.
+
+### Sceny na całe okno (od 2026-12-26)
+Epilog i przyjęcie: klasa `scena`, płótno w skali 3,2 (dwa razy gęściej niż grafika) i wygładzanie przy zmniejszaniu, więc piksele są równe przy każdej szerokości okna; wysokość dobrana tak, żeby nie przewijać. Portret w epilogu 128 px. Każda scena epilogu musi mieć 512×320 i być w `HDART`. Podgląd: `review/test/epirozdz.py <przyrostek>`.
 
 ## Czwarta faza: wiedza (od 2026-12-24)
 

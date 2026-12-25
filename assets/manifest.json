@@ -3664,6 +3664,285 @@
     38
    ],
    "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
+  },
+  "epi_cjd": {
+   "file": "epi_cjd.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "epi_gca": {
+   "file": "epi_gca.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "epi_met": {
+   "file": "epi_met.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "epi_n2o": {
+   "file": "epi_n2o.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "er_cjd": {
+   "file": "er_cjd.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "er_gca": {
+   "file": "er_gca.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "er_met": {
+   "file": "er_met.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "er_n2o": {
+   "file": "er_n2o.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_cjd_maz": {
+   "file": "port_cjd_maz.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_cjd_ola": {
+   "file": "port_cjd_ola.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_cjd_pacjentka": {
+   "file": "port_cjd_pacjentka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_gca_corka": {
+   "file": "port_gca_corka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_gca_pacjentka": {
+   "file": "port_gca_pacjentka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_gca_piekarz": {
+   "file": "port_gca_piekarz.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_met_pacjent": {
+   "file": "port_met_pacjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_met_szwagier": {
+   "file": "port_met_szwagier.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_met_zona": {
+   "file": "port_met_zona.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_n2o_bruno": {
+   "file": "port_n2o_bruno.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_n2o_hania": {
+   "file": "port_n2o_hania.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "port_n2o_pacjent": {
+   "file": "port_n2o_pacjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "scene_cjd": {
+   "file": "scene_cjd.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "scene_gca": {
+   "file": "scene_gca.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "scene_met": {
+   "file": "scene_met.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "scene_n2o": {
+   "file": "scene_n2o.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "scan_usg_skron": {
+   "file": "scan_usg_skron.png",
+   "frames": 1,
+   "size": [
+    256,
+    256
+   ],
+   "source": "kod: tools/grafiki_e27.py"
+  },
+  "scan_mr_szyja": {
+   "file": "scan_mr_szyja.png",
+   "frames": 1,
+   "size": [
+    256,
+    256
+   ],
+   "source": "kod: tools/grafiki_e27.py"
+  },
+  "scan_mr_dwi": {
+   "file": "scan_mr_dwi.png",
+   "frames": 1,
+   "size": [
+    256,
+    256
+   ],
+   "source": "kod: tools/grafiki_e27.py"
+  },
+  "medal_zloto": {
+   "file": "medal_zloto.png",
+   "frames": 1,
+   "size": [
+    96,
+    96
+   ],
+   "source": "retrodiffusion rd_pro__default (medal)"
+  },
+  "medal_srebro": {
+   "file": "medal_srebro.png",
+   "frames": 1,
+   "size": [
+    96,
+    96
+   ],
+   "source": "retrodiffusion rd_pro__default (medal)"
+  },
+  "medal_braz": {
+   "file": "medal_braz.png",
+   "frames": 1,
+   "size": [
+    96,
+    96
+   ],
+   "source": "retrodiffusion rd_pro__default (medal)"
+  },
+  "epi_klatka": {
+   "file": "epi_klatka.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 27)"
   }
  }
 }

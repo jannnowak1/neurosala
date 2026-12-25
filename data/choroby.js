@@ -6112,10 +6112,51 @@ window.CHOROBY = [
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-25"
+   },
+   {
+    "tytul": "Temporal arteritis",
+    "wydawca": "NHS",
+    "aktualizacja": "2023-08-14",
+    "url": "https://www.nhs.uk/conditions/temporal-arteritis/",
+    "dostep": "2026-12-25"
    }
   ],
-  "przy_lozku": []
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Rysunki prawidłowe: choroba siedzi w tętnicach głowy, a nie w myśleniu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 63,
+       "drz": 0.03
+      },
+      "zg": {
+       "kolo": 0.15
+      },
+      "op": "Spirala płynna, zegar kompletny. Ręka krawcowej. Tylko kartkę przesunęła na lewą stronę."
+     }
+    }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "czekanie_biopsja",
+    "b": "Biopsja przed pierwszą dawką steroidu",
+    "t": "Leczenia nie odkłada się do biopsji: wycinek można pobrać nawet dwa tygodnie po jego rozpoczęciu, a utracony wzrok nie wraca.",
+    "zrodlo": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Gaśnie drugie oko",
+    "t": "Po krótkich zaniewidzeniach może szybko przyjść trwała utrata wzroku, bez leczenia także w drugim oku.",
+    "rob": "Od razu steroid, przy zaburzeniach widzenia dożylnie, i pilnie okulista.",
+    "zrodlo": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis"
+   }
+  ]
  },
  {
   "id": "zawal_rdzenia",
@@ -8815,7 +8856,14 @@ window.CHOROBY = [
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2026-09",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/prion-diseases/creutzfeldt-jakob-disease-cjd",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-25"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-25"
    }
   ],
   "przy_lozku": [
@@ -8846,6 +8894,22 @@ window.CHOROBY = [
       "op": "Spirala traci kształt. Cyfry zegara rozrzucone, część poza tarczą."
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "biopsja_priony",
+    "b": "Biopsja mózgu przy podejrzeniu choroby prionowej",
+    "t": "Biopsja zwykle nie jest potrzebna, a zwykła sterylizacja nie niszczy prionów na narzędziach.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/prion-diseases/creutzfeldt-jakob-disease-cjd"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Napad drgawkowy",
+    "t": "W przebiegu choroby mogą wystąpić napady, a zrywy mięśni wywołuje hałas.",
+    "rob": "Ułożyć na boku, podłożyć coś miękkiego pod głowę, nic nie wkładać do ust, zapewnić ciszę.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders"
    }
   ]
  },
@@ -11625,12 +11689,14 @@ window.CHOROBY = [
   ],
   "pulapki": [
    "prawidłowa morfologia nie wyklucza choroby",
-   "sam kwas foliowy poprawi krew, a nerwy dalej będą się niszczyć"
+   "sam kwas foliowy poprawi krew, a nerwy dalej będą się niszczyć",
+   "stężenie B12 bywa prawidłowe po podtlenku azotu: wtedy homocysteina i kwas metylomalonowy"
   ],
   "leczenie": {
    "dobre": [
     "witamina B12, przy ubytkach neurologicznych pozajelitowo",
-    "leczenie przyczyny wchłaniania"
+    "leczenie przyczyny wchłaniania",
+    "odstawienie podtlenku azotu"
    ],
    "zle": [
     "sam kwas foliowy"
@@ -11644,14 +11710,28 @@ window.CHOROBY = [
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2026-06",
     "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-25"
    },
    {
     "tytul": "Subacute Combined Degeneration",
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2025-03",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/subacute-combined-degeneration",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-25"
+   },
+   {
+    "tytul": "Clinical Practice Guide: Nitrous Oxide-Induced Subacute Combined Degeneration of the Cord",
+    "wydawca": "Association of British Neurologists",
+    "aktualizacja": "2023-02",
+    "url": "https://cdn.ymaws.com/www.theabn.org/resource/collection/6750BAE6-4CBC-4DDB-A684-116E03BFE634/23-02-22_ABN_N2O_SACD.pdf",
+    "dostep": "2026-12-25"
+   },
+   {
+    "tytul": "FDA Advises Consumers Not to Inhale Nitrous Oxide Products",
+    "wydawca": "FDA",
+    "aktualizacja": "2025-06-04",
+    "url": "https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-consumers-not-inhale-nitrous-oxide-products",
+    "dostep": "2026-12-25"
    }
   ],
   "przy_lozku": [
@@ -11674,6 +11754,39 @@ window.CHOROBY = [
       "chod": "ataktyczny"
      }
     }
+   },
+   {
+    "b": "rys",
+    "t": "Ręce zwykle sprawniejsze niż nogi: rysunek prawie prawidłowy.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/subacute-combined-degeneration",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 67,
+       "atak": 0.12
+      },
+      "zg": {
+       "kolo": 0.2
+      },
+      "op": "Spirala prawie płynna, zegar kompletny. Ręce i głowa pracują dobrze: kłopot jest niżej."
+     }
+    }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "n2o_znieczulenie",
+    "b": "Znieczulenie podtlenkiem azotu przy niedoborze B12",
+    "t": "Podtlenek azotu unieczynnia witaminę B12. Przy jej niedoborze nawet jedno znieczulenie może wywołać uszkodzenie rdzenia.",
+    "zrodlo": "https://cdn.ymaws.com/www.theabn.org/resource/collection/6750BAE6-4CBC-4DDB-A684-116E03BFE634/23-02-22_ABN_N2O_SACD.pdf"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Uduszenie po wdychaniu gazu",
+    "t": "Wdychanie podtlenku azotu grozi niedotlenieniem, utratą przytomności i śmiercią, zwłaszcza z maską lub w zamkniętym pomieszczeniu.",
+    "rob": "Odsunąć źródło gazu, świeże powietrze, udrożnić drogi oddechowe, tlen.",
+    "zrodlo": "https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-consumers-not-inhale-nitrous-oxide-products"
    }
   ]
  },
@@ -11764,10 +11877,53 @@ window.CHOROBY = [
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2025-04",
     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/symptoms-and-treatment-of-specific-poisons",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-25"
+   },
+   {
+    "tytul": "Toxic Alcohol Poisoning (Clinical Guidelines for Operations)",
+    "wydawca": "UK Defence Medical Command",
+    "aktualizacja": "2026-07-01",
+    "url": "https://cgo.mod.uk/clinical-guidelines-for-operations/treatment-guidelines/urgent-and-emergency-care-guidelines/toxic-alcohol-poisoning/",
+    "dostep": "2026-12-25"
    }
   ],
-  "przy_lozku": []
+  "przy_lozku": [
+   {
+    "b": "rys",
+    "t": "Niezborność i słaby wzrok: linia faluje, cyfry się ściskają.",
+    "zrodlo": "https://cgo.mod.uk/clinical-guidelines-for-operations/treatment-guidelines/urgent-and-emergency-care-guidelines/toxic-alcohol-poisoning/",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 61,
+       "atak": 0.4
+      },
+      "zg": {
+       "uklad": "sciesk",
+       "wsk": "zle",
+       "kolo": 0.5
+      },
+      "op": "Spirala faluje. Cyfry zegara ściśnięte, rysował z nosem przy kartce."
+     }
+    }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "wytrzezwienie",
+    "b": "Kroplówka i czekanie, aż chory wytrzeźwieje",
+    "t": "Metanol zatruwa dopiero po przerobieniu przez organizm. Objawy narastają godzinami, więc odtrutkę podaje się bez zwłoki, przy samym podejrzeniu.",
+    "zrodlo": "https://cgo.mod.uk/clinical-guidelines-for-operations/treatment-guidelines/urgent-and-emergency-care-guidelines/toxic-alcohol-poisoning/"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Załamanie oddechu",
+    "t": "Ciężkie zatrucie metanolem osłabia oddech i pogłębia kwasicę.",
+    "rob": "Zabezpieczyć oddech, wezwać intensywną terapię, podać odtrutkę, przygotować dializę.",
+    "zrodlo": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/symptoms-and-treatment-of-specific-poisons"
+   }
+  ]
  },
  {
   "id": "olow",

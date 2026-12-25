@@ -19,5 +19,9 @@
  "kil": {"pacjent": ["Krzysztof", "QIU6zMkfEjumYmNZxpZ2"], "zona": ["Jagna", "m2VPSbnJZWpLA9r0WX9q"], "inspicjent": ["Rafał", "DlGWdEX7Evop6Ak6fseo"]},
  "ins": {"pacjentka": ["Weronika", "ASTUQY0HwelFAKtXlaJ2"], "maz": ["Łukasz", "toq04IZVyXy3HSLOXPwh"], "dyspozytor": ["Dziadek Wiktor", "GYIFzZqrrlcE48raxPZg"]},
  "cys": {"pacjent": ["Mateusz", "RDLrfjm9lUiYFiJCP29v"], "wspollokatorka": ["Karolina", "KmXKC3hIxAHvWbkUrC7Q"], "koordynator": ["Dorian", "6YA7KL6VKpKWMz5fDrs7"]},
- "oph": {"pacjentka": ["Hiromi (seniorka)", "uJBDoOWkIMtQUmIa5jFV"], "wnuk": ["Kuba", "z4f8XRe3yDzSt2NEeiCV"], "herpetolog": ["IwonaFrau", "0mPn0bg29NIFzAnd7nCX"]}
+ "oph": {"pacjentka": ["Hiromi (seniorka)", "uJBDoOWkIMtQUmIa5jFV"], "wnuk": ["Kuba", "z4f8XRe3yDzSt2NEeiCV"], "herpetolog": ["IwonaFrau", "0mPn0bg29NIFzAnd7nCX"]},
+ "met": {"pacjent": ["Marek", "Tq9w09mAjuFKRAZRcBR5"], "zona": ["Małgorzata", "TnepOWvCpmm2lVT4EIHB"], "szwagier": ["Adam (chrypka)", "o11yegU3CL24TZ1qcm6b"]},
+ "gca": {"pacjentka": ["Anna Kuś", "rOk6tNRlYkN5FHUSM4ct"], "corka": ["Agnieszka Kot", "MX6IV6xmGDct81jFQY2X"], "piekarz": ["Krzysztof (chrypka)", "NlMGPUVoOXudfCuGbRiH"]},
+ "n2o": {"pacjent": ["Dawid", "jFuC9cNVx2OxelAYNQBf"], "hania": ["Hanna", "LKjktk79o744Wyu5bcuy"], "bruno": ["Hubert", "KhfdX4niDeMJpuDrWRaF"]},
+ "cjd": {"pacjentka": ["Agnieszka (miękka)", "73Iw2lbVd27GNnvvfXaU"], "maz": ["Rafał (spokojny)", "CLuTGacrAhcIhaJslbXt"], "ola": ["Kinga (narratorka)", "tEwWzoGGtj3RRZXjjUCZ"]}
 }

@@ -13,17 +13,17 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 | Zakrzepica żył i zatok żylnych mózgu | `zakrzepica_zatok` | Naczyniowe | 4 | tak | tak | zyl | 2026-12-22, 2026-12-24 | 2024-12-23, 2026-09, 2025-09, 2025-12 | Patient.info Professional, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Rozwarstwienie tętnicy szyjnej wewnętrznej | `rozwarstwienie_szyjnej` | Naczyniowe | 4 | tak | tak | mg, szy | 2026-12-22, 2026-12-24 | 2023-05-10, 2026-03-31, 2026-09, 2026-11 | Patient.info Professional, Patient.info Professional, MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Miastenia | `miastenia` | Nerwowo-mięśniowe | 5 | tak | tak | bor, bot, mg | 2026-12-22, 2026-12-24 | 2026-05, 2026-09, 2022-09, 2025-06,  | MSD Manual Professional Edition, MSD Manual Professional Edition, Patient.info (Professional), MSD Manual Professional Edition, U.S. Food and Drug Administration |
-| Botulizm pokarmowy | `botulizm` | Nerwowo-mięśniowe | 3 | tak | tak | bot, mg, wer | 2026-12-22, 2026-12-24 | 2026-06, 2026-09,  | MSD Manual Professional Edition, MSD Manual Professional Edition, U.S. Food and Drug Administration |
-| Kiła układu nerwowego | `neurokila` | Infekcje | 5 | tak | tak | kil, nph, tc | 2026-12-22, 2026-12-24 | 2021-07-22, 2025-08, 2026-09, 2025-12, 2026-11 | CDC, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Botulizm pokarmowy | `botulizm` | Nerwowo-mięśniowe | 3 | tak | tak | bot, met, mg, wer | 2026-12-22, 2026-12-24 | 2026-06, 2026-09,  | MSD Manual Professional Edition, MSD Manual Professional Edition, U.S. Food and Drug Administration |
+| Kiła układu nerwowego | `neurokila` | Infekcje | 5 | tak | tak | kil, n2o, nph, tc | 2026-12-22, 2026-12-24 | 2021-07-22, 2025-08, 2026-09, 2025-12, 2026-11 | CDC, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Wodogłowie normotensyjne | `wodoglowie_normotensyjne` | Zwyrodnieniowe | 5 | tak | tak | nph, tc | 2026-12-22, 2026-12-24 | 2025-12, 2026-09, 2025-12, 2026-11, 2026-11 | MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Apopleksja przysadki | `apopleksja_przysadki` | Guzy | 4 | tak | tak | pit | 2026-12-23, 2026-12-24 | 2025-12, 2026-09, 2025-12, 2026-09 | MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition |
-| Neuralgia nerwu trójdzielnego | `neuralgia_trojdzielna` | Napady i bóle głowy | 4 | tak | tak | tn | 2026-12-23, 2026-12-24 | 2024-11, 2026-09, 2024-08, 2026-06 | Patient.info Professional, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Neuralgia nerwu trójdzielnego | `neuralgia_trojdzielna` | Napady i bóle głowy | 4 | tak | tak | gca, tn | 2026-12-23, 2026-12-24 | 2024-11, 2026-09, 2024-08, 2026-06 | Patient.info Professional, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Zespół ogona końskiego | `zespol_ogona_konskiego` | Rdzeń i kręgosłup | 5 | tak | tak | ces | 2026-12-23, 2026-12-24 | 2025-01, 2026-10, 2026-09, , 2025-12 | Patient.info Professional, MSD Manual Professional Edition, MSD Manual Professional Edition, British Association of Urological Surgeons, MSD Manual Professional Edition |
 | Neurocysticerkoza wywołana Taenia crassiceps | `neurocysticerkoza_crassiceps` | Infekcje | 9 | tak | tak | tc | 2026-12-23, 2026-12-24 | 2025-08, 2026-12, 2026-12, 2026-11, 2026-09, 2026-09, 2025-12, 2026-09, 2026-11 | Emerging Infectious Diseases 2025;31(9):1865-1868, CDC, CDC, NCEZID, CDC, NCEZID, CDC, NCEZID, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition |
-| Migrena | `migrena` | Napady i bóle głowy | 2 | tak | tak | co, cys, ins, kzm, pit, szy, tn, zyl | 2026-12-24 | 2026-10, 2025-02 | MSD Manual Professional Edition, MSD Manual Professional Edition |
-| Stwardnienie rozsiane | `stwardnienie_rozsiane` | Zapalne i demielinizacyjne | 1 | tak | tak | ces, tn, wil | 2026-12-24 | 2026-04 | MSD Manual Professional Edition |
-| Zespół Guillaina-Barrégo | `guillain_barre` | Nerwowo-mięśniowe | 1 | tak | tak | bor, bot, mg, wer | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
-| Udar pnia mózgu | `udar_pnia` | Naczyniowe | 1 | tak | tak | bor, bot, mg, pit, wer | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Migrena | `migrena` | Napady i bóle głowy | 2 | tak | tak | co, cys, gca, ins, kzm, met, pit, szy, tn, zyl | 2026-12-24 | 2026-10, 2025-02 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Stwardnienie rozsiane | `stwardnienie_rozsiane` | Zapalne i demielinizacyjne | 1 | tak | tak | ces, n2o, tn, wil | 2026-12-24 | 2026-04 | MSD Manual Professional Edition |
+| Zespół Guillaina-Barrégo | `guillain_barre` | Nerwowo-mięśniowe | 1 | tak | tak | bor, bot, mg, n2o, wer | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
+| Udar pnia mózgu | `udar_pnia` | Naczyniowe | 1 | tak | tak | bor, bot, met, mg, pit, wer | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
 | Udar niedokrwienny | `udar_tetniczy` | Naczyniowe | 1 | tak | tak | co | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
 | Majaczenie | `majaczenie` | Naśladowcy | 1 | tak | tak | nph | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
 | Zapalenie opon mózgowo-rdzeniowych | `zapalenie_opon` | Infekcje | 2 | tak | tak | bot, co, nmdar, pit | 2026-12-24 | 2026-09, 2026-09 | MSD Manual Professional Edition, MSD Manual Professional Edition |
@@ -33,31 +33,31 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 | Grypa i podobne infekcje | `infekcja_wirusowa` | Naśladowcy | 1 | tak | tak | bot, co, kzm | 2026-12-24 | 2026-08 | MSD Manual Professional Edition |
 | Klasterowy ból głowy | `klasterowy_bol_glowy` | Napady i bóle głowy | 1 | tak | tak | szy, tn | 2026-12-24 | 2025-04 | MSD Manual Professional Edition |
 | Porażenie kleszczowe | `porazenie_kleszczowe` | Nerwowo-mięśniowe | 1 | tak | tak | bot, mg | 2026-12-24 | 2025-01 | MSD Manual Professional Edition |
-| Choroba Alzheimera | `otepienie` | Zwyrodnieniowe | 2 | tak | tak | nph, oph | 2026-12-24 | 2026-10, 2026-11 | MSD Manual Professional Edition, MSD Manual Professional Edition |
-| Otępienie naczyniowe | `otepienie_naczyniowe` | Zwyrodnieniowe | 1 | tak | tak | kil, nph | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
-| Zapalenie miazgi zęba | `choroba_zeba` | Naśladowcy | 1 | tak | tak | tn | 2026-12-24 | 2026-08 | MSD Manual Professional Edition |
+| Choroba Alzheimera | `otepienie` | Zwyrodnieniowe | 2 | tak | tak | cjd, nph, oph | 2026-12-24 | 2026-10, 2026-11 | MSD Manual Professional Edition, MSD Manual Professional Edition |
+| Otępienie naczyniowe | `otepienie_naczyniowe` | Zwyrodnieniowe | 1 | tak | tak | cjd, kil, nph | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
+| Zapalenie miazgi zęba | `choroba_zeba` | Naśladowcy | 1 | tak | tak | gca, tn | 2026-12-24 | 2026-08 | MSD Manual Professional Edition |
 | Rwa kulszowa | `rwa_kulszowa` | Rdzeń i kręgosłup | 1 | tak | tak | bor, ces | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
 | Guz kręgosłupa lub rdzenia | `guz_kregoslupa` | Guzy | 1 | tak | tak | ces, tc | 2026-12-24 | 2026-05 | MSD Manual Professional Edition |
-| Polineuropatia | `neuropatia_obwodowa` | Nerwowo-mięśniowe | 1 | tak | tak | ces | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Polineuropatia | `neuropatia_obwodowa` | Nerwowo-mięśniowe | 1 | tak | tak | ces, n2o | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
 | Neurocysticerkoza (Taenia solium) | `neurocysticerkoza_solium` | Infekcje | 4 | tak | tak | cys, oph, tc | 2026-12-24 | 2026-10, 2026-09, 2026-11, 2026-09 | MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Idiopatyczne nadciśnienie śródczaszkowe | `idiopatyczne_nadcisnienie` | Napady i bóle głowy | 1 | tak | tak | nph | 2026-12-24 | 2025-10 | MSD Manual Professional Edition |
 | Guz mózgu | `guz_mozgu` | Guzy | 2 | tak | tak | co, ins, kil, nmdar, nph, tc, tn, wil, zyl | 2026-12-24 | 2026-11, 2026-05 | MSD Manual Professional Edition, MSD Manual Professional Edition |
-| Przemijający napad niedokrwienny (TIA) | `tia` | Naczyniowe | 1 | tak | tak | ins | 2026-12-24 | 2026-01 | MSD Manual Professional Edition |
+| Przemijający napad niedokrwienny (TIA) | `tia` | Naczyniowe | 1 | tak | tak | gca, ins | 2026-12-24 | 2026-01 | MSD Manual Professional Edition |
 | Krwotok śródmózgowy | `krwotok_srodmozgowy` | Naczyniowe | 1 | tak | tak | nmdar, wer | 2026-12-24 | 2025-12 | MSD Manual Professional Edition |
 | Malformacja tętniczo-żylna mózgu | `malformacja_tetniczo_zylna` | Naczyniowe | 1 | tak | tak | — | 2026-12-24 | 2025-06 | MSD Manual Professional Edition |
 | Zespół odwracalnej tylnej encefalopatii (PRES) | `pres` | Naczyniowe | 2 | tak | tak | — | 2026-12-24 | 2020-02, 2026-11 | Frontiers in Neurology, MSD Manual Professional Edition |
 | Zespół odwracalnego skurczu naczyń mózgowych (RCVS) | `rcvs` | Naczyniowe | 2 | tak | tak | — | 2026-12-24 | , 2025-02 | Practical Neurology, MSD Manual Professional Edition |
-| Olbrzymiokomórkowe zapalenie tętnic | `olbrzymiokomorkowe_tetnic` | Naczyniowe | 1 | tak | tak | — | 2026-12-24 | 2026-09 | MSD Manual Professional Edition |
+| Olbrzymiokomórkowe zapalenie tętnic | `olbrzymiokomorkowe_tetnic` | Naczyniowe | 2 | tak | tak | gca | 2026-12-25 | 2026-09, 2023-08-14 | MSD Manual Professional Edition, NHS |
 | Zawał rdzenia kręgowego | `zawal_rdzenia` | Naczyniowe | 1 | tak | tak | — | 2026-12-24 | 2025-03 | MSD Manual Professional Edition |
 | Padaczka i napady padaczkowe | `padaczka` | Napady i bóle głowy | 2 | tak | tak | ins, nmdar, zyl | 2026-12-24 | 2026-11, 2026-08 | MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Stan padaczkowy | `stan_padaczkowy` | Napady i bóle głowy | 1 | tak | tak | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
-| Napięciowy ból głowy | `napieciowy_bol_glowy` | Napady i bóle głowy | 1 | tak | tak | — | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
+| Napięciowy ból głowy | `napieciowy_bol_glowy` | Napady i bóle głowy | 1 | tak | tak | gca | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
 | Ból głowy z nadużywania leków | `bol_z_naduzywania_lekow` | Napady i bóle głowy | 1 | tak | tak | — | 2026-12-24 | 2025-07 | MSD Manual Professional Edition |
 | Popunkcyjny ból głowy i niskie ciśnienie płynu | `popunkcyjny_bol_glowy` | Napady i bóle głowy | 1 | tak | tak | zyl | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
 | Choroby ze spektrum NMO (NMOSD) | `nmosd` | Zapalne i demielinizacyjne | 1 | tak | tak | — | 2026-12-24 | 2025-10 | MSD Manual Professional Edition |
 | Ostre rozsiane zapalenie mózgu i rdzenia (ADEM) | `adem` | Zapalne i demielinizacyjne | 3 | tak | tak | — | 2026-12-24 | 2022-06, 2025-10, 2026-08 | Frontiers in Immunology, MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Ostre poprzeczne zapalenie rdzenia | `poprzeczne_zapalenie_rdzenia` | Zapalne i demielinizacyjne | 1 | tak | tak | — | 2026-12-24 | 2025-03 | MSD Manual Professional Edition |
-| Limbiczne zapalenie mózgu (anty-LGI1) | `limbiczne_zapalenie_mozgu` | Zapalne i demielinizacyjne | 2 | tak | tak | nmdar | 2026-12-24 | 2022-01, 2026-11 | Frontiers in Neurology, MSD Manual Professional Edition |
+| Limbiczne zapalenie mózgu (anty-LGI1) | `limbiczne_zapalenie_mozgu` | Zapalne i demielinizacyjne | 2 | tak | tak | cjd, nmdar | 2026-12-24 | 2022-01, 2026-11 | Frontiers in Neurology, MSD Manual Professional Edition |
 | Opryszczkowe zapalenie mózgu | `opryszczkowe_zapalenie_mozgu` | Infekcje | 1 | tak | tak | bot, kzm, nmdar | 2026-12-24 | 2026-08 | MSD Manual Professional Edition |
 | Ropień mózgu | `ropien_mozgu` | Infekcje | 1 | tak | tak | cys, kzm, oph | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
 | Gruźlicze i przewlekłe zapalenie opon | `gruzlicze_zapalenie_opon` | Infekcje | 1 | tak | tak | — | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
@@ -68,13 +68,13 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 | Wścieklizna | `wscieklizna` | Infekcje | 1 | tak | tak | — | 2026-12-24 | 2026-09 | MSD Manual Professional Edition |
 | Ropień nadtwardówkowy kręgosłupa | `ropien_nadtwardowkowy_kregoslupa` | Infekcje | 1 | tak | tak | — | 2026-12-24 | 2025-09 | MSD Manual Professional Edition |
 | Otępienie czołowo-skroniowe | `otepienie_czolowo_skroniowe` | Zwyrodnieniowe | 2 | tak | tak | kil | 2026-12-24 | 2025-02, 2026-11 | MSD Manual Professional Edition, MSD Manual Professional Edition |
-| Otępienie z ciałami Lewy’ego | `otepienie_lewy` | Zwyrodnieniowe | 1 | tak | tak | — | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
+| Otępienie z ciałami Lewy’ego | `otepienie_lewy` | Zwyrodnieniowe | 1 | tak | tak | cjd | 2026-12-24 | 2025-02 | MSD Manual Professional Edition |
 | Choroba Parkinsona | `parkinson` | Zwyrodnieniowe | 2 | tak | tak | — | 2026-12-24 | 2026-10, 2026-03 | MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Postępujące porażenie nadjądrowe (PSP) | `psp` | Zwyrodnieniowe | 1 | tak | tak | — | 2026-12-24 | 2026-03 | MSD Manual Professional Edition |
 | Zanik wieloukładowy (MSA) | `msa` | Zwyrodnieniowe | 1 | tak | tak | — | 2026-12-24 | 2025-05 | MSD Manual Professional Edition |
 | Choroba Huntingtona | `huntington` | Zwyrodnieniowe | 1 | tak | tak | wil | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
 | Stwardnienie zanikowe boczne (SLA) | `sla` | Zwyrodnieniowe | 1 | tak | tak | — | 2026-12-24 | 2026-05 | MSD Manual Professional Edition |
-| Choroba Creutzfeldta-Jakoba | `cjd` | Zwyrodnieniowe | 1 | tak | tak | — | 2026-12-24 | 2026-09 | MSD Manual Professional Edition |
+| Choroba Creutzfeldta-Jakoba | `cjd` | Zwyrodnieniowe | 2 | tak | tak | cjd | 2026-12-25 | 2026-09, 2026-11 | MSD Manual Professional Edition, MSD Manual Professional Edition |
 | Drżenie samoistne | `drzenie_samoistne` | Zwyrodnieniowe | 1 | tak | tak | wil | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
 | Przewlekła zapalna polineuropatia demielinizacyjna (CIDP) | `cidp` | Nerwowo-mięśniowe | 1 | tak | tak | — | 2026-12-24 | 2026-10 | MSD Manual Professional Edition |
 | Zespół Lamberta-Eatona | `lambert_eaton` | Nerwowo-mięśniowe | 1 | tak | tak | — | 2026-12-24 | 2026-05 | MSD Manual Professional Edition |
@@ -100,17 +100,17 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 | Ostry krwiak podtwardówkowy | `ostry_krwiak_podtwardowkowy` | Urazy | 2 | tak | tak | — | 2026-12-24 | 2025-01, 2026-11 | Patient.info Professional, MSD Manual Professional Edition |
 | Przewlekły krwiak podtwardówkowy | `przewlekly_krwiak_podtwardowkowy` | Urazy | 2 | tak | tak | — | 2026-12-24 | 2025-01, 2026-11 | Patient.info Professional, MSD Manual Professional Edition |
 | Rozlany uraz aksonalny | `dai` | Urazy | 1 | tak | tak | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
-| Hipoglikemia | `hipoglikemia` | Metaboliczne i toksyczne | 1 | tak | tak | wer | 2026-12-24 | 2025-12 | MSD Manual Professional Edition |
+| Hipoglikemia | `hipoglikemia` | Metaboliczne i toksyczne | 1 | tak | tak | met, wer | 2026-12-24 | 2025-12 | MSD Manual Professional Edition |
 | Hiponatremia | `hiponatremia` | Metaboliczne i toksyczne | 1 | tak | tak | zyl | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
 | Zespół osmotycznej demielinizacji | `demielinizacja_osmotyczna` | Metaboliczne i toksyczne | 1 | tak | tak | — | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
-| Encefalopatia wątrobowa | `encefalopatia_watrobowa` | Metaboliczne i toksyczne | 1 | tak | tak | — | 2026-12-24 | 2025-08 | MSD Manual Professional Edition |
-| Niedobór witaminy B12 (zwyrodnienie sznurowe rdzenia) | `niedobor_b12` | Metaboliczne i toksyczne | 2 | tak | tak | — | 2026-12-24 | 2026-06, 2025-03 | MSD Manual Professional Edition, MSD Manual Professional Edition |
-| Zatrucie metanolem | `metanol` | Metaboliczne i toksyczne | 1 | tak | tak | — | 2026-12-24 | 2025-04 | MSD Manual Professional Edition |
+| Encefalopatia wątrobowa | `encefalopatia_watrobowa` | Metaboliczne i toksyczne | 1 | tak | tak | cjd | 2026-12-24 | 2025-08 | MSD Manual Professional Edition |
+| Niedobór witaminy B12 (zwyrodnienie sznurowe rdzenia) | `niedobor_b12` | Metaboliczne i toksyczne | 4 | tak | tak | n2o | 2026-12-25 | 2026-06, 2025-03, 2023-02, 2025-06-04 | MSD Manual Professional Edition, MSD Manual Professional Edition, Association of British Neurologists, FDA |
+| Zatrucie metanolem | `metanol` | Metaboliczne i toksyczne | 2 | tak | tak | met | 2026-12-25 | 2025-04, 2026-07-01 | MSD Manual Professional Edition, UK Defence Medical Command |
 | Zatrucie ołowiem | `olow` | Metaboliczne i toksyczne | 1 | tak | tak | — | 2026-12-24 | 2025-04 | MSD Manual Professional Edition |
-| Upojenie alkoholowe | `upojenie_alkoholowe` | Naśladowcy | 1 | tak | tak | ins, wer, wil | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
+| Upojenie alkoholowe | `upojenie_alkoholowe` | Naśladowcy | 1 | tak | tak | ins, met, wer, wil | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
 | Alkoholowy zespół abstynencyjny i majaczenie drżenne | `odstawienie_alkoholu` | Metaboliczne i toksyczne | 1 | tak | tak | nmdar, wer | 2026-12-24 | 2026-11 | MSD Manual Professional Edition |
 | Przełom cholinergiczny | `kryza_cholinergiczna` | Metaboliczne i toksyczne | 2 | tak | tak | — | 2026-12-24 | 2025-04, 2026-05 | MSD Manual Professional Edition, MSD Manual Professional Edition |
-| Czynnościowe zaburzenia neurologiczne | `zaburzenia_czynnosciowe` | Naśladowcy | 1 | tak | tak | ins | 2026-12-24 | 2026-06 | MSD Manual Professional Edition |
+| Czynnościowe zaburzenia neurologiczne | `zaburzenia_czynnosciowe` | Naśladowcy | 1 | tak | tak | ins, n2o | 2026-12-24 | 2026-06 | MSD Manual Professional Edition |
 | Pierwotna psychoza (schizofrenia) | `psychoza` | Naśladowcy | 1 | tak | tak | cys, kil, nmdar | 2026-12-24 | 2026-01 | MSD Manual Professional Edition |
 | Łagodne położeniowe zawroty głowy (BPPV) | `bppv` | Naśladowcy | 1 | tak | tak | — | 2026-12-24 | 2025-10 | MSD Manual Professional Edition |
 | Guz szczytu płuca (Pancoasta) | `guz_pancoasta` | Naśladowcy | 1 | tak | tak | szy | 2026-12-24 | 2023-04-21 | Patient.info Professional |
@@ -321,7 +321,8 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 - [Approach to the Patient With Headache](https://www.msdmanuals.com/professional/neurologic-disorders/headache/approach-to-the-patient-with-headache), MSD Manual Professional Edition, akt. 2025-02, dostęp 2026-12-24
 
 **Olbrzymiokomórkowe zapalenie tętnic**
-- [Giant Cell Arteritis](https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis), MSD Manual Professional Edition, akt. 2026-09, dostęp 2026-12-24
+- [Giant Cell Arteritis](https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis), MSD Manual Professional Edition, akt. 2026-09, dostęp 2026-12-25
+- [Temporal arteritis](https://www.nhs.uk/conditions/temporal-arteritis/), NHS, akt. 2023-08-14, dostęp 2026-12-25
 
 **Zawał rdzenia kręgowego**
 - [Spinal Cord Infarction](https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/spinal-cord-infarction), MSD Manual Professional Edition, akt. 2025-03, dostęp 2026-12-24
@@ -409,7 +410,8 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 - [Amyotrophic Lateral Sclerosis (ALS) and Other Motor Neuron Diseases (MNDs)](https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/amyotrophic-lateral-sclerosis-als-and-other-motor-neuron-diseases-mnds), MSD Manual Professional Edition, akt. 2026-05, dostęp 2026-12-24
 
 **Choroba Creutzfeldta-Jakoba**
-- [Creutzfeldt-Jakob Disease (CJD)](https://www.msdmanuals.com/professional/neurologic-disorders/prion-diseases/creutzfeldt-jakob-disease-cjd), MSD Manual Professional Edition, akt. 2026-09, dostęp 2026-12-24
+- [Creutzfeldt-Jakob Disease (CJD)](https://www.msdmanuals.com/professional/neurologic-disorders/prion-diseases/creutzfeldt-jakob-disease-cjd), MSD Manual Professional Edition, akt. 2026-09, dostęp 2026-12-25
+- [Seizure Disorders](https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-25
 
 **Drżenie samoistne**
 - [Tremor](https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/tremor), MSD Manual Professional Edition, akt. 2026-11, dostęp 2026-12-24
@@ -509,11 +511,14 @@ Generowany przez `python tools/arkusz_chorob.py` z `data/choroby.js`. Nie edytuj
 - [Portosystemic Encephalopathy](https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portosystemic-encephalopathy), MSD Manual Professional Edition, akt. 2025-08, dostęp 2026-12-24
 
 **Niedobór witaminy B12 (zwyrodnienie sznurowe rdzenia)**
-- [Vitamin B12 Deficiency](https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency), MSD Manual Professional Edition, akt. 2026-06, dostęp 2026-12-24
-- [Subacute Combined Degeneration](https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/subacute-combined-degeneration), MSD Manual Professional Edition, akt. 2025-03, dostęp 2026-12-24
+- [Vitamin B12 Deficiency](https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency), MSD Manual Professional Edition, akt. 2026-06, dostęp 2026-12-25
+- [Subacute Combined Degeneration](https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/subacute-combined-degeneration), MSD Manual Professional Edition, akt. 2025-03, dostęp 2026-12-25
+- [Clinical Practice Guide: Nitrous Oxide-Induced Subacute Combined Degeneration of the Cord](https://cdn.ymaws.com/www.theabn.org/resource/collection/6750BAE6-4CBC-4DDB-A684-116E03BFE634/23-02-22_ABN_N2O_SACD.pdf), Association of British Neurologists, akt. 2023-02, dostęp 2026-12-25
+- [FDA Advises Consumers Not to Inhale Nitrous Oxide Products](https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-consumers-not-inhale-nitrous-oxide-products), FDA, akt. 2025-06-04, dostęp 2026-12-25
 
 **Zatrucie metanolem**
-- [Symptoms and Treatment of Specific Poisons](https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/symptoms-and-treatment-of-specific-poisons), MSD Manual Professional Edition, akt. 2025-04, dostęp 2026-12-24
+- [Symptoms and Treatment of Specific Poisons](https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/symptoms-and-treatment-of-specific-poisons), MSD Manual Professional Edition, akt. 2025-04, dostęp 2026-12-25
+- [Toxic Alcohol Poisoning (Clinical Guidelines for Operations)](https://cgo.mod.uk/clinical-guidelines-for-operations/treatment-guidelines/urgent-and-emergency-care-guidelines/toxic-alcohol-poisoning/), UK Defence Medical Command, akt. 2026-07-01, dostęp 2026-12-25
 
 **Zatrucie ołowiem**
 - [Lead Poisoning](https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/lead-poisoning), MSD Manual Professional Edition, akt. 2025-04, dostęp 2026-12-24

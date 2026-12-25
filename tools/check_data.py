@@ -144,6 +144,19 @@ def main():
             warn.append(f'{cid}: dowody bez źródła w grze (sprawdź ręcznie): {", ".join(nieosiagalne)}')
         if not any(x.get('ok', 0) > 0 for x in P.get('leczenie', [])):
             err.append(f'{cid}: brak dobrej opcji leczenia')
+        # zalecenie wspomagające (pom): nie decyduje o epilogu, ale ma własną scenę
+        lk = P.get('leczenie', [])
+        if not any(x.get('ok', 0) > 0 and not x.get('pom') for x in lk):
+            err.append(f'{cid}: brak kluczowej opcji leczenia (wszystkie mają pom)')
+        for x in lk:
+            b = x.get('brak') or {}
+            if x.get('pom') and (x.get('ok', 0) <= 0 or not b.get('d')):
+                err.append(f'{cid}: leczenie {x["id"]}: pom wymaga ok > 0 i sceny „brak”')
+            if b and not (ROOT / f'assets/{b.get("img")}.png').exists():
+                err.append(f'{cid}: leczenie {x["id"]}: brak grafiki {b.get("img")}')
+            for k, _ in b.get('d', []):
+                if k not in {'kruk', 'tekst', 'nowicka', 'zielinski', 'lis', 'pac', *P.get('osoby', {})}:
+                    err.append(f'{cid}: leczenie {x["id"]}: nieznana osoba {k}')
         L = P.get('lok')
         if not L:
             err.append(f'{cid}: brak metody Kruka (lok)')
