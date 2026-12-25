@@ -333,12 +333,12 @@
    "file": "anim_hammer.png",
    "atlas": "anim_hammer.json",
    "size": [
-    96,
+    672,
     96
    ],
    "frames": 7,
    "fps": 10,
-   "source": "pixellab create_image_pro seed 6006 (kandydat 2) + animate_image seed 7002",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py",
    "notes": "Odruch kolanowy: wykop podudzia w klatkach 3–5."
   },
   "anim_babinski": {
@@ -357,12 +357,12 @@
    "file": "anim_plantar_normal.png",
    "atlas": "anim_plantar_normal.json",
    "size": [
-    128,
+    896,
     96
    ],
    "frames": 7,
    "fps": 8,
-   "source": "pixellab create_image_pro seed 6017 (kandydat 2) + animate_image seed 7024",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py",
    "notes": "Prawidłowy odruch podeszwowy: palce zginają się w dół. Ta sama baza co anim_babinski."
   },
   "char_mentor": {
@@ -901,56 +901,56 @@
   "anim_neck_flex": {
    "file": "anim_neck_flex.png",
    "size": [
-    160,
+    800,
     96
    ],
    "frames": 5,
-   "source": "pixellab create_image_pro + edit/animate_image"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
   },
   "anim_brudzinski": {
    "file": "anim_brudzinski.png",
    "size": [
-    160,
+    960,
     96
    ],
    "frames": 6,
-   "source": "pixellab create_image_pro + edit/animate_image"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
   },
   "anim_kernig": {
    "file": "anim_kernig.png",
    "size": [
-    160,
+    960,
     96
    ],
    "frames": 6,
-   "source": "pixellab create_image_pro + edit/animate_image"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
   },
   "anim_biceps": {
    "file": "anim_biceps.png",
    "size": [
-    96,
+    288,
     96
    ],
    "frames": 3,
-   "source": "pixellab create_image_pro + edit/animate_image"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
   },
   "anim_ankle": {
    "file": "anim_ankle.png",
    "size": [
-    96,
+    288,
     96
    ],
    "frames": 3,
-   "source": "pixellab create_image_pro + edit/animate_image"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
   },
   "anim_clonus": {
    "file": "anim_clonus.png",
    "size": [
-    96,
+    192,
     96
    ],
    "frames": 2,
-   "source": "pixellab create_image_pro + edit/animate_image"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
   },
   "anim_drink": {
    "file": "anim_drink.png",
@@ -1183,11 +1183,11 @@
   "exam_cards": {
    "file": "exam_cards.png",
    "size": [
-    64,
-    64
+    512,
+    128
    ],
    "frames": 16,
-   "source": "pixellab create_image_pro + edit/animate_image",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py",
    "notes": "Kolejność: klucz, grzebien, zegarek, parasol, kaktus, kotwica, krzeslo, nozyczki, okulary, banan, gitara, drabina, but, czajnik, rower, swieca"
   },
   "icon_water": {
@@ -2968,6 +2968,342 @@
     31
    ],
    "source": "pixellab create_image_pro seed 14021 (wariant 2): tools/grafiki_fn.py"
+  },
+  "bad_twarz_m": {
+   "file": "bad_twarz_m.png",
+   "size": [
+    1920,
+    600
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_twarz_k": {
+   "file": "bad_twarz_k.png",
+   "size": [
+    1920,
+    600
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_twarz_sm": {
+   "file": "bad_twarz_sm.png",
+   "size": [
+    1920,
+    600
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_twarz_sk": {
+   "file": "bad_twarz_sk.png",
+   "size": [
+    1920,
+    600
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_twarz_por": {
+   "file": "bad_twarz_por.png",
+   "size": [
+    960,
+    200
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_chod_m": {
+   "file": "bad_chod_m.png",
+   "size": [
+    1024,
+    128
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_chod_k": {
+   "file": "bad_chod_k.png",
+   "size": [
+    1024,
+    128
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_chod_sm": {
+   "file": "bad_chod_sm.png",
+   "size": [
+    1024,
+    128
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_chod_sk": {
+   "file": "bad_chod_sk.png",
+   "size": [
+    1024,
+    128
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_chod_szur": {
+   "file": "bad_chod_szur.png",
+   "size": [
+    1024,
+    128
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_chod_pol": {
+   "file": "bad_chod_pol.png",
+   "size": [
+    1024,
+    128
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_romb_m": {
+   "file": "bad_romb_m.png",
+   "size": [
+    1280,
+    320
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_romb_k": {
+   "file": "bad_romb_k.png",
+   "size": [
+    1280,
+    320
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_romb_sm": {
+   "file": "bad_romb_sm.png",
+   "size": [
+    1280,
+    320
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_romb_sk": {
+   "file": "bad_romb_sk.png",
+   "size": [
+    1280,
+    320
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_pije_m": {
+   "file": "bad_pije_m.png",
+   "size": [
+    1536,
+    384
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_spiro_m": {
+   "file": "bad_spiro_m.png",
+   "size": [
+    192,
+    192
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_cialo_m": {
+   "file": "bad_cialo_m.png",
+   "size": [
+    240,
+    320
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_pije_sm": {
+   "file": "bad_pije_sm.png",
+   "size": [
+    1536,
+    384
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_spiro_sm": {
+   "file": "bad_spiro_sm.png",
+   "size": [
+    192,
+    192
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_cialo_sm": {
+   "file": "bad_cialo_sm.png",
+   "size": [
+    240,
+    320
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_klatka_m": {
+   "file": "bad_klatka_m.png",
+   "size": [
+    320,
+    200
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_pije_k": {
+   "file": "bad_pije_k.png",
+   "size": [
+    1536,
+    384
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_spiro_k": {
+   "file": "bad_spiro_k.png",
+   "size": [
+    192,
+    192
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_cialo_k": {
+   "file": "bad_cialo_k.png",
+   "size": [
+    240,
+    320
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_pije_sk": {
+   "file": "bad_pije_sk.png",
+   "size": [
+    1536,
+    384
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_spiro_sk": {
+   "file": "bad_spiro_sk.png",
+   "size": [
+    192,
+    192
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_cialo_sk": {
+   "file": "bad_cialo_sk.png",
+   "size": [
+    240,
+    320
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_klatka_k": {
+   "file": "bad_klatka_k.png",
+   "size": [
+    320,
+    200
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "fn_body_s": {
+   "file": "fn_body_s.png",
+   "size": [
+    160,
+    136
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_tlo": {
+   "file": "bad_tlo.png",
+   "size": [
+    320,
+    240
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_tlo1": {
+   "file": "bad_tlo1.png",
+   "size": [
+    160,
+    120
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_podl": {
+   "file": "bad_podl.png",
+   "size": [
+    400,
+    200
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "anim_neck_flex_m": {
+   "file": "anim_neck_flex_m.png",
+   "size": [
+    800,
+    96
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "anim_kernig_m": {
+   "file": "anim_kernig_m.png",
+   "size": [
+    960,
+    96
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "anim_brudzinski_m": {
+   "file": "anim_brudzinski_m.png",
+   "size": [
+    960,
+    96
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_steto": {
+   "file": "bad_steto.png",
+   "size": [
+    64,
+    64
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_wacik": {
+   "file": "bad_wacik.png",
+   "size": [
+    64,
+    64
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_usg": {
+   "file": "bad_usg.png",
+   "size": [
+    64,
+    64
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_dlon": {
+   "file": "bad_dlon.png",
+   "size": [
+    64,
+    40
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_spirometr": {
+   "file": "bad_spirometr.png",
+   "size": [
+    64,
+    100
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
+  },
+  "bad_karta": {
+   "file": "bad_karta.png",
+   "size": [
+    74,
+    74
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad.py"
   }
  }
 }
