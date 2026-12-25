@@ -60,13 +60,12 @@
   },
   "scene_lecture": {
    "file": "scene_lecture.png",
-   "size": [
-    512,
-    320
-   ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
-   "notes": "Tablica pusta, na środku zasłania ją dolną krawędzią mównica."
+   "size": [
+    320,
+    200
+   ],
+   "source": "retrodiffusion rd_pro__default 320x200: tools/grafiki_wykl.py"
   },
   "scene_lightbox": {
    "file": "scene_lightbox.png",
@@ -2016,19 +2015,19 @@
    "file": "scene_lec_rad.png",
    "frames": 1,
    "size": [
-    512,
-    320
+    320,
+    200
    ],
-   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
+   "source": "retrodiffusion rd_pro__default 320x200: tools/grafiki_wykl.py"
   },
   "scene_lec_sim": {
    "file": "scene_lec_sim.png",
    "frames": 1,
    "size": [
-    512,
-    320
+    320,
+    200
    ],
-   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)"
+   "source": "retrodiffusion rd_pro__default 320x200: tools/grafiki_wykl.py"
   },
   "epi_szy": {
    "file": "epi_szy.png",
