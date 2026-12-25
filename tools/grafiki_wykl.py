@@ -6,7 +6,7 @@ import numpy as np
 from PIL import Image
 from grafiki_bad import arkusz
 from grafiki_bad2 import o, zapisz
-from grafiki_bad3 import bez_brzegu
+from grafiki_bad3 import bez_brzegu, przeswity
 OUT = {}
 
 def bez_ramki(im):
@@ -32,5 +32,5 @@ def bez_plamki(im):
 
 if __name__ == '__main__':
     OUT['scene_lecture'] = bez_ramki(o('w_lecture')); OUT['scene_lec_rad'] = o('w_lec_rad'); OUT['scene_lec_sim'] = o('w_lec_sim')
-    for n, S in (('prof', 'tab'), ('rad', 'tab'), ('vas', 'tac')): OUT[f'lek_{n}'] = arkusz([(bez_plamki if n == 'rad' else lambda q: q)(bez_brzegu(o(f'{s}_{n}_{i}'), 20)) for s in S for i in range(9)])
+    for n, S in (('prof', 'tab'), ('rad', 'tab'), ('vas', 'tac')): OUT[f'lek_{n}'] = arkusz([(bez_plamki if n == 'rad' else lambda q: q)(przeswity(bez_brzegu(o(f'{s}_{n}_{i}'), 20), (0, 40, 62, 90) if n == 'rad' else None)) for s in S for i in range(9)])
     zapisz(OUT, 'tools/grafiki_wykl.py', ('scene_lecture', 'scene_lec_rad', 'scene_lec_sim'))

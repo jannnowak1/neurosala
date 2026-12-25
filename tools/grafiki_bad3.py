@@ -84,6 +84,12 @@ def bez_brzegu(im, prog=16):
         if 0 <= y < H and 0 <= x < W and tlo[y, x] and not seen[y, x]: seen[y, x] = True; st += [(y+1, x), (y-1, x), (y, x+1), (y, x-1)]
     a[seen] = 0; return Image.fromarray(a)
 
+def przeswity(im, omin=None):
+    """Tło widoczne między ręką a tułowiem: zamknięte szare plamy znikają, poza prostokątem omin (np. tablet)."""
+    b = np.array(bez_szarego(im, 9, 12)); a = np.array(im)
+    if omin: x0, y0, x1, y1 = omin; b[y0:y1, x0:x1] = a[y0:y1, x0:x1]
+    return Image.fromarray(b)
+
 def porazenia():
     """bad_twarz_por: 0-3 z grafiki_bad.py, dalej po 6 na postać (m, k, sm, sk): obwodowe L spoczynek, brwi, oczy, zęby; ośrodkowe L spoczynek, zęby."""
     st = Image.open(RAW.parents[1].parent / 'assets/bad_twarz_por.png').convert('RGBA'); kl = [st.crop((i * 240, 0, i * 240 + 240, 200)) for i in range(4)]
