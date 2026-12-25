@@ -202,6 +202,13 @@ Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zo
 2. Gabinet Kruka: rozpoznanie cofa się bez kosztu do chwili zatwierdzenia leczenia (`kBackBoard`), ostatnie zlecenie cofa `kUndo` (czas, stan, dowody), dopóki nic innego nie zajęło czasu.
 3. OIOM kończy się przyciskiem „Zakończ leczenie i zobacz wynik”, nie sam po ostatniej odpowiedzi.
 
+### Badania przy łóżku w wyższej rozdzielczości (od 2026-12-25)
+1. Postać wybiera `kogo()`: `m`, `k`, `sm`, `sk` (płeć i próg 60 lat). Każda ma komplet grafik `bad_{twarz,chod,romb,pije,spiro,cialo}_<postać>`, a `bad_klatka` jest dla `m` i `k`. Numery klatek opisuje nagłówek `tools/grafiki_bad.py`.
+2. Te grafiki mają podwójną gęstość: okienko otwiera się z `sc=2` (ostatni argument `animBox`), a rysuje je `f2`. Układ logiczny i współrzędne kliknięć zostają bez zmian. Tło: `TL` (gęste) albo `TL1` (zwykłe).
+3. Wynik pokazuje się dopiero po wykonaniu badania: `poBad` albo `bedDone`, nigdy w tekście startowym. Napisy na obrazie przez `plk` (plakietka, sama mieści się w kadrze) albo `dymek`.
+4. Porażenia twarzy malowane są w `bad_twarz_por`: obustronne obwodowe (`sm`) i ośrodkowe po prawej (`sk`). Inne połączenia składa kod z połówek, więc do nowego przypadku lepiej domalować klatki.
+5. Testy: `review/test/bad.py <katalog> [m|k|sm|sk]` (zrzuty wszystkich badań) i `review/test/dow.py` (dowody w każdym przypadku).
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
