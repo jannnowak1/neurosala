@@ -2775,6 +2775,106 @@
    ],
    "seed": 0,
    "source": "z obrazu mvd (kosc_1): tools/grafiki_op2.py"
+  },
+  "shu_mozg": {
+   "file": "shu_mozg.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2501,
+   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+  },
+  "shu_cialo": {
+   "file": "shu_cialo.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2502,
+   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+  },
+  "shu_brzuch": {
+   "file": "shu_brzuch.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2506,
+   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+  },
+  "shu_zastawka": {
+   "file": "shu_zastawka.png",
+   "frames": 1,
+   "size": [
+    64,
+    32
+   ],
+   "seed": 2509,
+   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+  },
+  "spi_rtg": {
+   "file": "spi_rtg.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2503,
+   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+  },
+  "spi_plecy": {
+   "file": "spi_plecy.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2507,
+   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+  },
+  "spi_luk": {
+   "file": "spi_luk.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2505,
+   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+  },
+  "spi_tlo": {
+   "file": "spi_tlo.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2504,
+   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+  },
+  "spi_worek": {
+   "file": "spi_worek.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "seed": 2504,
+   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+  },
+  "spi_dysk": {
+   "file": "spi_dysk.png",
+   "frames": 3,
+   "size": [
+    240,
+    64
+   ],
+   "seed": 2510,
+   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
   }
  }
 }
