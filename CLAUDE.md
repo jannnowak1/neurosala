@@ -188,6 +188,9 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 2. Nowa postać: styl i proporcje z `char_kruk` (PixelLab `create_image_pro` ze `style_image`), bez dużych głów. Grafiki: `tools/grafiki_gab.py`.
 3. Tak samo zrobieni są anestezjolog i pielęgniarka w okienku ZESPÓŁ na sali (`scene_team` 160×96): `tools/grafiki_tm.py`.
 
+### Próba palec–nos (od 2026-12-25)
+Pacjent to `fn_body` (tułów bez bliższej ręki, klatka 2 to pacjentka) i `fn_arm` (ramię, przedramię, rękaw w skali ×4, obracane w grze w barku i łokciu). Punkty w `FNP`, rysunek `fnPac`; lewa ręka to odbicie całej sceny. Ta sama postać jest w liczeniu do 50. Grafiki: `tools/grafiki_fn.py`, podgląd: `review/test/fn.py`.
+
 ### Rozmowy (od 2026-12-25)
 Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zostaje na ekranie (`kPyt`), pytania pogłębiające pojawiają się pod zadanym, więc odnośniki powrotne do `s` w danych nie są pokazywane.
 
