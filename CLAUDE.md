@@ -191,6 +191,9 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 ### Próba palec–nos (od 2026-12-25)
 Pacjent to `fn_body` (tułów bez bliższej ręki, klatka 2 to pacjentka) i `fn_arm` (ramię, przedramię, rękaw w skali ×4, obracane w grze w barku i łokciu). Punkty w `FNP`, rysunek `fnPac`; lewa ręka to odbicie całej sceny. Ta sama postać jest w liczeniu do 50. Grafiki: `tools/grafiki_fn.py`, podgląd: `review/test/fn.py`.
 
+### Termin w pilnych przypadkach (od 2026-12-25)
+`kTerm` pokazuje nad tablicą, ile zostało do końca dnia `pilne` (albo do dnia przed `zwloka.od`). Każda czynność zabierająca czas idzie przez `kStop(godziny, czynność)`, która pyta, gdy przekroczyłaby termin. Nową czynność kosztującą czas podłącz tak samo.
+
 ### Rozmowy (od 2026-12-25)
 Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zostaje na ekranie (`kPyt`), pytania pogłębiające pojawiają się pod zadanym, więc odnośniki powrotne do `s` w danych nie są pokazywane.
 
