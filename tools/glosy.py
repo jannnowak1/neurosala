@@ -1,5 +1,5 @@
 """Nagrania postaci z ElevenLabs: wszystkie kwestie, które gra podaje do VOICE.say.
-Obsada: tools/glosy_obsada.json. Klucz tylko ze zmiennej ELEVENLABS_API_KEY. Wymaga ffmpeg i deno.
+Obsada: tools/glosy_obsada.json. Klucz ze zmiennej ELEVENLABS_API_KEY albo z pliku .env (poza repo, tworzy go `elevenlabs onboard`). Wymaga ffmpeg i deno.
   python tools/glosy.py            ile kwestii brakuje i ile to znaków, nic nie wysyła
   python tools/glosy.py --generuj  nagrywa brakujące, składa assets/glosy/ i data/glosy.js
 Oryginały zostają w art/raw/glosy/ (poza repo). Zmieniony tekst albo głos nagrywa się od nowa,
@@ -10,9 +10,14 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW, GRA = ROOT / 'art/raw/glosy', ROOT / 'assets/glosy'
 MODEL = 'eleven_v3'
+if not os.environ.get('ELEVENLABS_API_KEY') and (ROOT / '.env').exists():
+    for w in (ROOT / '.env').read_text(encoding='utf-8').splitlines():
+        k, _, v = w.partition('=')
+        if k.strip() == 'ELEVENLABS_API_KEY':
+            os.environ['ELEVENLABS_API_KEY'] = v.strip().strip('"\'')
 # wskazówki aktorskie dla Kruka zależnie od sceny (znaczniki modelu v3, nie są czytane)
-KRUK = {'start': '[dry, thoughtful]', 'dobry': '[dry, sarcastic]', 'zly': '[quiet, serious]',
-        'smierc': '[quiet, grave]', 'przeblysk': '[thoughtful]'}
+KRUK = {'start': '[dry, sarcastic]', 'dobry': '[dry, sarcastic]', 'zly': '[quiet, serious]',
+        'smierc': '[quiet, grave]', 'przeblysk': '[sarcastic, confident]'}
 
 # zapis tylko do mowy, tekst w grze bez zmian
 MOWA = {'około 31': 'około trzydziestu jeden', 'EtCO₂': 'ce o dwa w wydechu', 'Hiperwentyluję': 'Hiper-wentyluję', 'hiperwentyluję': 'hiper-wentyluję'}
