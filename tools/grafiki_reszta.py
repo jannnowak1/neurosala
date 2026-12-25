@@ -72,6 +72,21 @@ def zanik(b):
         d.polygon([(x, y) for x, y, _ in krzywa([(128 + z * 5, 124, 0), (128 + z * 7, 96, 0), (128 + z * 12, 82, 0), (128 + z * 28, 68, 0), (128 + z * 31, 76, 0), (128 + z * 22, 104, 0), (128 + z * 13, 124, 0), (128 + z * 5, 124, 0)])], fill=BK)
     return im
 
+def bez_bieli(im):
+    """Jasne okruchy na krawędzi wycięcia: prawie białe piksele stykające się z tłem."""
+    a = np.array(im.convert('RGBA'))
+    for _ in range(2):
+        p = np.pad(a[..., 3] == 0, 1, constant_values=False); s = p[:-2, 1:-1] | p[2:, 1:-1] | p[1:-1, :-2] | p[1:-1, 2:]
+        a[s & (a[..., :3].min(2) > 200)] = 0
+    return Image.fromarray(a)
+
+def portret(im):
+    """Pięć min dr Zaręby bez ramek między polami."""
+    a = np.array(im.convert('RGB')); s = Image.new('RGB', (640, 128)); q = np.clip(np.arange(128), 3, 123)
+    for i in range(5): s.paste(Image.fromarray(a[i // 3 * 128:i // 3 * 128 + 128, i % 3 * 128:i % 3 * 128 + 128][q][:, q]), (i * 128, 0))
+    return s.convert('RGBA')
+
+IKONY = 'naczyniowe guz zapalenie toksyna autoimmun ucisk plyn natychmiast dzis planowo'.split()
 if __name__ == '__main__':
     for n in ('scene_mri', 'scene_eeg', 'scene_emg', 'scene_or', 'scene_lightbox', 'or_skin', 'or_skin_hair'): OUT[n] = bez_ramki(o('n_' + n))
     OUT['or_pas'] = bez_ramki(o('n_pas')).crop((0, 0, 512, 38)); OUT['or_tss'] = o('n_or_tss'); OUT['scene_team'] = bez_ramki(o('n_scene_team'))
@@ -79,4 +94,7 @@ if __name__ == '__main__':
         for q, n in enumerate(N): OUT['scan_' + n] = o(f'n_sk{k}').crop((q % 2 * 256, q // 2 * 256, q % 2 * 256 + 256, q // 2 * 256 + 256))
     OUT['scan_angio_szyja'] = angio(OUT['scan_angio_szyja']); OUT['scan_mrv'] = mrv(); OUT['scan_mr_zanik'] = zanik(OUT['scan_mr_zanik'])
     for n, k in (('char_anesthetist', 'ane'), ('char_nurse', 'pie')): OUT[n] = arkusz([bez_brzegu(o(f'z_{k}_{i}'), 20) for i in range(8)])
-    zapisz(OUT, 'tools/grafiki_reszta.py', ('scene_mri', 'scene_eeg', 'scene_emg', 'scene_or', 'scene_lightbox', 'scene_team', 'or_skin', 'or_skin_hair', 'or_tss', 'or_pas'))
+    OUT['scene_office'] = bez_ramki(o('g_gab')); OUT['char_mentor'] = portret(o('g_men')); OUT['map_body'] = o('g_mapa')
+    for k, n in enumerate(IKONY): OUT['ico_' + n] = bez_bieli(o('g_ico').crop((k % 4 * 64, k // 4 * 64, k % 4 * 64 + 64, k // 4 * 64 + 64)))
+    for n, k in (('char_nowicka', 'now'), ('char_zielinski', 'zie'), ('char_lis', 'lis')): OUT[n] = arkusz([bez_brzegu(o(f'z_{k}_{i}'), 20) for i in range(9)])
+    zapisz(OUT, 'tools/grafiki_reszta.py', ('scene_mri', 'scene_eeg', 'scene_emg', 'scene_or', 'scene_lightbox', 'scene_team', 'or_skin', 'or_skin_hair', 'or_tss', 'or_pas', 'scene_office', 'map_body', *['ico_' + n for n in IKONY]))
