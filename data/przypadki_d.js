@@ -19,7 +19,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_m"
   },
   "intro": "Niedziela rano. Tomasza Michalaka (44 lata), magazyniera, przywiózł brat. Od tygodni boli go krzyż, ma znaną przepuklinę krążka; lekarz rodzinny dał leki przeciwbólowe. Od piątku bolą i drętwieją obie nogi. Pan Tomasz chce tylko silniejszego zastrzyku i do domu.",
-  "kruk": "Kruk patrzy, jak pan Tomasz siada: bokiem, sztywno, jakby siedzenie było nie jego. Brat co pół godziny pyta o toaletę. Pan Tomasz ani razu. Kruk: „Zastrzyk? Najpierw porozmawiajmy o rzeczach, o których się nie rozmawia.”",
+  "kruk": "Kruk patrzy, jak pan Tomasz siada: bokiem, sztywno, jakby siedzenie było nie jego. Brat co pół godziny pyta o toaletę. Pan Tomasz ani razu. Kruk: „Zastrzyk w pośladek i do domu. Świetny plan, gdyby pośladek jeszcze coś czuł. Najpierw porozmawiajmy o tym, o czym wszyscy tu tak taktownie milczą.”",
   "dowody": {
    "krzyz": {
     "t": "Ból krzyża od tygodni",
@@ -432,7 +432,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Operacja bez chirurga. Oszczędnie."
+       "Operacja bez chirurga. Oszczędnie. Następnym razem zrezygnujmy jeszcze ze stołu."
       ],
       [
        "zielinski",
@@ -581,14 +581,14 @@ window.PRZYPADKI_D = {
      "toaleta"
     ],
     "t": "Na korytarzu ktoś zostawił wózek w wąskim przejściu do wind. Stają naraz trzy windy, salowe z obiadami i transport.",
-    "m": "Jeden zator w wąskim przejściu, a staje wszystko naraz. Obie nogi i pęcherz to nie trzy choroby. Szukaj jednego miejsca, przez które idą przewody do nich wszystkich."
+    "m": "Dwie nogi i pęcherz naraz. Wy widzicie trzy choroby, bo macie trzy długopisy. Ja widzę jedno wąskie przejście, w którym coś utknęło. Znajdźcie je."
    },
    {
     "wym": [
      "papier"
     ],
     "t": "Salowa siada na wysokim stołku z siodełkiem i narzeka, że po dyżurze go nie czuje.",
-    "m": "Którą częścią ciała siedzimy w siodle? Tam sprawdź czucie. Igłą, punkt po punkcie."
+    "m": "Którą częścią ciała siedzi się w siodle? Tak, tą. Nikt jej nie zbadał, bo było niezręcznie. Wózek inwalidzki też jest niezręczny. Igła, punkt po punkcie."
    }
   ],
   "niesmiertelny": true,
@@ -682,7 +682,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Powinien był pan leżeć na stole w niedzielę."
+      "Powinien był pan leżeć na stole w niedzielę. Nie w poniedziałek. W niedzielę."
      ],
      [
       "pacjent",
@@ -711,7 +711,7 @@ window.PRZYPADKI_D = {
    "img": "er_old_f"
   },
   "intro": "Wtorek rano. Alicję Wróbel (63 lata), emerytowaną nauczycielkę fizyki, przywiozła córka: od czterech dni prawie nie je i nie pije. Prawa strona twarzy „strzela prądem”. Dentysta usunął już dwa zęby po prawej, bez skutku.",
-  "kruk": "Kruk przygląda się pani Alicji. Lewy policzek umalowany, prawy nie; szal owinięty na twarzy, choć w gabinecie jest ciepło. Kruk: „Pani nie dotyka prawej strony twarzy. Nawet szminką. I boi się pani przeciągu.”",
+  "kruk": "Kruk przygląda się pani Alicji. Lewy policzek umalowany, prawy nie; szal owinięty na twarzy, choć w gabinecie jest ciepło. Kruk: „Szminka tylko po lewej, szal w ciepłym gabinecie. Dentysta policzył zęby. Nikt nie policzył, ile razy boi się pani przeciągu.”",
   "dowody": {
    "prad": {
     "t": "Napady bólu jak porażenie prądem w prawym policzku i żuchwie",
@@ -1185,14 +1185,14 @@ window.PRZYPADKI_D = {
      "sekundy"
     ],
     "t": "W pokoju lekarskim ktoś trąca luźny kabel lampy. Za każdym dotknięciem lampa iskrzy i na sekundę gaśnie.",
-    "m": "Krótkie spięcie, za każdym dotknięciem w tym samym miejscu. Nie szukaj w zębach. Szukaj przewodu, o który coś się ociera."
+    "m": "Dwa zęby wyrwane, ból został. Można rwać dalej, zostało jeszcze trochę. Albo pomyśleć: krótkie spięcie, zawsze od tego samego dotyku. To przewód. Co się o niego ociera?"
    },
    {
     "wym": [
      "tabletki"
     ],
     "t": "Rezydentka chowa przed oddziałową otwartą paczkę ciastek do szuflady.",
-    "m": "Ludzie chowają rzeczy, które im pomagały, a których się wstydzą. Zapytaj panią Alicję, czemu tabletki leżą w szufladzie. Pokaż jej je."
+    "m": "Tabletki leżą w szufladzie, a wy szukacie ich w wypisie. Ludzie chowają to, co im pomagało, kiedy ktoś ich zawstydził. Pokażcie jej je i zamknijcie usta na minutę."
    }
   ],
   "niesmiertelny": true,
@@ -1249,7 +1249,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Dwa straciła pani niewinnie. Dentysta przysłał przeprosiny?"
+      "Dwa straciła pani niewinnie. Dentysta przysłał przeprosiny czy tylko fakturę?"
      ],
      [
       "pacjentka",
@@ -1257,7 +1257,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Chirurg odsunął. Ja tylko powiedziałem, że to nie ząb. Czasem to trudniejsze."
+      "Chirurg odsunął. Ja tylko powiedziałem, że to nie ząb. W tym mieście to najwyraźniej wiedza tajemna."
      ],
      [
       "pacjentka",
@@ -1307,7 +1307,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_f"
   },
   "intro": "Styczeń, wieczór. Teresę Malinowską (52 lata) przywiózł mąż. Od kilku dni boli ją głowa, dziś wymiotowała i nie wiedziała, jaki jest dzień. Lekarz rodzinny mówił o grypie. Pulsoksymetr pokazuje 99%.",
-  "kruk": "Kruk nie patrzy na pacjentkę, tylko na jej męża. Ten co chwilę trze skronie i jest blady jak ściana. Kruk: „Grypa, która przychodzi parami. Ciekawe.”",
+  "kruk": "Kruk nie patrzy na pacjentkę, tylko na jej męża. Ten co chwilę trze skronie i jest blady jak ściana. Kruk: „Żona ma grypę, mąż ma grypę, a grypa ma ich adres. Wszyscy patrzą na nią. Proszę spojrzeć na niego, póki jeszcze stoi.”",
   "dowody": {
    "bol": {
     "t": "Ból głowy od kilku dni",
@@ -1892,6 +1892,7 @@ window.PRZYPADKI_D = {
     }
    },
    "rodzina": {
+    "bezl": 1,
     "n": "Karboksyhemoglobina u męża i córki",
     "h": 1,
     "t": "U obojga podwyższona.",
@@ -1972,7 +1973,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Zapytać to jeszcze nie znaczy wysłać. Ale zapytać trzeba. Proszę dzwonić."
+       "Zapytać to jeszcze nie znaczy wysłać. Telefon nie gryzie. Proszę dzwonić."
       ]
      ]
     },
@@ -2077,14 +2078,14 @@ window.PRZYPADKI_D = {
      "corka_bol"
     ],
     "t": "Automat z kawą nalewa wszystkim z tej samej rury. Każdy kubek tak samo gorzki.",
-    "m": "Cała rodzina choruje na to samo, a sąsiedzi nie. Wirusy chodzą po klatce schodowej. To, co ich męczy, nie wychodzi z mieszkania. Idź tam."
+    "m": "Cała rodzina choruje, sąsiedzi zdrowi. Wirus, który nie umie wyjść na klatkę schodową. Fascynujące. Albo to wcale nie wirus i ktoś z was ruszy się zza biurka i tam pójdzie."
    },
    {
     "wym": [
      "pulsoks"
     ],
     "t": "Oddziałowa zakłada sobie pulsoksymetr na palec: 99%. Potem przypala grzankę, a czujnik dymu milczy.",
-    "m": "Urządzenie pokazuje tylko to, do czego je zrobiono. Pulsoksymetr nie odróżni jednego gazu na hemoglobinie od drugiego. Zleć badanie, które odróżnia."
+    "m": "Aparat pokazał piękny wynik, więc wszyscy odetchnęli. Oprócz pacjentki. On nie odróżnia tlenu od tego, co się pod tlen podszywa. Zlećcie coś, co odróżnia."
    }
   ],
   "wizyty": [
@@ -2268,7 +2269,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Powinienem był krzyczeć."
+      "Powinienem był krzyczeć. Na co dzień umiem to doskonale."
      ],
      [
       "corka",
@@ -2319,7 +2320,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_m"
   },
   "intro": "Piątek, późny wieczór. Marka Zawadę (58 lat), kierowcę autobusu miejskiego, przywiózł kierownik zajezdni: na ostatnim kursie prawie wjechał w krawężnik. Pan Zawada twierdzi, że jest po prostu zmęczony. Widzi podwójnie i ma opadające powieki.",
-  "kruk": "Kruk przygląda się, jak pan Zawada unosi brwi i odchyla głowę, żeby widzieć spod powiek. Kruk: „Patrzy pan na mnie jak spod daszka czapki. A czapki nie ma.”",
+  "kruk": "Kruk przygląda się, jak pan Zawada unosi brwi i odchyla głowę, żeby widzieć spod powiek. Kruk: „Patrzy pan na mnie jak spod daszka czapki. Czapki nie ma, za to jest autobus i czterdzieści osób. Komu jeszcze zrobiło się słabo?”",
   "dowody": {
    "dipl": {
     "t": "Podwójne widzenie",
@@ -2989,7 +2990,7 @@ window.PRZYPADKI_D = {
      "wieczor"
     ],
     "t": "Rezydent od rana nosi pudła z dokumentacją. Pierwsze bez trudu, przy dziesiątym drżą mu ręce. Po kawie znowu daje radę.",
-    "m": "Rano siła, wieczorem nic, po odpoczynku wraca. Co się męczy: mięsień, nerw czy przekaźnik między nimi?"
+    "m": "Rano siłacz, wieczorem szmaciana lalka, po drzemce znowu siłacz. Lenistwo? Lenistwo nie opuszcza jednej powieki. Co się męczy: mięsień, nerw czy goniec między nimi?"
    },
    {
     "wym": [
@@ -2997,7 +2998,7 @@ window.PRZYPADKI_D = {
      "zrenice"
     ],
     "t": "Kucharz na stołówce wyrzuca puszkę z wybrzuszonym wieczkiem.",
-    "m": "Trucizna z jedzenia dosięgnęłaby każdego, kto jadł z tej puszki. A tu jedzą wszyscy, choruje jeden, i źrenice reagują prawidłowo."
+    "m": "Trucizna z puszki nie wybiera ulubieńca. Jedli wszyscy, choruje jeden, źrenice pracują jak trzeba. Zdejmijcie tę puszkę z tablicy, zanim ktoś się do niej przywiąże."
    }
   ],
   "wizyta": {
@@ -3190,7 +3191,7 @@ window.PRZYPADKI_D = {
    "img": "er_old_m"
   },
   "intro": "Poniedziałek rano. Stanisława Wierzbickiego (76 lat), emerytowanego stolarza, przywiozła córka po kolejnym upadku w kuchni. W karcie od lekarza rodzinnego: „podejrzenie choroby Alzheimera”. Córka chce tylko, żeby ktoś obejrzał mu głowę po upadku.",
-  "kruk": "Kruk prosi pana Stanisława, żeby przeszedł się do okna. Patrzy na stopy: drobne kroki, podeszwy prawie nie odrywają się od podłogi, obrót na kilka razy. Kruk: „Pamięć nie ucieka z nóg. A tu wszystko zaczęło się od nóg.”",
+  "kruk": "Kruk prosi pana Stanisława, żeby przeszedł się do okna. Patrzy na stopy: drobne kroki, podeszwy prawie nie odrywają się od podłogi, obrót na kilka razy. Kruk: „Wszyscy przeczytali datę urodzenia i na tym skończyli badanie. Pamięć nie ucieka z nóg, proszę państwa. A tu wszystko zaczęło się od nóg.”",
   "dowody": {
    "chod": {
     "t": "Drobne, szurające kroki, stopy jakby przyklejone do podłogi",
@@ -3701,14 +3702,14 @@ window.PRZYPADKI_D = {
      "najpierw_chod"
     ],
     "t": "W łazience oddziałowej zatkał się odpływ. Woda powoli rośnie, salowe brodzą po kostki, szurając nogami.",
-    "m": "Najpierw nogi, potem pęcherz, na końcu głowa. W tej kolejności rozlewa się coś, co nie ma gdzie odpłynąć."
+    "m": "Nogi, pęcherz, głowa. W tej kolejności. Starość jest mniej systematyczna. Tak rozlewa się coś, co nie ma gdzie odpłynąć."
    },
    {
     "wym": [
      "tk"
     ],
     "t": "Hydraulik odkręca korek w zlewie i woda od razu ucieka.",
-    "m": "Jeśli po upuście płynu chód się poprawi, będziesz wiedział, czego było za dużo."
+    "m": "Upuśćcie trochę płynu i każcie mu przejść się korytarzem. Jeśli ruszy, będziecie wiedzieli, czego było za dużo. I przez ile lat nikomu nie chciało się tego sprawdzić."
    }
   ],
   "zblizenie": {
@@ -3814,7 +3815,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Komory jak balony. Każdy mógł to zobaczyć. Każdy zobaczył metrykę."
+      "Komory jak balony. Każdy mógł to zobaczyć. Każdy zobaczył metrykę. Najtańsze badanie na świecie: PESEL."
      ],
      [
       "nowicka",
@@ -3840,7 +3841,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_m"
   },
   "intro": "Czwartek wieczorem. Jerzego Barana (58 lat), stroiciela fortepianów, przywiozło pogotowie z sali koncertowej: w trakcie strojenia chwycił się za głowę, zwymiotował, teraz widzi podwójnie. Dyżurny rezydent na korytarzu mówi „pęknięty tętniak” i dzwoni po angio-TK.",
-  "kruk": "Kruk staje z boku łóżka i czeka. Pan Jerzy zauważa go dopiero, gdy Kruk się odzywa. Kruk: „Słyszy pan ćwierć tonu fałszu, a nie widzi pan człowieka metr obok. To nie zaczęło się dzisiaj.”",
+  "kruk": "Kruk staje z boku łóżka i czeka. Pan Jerzy zauważa go dopiero, gdy Kruk się odzywa. Kruk: „Słyszy pan ćwierć tonu fałszu, a mnie, metr obok, pan nie zauważył. Schlebiałoby mi, gdybym był niewidzialny. Nie jestem. I to nie zaczęło się dzisiaj.”",
   "dowody": {
    "bol": {
     "t": "Nagły, najsilniejszy w życiu ból głowy przy pracy",
@@ -4297,7 +4298,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Proszę jeszcze nie wychodzić. Guz siedział w przysadce, a my zapomnieliśmy sprawdzić, czym ona teraz rządzi."
+       "Proszę jeszcze nie wychodzić. Guz siedział w centrali, my zrobiliśmy tam remont i nikt nie sprawdził, czy centrala działa. Hormony. Teraz."
       ],
       [
        "nowicka",
@@ -4456,14 +4457,14 @@ window.PRZYPADKI_D = {
      "niskie"
     ],
     "t": "W telewizorze w pokoju lekarskim leci „Dyżur do świtu”. Serialowy lekarz mierzy ciśnienie pacjentowi z bólem głowy: 220 na 120.",
-    "m": "W serialu ciśnienie skacze w górę. U nas najgorszy ból głowy w życiu i ciśnienie leci w dół. Coś odcięło mu hormony, które trzymają ciśnienie."
+    "m": "Najgorszy ból głowy w życiu, a ciśnienie leci w dół. W serialu poszłoby w górę, ale serial ma scenarzystę. U nas coś odcięło mu hormony, które to ciśnienie trzymają."
    },
    {
     "wym": [
      "boki"
     ],
     "t": "Kruk patrzy przez wizjer w drzwiach dyżurki. Widzi środek korytarza, boków nie.",
-    "m": "Widzi środek, nie widzi boków, w obu oczach. Co leży tuż pod skrzyżowaniem dróg wzrokowych? Zbadaj pole widzenia."
+    "m": "Widzi środek, nie widzi boków, w obu oczach. Człowiek z dwiema klapkami, a nikt nie zapytał, kto je założył. Co leży tuż pod skrzyżowaniem dróg wzrokowych? Zbadajcie pole widzenia."
    }
   ],
   "zblizenie": {
@@ -4625,7 +4626,7 @@ window.PRZYPADKI_D = {
    "img": "er_old_f"
   },
   "intro": "Poniedziałek. Zofię Kmiecik (74 lata), emerytowaną listonoszkę ze wsi pod lasem, przywiozła córka ze skierowaniem z przychodni: „wodogłowie normotensyjne, do zastawki”. Od ponad roku coraz gorzej chodzi, nie trzyma moczu i zapomina. Rezydent Zieliński już szuka terminu na sali.",
-  "kruk": "Kruk zdejmuje z płaszcza pani Zofii długi, rudy kłak sierści i ogląda go pod lampą. Kruk: „Pani nie mieszka sama. A my jeszcze nie wiemy, z kim.”",
+  "kruk": "Kruk zdejmuje z płaszcza pani Zofii długi, rudy kłak sierści i ogląda go pod lampą. Kruk: „Rude, długie i nie pani. Na skierowaniu jest rozpoznanie, zabieg i pieczątka. Z kim pani mieszka, nie napisano. Gratuluję pieczątki.”",
   "dowody": {
    "chod": {
     "t": "Od ponad roku coraz gorzej chodzi, chwieje się",
@@ -5296,7 +5297,7 @@ window.PRZYPADKI_D = {
      "plyn_eo"
     ],
     "t": "Dwie salowe pchają identyczne wózki z pościelą. Na jednym czysta, na drugim brudna. Z daleka nie do odróżnienia.",
-    "m": "Z daleka to wodogłowie normotensyjne: chód, pęcherz, pamięć, duże komory. Z bliska w płynie jest zapalenie. Zapytaj, kto albo co mieszka z panią Zofią."
+    "m": "Z daleka to wodogłowie normotensyjne: chód, pęcherz, pamięć, duże komory. Z daleka ja też wyglądam na miłego. Z bliska w płynie jest zapalenie. Kto albo co mieszka z panią Zofią?"
    },
    {
     "wym": [
@@ -5304,7 +5305,7 @@ window.PRZYPADKI_D = {
      "serologia"
     ],
     "t": "Kot oddziałowej przynosi mysz pod drzwi dyżurki i dumnie siada obok.",
-    "m": "Mysz, pies, człowiek. Wątpliwy wynik na jednego tasiemca to wskazówka, że chodzi o tasiemca, tylko może nie tego. Zleć badanie, które odczyta gatunek."
+    "m": "Wynik wątpliwy to nie jest wynik ujemny napisany nieśmiało. Mysz, pies, człowiek. Tasiemiec może się zgadzać, tylko nie ten. Zlećcie badanie, które odczyta gatunek."
    }
   ],
   "epilog": {
@@ -5563,7 +5564,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_m"
   },
   "intro": "Sobota, popołudnie. Pawła Gawrona (46 lat), prezentera radiowego, przywiozła żona. Od rana widzi podwójnie, opadają mu powieki, a od godziny mówi tak, jakby miał watę w ustach. „Panie doktorze, ja z głosu żyję”. Wczoraj była rodzinna uroczystość u teściowej.",
-  "kruk": "Kruk ogląda nie chorego, tylko jego teściową na korytarzu. Kobieta trzyma się ściany i mruży jedno oko. Kruk: „Dwoje ludzi po jednym obiedzie. Albo zbieg okoliczności, albo przepis.”",
+  "kruk": "Kruk ogląda nie chorego, tylko jego teściową na korytarzu. Kobieta trzyma się ściany i mruży jedno oko. Kruk: „Zięć nie może przełknąć, teściowa widzi mnie podwójnie. Współczuję, jeden zwykle wystarcza. Dwoje ludzi po jednym obiedzie. Albo zbieg okoliczności, albo przepis.”",
   "dowody": {
    "dipl": {
     "t": "Podwójne widzenie od rana",
@@ -6228,6 +6229,7 @@ window.PRZYPADKI_D = {
     "daje": "achr_ujemne"
    },
    "toks": {
+    "bezl": 1,
     "n": "Zgłoszenie do sanepidu i badanie toksyny",
     "h": 3,
     "t": "Toksyna botulinowa wykryta w surowicy i w resztce grzybów. Sanepid szuka pozostałych słoików z tej partii.",
@@ -6340,7 +6342,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Nikt tego nie zgłosił? Proszę dzwonić do sąsiadki, a ja dzwonię do sanepidu."
+       "Nikt tego nie zgłosił? Wspaniale, reszta słoików czeka w piwnicy. Proszę dzwonić do sąsiadki, a ja dzwonię do sanepidu."
       ],
       [
        "tekst",
@@ -6546,7 +6548,7 @@ window.PRZYPADKI_D = {
      "tesciowa_oczy"
     ],
     "t": "W bufecie dwie osoby odstawiają ten sam napój w tej samej sekundzie. Trzecia pije dalej, bo wzięła herbatę.",
-    "m": "Choroba, która wybiera ludzi według tego, co mieli na talerzu, nie jest chorobą ich nerwów. To przepis, nie przypadek."
+    "m": "Choroba, która czyta jadłospis. Kto jadł, leży. Kto był na diecie, stoi i się martwi. To nie są ich nerwy, to przepis."
    },
    {
     "wym": [
@@ -6554,7 +6556,7 @@ window.PRZYPADKI_D = {
      "bez_meczliwosci"
     ],
     "t": "Kruk przykręca lampę w gabinecie. Płomień gaśnie równo, bez drgnienia, i nie wraca po chwili odpoczynku.",
-    "m": "W miastenii mięsień odpoczywa i wraca do pracy, a źrenice działają prawidłowo. Tutaj nie wraca nic, a źrenice są leniwe. To nie to samo miejsce w złączu."
+    "m": "Miastenia odpoczywa i wraca do pracy, a źrenice ma w porządku. Tu nie wraca nic, a źrenice się obijają. To samo złącze, inny sabotażysta."
    }
   ],
   "zrodla": [
@@ -6747,7 +6749,7 @@ window.PRZYPADKI_D = {
    "img": "er_young_f"
   },
   "intro": "Środa, noc. Maję Rybak (23 lata), studentkę konserwacji malarstwa, przywiozła karetka z oddziału psychiatrycznego, gdzie trafiła osiem dni temu z „pierwszym epizodem psychotycznym”. Od wczoraj gorączkuje, nie poznaje matki i co chwilę wykonuje dziwne ruchy ustami. Psychiatra prosi o wykluczenie przyczyny organicznej.",
-  "kruk": "Kruk ogląda nie kartę psychiatryczną, tylko zapis tętna z karetki: raz sto czterdzieści, raz pięćdziesiąt, bez powodu. Kruk: „Jeśli to psychoza, to tłumaczy nam urojenia. Ciekawe, kto tłumaczy tętno.”",
+  "kruk": "Kruk ogląda nie kartę psychiatryczną, tylko zapis tętna z karetki: raz sto czterdzieści, raz pięćdziesiąt, bez powodu. Kruk: „Tętno sto czterdzieści, potem pięćdziesiąt, bez powodu. Świetnie, że psychoza tłumaczy urojenia. Teraz niech ktoś wytłumaczy tętno. Poczekam.”",
   "dowody": {
    "psychoza": {
     "t": "Od dwóch tygodni dziwaczne zachowanie, lęk i urojenia",
@@ -7698,14 +7700,14 @@ window.PRZYPADKI_D = {
      "tetno"
     ],
     "t": "Na korytarzu monitor pokazuje tętno sprzątaczki, która podłączyła się dla żartu. Liczba skacze, choć kobieta stoi spokojnie i śpiewa pod nosem.",
-    "m": "Urojenia tłumaczy psychiatria. Ale tętno i ciśnienie, które skaczą same, i usta, które ruszają się bez jej zgody, biorą się z mózgu, nie z myśli."
+    "m": "Urojenia oddaliśmy psychiatrii i wszyscy poczuli ulgę. Ale tętno skacze samo, a usta ruszają się bez jej zgody. To mózg, nie myśli. Proszę oddać ulgę."
    },
    {
     "wym": [
      "brzuch_bol"
     ],
     "t": "Kruk ogląda w szufladzie dyżurki nieodebrane skierowania. Połowa dotyczy badań, które nic by nie zmieniły. Połowa nie.",
-    "m": "Choroba, która siedzi w głowie, nie zawsze zaczyna się w głowie. Komu wyszło USG miednicy, a kto na nie nie dotarł?"
+    "m": "Choroba, która siedzi w głowie, nie zawsze się w głowie zaczyna. Niżej. Jeszcze niżej. Kto obejrzał jej miednicę, a kto uznał, że to nie jego piętro?"
    }
   ],
   "zrodla": [
@@ -7923,7 +7925,7 @@ window.PRZYPADKI_D = {
    "img": "er_young_m"
   },
   "intro": "Wtorek, południe. Kacpra Dudka (19 lat), ucznia zegarmistrza, przywiozła matka. Od roku drżą mu ręce, od wiosny mówi niewyraźnie i wybucha złością. W szkole dostał naganę za przychodzenie na zajęcia po alkoholu.",
-  "kruk": "Kruk podaje Kacprowi kubek z wodą i patrzy nie na ręce, tylko na kącik ust. Kruk: „Rok temu ustawiał pan włos w zegarku. Od piwa ręka drży rano. Panu drży od roku.”",
+  "kruk": "Kruk podaje Kacprowi kubek z wodą i patrzy nie na ręce, tylko na kącik ust. Kruk: „Szkoła napisała: po alkoholu. Od piwa ręka drży rano. Panu drży od roku, o każdej porze, z zegarmistrzowską dokładnością. Kto to pisał i co wtedy pił?”",
   "dowody": {
    "drzenie": {
     "t": "Od roku drżą mu ręce, coraz mocniej",
@@ -8589,14 +8591,14 @@ window.PRZYPADKI_D = {
      "proby"
     ],
     "t": "Kruk próbuje oczyścić ekspres w dyżurce. Rurka jest zielona od nalotu, a kawa smakuje jak moneta.",
-    "m": "Ręce i wątroba. Dwa różne oddziały, dwa różne skierowania. A gdyby to była jedna rura, w której coś się odkłada?"
+    "m": "Ręce poszły do neurologa, wątroba do hepatologa, a pacjent został na korytarzu. A gdyby to była jedna rura, w której coś się odkłada?"
    },
    {
     "wym": [
      "brat"
     ],
     "t": "Na tablicy ogłoszeń wisi drzewo genealogiczne z konkursu dla dzieci personelu. Jedna gałąź jest ucięta w pół.",
-    "m": "Dwóch synów i dwie chore wątroby. Zdrowi rodzice niczego tu nie wykluczają. Kto jeszcze wisi na tym drzewie?"
+    "m": "Dwóch synów, dwie chore wątroby i zdrowi rodzice. Rodzice zdrowi, więc nie dziedziczne? Proszę oddać maturę z biologii. Kto jeszcze wisi na tym drzewie?"
    }
   ],
   "zrodla": [
@@ -8721,7 +8723,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Patrzyliśmy na ręce. Trzeba było spojrzeć w oczy."
+      "Patrzyliśmy na ręce. Trzeba było spojrzeć w oczy. Mieliśmy na to cały rok i jedną lampę."
      ],
      [
       "majster",
@@ -8774,7 +8776,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_f"
   },
   "intro": "Sobota, wieczór. Dorota Sawicka (38 lat), fryzjerka, przyjechała z mężem. Od trzech dni boli ją lewa strona szyi, twarzy i głowy. Od lat leczy się na migrenę. Lekarz w nocnej pomocy zapisał jej silniejsze tabletki i kazał spać w ciemności.",
-  "kruk": "Kruk gasi światło w gabinecie, liczy do pięciu i zapala. Patrzy tylko na oczy pacjentki. Kruk: „Migrenę zna pani od dwudziestu lat. Proszę mi ją przedstawić. Bo ta, z którą pani dziś przyszła, wygląda mi na kogoś obcego.”",
+  "kruk": "Kruk gasi światło w gabinecie, liczy do pięciu i zapala. Patrzy tylko na oczy pacjentki. Kruk: „Migrenę zna pani od dwudziestu lat. Proszę mi ją przedstawić. Bo ta, z którą pani dziś przyszła, podaje się za nią i robi to słabo.”",
   "dowody": {
    "szyja": {
     "t": "Od trzech dni ból lewej strony szyi i twarzy",
@@ -9379,7 +9381,7 @@ window.PRZYPADKI_D = {
      "horner"
     ],
     "t": "W dyżurce miga jedna z dwóch lampek nad lustrem. Elektryk mówi, że żarówka jest dobra, tylko kabel przetarł się w ścianie, za rurą.",
-    "m": "Oko jest zdrowe. Powieka jest zdrowa. Przetarł się kabel. Którędy idzie kabel do źrenicy i wzdłuż jakiej rury?"
+    "m": "Oko zdrowe, powieka zdrowa, więc wpisano migrenę i wszyscy odetchnęli. Przetarł się kabel. Którędy biegnie i wzdłuż jakiej rury?"
    },
    {
     "wym": [
@@ -9387,7 +9389,7 @@ window.PRZYPADKI_D = {
      "inny"
     ],
     "t": "Kruk odkręca termos jednym szarpnięciem. Coś chrupie, a kawa cieknie między ściankami, choć z zewnątrz termos jest cały.",
-    "m": "Z zewnątrz nic nie widać, a w środku ściana się rozeszła. Co jej szarpnięto dzień przed bólem?"
+    "m": "Z zewnątrz ani śladu, więc nic się nie stało. Tak myśli każdy, kto nie widział, jak tynk trzyma się bez ściany. Kto szarpnął ją za szyję dzień przed bólem?"
    }
   ],
   "zrodla": [
@@ -9571,7 +9573,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_m"
   },
   "intro": "Piątek, noc. Roberta Mazurka (45 lat), kucharza, przywiozła straż miejska. Zataczał się na przystanku i nie umiał powiedzieć, dokąd jedzie. W karcie ktoś wpisał ołówkiem: „pijany, do wytrzeźwienia”.",
-  "kruk": "Kruk nie pochyla się, żeby powąchać. Podnosi pasek od spodni pacjenta i liczy dziurki. Kruk: „Trzy nowe dziurki, zrobione nożem. Ten człowiek nie pije, proszę państwa. Ten człowiek znika.”",
+  "kruk": "Kruk nie pochyla się, żeby powąchać. Podnosi pasek od spodni pacjenta i liczy dziurki. Kruk: „Trzy nowe dziurki, zrobione nożem. A państwo wąchają mu oddech. Ten człowiek nie pije. Ten człowiek znika, a wy szukacie butelki.”",
   "dowody": {
    "chwieje": {
     "t": "Zatacza się, nie utrzymuje kierunku",
@@ -10143,7 +10145,7 @@ window.PRZYPADKI_D = {
      "blizny"
     ],
     "t": "Kruk wkłada monetę do automatu z batonikami. Baton się zawiesza za szybą: widać go, ale nie spada.",
-    "m": "On je. Tylko że nic nie dochodzi. Człowiek może głodować przy pełnym talerzu, jeśli zmieniono mu drogę."
+    "m": "On je. Tylko że nic nie dochodzi. Można głodować przy pełnym talerzu, jeśli ktoś przerobił drogę i nie powiesił znaku."
    },
    {
     "wym": [
@@ -10151,7 +10153,7 @@ window.PRZYPADKI_D = {
      "chwieje"
     ],
     "t": "Salowa podgrzewa zupę na kuchence w dyżurce. Gaz odkręcony na pełno, płomień i tak gaśnie.",
-    "m": "Paliwo jest, a ogień gaśnie. Dołożenie paliwa nic nie da. Czego brakuje w palniku?"
+    "m": "Paliwo jest, a ogień gaśnie. Pierwszy odruch: dolać paliwa. Pierwszy odruch jest głupi. Czego brakuje w palniku?"
    }
   ],
   "zrodla": [
@@ -10348,7 +10350,7 @@ window.PRZYPADKI_D = {
    "img": "er_bor"
   },
   "intro": "Środa, wczesny ranek, koniec września. Stanisława Gajdę (67 lat), emerytowanego listonosza, przywiozła żona. Od trzech tygodni ból pleców nie daje mu spać. Od dwóch dni herbata wylewa mu się z ust. W przychodni usłyszał: korzonki i nerwy.",
-  "kruk": "Kruk opowiada pacjentowi dowcip o listonoszu i psie. Dowcip jest dobry. Pan Stanisław mówi „świetne” z twarzą jak maska. Kruk: „Śmieje się pan tylko głosem. Proszę państwa, gdzie się podziała reszta uśmiechu?”",
+  "kruk": "Kruk opowiada pacjentowi dowcip o listonoszu i psie. Dowcip jest dobry. Pan Stanisław mówi „świetne” z twarzą jak maska. Kruk: „Dowcip był świetny, sam go wymyśliłem. Śmieje się pan wyłącznie głosem. Proszę państwa, to nie jest brak poczucia humoru. Gdzie się podziała reszta uśmiechu?”",
   "dowody": {
    "plecy": {
     "t": "Od trzech tygodni palący ból pleców, najgorszy w nocy",
@@ -10988,7 +10990,7 @@ window.PRZYPADKI_D = {
      "twarz"
     ],
     "t": "W radiu w dyżurce gra tylko jeden głośnik. Kruk stuka w drugi i ten pierwszy też milknie.",
-    "m": "Jeden głośnik to pech. Dwa naraz to kabel. Co psuje oba nerwy jednocześnie u zdrowego człowieka?"
+    "m": "Jeden głośnik milknie: pech. Dwa naraz: kabel. A wy chcecie wymieniać głośniki. Co psuje oba nerwy jednocześnie u zdrowego człowieka?"
    },
    {
     "wym": [
@@ -10996,7 +10998,7 @@ window.PRZYPADKI_D = {
      "zmeczony"
     ],
     "t": "Sprzątaczka zdejmuje z psa portiera coś małego i wrzuca do słoika. „Od lata już czwarty”, mówi.",
-    "m": "Na psa patrzą wszyscy. Kto obejrzał łydki listonosza?"
+    "m": "Na psa patrzyli wszyscy, bo pies szczekał. Łydki listonosza nie szczekały. Kto je obejrzał?"
    }
   ],
   "zrodla": [
@@ -11163,7 +11165,7 @@ window.PRZYPADKI_D = {
    "img": "er_kzm"
   },
   "intro": "Niedziela, południe, koniec maja. Lidię Kruszynę (44 lata), nauczycielkę biologii, przywiózł mąż. Od rana gorączkuje, boli ją głowa i myli słowa. Męża nazwała „panem dyrektorem”. Kleszcza nie było, tego mąż jest pewien.",
-  "kruk": "Kruk pyta panią Lidię, jaki jest miesiąc, a potem przegląda kalendarz w jej telefonie. Kruk: „Dwa tygodnie temu odwołała pani lekcje. Tydzień temu poszła pani w góry. Dziś nie wie pani, że jest maj. To jest jedna choroba w trzech aktach czy trzy choroby?”",
+  "kruk": "Kruk pyta panią Lidię, jaki jest miesiąc, a potem przegląda kalendarz w jej telefonie. Kruk: „Dwa tygodnie temu odwołane lekcje. Tydzień temu góry. Dziś nie wie pani, że jest maj. Jedna choroba w trzech aktach, a państwo wyszli w antrakcie.”",
   "dowody": {
    "goraczka": {
     "t": "Od rana wysoka gorączka i silny ból głowy",
@@ -11795,7 +11797,7 @@ window.PRZYPADKI_D = {
      "fazy"
     ],
     "t": "Kruk ogląda w telewizji mecz. Pierwsza połowa, przerwa, wszyscy idą po kawę. „Najgorzej, jak ktoś wyjdzie w przerwie i myśli, że to koniec”, mówi.",
-    "m": "To nie był nawrót grypy. To była przerwa. Która choroba gra na dwie połowy?"
+    "m": "Grypa nie wróciła. Grypa nie wraca po kapcie. To była przerwa. Która choroba gra na dwie połowy?"
    },
    {
     "wym": [
@@ -11803,7 +11805,7 @@ window.PRZYPADKI_D = {
      "ser"
     ],
     "t": "Pielęgniarka wącha mleko z lodówki i wylewa. „Bez terminu, bez etykiety, ktoś przywiózł ze wsi.”",
-    "m": "Kleszcz nie ugryzł pani Lidii. A kogo ugryzł przed nią? Kto dał jej to na talerzu?"
+    "m": "Kleszcza nie znaleźliście, więc kleszcza nie było. Logika godna podziwu. Nie ugryzł pani Lidii. A kogo ugryzł przed nią i kto podał to na talerzu?"
    }
   ],
   "zrodla": [
@@ -11989,7 +11991,7 @@ window.PRZYPADKI_D = {
    "img": "er_zyl"
   },
   "intro": "Czwartek, wieczór. Natalię Zych (29 lat), graficzkę i biegaczkę, przywiózł trener. W niedzielę przebiegła maraton w upale. Od poniedziałku boli ją głowa, codziennie mocniej. Dziś w tramwaju straciła przytomność i miała drgawki.",
-  "kruk": "Kruk ogląda medal Natalii, waży go w dłoni i kładzie na poduszce. Pacjentka krzywi się i siada. Kruk: „Ciekawe. Na siedząco boli mniej. Migrena woli leżeć. Komu przeszkadza leżenie?”",
+  "kruk": "Kruk ogląda medal Natalii, waży go w dłoni i kładzie na poduszce. Pacjentka krzywi się i siada. Kruk: „Na siedząco boli mniej. Migrena woli leżeć, a ta wyraźnie nie cierpi poduszek. Medal zostawiam, etykietę zabieram. Komu przeszkadza leżenie?”",
   "dowody": {
    "bol": {
     "t": "Ból głowy narasta od czterech dni",
@@ -12587,7 +12589,7 @@ window.PRZYPADKI_D = {
      "lezenie"
     ],
     "t": "Zlew w dyżurce jest pełny, chociaż kran ledwo kapie. Kruk nie zakręca kranu. Szuka zatyczki.",
-    "m": "Wszyscy pytają, czy krew dopływa. Nikt nie pyta, którędy odpływa."
+    "m": "Wszyscy pytają, czy krew dopływa. Hydraulik zapytałby jeszcze, którędy odpływa. Może trzeba było przyjąć hydraulika."
    },
    {
     "wym": [
@@ -12595,7 +12597,7 @@ window.PRZYPADKI_D = {
      "odwod"
     ],
     "t": "Kruk miesza kisiel dla kolegi z oddziału. Za mało wody i łyżka staje w kubku.",
-    "m": "Rodzina dała gęstą krew. Upał odparował wodę. Co dołożyło trzecią łyżkę proszku?"
+    "m": "Rodzina dała gęstą krew, upał odparował wodę. Została trzecia łyżka proszku. Pytaliście o leki, a ona nie uważa tego za lek. Zapytajcie jeszcze raz, tym razem po ludzku."
    }
   ],
   "zrodla": [
@@ -12774,7 +12776,7 @@ window.PRZYPADKI_D = {
    "img": "er_kil"
   },
   "intro": "Wtorek, południe. Konstantego Walewicza (57 lat), dyrygenta, przywiozła żona prosto z próby. Od pół roku zapomina partytur, kupił trzy fortepiany i ogłosił, że napisze operę dla wszystkich miast Europy naraz. Dwóch lekarzy mówiło: wypalenie. Trzeci: otępienie.",
-  "kruk": "Maestro dyryguje kroplówką. Kruk zapala mu latarkę przed okiem, potem podsuwa pod nos własny długopis. Kruk: „Na światło nie reaguje pan wcale, a na długopis owszem. Pierwszy raz widzę źrenice, które wolą literaturę od oświetlenia.”",
+  "kruk": "Maestro dyryguje kroplówką. Kruk zapala mu latarkę przed okiem, potem podsuwa pod nos własny długopis. Kruk: „Na światło nie reaguje pan wcale, a na mój długopis owszem. Trzech lekarzy pytało pana o nerwy. Żaden nie miał latarki. Ani, jak rozumiem, wstydu.”",
   "dowody": {
    "pamiec": {
     "t": "Od pół roku zapomina partytur, które znał na pamięć",
@@ -13390,7 +13392,7 @@ window.PRZYPADKI_D = {
      "zrenice"
     ],
     "t": "Czujnik światła na korytarzu się zepsuł. Lampa nie reaguje na dzień ani na noc, ale gdy Kruk podchodzi blisko, zapala się.",
-    "m": "Połączenie ze światłem jest zerwane, a z bliskością działa. Kto przecina tylko jeden z dwóch kabli?"
+    "m": "Światło nic, bliskość owszem. Ktoś przeciął jeden kabel z dwóch i zrobił to elegancko. Kto tak umie?"
    },
    {
     "wym": [
@@ -13398,7 +13400,7 @@ window.PRZYPADKI_D = {
      "pamiec"
     ],
     "t": "Stroiciel ogląda fortepian w holu. „Mól”, mówi. „Wszedł dwadzieścia lat temu, a pan go słyszy dopiero dziś.”",
-    "m": "Choroba nie zaczęła się pół roku temu. Pół roku temu tylko stała się głośna. Kiedy weszła?"
+    "m": "Zaczęło się pół roku temu, mówicie. Pół roku temu zrobiło się głośno. Kiedy weszła po cichu i czemu wszyscy czerwienią się na samo pytanie?"
    }
   ],
   "zrodla": [
@@ -13532,7 +13534,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Trzech lekarzy patrzyło mu w papiery. Wystarczyło poświecić w oczy."
+      "Trzech lekarzy patrzyło mu w papiery. Wystarczyło poświecić w oczy. Papier nie ma źrenic."
      ]
     ]
    },
@@ -13576,7 +13578,7 @@ window.PRZYPADKI_D = {
    "img": "er_ins"
   },
   "intro": "Piątek, siódma rano. Weronikę Maj (36 lat), motorniczą, przywiozło pogotowie z zajezdni. O czwartej trzydzieści mówiła od rzeczy, potem miała drgawki. Od roku leczona na padaczkę, trzecim już lekiem. Bez skutku.",
-  "kruk": "Kruk czyta kartę i je drożdżówkę. Pacjentka patrzy na drożdżówkę, nie na Kruka. Kruk: „Cztery napady i cztery razy przed szóstą rano. Padaczka tak nie pilnuje rozkładu jazdy. Kto go pilnuje?”",
+  "kruk": "Kruk czyta kartę i je drożdżówkę. Pacjentka patrzy na drożdżówkę, nie na Kruka. Kruk: „Cztery napady, cztery razy przed szóstą rano. Padaczka punktualna jak pierwszy tramwaj. Ja w taką punktualność nie wierzę. Kto układa ten rozkład?”",
   "dowody": {
    "napady": {
     "t": "Od roku napady drgawkowe i chwile dziwnego zachowania",
@@ -14198,7 +14200,7 @@ window.PRZYPADKI_D = {
      "sok"
     ],
     "t": "Automat z kawą na korytarzu staje codziennie o piątej. Technik nie wymienia części, tylko dosypuje kawy.",
-    "m": "Maszyna nie jest zepsuta. Jest pusta. Kto ją opróżnia co noc?"
+    "m": "Maszyna nie jest zepsuta. Jest pusta. Wy szukacie zwarcia, a ona prosi o śniadanie. Kto ją opróżnia co noc?"
    },
    {
     "wym": [
@@ -14206,7 +14208,7 @@ window.PRZYPADKI_D = {
      "tyje"
     ],
     "t": "Kruk patrzy, jak salowa podlewa fikus, w którym ktoś wywiercił dziurę w doniczce. „Pije jak smok, a ciągle sucho.”",
-    "m": "Je w nocy i tyje, a cukru brakuje. Dokąd on znika i kto każe mu znikać?"
+    "m": "Je w nocy, tyje, a cukru brakuje. Ktoś tu już szykuje dla niej dietę. Zabrać jedzenie komuś, kogo okradają: znakomity pomysł. Kto kradnie?"
    }
   ],
   "zrodla": [
@@ -14375,7 +14377,7 @@ window.PRZYPADKI_D = {
    "img": "er_cys"
   },
   "intro": "Poniedziałek, noc. Bartosza Wilka (31 lat), nauczyciela, przywiozła współlokatorka. Od miesiąca po kilka razy dziennie widzi w lewym rogu pokoju oczy. Zasłonił lustra. Dziś jedno „mrugnęło”, a potem zesztywniał i dostał drgawek. Trzy lata temu uczył przez rok w wiejskiej szkole w Ameryce Środkowej.",
-  "kruk": "Bartosz pokazuje palcem: tam, zawsze tam. Kruk przesuwa parawan w inny róg sali. Oczy przesuwają się razem ze wzrokiem pacjenta, w lewo. Kruk: „Duchy zwykle mieszkają w domu. Pańskie mieszkają w pańskim polu widzenia. To ułatwia eksmisję.”",
+  "kruk": "Bartosz pokazuje palcem: tam, zawsze tam. Kruk przesuwa parawan w inny róg sali. Oczy przesuwają się razem ze wzrokiem pacjenta, w lewo. Kruk: „Duchy mieszkają w domu. Pańskie mieszkają w pańskim polu widzenia i nie płacą czynszu. To ułatwia eksmisję, a psychiatrę możemy na razie odwołać.”",
   "dowody": {
    "oczy": {
     "t": "Kilka razy dziennie widzi oczy, zawsze po lewej, przez minutę lub dwie",
@@ -14971,7 +14973,7 @@ window.PRZYPADKI_D = {
      "te_same"
     ],
     "t": "Zepsuty automat z napojami co kwadrans wyświetla to samo zdjęcie pomarańczy. Zielińskiemu chce się już pić.",
-    "m": "Wyobraźnia się nie powtarza. Powtarza się zwarcie. Gdzie w mózgu wisi ten ekran?"
+    "m": "Wyobraźnia się nie powtarza. Moja przynajmniej ma ambicję. Powtarza się zwarcie. Gdzie w mózgu wisi ten ekran?"
    },
    {
     "wym": [
@@ -14979,7 +14981,7 @@ window.PRZYPADKI_D = {
      "podroz"
     ],
     "t": "W kantynie kucharka odkłada widelec, którym mieszała mięso, i bierze czysty do sałatki. Potem poprawia czepek tą samą ręką.",
-    "m": "On nie zjadł świni. Zjadł to samo, co świnia. Czyje ręce to podały?"
+    "m": "Nie jadł wieprzowiny, więc skreśliliście pasożyta. Brawo. On nie zjadł świni, on zjadł to samo, co świnia. Czyje ręce to podały?"
    }
   ],
   "zrodla": [
@@ -15148,7 +15150,7 @@ window.PRZYPADKI_D = {
    "img": "er_oph"
   },
   "intro": "Czwartek, przedpołudnie. Helenę Morawską (62 lata), emerytowaną kucharkę, przyprowadził wnuk. Dziewięć lat mieszkała nad jeziorem w południowo-wschodniej Australii, wróciła dwa miesiące temu. Od kwartału zapomina przepisów i straciła humor. Od roku bierze leki tłumiące odporność z powodu nadmiaru eozynofilów.",
-  "kruk": "Pani Helena opowiada Krukowi przepis na pierogi i trzeci raz soli ciasto. Kruk wylicza coś na palcach. Kruk: „Rok temu płuca, potem brzuch, teraz głowa. Leki przygasiły pożar, a dym się przeprowadza. Proszę państwa, pożar nie chodzi po schodach. Co chodzi?”",
+  "kruk": "Pani Helena opowiada Krukowi przepis na pierogi i trzeci raz soli ciasto. Kruk wylicza coś na palcach. Kruk: „Rok temu płuca, potem brzuch, teraz głowa. Za każdym razem inny oddział i inny sukces. Pożar nie chodzi po schodach, proszę państwa. Co chodzi?”",
   "dowody": {
    "pamiec": {
     "t": "Od trzech miesięcy zapomina, straciła humor",
@@ -15567,7 +15569,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Wyprosiliśmy lokatora i zostawiliśmy otwarte drzwi."
+       "Wyprosiliśmy lokatora i zostawiliśmy otwarte drzwi. Z kartką: zapraszamy."
       ],
       [
        "nowicka",
@@ -15710,7 +15712,7 @@ window.PRZYPADKI_D = {
      "wedrowka"
     ],
     "t": "Dozorca kładzie łapkę w piwnicy. Tydzień temu słychać było na parterze, wczoraj na drugim piętrze.",
-    "m": "Plama, która zmienia miejsce, to nie plama. To ślad. Kto go zostawia?"
+    "m": "Plama zmieniła miejsce, a wy opisujecie ją za każdym razem od nowa. Plamy nie spacerują. To ślad. Kto go zostawia?"
    },
    {
     "wym": [
@@ -15718,7 +15720,7 @@ window.PRZYPADKI_D = {
      "eozyn"
     ],
     "t": "Zieliński je jabłko prosto z torby. Kruk zabiera mu je, myje i oddaje bez słowa.",
-    "m": "Co jeszcze było na tych liściach, zanim trafiły do pierogów?"
+    "m": "Zapisaliście pierogi. Pięknie, z cebulką. A co było na tych liściach, zanim trafiły do garnka?"
    }
   ],
   "zrodla": [
@@ -17109,6 +17111,7 @@ window.PRZYPADKI_D = {
     "daje": "ob"
    },
    "ster": {
+    "bezl": 1,
     "n": "Pierwsza dawka steroidu od razu, zanim zrobisz resztę",
     "h": 1,
     "t": "Lek podany. Wycinek pobrany w ciągu dwóch tygodni nadal pokaże chorobę. Oko dwóch tygodni nie ma.",
