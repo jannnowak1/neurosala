@@ -1258,11 +1258,11 @@
   "scene_coffee": {
    "file": "scene_coffee.png",
    "size": [
-    320,
-    120
+    512,
+    192
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17103 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py",
    "notes": "Korytarz z automatem, tło przerwy na kawę."
   },
   "exam_chest": {
@@ -3614,6 +3614,22 @@
    "size": [
     66,
     64
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "kruk_kawa": {
+   "file": "kruk_kawa.png",
+   "size": [
+    896,
+    320
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "kruk_zbliz": {
+   "file": "kruk_zbliz.png",
+   "size": [
+    2048,
+    384
    ],
    "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
   }

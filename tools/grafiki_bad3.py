@@ -120,5 +120,7 @@ def main():
     k = o('o_kar'); OUT['bad_karty'] = arkusz([k.crop((i % 4 * 128, i // 4 * 128, i % 4 * 128 + 128, i // 4 * 128 + 128)) for i in range(16)])
     k = o('o_prz'); OUT['bad_kartka'] = k.crop((0, 0, 320, 280)); OUT['bad_spirom'] = bez_szarego(k.crop((360, 20, 488, 220))); OUT['bad_karta2'] = k.crop((20, 330, 168, 478))
     porazenia(); narzedzia()
-    zapisz(OUT, 'tools/grafiki_bad3.py', ('bad_olowek', 'bad_mano', 'bad_termo', 'bad_lupa', 'bad_zaslonka', 'bad_igla', 'bad_karty', 'bad_kartka', 'bad_spirom', 'bad_karta2', 'close_jar', 'close_shoes', 'bad_dno', 'bad_gabusg', 'bad_oko', 'bad_fnscena', 'bad_latarka', 'bad_prob'))
+    # przerwa na kawę: korytarz 512x192, Kruk z termosem 112x160 x9, zbliżenie 256x192 x9
+    k = o('o_kor'); k.paste(k.crop((2, 0, 4, 192)), (0, 0)); OUT['scene_coffee'] = k; OUT['kruk_kawa'] = arkusz([bez_brzegu(o(f'kk_{i}')) for i in range(9)]); OUT['kruk_zbliz'] = arkusz([o(f'kz_{i}') for i in range(9)])
+    zapisz(OUT, 'tools/grafiki_bad3.py', ('scene_coffee', 'kruk_kawa', 'kruk_zbliz', 'bad_olowek', 'bad_mano', 'bad_termo', 'bad_lupa', 'bad_zaslonka', 'bad_igla', 'bad_karty', 'bad_kartka', 'bad_spirom', 'bad_karta2', 'close_jar', 'close_shoes', 'bad_dno', 'bad_gabusg', 'bad_oko', 'bad_fnscena', 'bad_latarka', 'bad_prob'))
 if __name__ == '__main__': main()

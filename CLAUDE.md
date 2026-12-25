@@ -214,6 +214,9 @@ Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zo
 8. Leżanka, źrenice, dno oka, punkcja, probówki, USG, palec–nos, karty, kartka, spirometr i zbliżenia Kruka (`close_*`, w `HDART`): `tools/grafiki_bad3.py` (surowe w `art/raw/hd2/`). `wr` rysuje całą grafikę w prostokącie układu okienka. Źrenice: `bad_oko` nie ma źrenicy, wielkość i odblask rysuje kod w `popupPupils`. Leżanka `bad_lez_<postać>`: klatki 0–6 kark, 8–14 Brudziński, 16–21 Kernig.
 9. Porażenia twarzy (`bad_twarz_por`) są domalowane dla wszystkich czterech postaci: obwodowe i ośrodkowe po lewej, po prawej ich odbicie; obustronne obwodowe ma tylko `sm`. Klatki 0–3 składa `grafiki_bad.py`, resztę dokłada `grafiki_bad3.py`, więc po pierwszym uruchom też drugi. Przedmioty (igła, manometr, termometr, ołówek, zasłonka, lupa) to osobne grafiki, a poziom płynu i rtęci rysuje kod.
 
+### Przerwa na kawę (od 2026-12-25)
+`kFlash`: korytarz `scene_coffee` 512×192 (w `HDART`), Kruk `kruk_kawa` 112×160 i zbliżenie `kruk_zbliz` 256×192, po 9 klatek. Grafiki: `tools/grafiki_bad3.py`, podgląd: `review/test/kawa.py`. W gabinecie Kruk to nadal `char_kruk`.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
