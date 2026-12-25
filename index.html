@@ -319,7 +319,7 @@ function snap(ctx,w,h){let im;try{im=ctx.getImageData(0,0,w,h)}catch(e){return}c
   if(p===undefined){let bd=1e9;p=0;for(let j=0;j<ART.length;j++){const q=ART[j],dd=(q[0]-d[i])**2*.3+(q[1]-d[i+1])**2*.59+(q[2]-d[i+2])**2*.11;if(dd<bd){bd=dd;p=j}}SNAPC.set(k,p)}
   const q=ART[p];d[i]=q[0];d[i+1]=q[1];d[i+2]=q[2];d[i+3]=255}ctx.putImageData(im,0,0)}
 const IMG={};let artLeft=0;
-const ARTN=['scene_team','kl_przekroj','kl_krwiak','kl_kosc','kl_opona','kl_skrzep','shu_mozg','shu_cialo','shu_brzuch','shu_zastawka','spi_rtg','spi_plecy','spi_luk','spi_tlo','spi_worek','spi_dysk','tss_nos','tss_zatoka','tss_siodlo','tss_guz','tss_plytka','mvd_kosc','mvd_kat','mvd_plytka','mvd_teflon','lar_kosc','lar_kora','lar_ognisko','lar_szalka','lar_opona','ico_naczyniowe','ico_guz','ico_zapalenie','ico_toksyna','ico_autoimmun','ico_ucisk','ico_plyn','ico_natychmiast','ico_dzis','ico_planowo','map_body','scene_title','port_ces_pacjent','port_ces_brat','port_ces_zona','port_tn_pacjentka','port_tn_corka','port_tn_dentysta','port_co_maz','port_co_corka','port_co_sasiad','port_mg_pacjent','port_mg_zona','port_mg_kierownik','port_nph_corka','port_nph_zona','port_nph_siostra','port_pit_pacjent','port_pit_zona','port_pit_kierowniczka','port_tc_pacjentka','port_tc_corka','port_tc_weterynarz','port_tc_neurolog','scene_er','scene_hall','scene_or','scene_icu','scene_lecture','scene_lightbox','or_skin','or_skin_hair','or_tex_bone','or_tex_muscle','or_dura','or_flap','or_burrhole','or_burrhole_blood','or_plate','or_raney','or_staple','or_tack','or_clots',
+const ARTN=['scene_team','kl_przekroj','kl_krwiak','kl_kosc','kl_opona','kl_skrzep','shu_mozg','shu_cialo','shu_brzuch','shu_zastawka','spi_rtg','spi_plecy','spi_luk','spi_tlo','spi_worek','spi_dysk','tss_nos','tss_zatoka','tss_siodlo','tss_guz','tss_plytka','mvd_kosc','mvd_kat','mvd_plytka','mvd_teflon','lar_kosc','lar_kora','lar_ognisko','lar_szalka','lar_opona','ico_naczyniowe','ico_guz','ico_zapalenie','ico_toksyna','ico_autoimmun','ico_ucisk','ico_plyn','ico_natychmiast','ico_dzis','ico_planowo','map_body','scene_title','port_ces_pacjent','port_ces_brat','port_ces_zona','port_tn_pacjentka','port_tn_corka','port_tn_dentysta','port_co_maz','port_co_corka','port_co_sasiad','port_mg_pacjent','port_mg_zona','port_mg_kierownik','port_nph_corka','port_nph_zona','port_nph_siostra','port_pit_pacjent','port_pit_zona','port_pit_kierowniczka','port_tc_pacjentka','port_tc_corka','port_tc_weterynarz','port_tc_neurolog','scene_er','scene_hall','scene_or','scene_icu','scene_lecture','scene_lightbox','or_skin','or_skin_hair','or_pas','or_tex_bone','or_tex_muscle','or_dura','or_flap','or_burrhole','or_burrhole_blood','or_plate','or_raney','or_staple','or_tack','or_clots',
  'anim_mma_bleed','char_mentor','lek_prof','char_nurse','char_anesthetist','lek_rad','lek_vas','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath',
  'face_front_exam','anim_face_commands','body_sensory_map','gait_floor_top','anim_gait_normal','anim_gait_ataxic','anim_gait_shuffle','romberg_stand','anim_drink','anim_choke','exam_spiro','icon_finger','icon_pencil','icon_usprobe','icon_ice','scene_kitchen','scene_garage','scene_garden','scene_emg','scene_mri','scene_eeg','scene_office','scene_coffee','kruk_kawa','kruk_zbliz','exam_chest','or_mvd','or_tss','close_hands','close_nails','close_shoes','scan_ct_thymoma','scan_mr_pituitary','scan_mr_brain','scan_ax_normal','scan_ax_hydro','scan_ax_asym','scan_mr_tc','scan_mr_tn','scan_mr_lumbar',
  /* etap 18 */ 'scan_usg_jajnik','scene_cellar','scene_dorm','scene_kitchen_co','close_jar','port_bot_pacjent','port_bot_zona','port_bot_tesciowa','port_bot_realizator','port_nmdar_pacjentka','port_nmdar_matka','port_nmdar_kinga','port_nmdar_psychiatra','port_co_pac','port_nph_pac','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_bot','epi_nmdar','epi_noc','epi_korytarz','epi_puste','epi_okno','epi_oiom','epi_schody','kryzys_oddech','kryzys_telefon','epi_szy','epi_wer','epi_wil','er_young_m','port_szy_masazysta','port_szy_maz','port_szy_pacjentka','port_wer_chirurg','port_wer_pacjent','port_wer_zona','port_wil_majster','port_wil_matka','port_wil_pacjent','scan_mr_wernicke','scan_angio_szyja','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','port_bor_lesniczy','port_bor_pacjent','port_bor_zona','port_cys_koordynator','port_cys_pacjent','port_cys_wspollokatorka','port_ins_dyspozytor','port_ins_maz','port_ins_pacjentka','port_kil_inspicjent','port_kil_pacjent','port_kil_zona','port_kzm_maz','port_kzm_pacjentka','port_kzm_sasiadka','port_oph_herpetolog','port_oph_pacjentka','port_oph_wnuk','port_zyl_matka','port_zyl_pacjentka','port_zyl_trener','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl','scan_tk_zatoka','scan_mrv','scan_mr_zanik','scan_mr_cys','scan_tk_cys','scan_mr_czolo','scan_eus_trzustka',
@@ -329,7 +329,7 @@ const ARTN=['scene_team','kl_przekroj','kl_krwiak','kl_kosc','kl_opona','kl_skrz
 const ICON={graft:'graft',klej:'glue',endo:'endoscope',teflon:'teflon',kleszcz:'rongeur',zastaw:'shunt_valve',tunel:'tunneler',dren:'drain',marker:'marker',skalpel:'scalpel',raney:'raney',haki:'retractor',perf:'perforator',krani:'craniotome',elew:'elevator',ssak:'suction',irr:'irrigation',bip:'bipolar',mono:'monopolar',nici:'suture',plyt:'plates',zszyw:'stapler',glos:'voice',reka:'hand',latarka:'penlight',mlotek:'hammer',steto:'stethoscope',palec:'finger',lod:'ice',igla:'pin_fork',wziernik:'ophthalmoscope',lampa:'slitlamp',punkcja:'lp_needle',rys:'pencil',karty:'cards',spiro:'spirometer',usg:'usprobe',woda:'water'};
 const ok=n=>IMG[n]&&IMG[n].complete&&IMG[n].naturalWidth>0;
 function loadArt(){ARTN.forEach(n=>{if(IMG[n])return;const im=new Image();artLeft++;im.onload=im.onerror=()=>{if(--artLeft===0)artReady()};im.src='assets/'+n+'.png';IMG[n]=im})}
-const HDART=new Set(['scene_coffee','close_hands','close_nails','close_jar','close_shoes','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot','epi_szy','epi_wer','epi_wil','er_young_m','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
+const HDART=new Set(['scene_mri','scene_eeg','scene_emg','scene_lightbox','scene_coffee','close_hands','close_nails','close_jar','close_shoes','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot','epi_szy','epi_wer','epi_wil','er_young_m','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
 const hdS=n=>n&&HDART.has(n)&&ok(n)?1.6:1;
 const img=(c,n,x=0,y=0)=>{if(!ok(n))return;const I=IMG[n];if(HDART.has(n))c.drawImage(I,Math.round(x),Math.round(y),Math.round(I.naturalWidth/1.6),Math.round(I.naturalHeight/1.6));else c.drawImage(I,Math.round(x),Math.round(y))};
 /* wycinki pacjenta w grafikach 512x320 (piksele grafiki): g głowa, n nogi, z źrenica */
@@ -1723,7 +1723,7 @@ function renderER(){const c=C(),rows=c.ord.reduce((a,o)=>{(a[o.g]=a[o.g]||[]).pu
 
 
 /* ======================= SALA OPERACYJNA ======================= */
-const W=800,H=520,LW=320,LH=208;let T={x:430,y:238,rx:86,ry:64};
+const W=800,H=520,LW=512,LH=332;let T={x:430,y:238,rx:86,ry:64};
 const PR=()=>C().proc,MODE=()=>PR().mode||'',SUB=()=>PR().layer==='sub',sideCode=()=>PR().side==='L'?'L':'R';
 const TOOLS=[
  ['marker','Marker','<path d="M4 20l4-1 11-11-3-3L5 16z" fill="none" stroke="currentColor" stroke-width="2.2"/>'],
@@ -1889,7 +1889,7 @@ function orTick(dt){const o=s.or;if(!o||o.closed)return;if(o.lar)MODE()==='lar'?
   if(!o.warnBP){o.warnBP=1;ANS('Ciśnienie '+Math.round(s.v.sbp)+'! Daj mi krew albo chociaż sól fizjologiczną. I zatamuj to krwawienie.');render()}}else o.warnBP=0;orTick2(dt);checkDeath()}
 
 /* rysowanie pola: współrzędne gry 800x520 (W,H), obraz 320x208 z warstw assets/ (skala SC), na końcu przyciąganie do palety */
-const SC=LW/W,BX=10,BY=24;   /* or_skin przesunięte tak, żeby ucho wypadło w (200,182), jak w logice gry */
+const SC=LW/W,BX=16,BY=38;   /* or_skin przesunięte tak, żeby ucho wypadło w (200,182), jak w logice gry */
 
 /* wypełnia ścieżkę (zbudowaną w układzie gry) teksturą w natywnych pikselach */
 
@@ -1897,9 +1897,9 @@ function spr(c,n,x,y,oy=0){if(!ok(n))return;const im=IMG[n];c.drawImage(im,Math.
 function drawField(){const cv=$('field');if(!cv)return;if(s.or.pos&&SEQ[MODE()]){MODE()==='lar'?drawLar(cv):drawOp(cv);return}if(klHD()){drawKl(cv);return}if(cv.width!==LW){cv.width=LW;cv.height=LH}const c=cv.getContext('2d'),o=s.or,now=performance.now()/1000;
  c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#174f62';c.fillRect(0,0,LW,LH);
  const L=(t,x,y,col)=>{c.fillStyle='#000';c.fillText(t,x+1,y+1);c.fillStyle=col||'#f2f2e4';c.fillText(t,x,y)};
- if(!o.pos){if(ok('scene_or'))c.drawImage(IMG.scene_or,0,4);c.fillStyle='#000';c.globalAlpha=.6;c.fillRect(0,0,LW,LH);c.globalAlpha=1;c.font='16px VT323';L('PACJENT NIE JEST UŁOŻONY',72,96,'#ffd800');L('Panel ZESPÓŁ po prawej',90,116);return}
+ if(!o.pos){if(ok('scene_or'))c.drawImage(IMG.scene_or,0,6);c.fillStyle='#000';c.globalAlpha=.6;c.fillRect(0,0,LW,LH);c.globalAlpha=1;c.font='16px VT323';L('PACJENT NIE JEST UŁOŻONY',168,160,'#ffd800');L('Panel ZESPÓŁ po prawej',186,180);return}
  const bg=o.prep?'or_skin':'or_skin_hair';
- c.save();if(o.pos==='L'){c.translate(LW,0);c.scale(-1,1)}if(ok(bg)){const im=IMG[bg];c.drawImage(im,0,0,BX,200,0,BY,BX,200);for(let x=0;x<LW;x+=56)c.drawImage(im,0,0,56,BY,x,0,56,BY);c.drawImage(im,BX,BY)}c.restore();
+ c.save();if(o.pos==='L'){c.translate(LW,0);c.scale(-1,1)}if(ok(bg)){const im=IMG[bg];/* z lewej odbicie brzegu, u góry osobny pas obłożenia */c.save();c.translate(BX,BY);c.scale(-1,1);c.drawImage(im,0,0);c.restore();c.drawImage(im,BX,BY);if(ok('or_pas'))c.drawImage(IMG.or_pas,0,0)}c.restore();
  c.setTransform(SC,0,0,SC,0,0);const I=()=>c.setTransform(1,0,0,1,0,0),G=()=>c.setTransform(SC,0,0,SC,0,0);
  if(o.closed){stroke(c,o.path,'#3b0709',5);I();o.path.forEach((q,i)=>{if(i%3===0)spr(c,'or_staple',q.x,q.y)});G()}
  else{
@@ -1912,7 +1912,7 @@ function drawField(){const cv=$('field');if(!cv)return;if(s.or.pos&&SEQ[MODE()])
   if(o.drain&&MODE()==='burr'){I();c.strokeStyle='#000';c.lineWidth=4;c.beginPath();c.moveTo(o.drain.x*SC,o.drain.y*SC);c.quadraticCurveTo(o.drain.x*SC+30,o.drain.y*SC-10,o.drain.x*SC+46,o.drain.y*SC+40);c.stroke();c.strokeStyle='#e8e8f0';c.lineWidth=2;c.stroke();G()}
   o.bleed.forEach(b=>{if(b.on){I();const x=b.x*SC,y=b.y*SC,z=Math.abs(Math.sin(now*5+b.x));pell(c,'#661014',x,y+1,3+z*2,3+z*2);pell(c,'#d4141a',x,y,2+z*2,2+z*2);pell(c,'#ff9a8a',x-1,y-1,1,0);pell(c,'#9a1a1e',x,y+4+(now*9+b.x)%7,1,2);G()}else if(b.clip&&!o.closed){I();spr(c,'or_raney',b.x,b.y);G()}})}
  I();snap(c,LW,LH);
- c.font='16px VT323';const fx=o.pos==='L';{L(fx?'← PRZÓD':'PRZÓD →',fx?8:262,30);L('ucho',fx?62:232,202);L(o.pos==='R'?'Strona PRAWA':'Strona LEWA',4,12,'#40e0ff')}
+ c.font='16px VT323';const fx=o.pos==='L';{L(fx?'← PRZÓD':'PRZÓD →',fx?12:440,46);L('ucho',fx?104:386,324);L(o.pos==='R'?'Strona PRAWA':'Strona LEWA',8,18,'#40e0ff')}
  if(last&&tool)larIcon(c,tool,last.x*SC,last.y*SC)}
 function openHole(i){const o=s.or;o.hd=o.hd||o.holes.map(()=>0);if(o.hd[i]){s.mentor='Opona w tym otworze już otwarta.';return}
  if(!rightSide()){wrongSide();return}o.hd[i]=1;advance(2);SND.play('scalpel');
@@ -2096,9 +2096,9 @@ function toolLec(){const md=MODE(),cost=D().lp,key='tl'+Math.floor(s.t);if(cost&
 const POSN={evd:'Ułóż: na plecach, głowa w lewo',shunt:'Ułóż: na plecach, głowa w lewo',lar:'Ułóż: na plecach, głowa w lewo',tss:'Ułóż: na plecach, głowa prosto',spine:'Ułóż: na brzuchu',mvd:'Ułóż: głowa w lewo, prawa strona u góry'};
 /* ======================= OTWARTA BIOPSJA: LARWA (etap 23) ======================= */
 /* przebieg według opisu przypadku: Hossain i wsp., CDC Emerging Infectious Diseases 2023;29(9): zmiana 13 × 10 mm w prawym płacie czołowym,
-   w niej żywa, czerwona larwa 80 × 1 mm; otwarto oponę i korę dookoła, innych larw nie było. Obrazy 512×332, skóra 320×208. */
+   w niej żywa, czerwona larwa 80 × 1 mm; otwarto oponę i korę dookoła, innych larw nie było. Obrazy 512×332. */
 const LAE=(x,y,rx,ry,a,b,n)=>Array.from({length:n},(_,i)=>{const t=(a+(b-a)*i/(n-1))*Math.PI/180;return{x:x+rx*Math.cos(t),y:y+ry*Math.sin(t)}});
-const LAT={x:165,y:50},LAP=LAE(165,50,36,27,155,385,28),LAB={x:258,y:165,rx:66,ry:52},LAK=LAE(258,165,66,52,-90,270,41),LAD=LAE(258,165,44,33,150,390,22),
+const LAT={x:264,y:80},LAP=LAE(264,80,58,43,155,385,43),LAB={x:258,y:165,rx:66,ry:52},LAK=LAE(258,165,66,52,-90,270,41),LAD=LAE(258,165,44,33,150,390,22),
  LAC={x:270,y:150},LAV=[{x:262,y:186},{x:304,y:166},{x:236,y:134}],LAO={x:257,y:166,rx:62,ry:47},LAR_=LAE(257,166,94,82,-90,270,41),LAS_={x:255,y:163},
  LAN=[3,8,13,18].map(i=>LAD[i]),LAF=[5,18,31].map(i=>LAK[i]);
 const LAS=[
@@ -2121,7 +2121,7 @@ const LAS=[
  ['plyt','kosc','Weź PŁYTKI: kliknij w środek okna, żeby założyć płat, potem w trzy punkty na jego brzegu.'],
  ['zszyw','skora','Weź ZSZYWACZ, przytrzymaj i prowadź wzdłuż całego cięcia.']];
 const larS=()=>s.or.lar||(s.or.lar={st:0,cov:[],pts:[],n:0,foam:1,len:0,ten:0,grab:0,slip:0,foto:0,flap:0,hx:0,hy:0,iris:performance.now()});
-const larV=()=>LSQ()[larS().st][1],larQ=p=>larV()==='skora'?{x:p.x*.4,y:p.y*.4}:{x:p.x*.64,y:p.y*332/520};
+const larV=()=>LSQ()[larS().st][1],larQ=p=>({x:p.x*.64,y:p.y*332/520});
 /* kwestie na sali z nagraniem: tools/glosy.py zbiera je po nazwie larMow */
 const larMow=(kto,t)=>setTimeout(()=>{if(kto==='kruk')VOICE.say(t,'kruk');else if(K&&K.P&&K.P.osoby[kto])VOICE.say(t,...kGlos(kto,K.P.osoby[kto]))},700);
 function larGo(st,m){const L=larS(),v=larV();L.st=st;L.cov=[];L.pts=[];L.n=0;if(larV()!==v)L.iris=performance.now();s.mentor=m;render()}
@@ -2140,11 +2140,11 @@ function larDown(p){const o=s.or,L=larS(),q=larQ(p),X=tool,[need,v]=LAS[L.st];if
  if(L.st===15&&X==='plyt'){mistake('Płat założony na niezszytą oponę: ryzyko płynotoku i zakażenia.',1,'Niezszyta opona');larGo(16,'Płat wraca mimo to. PŁYTKI: kliknij w środek okna.');return}
  if(L.st===10&&X==='kleszcz'){s.mentor='Nic nie widać w mętnym płynie. Najpierw SSAK.';render();return}
  if(X!==need){s.mentor=TN[X]+': to nie ten moment. '+LAS[L.st][2];render();return}
- if(L.st===0){const d=dist(q,LAT);if(d>13){s.mentor=d<34?'Blisko, ale krzyżyk jest jeszcze poza ogniskiem. Popatrz na NAWIGACJĘ.':'To nie nad ogniskiem. Prowadź kursor powoli i patrz, gdzie krzyżyk wędruje na rezonansie.';render();return}
+ if(L.st===0){const d=dist(q,LAT);if(d>21){s.mentor=d<54?'Blisko, ale krzyżyk jest jeszcze poza ogniskiem. Popatrz na NAWIGACJĘ.':'To nie nad ogniskiem. Prowadź kursor powoli i patrz, gdzie krzyżyk wędruje na rezonansie.';render();return}
   o.mark={x:p.x,y:p.y};advance(2);log('Nawigacja: cel zaznaczony','ok');larGo(1,'Dokładnie nad ogniskiem. Cięcie łukiem, za linią włosów, płat skóry odchylimy w dół. SKALPEL.');return}
  if(L.st===1){if(!checkSterile())return;down=true;larMove(p);return}
  if(L.st===2){const b=o.bleed.find(b=>b.on&&dist(p,b)<30);if(!b){s.mentor='Klipsy zakłada się na krwawiące punkty na brzegu cięcia.';render();return}b.on=0;b.clip=1;advance(.4);SND.play('clip');if(o.bleed.some(b=>b.on))render();else larGo(3,'Sucho. HAKI: odchylamy płat skóry.');return}
- if(L.st===3){if(dist(q,LAT)>34){s.mentor='Haki zakłada się w środku łuku.';render();return}o.ret=1;advance(4);SND.play('clink');log('Kość czołowa odsłonięta','ok');larGo(4,'Czysta kość. Jeden otwór wystarczy: resztę obrysuje kraniotom. PERFORATOR.');return}
+ if(L.st===3){if(dist(q,LAT)>54){s.mentor='Haki zakłada się w środku łuku.';render();return}o.ret=1;advance(4);SND.play('clink');log('Kość czołowa odsłonięta','ok');larGo(4,'Czysta kość. Jeden otwór wystarczy: resztę obrysuje kraniotom. PERFORATOR.');return}
  if(L.st===4){if(dist(q,LAK[0])>18){s.mentor='Otwór na brzegu planowanego okna: żółte kółko.';render();return}advance(3);SND.play('drill');log('Otwór trepanacyjny','ok');larGo(5,'Otwór jest. KRANIOTOM: przytrzymaj w otworze i obrysuj okno dookoła.');return}
  if([5,7,13].includes(L.st)){down=true;larMove(p);return}
  if(L.st===6){if(!larIn(q,LAB)){s.mentor='Podważ płat w jego środku.';render();return}advance(3);SND.play('crunch');o.boneOff=1;L.flap=performance.now();log('Płat kostny zdjęty','ok');larGo(7,'Opona gładka i spokojna, tętni. SKALPEL: łuk, z zawiasem u góry.');return}
@@ -2160,13 +2160,13 @@ function larDown(p){const o=s.or,L=larS(),q=larQ(p),X=tool,[need,v]=LAS[L.st];if
  if(L.st===17){down=true;larMove(p)}}
 const larIn=(q,e)=>((q.x-e.x)/e.rx)**2+((q.y-e.y)/e.ry)**2<=1;
 function larMove(p){const o=s.or,L=larS(),q=larQ(p),st=L.st;if(tool!==LAS[st][0])return;
- if(st===1&&larTrace(q,LAP,8,'scalpel')){down=false;o.cutDone=1;o.bleed=[5,14,23].map(i=>({x:LAP[i].x*2.5,y:LAP[i].y*2.5,on:1,clip:0}));log('Cięcie skóry','ok');larGo(2,'Skóra głowy lubi krwawić. KLIPSY na czerwone punkty.')}
+ if(st===1&&larTrace(q,LAP,13,'scalpel')){down=false;o.cutDone=1;o.bleed=[8,21,35].map(i=>({x:LAP[i].x/.64,y:LAP[i].y*520/332,on:1,clip:0}));log('Cięcie skóry','ok');larGo(2,'Skóra głowy lubi krwawić. KLIPSY na czerwone punkty.')}
  else if(st===5&&larTrace(q,LAK,15,'krani')){down=false;advance(3);log('Płat kostny wycięty','ok');larGo(6,'Płat wolny. ELEWATOR: kliknij w środek i podważ.')}
  else if(st===7&&larTrace(q,LAD,14,'scalpel')){down=false;advance(3);SND.play('scalpel');o.dura=1;log('Opona otwarta','ok');larGo(8,'Opona odchylona, wjeżdża mikroskop. Kora spokojna, tylko jeden zakręt jest żółtawy i obrzmiały. BIPOLAR: najpierw drobne naczynka wokół niego.')}
  else if(st===13&&larTrace(q,LAR_,18,'scalpel')){down=false;advance(6);log('Kontrola dookoła ogniska','ok');larGo(14,'Brzeg czysty na całym obwodzie. IRYGACJA: wypłucz ognisko i popatrz jeszcze raz.')}
  else if(st===10&&larIn(q,{...LAO,rx:LAO.rx+18,ry:LAO.ry+18})){SND.play('suck',0,140);L.foam=Math.max(0,L.foam-.02);if(L.foam<=.04){L.foam=0;down=false;s.t+=2;larGo(11,'Widać ją całą. To nie naczynie i nie nitka. KLESZCZYKI: chwyć i ciągnij powoli.')}}
  else if(st===11&&L.grab){L.hx=q.x;L.hy=q.y}
- else if(st===17&&larTrace(q,LAP,8,'staple')){down=false;L.done=1;finishClose()}}
+ else if(st===17&&larTrace(q,LAP,13,'staple')){down=false;L.done=1;finishClose()}}
 /* larwa: wysuwa się najwyżej tak szybko, jak pozwala; za mocne ciągnięcie = wyślizguje się */
 function larTick(dt){const L=s.or.lar;if(!L||L.st!==11)return;
  if(!L.grab){L.len=Math.max(0,L.len-3*dt);L.ten=Math.max(0,L.ten-dt*2);return}
@@ -2191,14 +2191,14 @@ function larCut(c,P,cov,col,w){for(let i=0;i<P.length-1;i++)if(cov===1||(cov[i]&
 function larRing(c,k,now,r=9){const R=r+Math.round(Math.sin(now*5)*2);c.lineWidth=3;c.strokeStyle='#000';c.beginPath();c.arc(k.x,k.y,R,0,7);c.stroke();c.lineWidth=1.5;c.strokeStyle='#ffd800';c.stroke()}
 function larTxt(c,t,x,y,col='#f2f2e4'){c.font='16px VT323';c.fillStyle='#000';[[1,1],[-1,0],[1,0],[0,-1],[0,1]].forEach(([a,b])=>c.fillText(t,x+a,y+b));c.fillStyle=col;c.fillText(t,x,y)}
 const larEl=(c,e,d=0)=>{c.beginPath();c.ellipse(e.x,e.y,e.rx+d,e.ry+d,0,0,7)};
-function drawLar(cv){const o=s.or,L=larS(),st=L.st,v=larV(),W0=v==='skora'?320:512,H0=v==='skora'?208:332,now=performance.now()/1000;if(cv.width!==W0){cv.width=W0;cv.height=H0}
+function drawLar(cv){const o=s.or,L=larS(),st=L.st,v=larV(),W0=512,H0=332,now=performance.now()/1000;if(cv.width!==W0){cv.width=W0;cv.height=H0}
  const c=cv.getContext('2d');c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#0a1c24';c.fillRect(0,0,W0,H0);const pic=n=>{if(ok(n))c.drawImage(IMG[n],0,0)},q=last?larQ(last):null;
  if(v==='skora'){pic(o.prep?'or_skin':'or_skin_hair');
   if(o.closed||st===17){larCut(c,LAP,1,'#3b0709',3);LAP.forEach((k,i)=>{if((o.closed||L.cov[i])&&i%2===0&&ok('or_staple'))c.drawImage(IMG.or_staple,Math.round(k.x-IMG.or_staple.width/2),Math.round(k.y-IMG.or_staple.height/2))});if(!o.closed)larLine(c,LAP,'#ffd800',1)}
-  else if(st>=1){if(st===1){larLine(c,LAP,'#b070e0',1);larCut(c,LAP,L.cov,'#661014',3)}else{larCut(c,LAP,1,'#3b0709',4);larCut(c,LAP,1,'#9a1a1e',2);o.bleed.forEach(b=>{const x=b.x*.4,y=b.y*.4;if(b.on){const r=3+Math.abs(Math.sin(now*5+b.x))*2;pell(c,'#3b0709',x,y,r+1,r+1);pell(c,'#d4141a',x,y,r,r);pell(c,'#ff7a6a',x-1,y-1,1,1)}else spr(c,'or_raney',b.x,b.y)});if(st===3)larRing(c,LAT,now)}}
-  if(st===0&&ok('scan_mr_czolo')){c.fillStyle='#000';c.fillRect(3,103,98,102);c.drawImage(IMG.scan_mr_czolo,16,0,96,96,4,104,96,96);c.strokeStyle='#40e0ff';c.lineWidth=1;c.strokeRect(3.5,103.5,97,97);larTxt(c,'NAWIGACJA',6,115,'#40e0ff');
-   if(q){const x=Math.max(8,Math.min(96,4+32+(LAT.y-q.y)*.45)),y=Math.max(108,Math.min(196,104+34-(q.x-LAT.x)*.6)),d=dist(q,LAT),g=d<=13;[['#000',1],[g?'#5cff6a':'#ffd800',0]].forEach(([k,o1])=>{c.fillStyle=k;[[-10,-1,7,2],[4,-1,7,2],[-1,-10,2,7],[-1,4,2,7]].forEach(([a,b,w,h])=>c.fillRect(Math.round(x)+a-o1,Math.round(y)+b-o1,w+2*o1,h+2*o1))});larTxt(c,g?'NA CELU':'szukaj ogniska',6,198,g?'#5cff6a':'#ffd800')}}
-  larTxt(c,'Strona PRAWA',216,14,'#40e0ff')}
+  else if(st>=1){if(st===1){larLine(c,LAP,'#b070e0',1);larCut(c,LAP,L.cov,'#661014',3)}else{larCut(c,LAP,1,'#3b0709',4);larCut(c,LAP,1,'#9a1a1e',2);o.bleed.forEach(b=>{const x=b.x*.64,y=b.y*332/520;if(b.on){const r=3+Math.abs(Math.sin(now*5+b.x))*2;pell(c,'#3b0709',x,y,r+1,r+1);pell(c,'#d4141a',x,y,r,r);pell(c,'#ff7a6a',x-1,y-1,1,1)}else spr(c,'or_raney',b.x,b.y)});if(st===3)larRing(c,LAT,now)}}
+  if(st===0&&ok('scan_mr_czolo')){/* wycinek rezonansu 1:1, ognisko (96,68) wypada w (66,238) */c.fillStyle='#000';c.fillRect(3,175,156,154);c.drawImage(IMG.scan_mr_czolo,34,6,154,152,4,176,154,152);c.strokeStyle='#40e0ff';c.lineWidth=1;c.strokeRect(3.5,175.5,155,153);larTxt(c,'NAWIGACJA',8,190,'#40e0ff');
+   if(q){const x=Math.max(8,Math.min(152,66+(LAT.y-q.y)*.56)),y=Math.max(182,Math.min(322,238-(q.x-LAT.x)*.75)),d=dist(q,LAT),g=d<=21;[['#000',1],[g?'#5cff6a':'#ffd800',0]].forEach(([k,o1])=>{c.fillStyle=k;[[-12,-1,8,2],[5,-1,8,2],[-1,-12,2,8],[-1,5,2,8]].forEach(([a,b,w,h])=>c.fillRect(Math.round(x)+a-o1,Math.round(y)+b-o1,w+2*o1,h+2*o1))});larTxt(c,g?'NA CELU':'szukaj ogniska',8,324,g?'#5cff6a':'#ffd800')}}
+  larTxt(c,'Strona PRAWA',410,18,'#40e0ff')}
  else if(v==='kosc'){pic('lar_kosc');const fl=Math.min(1,(performance.now()-L.flap)/900),e=1-(1-fl)**3,back=o.boneBack;
   if(o.boneOff){c.save();larEl(c,LAB);c.clip();if(ok('lar_opona'))c.drawImage(IMG.lar_opona,Math.round(LAB.x-128),Math.round(LAB.y-100+Math.sin(now*6)*.6));c.strokeStyle='#000';c.globalAlpha=.4;c.lineWidth=9;larEl(c,{...LAB,x:LAB.x-2,y:LAB.y-2},3);c.stroke();c.globalAlpha=1;
    if(st===7){larLine(c,LAD,'#ffd800',1);larCut(c,LAD,L.cov,'#661014',3)}
@@ -2231,7 +2231,7 @@ function drawLar(cv){const o=s.or,L=larS(),st=L.st,v=larV(),W0=v==='skora'?320:5
 const NOP=[[262,304],[250,286],[242,268],[238,250],[236,232],[234,214],[230,196],[227,180],[225,164]].map(([x,y])=>({x,y})),NOO={x:225,y:156},
  ZAS={x:246,y:195,rx:52,ry:42},ZAL={x:136,y:200,rx:27,ry:110},ZAR={x:376,y:200,rx:27,ry:110},ZAG=132,ZAK=LAE(246,195,52,42,-90,270,33),ZAD=[...Array(9)].map((_,i)=>({x:216+i*7.5,y:176+i*4.8})),
  SIO={x:254,y:170,rx:145,ry:126},SIG={x:213,y:253,rx:48,ry:28},SIK=LAE(254,172,124,104,-90,270,41),SIC=[[176,150],[246,134],[318,150],[196,196],[336,206],[266,196]],SIR=[362,150],SIE={x:254,y:168,rx:154,ry:137},
- MVT={x:137,y:152},MVP=LAE(152,152,28,36,112,248,20),MVB={x:256,y:166,rx:44,ry:42},MVK=LAE(256,166,44,42,-90,270,33),MVD=LAE(256,168,28,26,150,390,18),MVN=[2,8,15].map(i=>MVD[i]),MVS=LAE(256,166,57,57,-90,180,4),
+ MVT={x:219,y:243},MVP=LAE(243,243,45,57,112,248,31),MVB={x:256,y:166,rx:44,ry:42},MVK=LAE(256,166,44,42,-90,270,33),MVD=LAE(256,168,28,26,150,390,18),MVN=[2,8,15].map(i=>MVD[i]),MVS=LAE(256,166,57,57,-90,180,4),
  KAN={x:262,y:166},KAW=[{x:218,y:138},{x:262,y:126},{x:308,y:120}],
  /* dolny brzeg namiotu móżdżku na obrazie: tętnica wychodzi spod niego */KNM=[[150,30],[172,50],[200,64],[250,82],[300,93],[350,97],[400,94],[430,78],[450,40]],KNE=x=>KAN.y-(x-KAN.x)*.18;
 const SEQ={lar:LAS,
@@ -2247,9 +2247,9 @@ const SEQ={lar:LAS,
  ['graft','siodlo','Weź PRZESZCZEP i kliknij w środek okna: płytka kości z przegrody nosa zamknie dno siodła.',{r:'klik',at:SIO,d:100,far:'Przeszczep zakłada się w środek okna.',snd:'clip',adv:4,log:'Dno siodła zamknięte przeszczepem',msg:'Płytka siedzi. KLEJ na cały brzeg, żeby płyn mózgowo-rdzeniowy nie ciekł do nosa.',done(){s.or.graft=1}}],
  ['klej','siodlo','Weź KLEJ, przytrzymaj i prowadź dookoła przeszczepu.',{r:'slad',P:LAE(254,168,146,129,-90,270,41),d:24,snd:'splash',adv:3,log:'Brzeg uszczelniony klejem',end:1}]],
  mvd:[
- ['marker','skora','Weź MARKER i kliknij za uchem (na obrazie: na lewo od ucha), na wysokości jego górnej części.',{r:'klik',at:MVT,d:14,far:'Dostęp jest za uchem, po stronie bólu: tuż na lewo od małżowiny.',snd:'click',adv:2,log:'Linia cięcia za uchem',msg:'Dobrze. Krótkie, łukowate cięcie za małżowiną. SKALPEL.',done(){s.or.mark=MVT}}],
- ['skalpel','skora','Weź SKALPEL, przytrzymaj i prowadź wzdłuż fioletowej linii za uchem.',{r:'slad',P:MVP,d:8,ster:1,snd:'scalpel',adv:1,log:'Cięcie za uchem',msg:'HAKI: skóra i mięśnie na boki.',done(){s.or.cutDone=1}}],
- ['haki','skora','Weź HAKI i kliknij w środek cięcia.',{r:'klik',at:MVT,d:26,far:'Haki w środek cięcia.',snd:'clink',adv:4,log:'Kość potyliczna odsłonięta',msg:'Czysta kość potyliczna. Wystarczy okienko wielkości monety. PERFORATOR, dookoła.',done(){s.or.ret=1}}],
+ ['marker','skora','Weź MARKER i kliknij za uchem (na obrazie: na lewo od ucha), na wysokości jego górnej części.',{r:'klik',at:MVT,d:22,far:'Dostęp jest za uchem, po stronie bólu: tuż na lewo od małżowiny.',snd:'click',adv:2,log:'Linia cięcia za uchem',msg:'Dobrze. Krótkie, łukowate cięcie za małżowiną. SKALPEL.',done(){s.or.mark=MVT}}],
+ ['skalpel','skora','Weź SKALPEL, przytrzymaj i prowadź wzdłuż fioletowej linii za uchem.',{r:'slad',P:MVP,d:13,ster:1,snd:'scalpel',adv:1,log:'Cięcie za uchem',msg:'HAKI: skóra i mięśnie na boki.',done(){s.or.cutDone=1}}],
+ ['haki','skora','Weź HAKI i kliknij w środek cięcia.',{r:'klik',at:MVT,d:42,far:'Haki w środek cięcia.',snd:'clink',adv:4,log:'Kość potyliczna odsłonięta',msg:'Czysta kość potyliczna. Wystarczy okienko wielkości monety. PERFORATOR, dookoła.',done(){s.or.ret=1}}],
  ['perf','kosc2','Weź PERFORATOR, przytrzymaj i obrysuj małe okienko po żółtych punktach.',{r:'slad',P:MVK,d:15,snd:'drill',adv:5,log:'Okienko kostne, około 2,5 cm',msg:'Okienko gotowe, opona cała. SKALPEL: łukiem, z zawiasem u dołu.',done(){s.or.boneOff=1}}],
  ['skalpel','kosc2','Weź SKALPEL, przytrzymaj i natnij oponę po żółtym łuku.',{r:'slad',P:MVD,d:13,snd:'scalpel',adv:3,log:'Opona otwarta, mikroskop',msg:'Kąt mostowo-móżdżkowy. Żółta wstęga to nerw trójdzielny, a tętnica bije w niego przy każdym skurczu. Najpierw SKALPEL: przetnij zgrubiałe pasma między nimi.'}],
  ['skalpel','kat','Weź SKALPEL i kliknij trzy białe pasma nad nerwem. Samego nerwu nie dotykaj.',{r:'punkty',P:KAW,d:18,snd:'scalpel',adv:2,log:'Pasma przecięte, tętnica ruchoma',far:'Celuj w białe pasma między tętnicą a nerwem.',txt:'Pasmo przecięte',msg:'Tętnica puściła. ELEWATOR: podeprzyj pętlę i unieś ją powoli w górę.'}],
@@ -2259,18 +2259,18 @@ const SEQ={lar:LAS,
  ['nici','kosc2','Weź NICI i kliknij trzy punkty na nacięciu opony.',{r:'punkty',P:MVN,d:17,snd:'stitch',adv:2,log:'Opona zszyta',far:'Szew na linii nacięcia, w żółtych punktach.',txt:'Szew opony',msg:'Szwy trzymają. KLEJ na linię, żeby było szczelnie.',done(){s.or.szew=1}}],
  ['klej','kosc2','Weź KLEJ, przytrzymaj i prowadź po linii szwu.',{r:'slad',P:MVD,d:13,snd:'splash',adv:2,log:'Szew uszczelniony',msg:'Szczelnie. PŁYTKI: okrągła płytka tytanowa zamiast kości.',done(){s.or.klej=1}}],
  ['plyt','kosc2','Weź PŁYTKI: kliknij w środek okienka, potem w cztery śruby na jej brzegu.',{r:'punkty',P:MVS,d:17,pre:MVB,snd:'screw',adv:1,log:'Płytka tytanowa umocowana',far:'Śruby są w żółtych punktach na brzegu płytki.',txt:'Śruba',msg:'Siedzi. ZSZYWACZ wzdłuż cięcia za uchem.'}],
- ['zszyw','skora','Weź ZSZYWACZ, przytrzymaj i prowadź wzdłuż cięcia za uchem.',{r:'slad',P:MVP,d:8,snd:'staple',adv:1,log:'Skóra zamknięta',end:1}]]};
+ ['zszyw','skora','Weź ZSZYWACZ, przytrzymaj i prowadź wzdłuż cięcia za uchem.',{r:'slad',P:MVP,d:13,snd:'staple',adv:1,log:'Skóra zamknięta',end:1}]]};
 /* ---------- zastawka i kręgosłup (etap 25) ----------
    zastawka: MedlinePlus „Ventriculoperitoneal shunting” (27.10.2025); kręgosłup: Mayfield „Lumbar discectomy” (01.2021), rozdarcie worka: RJAH „Lumbar discectomy” (05.2024); dostęp 25.12.2026 */
 const LINP=(a,n)=>Array.from({length:n},(_,i)=>{const u=i/(n-1)*(a.length-1),j=Math.min(a.length-2,Math.floor(u)),f=u-j;return{x:a[j][0]+(a[j+1][0]-a[j][0])*f,y:a[j][1]+(a[j+1][1]-a[j][1])*f}}),
- KOT={x:188,y:64},KOP=LINP([[188,42],[190,64],[188,86]],12),HOL={x:262,y:150},MOP=LINP([[194,20],[214,178]],12),ZAV={x:80,y:112},
+ KOT={x:301,y:102},KOP=LINP([[301,67],[304,102],[301,138]],17),HOL={x:262,y:150},MOP=LINP([[194,20],[214,178]],12),ZAV={x:80,y:112},
  TUP=LINP([[82,120],[92,142],[108,160],[132,172],[158,170],[184,160],[212,154],[244,158],[276,166],[308,176],[338,188],[364,200]],18),BRO={x:255,y:166},BRS=[[225,146],[287,150],[256,200]].map(([x,y])=>({x,y})),
  RTD=[[238,71,'L1/L2'],[228,121,'L2/L3'],[226,173,'L3/L4'],[233,226,'L4/L5'],[245,281,'L5/S1']],PLT={x:256,y:216},PLP=LINP([[256,188],[257,216],[256,244]],13),LUE=LAE(255,176,78,84,-90,270,41),LUW=LINP([[255,122],[255,232]],10),
  KRF=[[318,128],[331,156],[313,180],[328,204]],KRS=LINP([[318,108],[322,160],[314,214]],9);
 SEQ.shunt=[
- ['marker','skora','Weź MARKER i kliknij wysoko na czole, przed szwem wieńcowym, w linii źrenicy: to punkt Kochera.',{r:'klik',at:KOT,d:17,far:'To nie jest punkt Kochera. Szukaj wysoko nad brwią: około 11 cm od nasady nosa, 3 cm od linii środkowej.',snd:'click',adv:2,log:'Punkt Kochera zaznaczony',msg:'Dobrze. Krótkie cięcie. SKALPEL.',done(){s.or.mark=KOT}}],
- ['skalpel','skora','Weź SKALPEL, przytrzymaj i prowadź wzdłuż fioletowej linii.',{r:'slad',P:KOP,d:8,ster:1,snd:'scalpel',adv:1,log:'Skóra nacięta',msg:'HAKI: brzegi na boki.',done(){s.or.cutDone=1}}],
- ['haki','skora','Weź HAKI i kliknij w środek cięcia.',{r:'klik',at:KOT,d:26,far:'Haki w środek cięcia.',snd:'clink',adv:3,log:'Kość odsłonięta',msg:'Czysta kość czołowa. Wystarczy jeden mały otwór. PERFORATOR.',done(){s.or.ret=1}}],
+ ['marker','skora','Weź MARKER i kliknij wysoko na czole, przed szwem wieńcowym, w linii źrenicy: to punkt Kochera.',{r:'klik',at:KOT,d:27,far:'To nie jest punkt Kochera. Szukaj wysoko nad brwią: około 11 cm od nasady nosa, 3 cm od linii środkowej.',snd:'click',adv:2,log:'Punkt Kochera zaznaczony',msg:'Dobrze. Krótkie cięcie. SKALPEL.',done(){s.or.mark=KOT}}],
+ ['skalpel','skora','Weź SKALPEL, przytrzymaj i prowadź wzdłuż fioletowej linii.',{r:'slad',P:KOP,d:13,ster:1,snd:'scalpel',adv:1,log:'Skóra nacięta',msg:'HAKI: brzegi na boki.',done(){s.or.cutDone=1}}],
+ ['haki','skora','Weź HAKI i kliknij w środek cięcia.',{r:'klik',at:KOT,d:42,far:'Haki w środek cięcia.',snd:'clink',adv:3,log:'Kość odsłonięta',msg:'Czysta kość czołowa. Wystarczy jeden mały otwór. PERFORATOR.',done(){s.or.ret=1}}],
  ['perf','kosc3','Weź PERFORATOR i kliknij w środek odsłoniętej kości.',{r:'klik',at:HOL,d:30,far:'Otwór w środku pola, w punkcie Kochera.',snd:'drill',adv:3,log:'Otwór trepanacyjny',msg:'Otwór gotowy, na dnie sina opona. SKALPEL: małe nacięcie.',done(){s.or.dziura=1}}],
  ['skalpel','kosc3','Weź SKALPEL i kliknij w otwór: natniesz oponę.',{r:'klik',at:HOL,d:20,far:'Celuj w otwór.',snd:'scalpel',adv:2,log:'Opona nacięta',msg:'A teraz patrz na przekrój. Widzisz, jakie szerokie są komory? DREN: jeden prosty ruch, bez poprawek.'}],
  ['dren','mozg','Weź DREN: przytrzymaj na otworze w czaszce i prowadź cewnik prosto w dół, po żółtych punktach, do niebieskiej komory.',{r:'slad',P:MOP,d:16,kol:1,kd:28,km:['Cewnik zszedł z toru: trzeba go wycofać i wprowadzić jeszcze raz. Każda dodatkowa próba to ryzyko krwawienia w mózgu.',2,'Cewnik poza torem'],snd:'click',adv:4,log:'Cewnik w komorze bocznej',msg:'Jest płyn: przejrzysty, wypływa spokojnie. Teraz ZASTAWKA, za uchem.',done(){s.or.drain={x:470,y:176};s.or.icp=9}}],
@@ -2279,12 +2279,12 @@ SEQ.shunt=[
  ['zastaw','cialo','Weź ZASTAWKĘ i naciśnij jej zbiorniczek trzy razy. Patrz, czy z końca drenu kapie płyn.',{r:'razy',n:3,at:ZAV,d:22,far:'Naciśnij zbiorniczek zastawki, za uchem.',snd:'click',adv:1,txt:'Kapie',log:'Układ drożny: płyn kapie z końca drenu',msg:'Drożny na całej długości. DREN: koniec do jamy otrzewnej.',done(){larMow('kruk','Kilka kropel. Czasem tyle dzieli człowieka od własnych nóg.')}}],
  ['dren','brzuch','Weź DREN i kliknij w ciemny otwór w otrzewnej.',{r:'klik',at:BRO,d:26,far:'Koniec drenu idzie do otworu w otrzewnej, w środku pola.',snd:'suck',adv:4,log:'Dren w jamie otrzewnej',msg:'Leży swobodnie. Otrzewna wchłonie ten płyn. NICI: szew wokół drenu.',done(){s.or.perit=1;s.flags.evac=1;s.or.evac=1}}],
  ['nici','brzuch','Weź NICI i kliknij trzy punkty wokół drenu.',{r:'punkty',P:BRS,d:18,snd:'stitch',adv:2,far:'Szew w żółtych punktach wokół drenu.',txt:'Szew',log:'Otrzewna zszyta wokół drenu',msg:'Brzuch zamknięty. Została głowa. ZSZYWACZ.'}],
- ['zszyw','skora','Weź ZSZYWACZ, przytrzymaj i prowadź wzdłuż cięcia na głowie.',{r:'slad',P:KOP,d:8,snd:'staple',adv:1,log:'Skóra zamknięta',end:1}]];
+ ['zszyw','skora','Weź ZSZYWACZ, przytrzymaj i prowadź wzdłuż cięcia na głowie.',{r:'slad',P:KOP,d:13,snd:'staple',adv:1,log:'Skóra zamknięta',end:1}]];
 /* drenaż komorowy: ta sama droga do komory co przy zastawce, ale płyn odpływa na zewnątrz */
-const DRE={x:158,y:58};
+const DRE={x:253,y:93};
 SEQ.evd=[...SEQ.shunt.slice(0,5),
  ['dren','mozg',SEQ.shunt[5][2],{...SEQ.shunt[5][3],log:'Dren komorowy: płyn odpływa pod ciśnieniem',msg:'Płyn z krwią wypływa pod ciśnieniem, ciśnienie śródczaszkowe spada. NICI: wyprowadź dren osobnym nacięciem i przyszyj go do skóry.',done(){s.or.drain={x:470,y:176};s.or.icp=30;s.flags.evac=1;s.or.evac=1;s.gcsF=Math.min(C().gcs,s.gcsF+3)}}],
- ['nici','skora','Weź NICI i kliknij w miejsce, gdzie dren wychodzi przez skórę, za cięciem.',{r:'klik',at:DRE,d:16,far:'Szew tam, gdzie dren wychodzi przez skórę.',snd:'stitch',adv:3,log:'Dren przyszyty do skóry',msg:'Trzyma się. ZSZYWACZ wzdłuż cięcia.',done(){s.or.szew=1}}],
+ ['nici','skora','Weź NICI i kliknij w miejsce, gdzie dren wychodzi przez skórę, za cięciem.',{r:'klik',at:DRE,d:26,far:'Szew tam, gdzie dren wychodzi przez skórę.',snd:'stitch',adv:3,log:'Dren przyszyty do skóry',msg:'Trzyma się. ZSZYWACZ wzdłuż cięcia.',done(){s.or.szew=1}}],
  SEQ.shunt[11]];
 SEQ.spine=[
  ['marker','rtg','Zdjęcie na stole, z boku. Weź MARKER i kliknij krążek L4/L5. Licz od dołu: pierwszy krążek nad kością krzyżową to L5/S1, drugi to L4/L5.',{r:'klik',at:{x:RTD[3][0],y:RTD[3][1]},d:24,far:'Policz jeszcze raz, od kości krzyżowej w górę: L5/S1, potem L4/L5.',snd:'click',adv:3,log:'RTG: poziom L4/L5 potwierdzony',msg:'Zgadza się: L4/L5. Zaznaczyłam to miejsce na skórze. SKALPEL, w linii środkowej.',done(){s.or.mark=PLT}}],
@@ -2339,15 +2339,16 @@ function larSpl(K){const D=[];for(let i=0;i<K.length-1;i++){const a=K[Math.max(0
 function larTube(c,K,r,C){const P=larSpl(K),L=(w,col,dx,dy)=>{for(let i=0;i<P.length-1;i++){const a=P[i],b=P[i+1],n=Math.max(1,Math.ceil(dist(a,b)));for(let j=0;j<n;j++)pell(c,col,a.x+(b.x-a.x)*j/n+dx,a.y+(b.y-a.y)*j/n+dy,w,w)}};
  c.globalAlpha=.4;L(r+1,'#000000',4,7);c.globalAlpha=1;L(r+1,'#3b0709',0,0);L(r,C[0],0,0);L(r-2,C[1],-1,-1);L(1,C[2],-Math.round(r*.4),-Math.round(r*.5))}
 function opArt(){const L=larS(),o=s.or,st=L.st,up=st===6?L.len:st===7?30:o.pad?13:0,k=(x,y,f)=>({x:KAN.x+x,y:KAN.y+y-up*f});return[k(-92,-130,0),k(-78,-84,0),k(-54,-50,.35),k(-25,-24,.85),k(2,-13,1),k(30,-22,.85),k(58,-44,.45),k(88,-68,.08),k(122,-92,0)]}
-function opNav(c,fx,fy){if(!ok('or_tss'))return;c.fillStyle='#000';c.fillRect(5,237,154,90);c.drawImage(IMG.or_tss,160,76,150,86,7,239,150,86);c.strokeStyle='#40e0ff';c.lineWidth=1;c.strokeRect(5.5,237.5,153,89);const T=(x,y)=>[x-160+7,y-76+239];
- if(!s.or.evac){const [a,b]=T(171,97);pell(c,'#3b0709',a,b,11,8);pell(c,'#7a2a5a',a,b,9,6);pell(c,'#9a4a7a',a-2,b-2,4,2)}
- const [x0,y0]=T(309,157),[x1,y1]=T(fx,fy);ln2(c,'#000',x0,y0,x1,y1,5);ln2(c,'#c8c8d4',x0,y0,x1,y1,3);pell(c,'#ffffc0',x1,y1,2,2);larTxt(c,'NAWIGACJA',10,251,'#40e0ff')}
+/* w nosie cała droga w pomniejszeniu, od zatoki klinowej zbliżenie na siodło 1:1 (punkty w układzie 320x208, obraz 512x332) */
+function opNav(c,fx,fy,zb){if(!ok('or_tss'))return;const k=zb?1.6:1,ox=zb?134:160,oy=zb?82:76;c.save();c.fillStyle='#000';c.fillRect(5,237,154,90);c.beginPath();c.rect(7,239,150,86);c.clip();c.imageSmoothingEnabled=!zb;c.drawImage(IMG.or_tss,ox*1.6,oy*1.6,240/k,137.6/k,7,239,150,86);c.imageSmoothingEnabled=false;const T=(x,y)=>[(x-ox)*k+7,(y-oy)*k+239];
+ if(!s.or.evac){const [a,b]=T(171,97);pell(c,'#3b0709',a,b,11*k,8*k);pell(c,'#7a2a5a',a,b,9*k,6*k);pell(c,'#9a4a7a',a-2*k,b-2*k,4*k,2*k)}
+ const [x0,y0]=T(309,157),[x1,y1]=T(fx,fy);ln2(c,'#000',x0,y0,x1,y1,zb?7:5);ln2(c,'#c8c8d4',x0,y0,x1,y1,zb?5:3);pell(c,'#ffffc0',x1,y1,2*k,2*k);c.restore();c.strokeStyle='#40e0ff';c.lineWidth=1;c.strokeRect(5.5,237.5,153,89);larTxt(c,'NAWIGACJA',10,251,'#40e0ff')}
 function opEye(c,rx,ry){c.fillStyle='#000';c.beginPath();c.rect(0,0,512,332);c.ellipse(256,166,rx,ry,0,0,7);c.fill('evenodd')}
-function drawOp(cv){const o=s.or,L=larS(),st=L.st,v=larV(),sk=v==='skora',W0=sk?320:512,H0=sk?208:332,now=performance.now()/1000,S=LSQ()[st][3];if(cv.width!==W0){cv.width=W0;cv.height=H0}
+function drawOp(cv){const o=s.or,L=larS(),st=L.st,v=larV(),sk=v==='skora',W0=512,H0=332,now=performance.now()/1000,S=LSQ()[st][3];if(cv.width!==W0){cv.width=W0;cv.height=H0}
  const c=cv.getContext('2d');c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#0a1c24';c.fillRect(0,0,W0,H0);const pic=n=>{if(ok(n))c.drawImage(IMG[n],0,0)},q=last?larQ(last):null,spc=(n,x,y,i=0,k=1)=>{if(!ok(n))return;const w=IMG[n].width/k,h=IMG[n].height;c.drawImage(IMG[n],i*w,0,w,h,Math.round(x-w/2),Math.round(y-h/2),w,h)};
  if(['shunt','spine','evd'].includes(MODE()))drawOp3(c,{L,o,st,v,S,now,q,pic,spc});
  else if(sk){pic(o.prep?'or_skin':'or_skin_hair');if(o.closed||S.end){larCut(c,MVP,1,'#3b0709',3);MVP.forEach((k,i)=>{if((o.closed||L.cov[i])&&i%2===0)spc('or_staple',k.x,k.y)});if(!o.closed)larLine(c,MVP,'#ffd800',1)}
-  else if(st===0)larRing(c,MVT,now,8);else if(st===1){larLine(c,MVP,'#b070e0',1);larCut(c,MVP,L.cov,'#661014',3)}else{larCut(c,MVP,1,'#3b0709',5);larCut(c,MVP,1,'#9a1a1e',3);larRing(c,MVT,now,8)}larTxt(c,'Strona PRAWA',216,14,'#40e0ff')}
+  else if(st===0)larRing(c,MVT,now,8);else if(st===1){larLine(c,MVP,'#b070e0',1);larCut(c,MVP,L.cov,'#661014',3)}else{larCut(c,MVP,1,'#3b0709',5);larCut(c,MVP,1,'#9a1a1e',3);larRing(c,MVT,now,8)}larTxt(c,'Strona PRAWA',410,18,'#40e0ff')}
  else if(v==='nos'){const i=st===0?L.cov.filter(Boolean).length/NOP.length:1;L.zm=(L.zm||0)+(i-(L.zm||0))*.08;const z=1+L.zm*.9;if(ok('tss_nos')){const w=512/z,h=332/z;c.drawImage(IMG.tss_nos,NOO.x-w*NOO.x/512,NOO.y-h*NOO.y/332+Math.sin(now*2)*.8,w,h,0,0,512,332)}
   if(st===0){const n=L.cov.filter(Boolean).length;NOP.forEach((k,j)=>{if(j>=n){c.fillStyle='#000';c.fillRect(k.x-3,k.y-3,7,7);c.fillStyle=j===n?'#ffd800':'#c8a030';c.fillRect(k.x-2,k.y-2,5,5)}});if(NOP[n])larRing(c,NOP[n],now,9)}else larRing(c,NOO,now,18);opEye(c,236,200)}
  else if(v==='zatoka'){pic('tss_zatoka');if(st===2){larLine(c,ZAK,'#ffd800',1);larCut(c,ZAK,L.cov,'#3b2a1f',4)}
@@ -2375,7 +2376,7 @@ function drawOp(cv){const o=s.or,L=larS(),st=L.st,v=larV(),sk=v==='skora',W0=sk?
   if(st===7){larRing(c,S.at,now,10)}if(st===8&&L.n)for(let i=0;i<8;i++)pell(c,i%2?'#9cd4e0':'#d8f0f4',KAN.x-70+i*20+Math.sin(now*3+i)*5,KAN.y+26+Math.cos(now*2+i)*8,2,1);
   opEye(c,262,196);larTxt(c,'MIKROSKOP',8,16,'#40e0ff');larTxt(c,'nerw trójdzielny',344,KAN.y+38,'#ffd800');larTxt(c,'tętnica',KAN.x+96,KAN.y-52,'#ff7a6a');
   if(st===6){opPasek(c,L,'uniesienie')}}
- if(MODE()==='tss'){const n=L.cov.filter(Boolean).length/NOP.length;larTxt(c,'ENDOSKOP',8,16,'#40e0ff');opNav(c,st===0?290-n*78:st<4?205:190,st===0?149-n*30:st<4?117:111)}
+ if(MODE()==='tss'){const n=L.cov.filter(Boolean).length/NOP.length;larTxt(c,'ENDOSKOP',8,16,'#40e0ff');opNav(c,st===0?290-n*78:st<4?205:190,st===0?149-n*30:st<4?117:111,st>0)}
  if(o.blood>.03&&!sk){c.fillStyle=larPat(c,'#9a1a1e',o.blood);c.fillRect(0,0,W0,H0)}
  if(q&&tool&&!(S.r==='unies'&&L.grab))larIcon(c,tool,q.x,q.y);
  const ir=(performance.now()-L.iris)/650;if(ir<1){c.fillStyle='#000';c.beginPath();c.rect(0,0,W0,H0);c.arc(W0/2,H0/2,Math.max(1,ir*ir*W0*.62),0,7);c.fill('evenodd')}}
@@ -2432,7 +2433,7 @@ function opPasek(c,L,t){larTxt(c,t,196,322);pr(c,'#000',270,311,96,12);pr(c,'#2e
 function opWorek(c,d){if(!ok('spi_worek'))return;const f=x=>x<134||x>378?0:x<190?d*(x-134)/56:x>330?d*(378-x)/48:d;for(let x=130;x<382;x++){const a=Math.round(x-f(x)),b=Math.round(x+1-f(x+1));if(b>a)c.drawImage(IMG.spi_worek,x,0,1,332,a,0,b-a,332)}}
 function drawOp3(c,{L,o,st,v,S,now,q,pic,spc}){const skin=(P,T)=>{if(o.closed||S.end){larCut(c,P,1,'#3b0709',3);P.forEach((k,i)=>{if((o.closed||L.cov[i])&&i%2===0)spc('or_staple',k.x,k.y)});if(!o.closed)larLine(c,P,'#ffd800',1)}
    else if(S.r==='slad'){larLine(c,P,'#b070e0',1);larCut(c,P,L.cov,'#661014',3)}else if(o.cutDone&&!o.dziura){larCut(c,P,1,'#3b0709',5);larCut(c,P,1,'#9a1a1e',3);larRing(c,T,now,8)}else if(!o.cutDone)larRing(c,T,now,9)};
- if(v==='skora'){pic(o.prep?'or_skin':'or_skin_hair');skin(KOP,KOT);if(MODE()==='evd'&&o.drain){if(S.r==='klik'&&!S.end)larCut(c,KOP,1,'#661014',3);opRura(c,larSpl([DRE,{x:130,y:44},{x:92,y:34},{x:44,y:8},{x:30,y:-6}]));if(o.szew){ln2(c,'#000',DRE.x-6,DRE.y-4,DRE.x+4,DRE.y+6,3);ln2(c,'#40a0ff',DRE.x-6,DRE.y-4,DRE.x+4,DRE.y+6,1)}else larRing(c,DRE,now,8)}larTxt(c,'Strona PRAWA',216,14,'#40e0ff')}
+ if(v==='skora'){pic(o.prep?'or_skin':'or_skin_hair');skin(KOP,KOT);if(MODE()==='evd'&&o.drain){if(S.r==='klik'&&!S.end)larCut(c,KOP,1,'#661014',3);opRura(c,larSpl([DRE,{x:208,y:70},{x:147,y:54},{x:70,y:13},{x:48,y:-10}]));if(o.szew){ln2(c,'#000',DRE.x-6,DRE.y-4,DRE.x+4,DRE.y+6,3);ln2(c,'#40a0ff',DRE.x-6,DRE.y-4,DRE.x+4,DRE.y+6,1)}else larRing(c,DRE,now,8)}larTxt(c,'Strona PRAWA',410,18,'#40e0ff')}
  else if(v==='plecy'){pic('spi_plecy');skin(PLP,PLT);if(!o.ret){pr(c,'#000',271,215,34,3);pr(c,'#40e0ff',271,216,34,1);larTxt(c,'L4/L5',310,221,'#40e0ff')}larTxt(c,'↑ GŁOWA',8,18,'#40e0ff')}
  else if(v==='kosc3'){pic('lar_kosc');if(o.dziura){pell(c,'#8e7a58',HOL.x,HOL.y,17,16);pell(c,'#3b2a1f',HOL.x,HOL.y,15,14);pell(c,'#b0786a',HOL.x+1,HOL.y+2,12,11);pell(c,'#d6a38c',HOL.x-2,HOL.y-1,8,7);pell(c,'#f2d4bc',HOL.x-4,HOL.y-4,3,2)}larRing(c,HOL,now,22);larTxt(c,'przód →',440,166,'#40e0ff')}
  else if(v==='mozg'){pic('shu_mozg');ln2(c,'#000',193,14,199,52,13);ln2(c,'#2a1a18',193,14,199,52,10);const P=opTor(c,MOP,L,now);if(P.length)opRura(c,[{x:188,y:-4},...P]);
@@ -2620,14 +2621,14 @@ function popupWater(){const ty=BED('polyk').typ;if(!coop())return 'Chory nie wsp
 function kObraz(o,title,txt,okf){const T=title.toUpperCase();txt=txt||'';
  if(o.typ==='skan'){let t=0,f=!o.w,mk=null;animBox(T,o.w?'Znajdź zmianę na obrazie i kliknij ją.':txt,'Prawa strona chorego jest na obrazie po lewej (przekroje poprzeczne).',o.w?[['Pokaż zmianę','btn']]:[],320,256,o.w?'crosshair':'default',(c,dt)=>{t+=dt;pr(c,BK.ink,0,0,320,256);const t0=o.tk?0:1.4;
    if(t<t0){img(c,'scene_mri',0,28);pr(c,BK.dk,60,236,200,8);pr(c,BK.gr,60,236,Math.round(200*t/t0),8);return}
-   const h=Math.min(128,Math.floor((t-t0)*110));if(ok(o.img)&&h>0)c.drawImage(IMG[o.img],0,0,128,h,32,0,256,h*2);if(h<128)pr(c,BK.gr,32,h*2,256,2);
+   const h=Math.min(256,Math.floor((t-t0)*220));if(ok(o.img)&&h>0)c.drawImage(IMG[o.img],0,0,256,h,32,0,256,h);if(h<256)pr(c,BK.gr,32,h,256,2);
    if(mk){const [x,y,r]=mk,q=Math.floor(t*3)%2;for(let a=0;a<48;a++)if((a+q)%4<2)pr(c,BK.ye,32+x*2+Math.cos(a/48*6.283)*r*2,y*2+Math.sin(a/48*6.283)*r*2,2,2)}},
    (ev,st)=>{if(f)return;const w=o.w,hit=ev==='down'&&Math.hypot((st.x-32)/2-w[0],st.y/2-w[1])<=w[2]+3;if(hit||ev==='btn'){f=true;mk=w;SND.play('ok');$('anT').textContent=(hit?'Dobrze widzisz. ':'')+txt}else if(ev==='down'){SND.play('click');$('anT').textContent='To miejsce wygląda prawidłowo. Szukaj dalej.'}})}
  else if(o.typ==='emg'){let t=0,p=-1,shown=[],rest=1;const amp=i=>o.k==='spadek'?1-[0,.1,.17,.22,.25,.25,.24,.23][i]*(rest?1:1.5):o.k==='wzrost'?.35+i*.09:1-(i%3)*.01,
    wave=u=>u<0||u>1?0:Math.sin(u*Math.PI*2)*(u<.5?1:.55),lab={spadek:'Kolejne odpowiedzi maleją: spadek przekracza 10%. Złącze nerwowo-mięśniowe się męczy.',wzrost:'Przy szybkiej stymulacji odpowiedzi rosną: tak bywa w botulizmie.',norma:'Odpowiedzi równe: bez męczliwości.'}[o.k];
   animBox(T,'Elektrody są na dłoni. Uruchom serię impulsów i porównaj wysokość kolejnych odpowiedzi.','Zielony zapis to odpowiedź mięśnia na każdy impuls.',[[o.k==='wzrost'?'Seria szybka':'Seria 3 impulsy na sekundę','btn'],['Wysiłek','wys'],['Odpoczynek','odp']],320,200,'default',(c,dt)=>{t+=dt;img(c,'scene_emg');if(p>=0)p+=dt*(o.k==='wzrost'?7:3);const k=p<0?0:Math.min(8,Math.floor(p)+1);
    const plot=(x,y,w,h,big)=>{pr(c,BK.ink,x,y,w,h);const st=w/8.4,mid=y+h/2;for(let i=0;i<w;i+=big?2:1)pr(c,BK.dk,x+i,mid,1,1);if(big&&k){const h1=h*.42*amp(0);for(let i=0;i<w;i+=4)pr(c,BK.gy,x+i,mid-h1,2,1)}for(let i=0;i<k;i++)for(let q=0;q<st*.8;q++){const v=wave(q/(st*.8)),v2=wave((q+1)/(st*.8)),a=h*.42*amp(i),y0=mid-v*a,y1=mid-v2*a;pr(c,i===Math.floor(p)?BK.wh:BK.gr,x+3+i*st+q,Math.min(y0,y1),1,Math.max(1,Math.abs(y1-y0)))}};
-   plot(193,50,68,60);pr(c,BK.gy3,3,3,180,82);plot(5,5,176,78,1);if(p>=8&&p<99){p=99;$('anT').textContent=lab+' '+txt}},
+   plot(187,51,73,56);pr(c,BK.gy3,3,3,180,82);plot(5,5,176,78,1);if(p>=8&&p<99){p=99;$('anT').textContent=lab+' '+txt}},
    ev=>{if(ev==='btn'){p=0;SND.play('zap')}if(ev==='wys'){rest=0;p=-1;$('anT').textContent='Chory zaciska pięść przez chwilę. Powtórz serię.'}if(ev==='odp'){rest=1;p=-1;$('anT').textContent='Odpoczynek. Powtórz serię.'}})}
  else if(o.typ==='eeg'){let t=0;const v=(ch,u)=>o.k==='wolne'?Math.sin(u*2*Math.PI*2.2+ch*.5)*5+Math.sin(u*2*Math.PI*1.3+ch)*3:o.k==='ostre'?Math.sin(u*2*Math.PI*9+ch)*1.2+(q=>ch<1||ch>4?0:q<.07?-10*(1-Math.abs(q-.035)/.035):q<.25?3.5*Math.sin((q-.07)/.18*Math.PI):0)((u*.9)%1):Math.sin(u*2*Math.PI*10+ch*.4)*(1.6+1.6*Math.abs(Math.sin(u*.8+ch*.2)));
   animBox(T,txt||'…','Zapis przesuwa się w lewo. Porównaj szybkość i wysokość fal.',[],320,200,'default',(c,dt)=>{t+=dt;img(c,'scene_eeg');const plot=(x,y,w,h,n,sc,sec)=>{pr(c,BK.ink,x,y,w,h);for(let i=0;i<n;i++){const m=y+(i+.5)*h/n;let py=null;for(let q=0;q<w;q++){const yy=m+v(i,t+q/w*sec)*sc;pr(c,BK.gr,x+q,py===null?yy:Math.min(py,yy),1,py===null?1:Math.max(1,Math.abs(py-yy)));py=yy}}};
@@ -2705,7 +2706,7 @@ function renderOR(){const o=s.or,hint=nextHint(),gl=D().auto;
  $('tray').innerHTML=TOOLS.filter(t=>TRAY[MODE()]?TRAY[MODE()].includes(t[0]):!t[3]||t[3]===MODE()).map(t=>`<button class="btn tb ${gl&&hint.tool===t[0]&&tool!==t[0]?'glow':''}" data-tool="${t[0]}" aria-pressed="${tool===t[0]}">${iconImg(t[0])}${t[1]}</button>`).join('');
  $('curT').textContent=tool?'w ręku: '+TN[tool]:'';$('orsay').textContent=s.mentor;
  const B=(k,l,done)=>`<button class="btn ${done?'done':''} ${gl&&hint.team===k?'pri':''}" data-team="${k}">${l}</button>`;
- $('side').innerHTML=mentorCard(true)+`<div class="panel team"><div class="ttl"><span>ZESPÓŁ</span></div><div class="pb"><canvas id="teamc" width="160" height="96" style="width:320px;max-width:100%;display:block;margin:0 auto 4px;border:2px solid #000;image-rendering:pixelated" aria-label="Anestezjolog i pielęgniarka"></canvas><h4>Ty</h4><div class="grid2">${B('scrub','Mycie rąk',o.scrub)}${B('gloves','Fartuch i rękawice',o.gloves)}</div>
+ $('side').innerHTML=mentorCard(true)+`<div class="panel team"><div class="ttl"><span>ZESPÓŁ</span></div><div class="pb"><canvas id="teamc" width="320" height="192" style="width:320px;max-width:100%;display:block;margin:0 auto 4px;border:2px solid #000;image-rendering:pixelated" aria-label="Anestezjolog i pielęgniarka"></canvas><h4>Ty</h4><div class="grid2">${B('scrub','Mycie rąk',o.scrub)}${B('gloves','Fartuch i rękawice',o.gloves)}</div>
  <h4>Anestezjolog</h4><div class="grid2">${B('posR',POSN[MODE()]||'Ułóż: głowa w lewo',o.pos==='R')}${POSN[MODE()]&&MODE()!=='mvd'?'':B('posL','Ułóż: głowa w prawo',o.pos==='L')}${B('anes','Znieczulenie, intubacja',o.anes)}${B('hyper','Krótka hiperwentylacja'+(o.hypT>0?' (trwa)':''),0)}</div>
  <h4>Pielęgniarka</h4><div class="grid2">${B('prep','Golenie, dezynfekcja',o.prep)}${B('abx','Antybiotyk',o.abx)}${B('to','Time-out',o.to)}</div><h4>Leki i płyny</h4><div class="meds">${MEDS.map(m=>`<button class="btn tb ${gl&&hint.med===m[0]?'glow':''}" data-med="${m[0]}"><img src="assets/icon_${m[2]}.png" alt="" width="32" height="32">${m[1]}${(o.meds||{})[m[0]]?' ✓':''}</button>`).join('')}</div></div></div>`+logCard()}
 
@@ -3092,9 +3093,9 @@ function kTreatGo(sel){K.undo=null;const P=K.P,L=P.leczenie,op=L.find(x=>x.op&&s
  if(K.done.ok){save.kd=save.kd||{};save.kd[K.cid]=Math.max(save.kd[K.cid]||0,K.done.pts);persist()}
  if(op&&P.operacja){if(P.operacja.sala&&CASES[P.operacja.sala]){render();kToOR(P.operacja);return}kOperation(P.operacja,0);return}kKoniec()}
 /* operacja: na razie opowiedziana krok po kroku; procedurę do wykonania rękami dodaje etap 16 */
-function kOperation(O,i){const st=O.kroki[i];$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${i+1}/${O.kroki.length}</span></div><div class="pb"><canvas id="opCv" width="320" height="120" style="width:100%;image-rendering:pixelated" aria-hidden="true"></canvas><p>${st}</p><div class="row"><button class="btn pri" id="opN">${i+1<O.kroki.length?'Dalej':'Zakończ'}</button></div></div>`;openM();
- const c=$('opCv').getContext('2d');c.imageSmoothingEnabled=false;if(ok('scene_or'))c.drawImage(IMG.scene_or,0,40,320,120,0,0,320,120);else pr(c,'#0f3c3c',0,0,320,120);
- pr(c,'#000000',0,104,320,16);ptxt(c,'krok '+(i+1)+' z '+O.kroki.length,6,116,BK.ye);
+function kOperation(O,i){const st=O.kroki[i];$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${i+1}/${O.kroki.length}</span></div><div class="pb"><canvas id="opCv" width="512" height="192" style="width:100%;image-rendering:pixelated" aria-hidden="true"></canvas><p>${st}</p><div class="row"><button class="btn pri" id="opN">${i+1<O.kroki.length?'Dalej':'Zakończ'}</button></div></div>`;openM();
+ const c=$('opCv').getContext('2d');c.imageSmoothingEnabled=false;if(ok('scene_or'))c.drawImage(IMG.scene_or,0,64,512,192,0,0,512,192);else pr(c,'#0f3c3c',0,0,512,192);
+ pr(c,'#000000',0,174,512,18);ptxt(c,'krok '+(i+1)+' z '+O.kroki.length,8,187,BK.ye);
  $('opN').onclick=()=>{SND.play('click');if(i+1<O.kroki.length)kOperation(O,i+1);else{closeM();kKoniec()}}}
 /* ======================= ETAP 18: STAN CHOREGO, SZKODLIWE BADANIA, NAGŁY OBJAW, EPILOG ======================= */
 /* K.stan: 0 stabilny, 1 gorszy, 2 ciężki, 3 zgon (tylko Specjalista). Na poziomie Nauka nic z tego nie działa.
@@ -3225,7 +3226,7 @@ const plV=p=>{const q=(p+.75)%1;return q<.15?q/.15:Math.max(0,1-(q-.15)*1.25)};
 function loop(ts){requestAnimationFrame(loop);const dt=Math.min(.1,(ts-lt)/1000||0);lt=ts;
  if(talkT>ts){const c=$('mspr');if(c&&Math.floor(ts/110)!==Math.floor((ts-dt*1000)/110))drawMentor(c,1+Math.floor(ts/110)%4)}else if(talkT){talkT=0;drawMentor($('mspr'),0)}
  if(hallFig&&$('hall')&&!$('modal').hidden&&ts-hallT>166){hallT=ts;hallF++;drawHall($('hall'),hallFig)}
- const tc=$('teamc');if(tc&&(ts-teamT>250||!tc.dataset.d)){teamT=ts;tc.dataset.d=1;const c=tc.getContext('2d'),k=Math.floor(ts/250);c.imageSmoothingEnabled=false;pr(c,'#10204a',0,0,160,96);if(ok('scene_team'))c.drawImage(IMG.scene_team,0,0);cien(c,52,92,16);cien(c,110,92,16);/* pielęgniarka patrzy na nas, a co kilka sekund zerka na tackę */frame(c,'char_anesthetist',64,96,k%8,20,2);frame(c,'char_nurse',64,96,Math.max(0,k%20-12),78,2)}if(screen!=='game'||!s)return;
+ const tc=$('teamc');if(tc&&(ts-teamT>250||!tc.dataset.d)){teamT=ts;tc.dataset.d=1;const c=tc.getContext('2d'),k=Math.floor(ts/250);c.imageSmoothingEnabled=false;c.setTransform(1,0,0,1,0,0);if(ok('scene_team'))c.drawImage(IMG.scene_team,0,0);else pr(c,'#10204a',0,0,320,192);c.setTransform(2,0,0,2,0,0);cien(c,52,92,16);cien(c,110,92,16);/* pielęgniarka patrzy na nas, a co kilka sekund zerka na tackę */c.setTransform(1,0,0,1,0,0);frame(c,'char_anesthetist',128,192,7-Math.abs(k%14-7),40,4);frame(c,'char_nurse',128,192,Math.max(0,7-Math.abs(k%30-20)),156,4)}if(screen!=='game'||!s)return;
  if(s.scene==='or'&&!paused&&!s.dead){orTick(dt);acc+=dt;if(acc>.05){acc=0;drawField()}if(Math.floor(ts/400)!==Math.floor((ts-dt*1000)/400))vitals();if(s.scene!=='or')return}
  const cv=$('ecg'),Wc=Math.floor(cv.clientWidth/3),Hc=24;if(!Wc)return;if(cv.width!==Wc){cv.width=Wc;cv.height=Hc;x0=0}
  const c=cv.getContext('2d'),hr=s.dead?0:Math.max(30,s.v.hr),steps=Math.max(1,Math.round(dt*30));

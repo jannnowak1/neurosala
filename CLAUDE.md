@@ -156,7 +156,7 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 5. Nowa izba przyjęć wymaga wpisu w `ZOOMHD`, nowa wizyta: prostokątów w `tools/maski_512.py` i linii `<script src="assets/<scena>.hit.js">` w `index.html`.
 
 ### Etap 23: operacja w „Lokatorze” (od 2026-12-25)
-1. Tryb sali `lar` (`oph_op`): własna sekwencja 18 kroków w tabeli `LAS` (narzędzie, widok, podpowiedź), obsługa w `larDown`/`larMove`/`larTick`, rysunek w `drawLar`. Skóra 320×208, reszta 512×332 z obrazów `lar_*` (`tools/grafiki_lar.py`, surowe w `art/raw/lar/`).
+1. Tryb sali `lar` (`oph_op`): własna sekwencja 18 kroków w tabeli `LAS` (narzędzie, widok, podpowiedź), obsługa w `larDown`/`larMove`/`larTick`, rysunek w `drawLar`. Wszystkie widoki 512×332 (skóra to `or_skin`, reszta `lar_*`) (`tools/grafiki_lar.py`, surowe w `art/raw/lar/`).
 2. Współrzędne (`LAB` okno kostne, `LAC` ognisko na korze, `LAO` jama, `LAS_` szalka) są w pikselach obrazu: po podmianie grafiki trzeba je sprawdzić.
 3. Larwę rysuje kod (`larWorm`), bo musi się ruszać i wysuwać za kleszczykami. Kwestie z głosem na sali: `larMow('kto','tekst')`, zbiera je `tools/glosy.py`.
 4. Nowy zabieg najlepiej budować tak samo: malowane widoki i tabela kroków zamiast dokładania wyjątków do silnika kraniotomii.
@@ -186,7 +186,14 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 ### Gabinet Kruka (od 2026-12-25)
 1. `scene_office` ma 320×120, bez `HDART`. Kruk i rezydenci to sprite'y 64×96 w jednej skali, stopy w klatce na y=90; miejsca na podłodze w `KMIEJ`, cień `cien`, tablica na tle x 107–212, y 13–67.
 2. Nowa postać: styl i proporcje z `char_kruk` (PixelLab `create_image_pro` ze `style_image`), bez dużych głów. Grafiki: `tools/grafiki_gab.py`.
-3. Tak samo zrobieni są anestezjolog i pielęgniarka w okienku ZESPÓŁ na sali (`scene_team` 160×96): `tools/grafiki_tm.py`.
+3. Tak samo zrobieni są anestezjolog i pielęgniarka w okienku ZESPÓŁ na sali (`scene_team` 320×192, klatki 128×192): `tools/grafiki_reszta.py`.
+
+### Pracownie, skany i skóra głowy (od 2026-12-25)
+1. `tools/grafiki_reszta.py`: `scene_mri/eeg/emg/lightbox` 512×320 (w `HDART`), `scene_or` 512×320, `or_skin`, `or_skin_hair`, `or_tss` 512×332, `or_pas` (pas obłożenia nad głową przy krwiakach), zespół na sali, wszystkie skany 256×256.
+2. Pole operacyjne ma jeden układ 512×332 także na skórze: `LAT`, `LAP`, `MVT`, `MVP`, `KOT`, `KOP`, `DRE` i odległości `d` są w pikselach obrazu.
+3. Współrzędne `w` skanu w przypadkach dalej liczą się w układzie 128×128. Po przerysowaniu skanu porównaj go z opisem: generator lubi osłabić zmianę chorobową, dlatego `angio`, `mrv` i `zanik` rysuje kod.
+4. `tools/etap17_grafiki.py`, `grafiki_e22.py` i `grafiki_e23.py` robią stare skany 128×128: po ich uruchomieniu uruchom `grafiki_reszta.py`. Tak samo po `grafiki_tm.py`.
+5. Podgląd: `review/test/reszta.py`, operacje: `lar.py`, `op2.py`, `klas.py`.
 
 ### Próba palec–nos (od 2026-12-25)
 Pacjent to `bad_fncialo` (tułów bez bliższej ręki: m, k, sm, sk) i `bad_fnreka` (ramię, przedramię, rękaw w skali ×4, obracane w grze w barku i łokciu). Punkty w `FNP`, rysunek `fnPac`; lewa ręka to odbicie całej sceny. Ta sama postać jest w liczeniu do 50. Grafiki: `tools/grafiki_bad3.py`, podgląd: `review/test/fn.py`.
