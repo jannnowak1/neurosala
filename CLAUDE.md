@@ -179,9 +179,9 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 4. Grafiki: `tools/grafiki_op4.py`. Test: `review/test/klas.py`.
 
 ### Sale wykładowe (od 2026-12-25)
-1. Sale mają 320×200 i są pokazywane ×2, tak jak postacie wykładowców (te same piksele). Nie wpisuj ich do `HDART`.
-2. `LECT[kto]`: `at` to położenie postaci (stopy na podłodze obok tablicy), `tab` to wnętrze tablicy, oba w pikselach płótna 640×400. Po podmianie sali popraw oba wpisy.
-3. Rysunek sam dopasowuje się do tablicy (`figBox`). Grafiki: `tools/grafiki_wykl.py`.
+1. Sale `scene_lecture`, `scene_lec_rad`, `scene_lec_sim` mają 512×320, wykładowcy `lek_*` klatki 128×160 w tej samej gęstości. Płótno 1024×640, układ logiczny 640×400 (skala 1,6), bez `HDART`.
+2. `LECT[kto]`: `at` to położenie postaci, `st` środek stóp (cień), `tab` wnętrze tablicy, wszystko w układzie logicznym. Kolejność klatek: `RUCH` i `RUCH2`.
+3. Rysunek sam dopasowuje się do tablicy (`figBox`). Grafiki: `tools/grafiki_wykl.py`, podgląd: `review/test/wykl.py`.
 
 ### Gabinet Kruka (od 2026-12-25)
 1. `scene_office` ma 320×120, bez `HDART`. Kruk i rezydenci to sprite'y 64×96 w jednej skali, stopy w klatce na y=90; miejsca na podłodze w `KMIEJ`, cień `cien`, tablica na tle x 107–212, y 13–67.
