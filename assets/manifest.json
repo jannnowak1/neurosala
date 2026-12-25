@@ -22,11 +22,11 @@
   "or_skin": {
    "file": "or_skin.png",
    "size": [
-    320,
-    208
+    512,
+    332
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 3001",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Baza warstw pola operacyjnego (etap 4)."
   },
   "scene_hall": {
@@ -42,11 +42,11 @@
   "scene_or": {
    "file": "scene_or.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 4012 (próba 2)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Głowa w klamrze Mayfielda, ciało pod obłożeniami."
   },
   "scene_icu": {
@@ -70,11 +70,11 @@
   "scene_lightbox": {
    "file": "scene_lightbox.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 4015 (próba 2)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "panel": [
     61,
     40,
@@ -393,23 +393,23 @@
    "file": "char_nurse.png",
    "atlas": "char_nurse.json",
    "size": [
-    64,
-    96
+    128,
+    192
    ],
    "frames": 8,
    "fps": 4,
-   "source": "pixellab create_image_pro seed 13302 (styl: char_kruk) + animate_image seed 13312: tools/grafiki_tm.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "char_anesthetist": {
    "file": "char_anesthetist.png",
    "atlas": "char_anesthetist.json",
    "size": [
-    64,
-    96
+    128,
+    192
    ],
    "frames": 8,
    "fps": 4,
-   "source": "pixellab create_image_pro seed 13301 (styl: char_kruk) + animate_image seed 13311: tools/grafiki_tm.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "or_skin_bare": {
    "file": "or_skin_bare.png",
@@ -423,10 +423,10 @@
   "or_skin_hair": {
    "file": "or_skin_hair.png",
    "size": [
-    320,
-    208
+    512,
+    332
    ],
-   "source": "or_skin_bare + włosy (python)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Pole przed goleniem i dezynfekcją. Geometria 1:1 z or_skin."
   },
   "or_tex_bone": {
@@ -1019,29 +1019,29 @@
   "scene_emg": {
    "file": "scene_emg.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17107 (wariant 0)"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scene_mri": {
    "file": "scene_mri.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17109 (wariant 1)"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scene_eeg": {
    "file": "scene_eeg.png",
    "size": [
-    320,
-    200
+    512,
+    320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17108 (wariant 0)"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scene_office": {
    "file": "scene_office.png",
@@ -1103,81 +1103,81 @@
   "scan_ct_thymoma": {
    "file": "scan_ct_thymoma.png",
    "size": [
-    128,
-    128
+    256,
+    256
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Grasiczak w śródpiersiu przednim"
   },
   "scan_mr_pituitary": {
    "file": "scan_mr_pituitary.png",
    "size": [
-    128,
-    128
+    256,
+    256
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Krwotok do guza przysadki"
   },
   "scan_mr_brain": {
    "file": "scan_mr_brain.png",
    "size": [
-    128,
-    128
+    256,
+    256
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "MR prawidłowy, przekrój strzałkowy"
   },
   "scan_ax_normal": {
    "file": "scan_ax_normal.png",
    "size": [
-    128,
-    128
+    256,
+    256
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Przekrój osiowy, prawidłowy"
   },
   "scan_ax_hydro": {
    "file": "scan_ax_hydro.png",
    "size": [
-    128,
-    128
+    256,
+    256
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Poszerzone komory"
   },
   "scan_mr_tc": {
    "file": "scan_mr_tc.png",
    "size": [
-    128,
-    128
+    256,
+    256
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Komory szersze po prawej (lewa strona obrazu), wzmocnienie opon"
   },
   "scan_mr_tn": {
    "file": "scan_mr_tn.png",
    "size": [
-    128,
-    128
+    256,
+    256
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Pętla tętnicy przy prawym nerwie V (lewa strona obrazu)"
   },
   "scan_mr_lumbar": {
    "file": "scan_mr_lumbar.png",
    "size": [
-    128,
-    128
+    256,
+    256
    ],
    "frames": 1,
-   "source": "pixellab create_image_pro",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Wypadnięty krążek L4/L5"
   },
   "exam_cards": {
@@ -1238,11 +1238,11 @@
   "scan_ax_asym": {
    "file": "scan_ax_asym.png",
    "size": [
-    128,
-    128
+    256,
+    256
    ],
    "frames": 1,
-   "source": "scan_ax_hydro, poprawka ręczna",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Komory szersze po prawej stronie chorego (lewa strona obrazu)"
   },
   "close_kruk": {
@@ -1288,11 +1288,11 @@
   "or_tss": {
    "file": "or_tss.png",
    "size": [
-    320,
-    208
+    512,
+    332
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 17113 (wariant 1)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Przysadka 171,100; dno siodła 177,109; nozdrze 288,149."
   },
   "scene_title": {
@@ -1958,11 +1958,11 @@
   "scan_usg_jajnik": {
    "file": "scan_usg_jajnik.png",
    "size": [
-    128,
-    128
+    256,
+    256
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default seed 18056 (wariant 0)",
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py",
    "notes": "Schemat: torbiel jajnika z jasnym guzkiem i cieniem; ramka i pseudonapisy usunięte"
   },
   "er_young_f": {
@@ -2149,19 +2149,19 @@
    "file": "scan_mr_wernicke.png",
    "frames": 1,
    "size": [
-    128,
-    128
+    256,
+    256
    ],
-   "source": "kod: tools/grafiki_e22.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scan_angio_szyja": {
    "file": "scan_angio_szyja.png",
    "frames": 1,
    "size": [
-    128,
-    128
+    256,
+    256
    ],
-   "source": "kod: tools/grafiki_e22.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "epi_bor": {
    "file": "epi_bor.png",
@@ -2545,64 +2545,64 @@
    "file": "scan_tk_zatoka.png",
    "frames": 1,
    "size": [
-    128,
-    128
+    256,
+    256
    ],
-   "source": "kod: tools/grafiki_e23.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scan_mrv": {
    "file": "scan_mrv.png",
    "frames": 1,
    "size": [
-    128,
-    128
+    256,
+    256
    ],
-   "source": "kod: tools/grafiki_e23.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scan_mr_zanik": {
    "file": "scan_mr_zanik.png",
    "frames": 1,
    "size": [
-    128,
-    128
+    256,
+    256
    ],
-   "source": "kod: tools/grafiki_e23.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scan_mr_cys": {
    "file": "scan_mr_cys.png",
    "frames": 1,
    "size": [
-    128,
-    128
+    256,
+    256
    ],
-   "source": "kod: tools/grafiki_e23.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scan_tk_cys": {
    "file": "scan_tk_cys.png",
    "frames": 1,
    "size": [
-    128,
-    128
+    256,
+    256
    ],
-   "source": "kod: tools/grafiki_e23.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scan_mr_czolo": {
    "file": "scan_mr_czolo.png",
    "frames": 1,
    "size": [
-    128,
-    128
+    256,
+    256
    ],
-   "source": "kod: tools/grafiki_e23.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scan_eus_trzustka": {
    "file": "scan_eus_trzustka.png",
    "frames": 1,
    "size": [
-    128,
-    128
+    256,
+    256
    ],
-   "source": "kod: tools/grafiki_e23.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "lar_kosc": {
    "file": "lar_kosc.png",
@@ -2928,10 +2928,10 @@
    "file": "scene_team.png",
    "frames": 1,
    "size": [
-    160,
-    96
+    320,
+    192
    ],
-   "source": "retrodiffusion rd_pro__default 160x96 (wariant 1): tools/grafiki_tm.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   },
   "scene_fn": {
    "file": "scene_fn.png",
@@ -3656,6 +3656,14 @@
     640
    ],
    "source": "pixellab edit_image/animate_image: tools/grafiki_wykl.py"
+  },
+  "or_pas": {
+   "file": "or_pas.png",
+   "size": [
+    512,
+    38
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_reszta.py"
   }
  }
 }
