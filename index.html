@@ -131,7 +131,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .klec{display:flex;flex-direction:column;gap:6px;margin:8px 0}.klec label{font-size:19px;cursor:pointer}.klec input{width:18px;height:18px;vertical-align:middle}
 .lok{color:var(--gr)}.lbad{color:#ff8a7a}.kinv .btn{text-align:left;margin:0}
 .tsay{font-size:20px;margin:0 0 6px}.tsay b{color:var(--ye)}.tgot{color:var(--gr);margin:0 0 6px}
-.topt{display:flex;flex-direction:column;gap:5px;margin:6px 0}.topt .btn{text-align:left;margin:0}.topt .btn.done{color:var(--mut)}
+.topt{display:flex;flex-direction:column;gap:5px;margin:6px 0}.topt .btn{text-align:left;margin:0}.topt .btn.done{color:#14142a;background:#7f9a8c}.topt .btn .ok{color:#0a6a1e;font-size:1.5em;line-height:0}
 .cbtn .mut,.mstep .mut{color:#2e2e4e}.mstep.done .mut{color:#14142a}.kmet .mrow{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.mstep{display:flex;gap:6px;align-items:center;text-align:left;min-height:52px}.mstep img,.mstep canvas,.kcard img,.hmini,.cbtn canvas,.tstep img{image-rendering:pixelated}.mstep.done{border-color:var(--gr)}.pilbox{display:inline-block;width:24px;height:24px;border:2px solid #000}
 .nmap{display:grid;grid-template-columns:300px 1fr;gap:10px;align-items:start}.nmap canvas{width:300px;height:400px;image-rendering:pixelated;cursor:crosshair;border:2px solid #2e3e5e}.nleg{display:flex;flex-direction:column;gap:3px}.nleg .btn{text-align:left;min-height:28px;font-size:15px}
 .cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px}.cbtn{display:flex;gap:8px;align-items:center;text-align:left;min-height:56px}.gcont{border-left:6px solid #1d8a3a}.gcont .num{color:var(--gr)}.cbtn canvas{width:64px;height:64px;border:2px solid #000}.mstep canvas{width:32px;height:32px}
@@ -2898,15 +2898,18 @@ function kPersonTag(pid){const I=kPersonInfo(pid),na=K.diff==='nauka';if(!I.left
 function kGlos(pid,O){const [a,b]=kRola(pid,O);return [a,b,false,K.cid+'/'+pid]}
 function kRola(pid,O){if(/^pacjentka$/.test(pid))return ['patientF'];if(pid==='pacjent')return ['patient'];if(pid==='siostra')return ['nurse'];const im=O.n.split(' ').find(x=>!/\.$/.test(x)&&!/^dr$/i.test(x))||O.n;return [/a$/i.test(im)?'f':'m',O.n.length]}
 const kQ=t=>{const m=/Kruk: „([^”]+)”/.exec(t||'');return m&&m[1]};
+/* pytania zawsze pod ręką, bez wracania do początku: pytania wstępne, a pod zadanym pytaniem te, które z niego wynikły (g: głębokość) */
+function kPyt(pid){const O=K.P.osoby[pid],known=kAllEv(),st=O.start,seen=new Set([st]),L=[];const go=(n,g)=>((O.w[n]||{}).op||[]).forEach(o=>{if(seen.has(o.do)||o.wym&&!K.flags[o.wym]&&!known.includes(o.wym))return;seen.add(o.do);L.push({...o,g});if(K.asked[pid+':'+o.do])go(o.do,g+1)});go(st,0);return L}
+/* N.t: co mówi (raz, z głosem); bez N.t osoba czeka na pytanie i milczy. N.py: zadane pytanie */
 function kTalkView(pid,N,extra){const O=K.P.osoby[pid],known=kAllEv(),I=kPersonInfo(pid),na=K.diff==='nauka',rz=K.diff!=='spec';
- setTimeout(()=>VOICE.say(N.t,...kGlos(pid,O)),0);
- const ops=(N.op||[]).filter(o=>!o.wym||K.flags[o.wym]||known.includes(o.wym)),newInfo=o=>{const n=O.w[o.do];return n&&n.daje&&!known.includes(n.daje)};
+ setTimeout(()=>N.t?VOICE.say(N.t,...kGlos(pid,O)):VOICE.stop(),0);
+ const ops=kPyt(pid),newInfo=o=>{const n=O.w[o.do];return n&&n.daje&&!known.includes(n.daje)};
  const evs=known.filter(e=>K.ev[e]).map(e=>{const done=K.shown[pid+':'+e],key=I.ready.some(x=>x[0]===e);return {e,done,key}}).sort((a,b)=>(b.key&&na)-(a.key&&na));
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>ROZMOWA: ${O.n.toUpperCase()}</span><span>${O.rola} · dzień ${K.day}, zostało ${kH()}</span></div><div class="pb">
-  <div class="tport">${ok('port_'+K.cid+'_'+pid)?`<canvas id="kTP" width="96" height="96" role="img" aria-label="${O.n}"></canvas>`:''}<div><p class="tsay"><b>${O.n}:</b> „${N.t}”</p>${extra?`<p class="tgot">${extra}</p>`:''}</div></div>
+  <div class="tport">${ok('port_'+K.cid+'_'+pid)?`<canvas id="kTP" width="96" height="96" role="img" aria-label="${O.n}"></canvas>`:''}<div>${N.py?`<p class="mut" style="margin:0 0 4px">Pytasz: „${N.py}”</p>`:''}<p class="tsay">${N.t?`<b>${O.n}:</b> „${N.t}”`:`<b>${O.n}</b> czeka na kolejne pytanie.`}</p>${extra?`<p class="tgot">${extra}</p>`:''}</div></div>
   <div class="tcol"><div>
   <div class="lbl">1. ZAPYTAJ <span class="mut">(kwadrans za nowe pytanie)</span></div>
-  <div class="topt">${ops.map((o,i)=>{const a=K.asked[pid+':'+o.do];return `<button class="btn${a?' done':''}" data-kop="${i}">${a?'✓ ':''}${o.t}${na&&!a&&newInfo(o)?' <span class="ok">•</span>':''}</button>`}).join('')}</div>
+  <div class="topt">${ops.map((o,i)=>{const a=K.asked[pid+':'+o.do];return `<button class="btn${a?' done':''}" data-kop="${i}"${o.g?` style="margin-left:${o.g*22}px"`:''}${a?' title="Posłuchaj odpowiedzi jeszcze raz"':''}>${a?'✓ ':o.g?'↳ ':''}${o.t}${na&&!a&&newInfo(o)?' <span class="ok">•</span>':''}</button>`}).join('')}</div>
   <div class="lbl">2. POKAŻ DOWÓD <span class="mut">(skonfrontuj: co powie, gdy to zobaczy?)</span></div>
   <p class="mut tex">Ludzie nie zawsze mówią całą prawdę. Wybierz ze swoich dowodów ten, który przeczy temu, co słyszysz, albo dotyczy tej osoby. Trafny dowód rozwiązuje język i daje nowy dowód. Nietrafiony kosztuje tylko kwadrans.${na&&I.ready.length?' <b class="ok">★ Kruk: ten dowód może zadziałać.</b>':''}</p>
   <div class="tev">${evs.map(x=>`<button class="evc${x.done?' used':''}" data-kpres="${x.e}">${x.done?'✓ pokazany · ':na&&x.key?'★ ':''}${K.ev[x.e].t}</button>`).join('')||'<p class="mut">Nie masz jeszcze dowodów.</p>'}</div>
@@ -2914,13 +2917,14 @@ function kTalkView(pid,N,extra){const O=K.P.osoby[pid],known=kAllEv(),I=kPersonI
   ${I.got.length?`<ul>${I.got.map(d=>`<li>${K.ev[d].t}</li>`).join('')}</ul>`:'<p class="mut">Jeszcze nic istotnego.</p>'}
   <p>${rz?(!I.left&&!I.hide.length?'<span class="ok">Ta osoba powiedziała już wszystko, co wie.</span>':I.left?`<span class="mut">Zadaj jeszcze pytania: ${na?'pytania z kropką • dają nowe dowody.':'nie wszystko padło.'}</span>`:'<span class="warn">Na pytania odpowiada wymijająco. Coś ukrywa: pokaż właściwy dowód.</span>'):''}</p></div></div>
   <div class="row"><button class="btn pri" id="kTX">Zakończ rozmowę</button></div></div>`;
- if($('modal').hidden)openM();{const c=$('kTP');if(c){const I=IMG['port_'+K.cid+'_'+pid];c.width=I.naturalWidth;c.height=I.naturalHeight;const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(I,0,0)}}
- $('mbox').querySelectorAll('[data-kop]').forEach(b=>b.onclick=()=>{const o=ops[+b.dataset.kop],k=pid+':'+o.do;SND.play('click');if(!K.asked[k]){K.asked[k]=1;kHours(.25)}kTalk(pid,o.do)});
+ if($('modal').hidden)openM();$('mbox').scrollTop=0;{const c=$('kTP');if(c){const I=IMG['port_'+K.cid+'_'+pid];c.width=I.naturalWidth;c.height=I.naturalHeight;const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(I,0,0)}}
+ $('mbox').querySelectorAll('[data-kop]').forEach(b=>b.onclick=()=>{const o=ops[+b.dataset.kop],k=pid+':'+o.do;SND.play('click');if(!K.asked[k]){K.asked[k]=1;kHours(.25)}kTalk(pid,o.do,o.t)});
  $('mbox').querySelectorAll('[data-kpres]').forEach(b=>b.onclick=()=>{const e=b.dataset.kpres,r=(O.przedstaw||{})[e],k=pid+':'+e;SND.play('pick');if(!K.shown[k]){K.shown[k]=1;kHours(.25)}
   let got='';if(r&&r.daje&&kGive(r.daje))got=`<b class="ok">Trafiony! Nowy dowód w skrzynce: „${K.ev[r.daje].t}”.</b>`;else if(r)got='<span class="mut">Reaguje, ale nic nowego z tego nie wynika.</span>';else got='<span class="mut">Nietrafiony: ten dowód nic tej osobie nie mówi.</span>';if(r&&r.flag)K.flags[r.flag]=1;
-  kTalkView(pid,{t:r?r.t:O.domysl,op:[{t:'Wróćmy do rozmowy.',do:O.start}]},`Pokazujesz: „${K.ev[e].t}”. ${got}`)});
+  kTalkView(pid,{t:r?r.t:O.domysl},`Pokazujesz: „${K.ev[e].t}”. ${got}`)});
  $('kTX').onclick=()=>{VOICE.stop();closeM();render()}}
-function kTalk(pid,node){const O=K.P.osoby[pid],N=O.w[node||O.start];let got='';if(N.daje&&kGive(N.daje))got=`<b class="ok">Nowy dowód w skrzynce: „${K.ev[N.daje].t}”.</b> Znajdziesz go w SKRZYNCE DOWODÓW w gabinecie.`;if(N.flag)K.flags[N.flag]=1;kTalkView(pid,N,got)}
+/* powitanie pada tylko raz w przypadku; przy następnych rozmowach od razu pytania */
+function kTalk(pid,node,py){const O=K.P.osoby[pid],n=node||O.start,H=K.hello=K.hello||{},byl=H[pid]||Object.keys(K.asked).some(a=>a.startsWith(pid+':')),N=n===O.start&&byl?{}:{...O.w[n],py};H[pid]=1;let got='';if(N.daje&&kGive(N.daje))got=`<b class="ok">Nowy dowód w skrzynce: „${K.ev[N.daje].t}”.</b> Znajdziesz go w SKRZYNCE DOWODÓW w gabinecie.`;if(N.flag)K.flags[N.flag]=1;kTalkView(pid,N,got)}
 /* maska stref z tools/hitmask.py (assets/<id>.hit.js, serie w wierszach): działa też z file:// */
 const HITD={};
 function hitAt(id,x,y){const H=(window.HIT||{})[id];if(!H)return null;if(!HITD[id]){const a=new Uint8Array(H.w*H.h);H.r.forEach((row,yy)=>{let xx=0;row.split(' ').forEach(s=>{const [k,n]=s.split('.').map(Number);a.fill(k,yy*H.w+xx,yy*H.w+xx+n);xx+=n})});HITD[id]=a}
