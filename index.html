@@ -324,7 +324,7 @@ const ARTN=['kl_przekroj','kl_krwiak','kl_kosc','kl_opona','kl_skrzep','shu_mozg
 const ICON={graft:'graft',klej:'glue',endo:'endoscope',teflon:'teflon',kleszcz:'rongeur',zastaw:'shunt_valve',tunel:'tunneler',dren:'drain',marker:'marker',skalpel:'scalpel',raney:'raney',haki:'retractor',perf:'perforator',krani:'craniotome',elew:'elevator',ssak:'suction',irr:'irrigation',bip:'bipolar',mono:'monopolar',nici:'suture',plyt:'plates',zszyw:'stapler',glos:'voice',reka:'hand',latarka:'penlight',mlotek:'hammer',steto:'stethoscope',palec:'finger',lod:'ice',igla:'pin_fork',wziernik:'ophthalmoscope',lampa:'slitlamp',punkcja:'lp_needle',rys:'pencil',karty:'cards',spiro:'spirometer',usg:'usprobe',woda:'water'};
 const ok=n=>IMG[n]&&IMG[n].complete&&IMG[n].naturalWidth>0;
 function loadArt(){ARTN.forEach(n=>{if(IMG[n])return;const im=new Image();artLeft++;im.onload=im.onerror=()=>{if(--artLeft===0)artReady()};im.src='assets/'+n+'.png';IMG[n]=im})}
-const HDART=new Set(['epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_office','scene_lecture','scene_lec_rad','scene_lec_sim','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot','epi_szy','epi_wer','epi_wil','er_young_m','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
+const HDART=new Set(['epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_nmdar','epi_okno','epi_korytarz','epi_puste','epi_oiom','epi_noc','kryzys_oddech','kryzys_telefon','er_young_f','er_mid_f','er_mid_m','er_old_f','er_old_m','scene_er','scene_title','scene_hall','scene_icu','scene_office','scene_cellar','scene_dorm','scene_kitchen_co','scene_garage','scene_garden','scene_home_bath','scene_kitchen','epi_bot','epi_szy','epi_wer','epi_wil','er_young_m','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl']);/* grafiki 512x320 zamiast 320x200 - wpisuje tools/grafiki_512.py */
 const hdS=n=>n&&HDART.has(n)&&ok(n)?1.6:1;
 const img=(c,n,x=0,y=0)=>{if(!ok(n))return;const I=IMG[n];if(HDART.has(n))c.drawImage(I,Math.round(x),Math.round(y),Math.round(I.naturalWidth/1.6),Math.round(I.naturalHeight/1.6));else c.drawImage(I,Math.round(x),Math.round(y))};
 /* wycinki pacjenta w grafikach 512x320 (piksele grafiki): g głowa, n nogi, z źrenica */
@@ -690,14 +690,14 @@ function drawFig(c,k,x,y,w,h,fg='#e8f0d8'){c.save();c.translate(x,y);c.strokeSty
  if(k==='lens'){c.beginPath();c.ellipse(50,50,34,40,0,0,7);c.stroke();c.fillStyle='#ffd800';c.beginPath();c.ellipse(22,46,9,22,0,0,7);c.fill();T('soczewka',18,104,'#ffd800');c.beginPath();c.ellipse(140,50,34,40,0,0,7);c.stroke();c.strokeStyle='#ffd800';c.lineWidth=5;c.beginPath();c.ellipse(140,50,30,36,0,2.2,4.2);c.stroke();T('sierp',122,104)}
  if(k==='cpp'){T('CPP = MAP − ICP',20,30,'#ffd800');T('ciśnienie ↓ → mózg głoduje',8,56);T('SBP ≥ 110   SpO₂ > 94%',8,80);T('wezgłowie 30°',8,100)}
  if(k==='check'){['ułożenie','znieczulenie','dezynfekcja','antybiotyk','mycie rąk','rękawice','TIME-OUT'].forEach((t,i)=>{c.strokeRect(10,8+i*14,9,9);T(t,26,17+i*14,i===6?'#ffd800':null)})}
- if(k==='incision'){c.beginPath();c.ellipse(90,56,70,46,0,0,7);c.stroke();c.beginPath();c.ellipse(108,92,9,12,0,0,7);c.stroke();c.strokeStyle='#ffd800';c.setLineDash([4,3]);c.beginPath();c.moveTo(120,96);c.bezierCurveTo(130,40,110,14,80,16);c.bezierCurveTo(48,18,40,50,56,80);c.stroke();c.setLineDash([]);T('ucho',118,108);T('przód →',150,60)}
+ if(k==='incision'){c.beginPath();c.ellipse(90,56,70,46,0,0,7);c.stroke();c.beginPath();c.ellipse(108,92,9,12,0,0,7);c.stroke();c.strokeStyle='#ffd800';c.setLineDash([4,3]);c.beginPath();c.moveTo(120,96);c.bezierCurveTo(130,40,110,14,80,16);c.bezierCurveTo(48,18,40,50,56,80);c.stroke();c.setLineDash([]);T('ucho',118,108);T('przód →',165,60)}
  if(k==='burr'){c.beginPath();c.ellipse(90,52,62,40,0,0,7);c.stroke();c.fillStyle='#ffd800';c.globalAlpha=.4;c.beginPath();c.ellipse(90,52,40,24,0,0,7);c.fill();c.globalAlpha=1;const H=[[90,16],[146,44],[118,88],[58,88],[34,44]];c.setLineDash([4,3]);c.beginPath();H.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.closePath();c.stroke();c.setLineDash([]);H.forEach(p=>{c.fillStyle='#e8f0d8';c.beginPath();c.arc(p[0],p[1],5,0,7);c.fill()});T('krwiak',72,56,'#14142a')}
  if(k==='mma'){c.beginPath();c.moveTo(10,90);c.quadraticCurveTo(70,50,100,40);c.quadraticCurveTo(140,26,170,10);c.moveTo(100,40);c.quadraticCurveTo(130,60,170,74);c.stroke();c.fillStyle='#ff5a4e';c.beginPath();c.arc(100,40,8,0,7);c.fill();c.strokeStyle='#ffd800';c.beginPath();c.moveTo(80,0);c.lineTo(96,34);c.moveTo(120,0);c.lineTo(104,34);c.stroke();T('bipolar',124,14,'#ffd800');T('t. oponowa środkowa',8,104)}
  if(k==='tack'){c.fillStyle='#c8b890';c.fillRect(6,20,60,16);c.fillRect(120,20,60,16);T('kość',20,16);c.strokeStyle='#e8f0d8';c.beginPath();c.moveTo(6,48);c.lineTo(180,48);c.stroke();T('opona',80,62);c.strokeStyle='#ffd800';[[60,28],[126,28]].forEach(([a,b])=>{c.beginPath();c.moveTo(a,b);c.lineTo(a+(a<90?14:-14),48);c.stroke()});T('szew podwieszający',30,96,'#ffd800')}
  if(k==='icu'){c.beginPath();c.arc(40,50,30,0,7);c.stroke();c.beginPath();c.moveTo(40,50);c.lineTo(40,28);c.moveTo(40,50);c.lineTo(56,56);c.stroke();T('GCS co 1 h',84,40,'#ffd800');T('TK < 24 h',84,64);T('pogorszenie = TK teraz',8,100)}
- if(k==='sah'){const P=[[90,22],[124,42],[112,82],[68,82],[56,42]];c.beginPath();P.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));c.closePath();c.stroke();P.forEach(q=>{c.beginPath();c.moveTo(q[0],q[1]);c.lineTo(90+(q[0]-90)*1.7,52+(q[1]-52)*1.7);c.stroke()});c.fillStyle='#ffd800';c.beginPath();c.arc(90,16,7,0,7);c.fill();T('tętniak',104,14,'#ffd800');T('koło Willisa',4,104)}
- if(k==='evd'){c.beginPath();c.ellipse(90,56,72,48,0,0,7);c.stroke();c.beginPath();c.ellipse(76,58,14,20,.3,0,7);c.ellipse(104,58,14,20,-.3,0,7);c.stroke();c.strokeStyle='#ffd800';c.setLineDash([4,3]);c.beginPath();c.moveTo(104,8);c.lineTo(100,50);c.stroke();c.setLineDash([]);c.fillStyle='#ffd800';c.beginPath();c.arc(104,8,5,0,7);c.fill();T('punkt Kochera',112,12,'#ffd800');T('róg czołowy komory',4,112)}
- if(k==='ring'){c.beginPath();c.ellipse(90,56,72,48,0,0,7);c.stroke();c.setLineDash([3,3]);c.beginPath();c.ellipse(60,40,34,26,0,0,7);c.stroke();c.setLineDash([]);c.strokeStyle='#ffd800';c.lineWidth=4;c.beginPath();c.ellipse(60,40,16,12,0,0,7);c.stroke();T('wzmocnienie',118,30,'#ffd800');T('obrzęk',118,52);T('MR T1 + kontrast',4,112)}
+ if(k==='sah'){const P=[[90,22],[124,42],[112,82],[68,82],[56,42]];c.beginPath();P.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));c.closePath();c.stroke();P.forEach(q=>{c.beginPath();c.moveTo(q[0],q[1]);c.lineTo(90+(q[0]-90)*1.7,52+(q[1]-52)*1.7);c.stroke()});c.fillStyle='#ffd800';c.beginPath();c.arc(90,16,7,0,7);c.fill();T('tętniak',104,14,'#ffd800');T('koło Willisa',0,12)}
+ if(k==='evd'){c.beginPath();c.ellipse(90,56,72,48,0,0,7);c.stroke();c.beginPath();c.ellipse(76,58,14,20,.3,0,7);c.ellipse(104,58,14,20,-.3,0,7);c.stroke();c.strokeStyle='#ffd800';c.setLineDash([4,3]);c.beginPath();c.moveTo(104,8);c.lineTo(100,50);c.stroke();c.setLineDash([]);c.fillStyle='#ffd800';c.beginPath();c.arc(104,8,5,0,7);c.fill();T('punkt Kochera',118,8,'#ffd800');T('róg czołowy komory',30,120)}
+ if(k==='ring'){c.beginPath();c.ellipse(90,56,72,48,0,0,7);c.stroke();c.setLineDash([3,3]);c.beginPath();c.ellipse(60,40,34,26,0,0,7);c.stroke();c.setLineDash([]);c.strokeStyle='#ffd800';c.lineWidth=4;c.beginPath();c.ellipse(60,40,16,12,0,0,7);c.stroke();T('wzmocnienie',170,30,'#ffd800');T('obrzęk',118,52);T('MR T1 + kontrast',40,120)}
  if(k==='csdh'){c.beginPath();c.ellipse(90,56,72,48,0,0,7);c.stroke();c.beginPath();c.ellipse(96,56,62,44,0,0,7);c.stroke();c.fillStyle='#ffd800';[[60,12],[140,22]].forEach(([a,b])=>{c.beginPath();c.arc(a,b,6,0,7);c.fill()});T('płucz →',4,8,'#ffd800');T('→ odpływ',144,12,'#ffd800');T('stary, płynny krwiak',30,112)}
  /* rysunki do wykładów grupowych */
  const L=(...p)=>{c.beginPath();p.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));c.stroke()},O=(a,b,p,q,f,rot=0)=>{c.beginPath();c.ellipse(a,b,p,q,rot,0,7);f?c.fill():c.stroke()},Y='#ffd800',R='#ff5a4e',col=v=>{c.strokeStyle=v;c.fillStyle=v};
@@ -717,16 +717,22 @@ function drawFig(c,k,x,y,w,h,fg='#e8f0d8'){c.save();c.translate(x,y);c.strokeSty
 let hallFig=null,hallF=0;
 /* trzech wykładowców: stary profesor z lampą, neuroradiolożka przy ekranie, młody neurochirurg naczyniowy w pracowni */
 const LECT={
- prof:{n:'prof. Wiesław Krajewski',r:'neurochirurg, stara szkoła',bg:'scene_lecture',im:'char_professor',at:[104,96],clip:[238,34,294,110],tr:[250,36,1.2],talk:7,gest:[7,16],fg:'#e8f0d8'},
- rad:{n:'dr Marta Sowińska',r:'neuroradiolożka',bg:'scene_lec_rad',im:'char_radiologist',at:[262,146],clip:[392,96,216,116],tr:[398,100,1.12],talk:9,gest:[9,18],fg:'#d8f0ff',scr:'#102050'},
- vas:{n:'dr Kacper Brzeziński',r:'neurochirurg naczyniowy',bg:'scene_lec_sim',im:'char_vascular',at:[40,186],clip:[378,22,168,128],tr:[382,30,.88],talk:9,gest:[9,18],fg:'#c8ffd8',scr:'#081418'}};
+ prof:{n:'prof. Wiesław Krajewski',r:'neurochirurg, stara szkoła',bg:'scene_lecture',im:'char_professor',at:[110,176],tab:[246,54,334,168],talk:7,gest:[7,16],fg:'#e8f0d8'},
+ rad:{n:'dr Marta Sowińska',r:'neuroradiolożka',bg:'scene_lec_rad',im:'char_radiologist',at:[412,192],tab:[58,34,330,230],talk:9,gest:[9,18],fg:'#d8f0ff'},
+ vas:{n:'dr Kacper Brzeziński',r:'neurochirurg naczyniowy',bg:'scene_lec_sim',im:'char_vascular',at:[88,190],tab:[232,30,278,210],talk:9,gest:[9,18],fg:'#c8ffd8'}};
 const lectOf=fig=>LECT[(LEC.find(l=>l.fig===fig&&l.id===hallLec)||LEC.find(l=>l.id===hallLec)||{}).who||'prof'];
 let hallLec='';
+/* rzeczywisty obrys rysunku: skalujemy go tak, żeby cały zmieścił się na tablicy */
+const figB={};
+function figBox(k){if(String(k).startsWith('op_')){const g=opSiatka(k);return{x:0,y:0,w:g.w,h:g.h}}if(figB[k])return figB[k];let r={x:0,y:4,w:196,h:112};try{const cv=document.createElement('canvas');cv.width=320;cv.height=200;const c=cv.getContext('2d',{willReadFrequently:true});drawFig(c,k,50,40,190,90);const d=c.getImageData(0,0,320,200).data;let a=320,b=200,e=0,f=0;for(let y=0;y<200;y++)for(let x=0;x<320;x++)if(d[(y*320+x)*4+3]>40){a=Math.min(a,x);e=Math.max(e,x);b=Math.min(b,y);f=Math.max(f,y)}if(e>a)r={x:a-50,y:b-40,w:e-a+1,h:f-b+1}}catch(_){}
+ if(!document.fonts||document.fonts.status==='loaded')figB[k]=r;return r}
 function drawHall(cv,fig){if(!cv)return;hallFig=fig;const c=cv.getContext('2d');if(cv.width!==640){cv.width=640;cv.height=400}c.imageSmoothingEnabled=false;const P=lectOf(fig);
  c.fillStyle='#3b2a1f';c.fillRect(0,0,640,400);if(ok(P.bg))c.drawImage(IMG[P.bg],0,0,640,400);
- const [x,y,w,h]=P.clip;if(P.scr){c.fillStyle=P.scr;c.fillRect(x,y,w,h)}c.save();c.beginPath();c.rect(x,y,w,h);c.clip();c.translate(P.tr[0],P.tr[1]);c.scale(P.tr[2],P.tr[2]);drawFig(c,fig,0,0,190,90,P.fg);c.restore();
+ const [x,y,w,h]=P.tab,B=figBox(fig),z=Math.min(w/B.w,h/B.h,1.8);c.save();c.beginPath();c.rect(x,y,w,h);c.clip();c.translate(x+(w-B.w*z)/2-B.x*z,y+(h-B.h*z)/2-B.y*z);c.scale(z,z);drawFig(c,fig,0,0,190,90,P.fg);c.restore();
  /* co ~8 s gest (wskazanie, czaszka, palec w górę), poza tym mówienie */
  const cyc=hallF%48,g=P.gest,gl=g[1]-g[0],i=cyc<gl?g[0]+cyc:(hallF%P.talk);
+ /* cień pod stopami: postać stoi na podłodze (piksele x2, jak w tle) */
+ c.fillStyle='rgba(8,8,24,.42)';[[24,2],[29,3],[31,3],[27,2],[19,1]].forEach(([r],k)=>c.fillRect(P.at[0]+72-r*2+(k*4),P.at[1]+168+k*2,r*4,2));
  frame(c,P.im,64,96,i,P.at[0],P.at[1],128,192)}
 
 /* ======================= TOMOGRAFIA ======================= */
@@ -2105,7 +2111,8 @@ function larTick(dt){const L=s.or.lar;if(!L||L.st!==11)return;
 /* ---------- rysowanie ---------- */
 const LPT={};
 function larPat(c,col,a){const lv=Math.max(0,Math.min(16,Math.round(a*16))),k=col+lv;if(!LPT[k]){const p=document.createElement('canvas');p.width=p.height=4;const g=p.getContext('2d');g.fillStyle=col;[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5].forEach((b,i)=>{if(b<lv)g.fillRect(i&3,i>>2,1,1)});LPT[k]=p}return c.createPattern(LPT[k],'repeat')}
-const LIC={};function larIcon(c,k,x,y){if(!ICON[k])return;const im=LIC[k]||(LIC[k]=Object.assign(new Image(),{src:'assets/icon_'+ICON[k]+'.png'}));if(im.complete&&im.naturalWidth)c.drawImage(im,Math.round(x)-3,Math.round(y)-3)}
+const LIC={};function licImg(k){if(!ICON[k])return null;const im=LIC[k]||(LIC[k]=Object.assign(new Image(),{src:'assets/icon_'+ICON[k]+'.png'}));return im.complete&&im.naturalWidth?im:null}
+function larIcon(c,k,x,y){const im=licImg(k);if(im)c.drawImage(im,Math.round(x)-3,Math.round(y)-3)}
 /* robak: łamana z gęstych punktów, trzy przejścia (cień i kontur, ciało z pierścieniami, połysk) */
 function larWorm(c,P,sh){const D=[];for(let i=0;i<P.length-1;i++){const a=P[i],b=P[i+1],n=Math.max(1,Math.ceil(dist(a,b)));for(let j=0;j<n;j++)D.push([Math.round(a.x+(b.x-a.x)*j/n),Math.round(a.y+(b.y-a.y)*j/n)])}
  if(!D.length)return;const N=D.length,w=i=>i<5||i>N-6?1:2;
@@ -2607,12 +2614,14 @@ Object.entries(OPN).forEach(([m,[n,who,pul]])=>{const st=TSTEPS[m==='crani'?'':m
   ['Zanim weźmiesz narzędzie','Panel ZESPÓŁ: ułożenie, znieczulenie, golenie i dezynfekcja, antybiotyk, mycie rąk, fartuch i rękawice, a na końcu time-out ze sprawdzeniem strony. Na tablicy cały zabieg w pigułce.'],
   ...ch.map(([i,g])=>[`Kroki ${i+1}–${i+g.length}`,g.map((k,j)=>`${i+j+1}. ${TN[k]||k} (${TOOLHOW[k][0]}): ${TOOLHOW[k][1]}`).join(' ')]),
   ['Pułapki',pul]]})});
-function drawOpFig(c,k,fg){const [m0,si]=k.split('#'),m=m0.slice(3),st=TSTEPS[m==='crani'?'':m]||[],i=+(si||0),lo=i>=1&&i<=Math.ceil(st.length/3)?(i-1)*3:-1;
- c.font='10px VT323';st.forEach((t,j)=>{const x=(j%4)*30,y=Math.floor(j/4)*30+2,hl=j>=lo&&j<lo+3&&lo>=0;
-  c.strokeStyle=hl?'#ffd800':fg;c.lineWidth=hl?2:1;c.strokeRect(x+1,y,24,17);c.fillStyle=hl?'#ffd800':fg;c.fillText(String(j+1),x+3,y+8);
-  const g=(TOOLHOW[t]||['kliknij'])[0];if(g.startsWith('przytrzymaj')){c.beginPath();c.moveTo(x+7,y+13);c.lineTo(x+20,y+7);c.stroke();c.fillRect(x+18,y+5,3,3)}else{c.fillRect(x+11,y+8,4,4)}
-  c.fillText((TN[t]||t).slice(0,6),x+1,y+26);if(j%4<3&&j<st.length-1){c.fillText('›',x+25,y+11)}});
- if(i===0||lo<0){c.font='12px VT323';c.fillStyle=fg;c.fillText(i===0?'ZESPÓŁ → narzędzia':'UWAGA: pułapki!',2,Math.ceil(st.length/4)*30+10)}}
+/* plan operacji na tablicy: ikona i pełna nazwa narzędzia, podświetlone bieżące kroki */
+function opSiatka(k){const m=k.split('#')[0].slice(3),st=TSTEPS[m==='crani'?'':m]||[],n=st.length,K=n>12?5:n>8?4:Math.max(3,Math.ceil(n/2));return{st,K,W:50,H:42,w:K*50-4,h:Math.ceil(n/K)*42+12}}
+function drawOpFig(c,k,fg){const {st,K,W,H,h}=opSiatka(k),i=+(k.split('#')[1]||0),lo=i>=1&&i<=Math.ceil(st.length/3)?(i-1)*3:-1;
+ st.forEach((t,j)=>{const x=(j%K)*W,y=Math.floor(j/K)*H+1,hl=lo>=0&&j>=lo&&j<lo+3,kol=hl?'#ffd800':fg,I=licImg(t);
+  if(hl){c.fillStyle='rgba(255,216,0,.16)';c.fillRect(x+1,y,44,29)}c.strokeStyle=kol;c.lineWidth=hl?2:1;c.strokeRect(x+1,y,44,29);
+  c.globalAlpha=lo>=0&&!hl?.55:1;if(I){c.imageSmoothingEnabled=false;c.drawImage(I,x+13,y+2,26,26)}c.globalAlpha=1;
+  c.fillStyle=kol;c.font='11px VT323';c.textAlign='left';c.fillText(String(j+1),x+4,y+10);c.textAlign='center';c.font='10px VT323';c.fillText((TN[t]||t).split(' ')[0],x+23,y+37);c.textAlign='left';if(j%K<K-1&&j<st.length-1)c.fillText('›',x+46,y+17)});
+ if(i===0||lo<0){c.font='12px VT323';c.fillStyle=i===0?fg:'#ff5a4a';c.fillText(i===0?'najpierw ZESPÓŁ, potem narzędzia':'UWAGA: pułapki!',1,h-2)}}
 function renderOR(){const o=s.or,hint=nextHint(),gl=D().auto;
  if(!$('field')){$('main').innerHTML=`<div class="panel"><div class="ttl"><span>SALA OPERACYJNA NR 7 · POLE OPERACYJNE</span><span>${C().pat.name}</span></div><div class="orwrap"><canvas id="field" width="${LW}" height="${LH}" aria-label="Pole operacyjne. Wybierz narzędzie z tacki i działaj w polu."></canvas></div></div><div class="panel"><div class="ttl"><span>TACKA Z NARZĘDZIAMI</span><span id="curT"></span></div><div class="pb" style="padding:6px"><div class="tray" id="tray" role="toolbar" aria-label="Tacka z narzędziami"></div></div></div><div class="say" id="orsay" aria-live="polite"></div>`;
   const f=$('field');f.addEventListener('pointerdown',e=>{f.setPointerCapture(e.pointerId);fDown(e)});f.addEventListener('pointermove',e=>{last=fieldPt(e);fMove(e)});f.addEventListener('pointerup',fUp);f.addEventListener('pointercancel',fUp)}
