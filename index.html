@@ -134,7 +134,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .klec{display:flex;flex-direction:column;gap:6px;margin:8px 0}.klec label{font-size:19px;cursor:pointer}.klec input{width:18px;height:18px;vertical-align:middle}
 .lok{color:var(--gr)}.lbad{color:#ff8a7a}.kinv .btn{text-align:left;margin:0}
 .kter{border:2px solid var(--ye);background:#2e2e4e;padding:8px 12px;margin:0 0 10px;font-size:19px}.kter b{color:var(--ye)}.kter.zle{border-color:#ff5a4e;background:#3b0709}.kter.zle b{color:#ff9a90}.ktb{height:10px;background:#000;border:2px solid #585878;margin-top:6px}.ktb i{display:block;height:100%;background:var(--ye)}.kter.zle .ktb i{background:#ff5a4e}
-.kbcz{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center;background:#000;border:2px solid #585878;padding:5px 10px;margin:0 0 8px}.kbcz b{color:var(--ye)}.kbcz .ktb{flex:1 1 90px;margin:0}.kbcz.zle{border-color:#ff5a4e}.kbcz.zle b{color:#ff9a90}.kbcz.zle .ktb i{background:#ff5a4e}.kbcz .ubyt{background:var(--ye);color:#14142a;padding:0 6px}.kbcz .ubyt.nowe{animation:kbczM .35s steps(1) 4}@keyframes kbczM{50%{background:#ff5a4e;color:#fff}}@media (prefers-reduced-motion:reduce){.kbcz .ubyt.nowe{animation:none}}
+.kbcz{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center;background:#000;border:2px solid #585878;padding:5px 10px;margin:0 0 8px}.kbcz{position:sticky;top:0;z-index:6}#kruk .kbcz{top:var(--hh,54px)}.kbcz .tarcza{width:22px;height:22px;border-radius:50%;border:2px solid #c8c8d4;flex:none}.kbcz b{color:var(--ye)}.kbcz .ktb{flex:1 1 90px;margin:0}.kbcz.zle{border-color:#ff5a4e}.kbcz.zle b{color:#ff9a90}.kbcz.zle .ktb i{background:#ff5a4e}.kbcz .ubyt{background:var(--ye);color:#14142a;padding:0 6px}.kbcz .ubyt.nowe{animation:kbczM .35s steps(1) 4}@keyframes kbczM{50%{background:#ff5a4e;color:#fff}}@media (prefers-reduced-motion:reduce){.kbcz .ubyt.nowe{animation:none}}
 .tsay{font-size:20px;margin:0 0 6px}.tsay b{color:var(--ye)}.tgot{color:var(--gr);margin:0 0 6px}
 .topt{display:flex;flex-direction:column;gap:5px;margin:6px 0}.topt .btn{text-align:left;margin:0}.topt .btn.done{color:#14142a;background:#7f9a8c}.topt .btn .ok{color:#0a6a1e;font-size:1.5em;line-height:0}
 .cbtn .mut,.mstep .mut{color:#2e2e4e}.mstep.done .mut{color:#14142a}.kmet .mrow{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.mstep{display:flex;gap:6px;align-items:center;text-align:left;min-height:52px}.mstep img,.mstep canvas,.kcard img,.hmini,.cbtn canvas,.tstep img{image-rendering:pixelated}.mstep.done{border-color:var(--gr)}.pilbox{display:inline-block;width:24px;height:24px;border:2px solid #000}
@@ -287,9 +287,9 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 <div class="modal" id="modal" hidden><div class="mbox panel" id="mbox"></div></div>
 
 <script src="data/choroby.js?v=db5ffe1b"></script>
-<script src="data/przypadki_d.js?v=26a9e0e1"></script>
+<script src="data/przypadki_d.js?v=d8bb7c9c"></script>
 <script src="data/wiedza.js?v=606e7e56"></script>
-<script src="data/glosy.js?v=0fcbea8e"></script>
+<script src="data/glosy.js?v=db697b17"></script>
 <script src="assets/scene_home_bath.hit.js"></script>
 <script src="assets/scene_kitchen.hit.js"></script>
 <script src="assets/scene_garage.hit.js"></script>
@@ -2933,7 +2933,7 @@ function kBrief(){if(K.done)return;K.zopen=true;K.chess++;
  K.briefs++;kWyc();const d0=K.day;kHours(1);const b=kBad()[0];
  if(K.day===d0)K.say=b?`Nowicka ma rację: „${K.ev[b[0]].t}” ${b[2]==='za'?'nie przemawia za hipotezą':'nie przemawia przeciw hipotezie'} „${hypName(b[1])}”.${K.ev[b[0]].pul?' '+K.ev[b[0]].pul:''}`:K.hyps.length<2?'Tablica prawie pusta. Powieś 3–5 hipotez, inaczej nie ma czego porównywać.':'Zespół przejrzał tablicę: dowody wiszą dobrze. '+KRUK_LINES[K.briefs%KRUK_LINES.length];
  render()}
-function kHours(n){K.h-=n;K.min=(K.min||0)+n*60;if(K.h<=0){K.day++;K.h=K.P?KD().h:8;if(K.P){const Dn=(K.P.dni||{})[K.day];if(Dn){K.say=Dn.t;(Dn.daje||[]).forEach(e=>kGive(e))}else K.say='Nowy dzień. Chory bez większych zmian, ale czas leci.';kZwloka();return}const nx=K.later.shift();if(nx){const id='e'+(Object.keys(K.ev).length+1);K.ev[id]={...nx,nowy:true};K.box.push(id);K.say=`Nowy dzień. W nocy pojawił się nowy objaw: ${nx.t.toLowerCase()}.`}else K.say='Nowy dzień. Chory bez większych zmian, ale czas leci.'}}
+function kHours(n){K.h-=n;K.zo=Math.round(n*60);kUbT=performance.now();K.min=(K.min||0)+n*60;if(K.h<=0){K.day++;K.h=K.P?KD().h:8;if(K.P){const Dn=(K.P.dni||{})[K.day];if(Dn){K.say=Dn.t;(Dn.daje||[]).forEach(e=>kGive(e))}else K.say='Nowy dzień. Chory bez większych zmian, ale czas leci.';kZwloka();return}const nx=K.later.shift();if(nx){const id='e'+(Object.keys(K.ev).length+1);K.ev[id]={...nx,nowy:true};K.box.push(id);K.say=`Nowy dzień. W nocy pojawił się nowy objaw: ${nx.t.toLowerCase()}.`}else K.say='Nowy dzień. Chory bez większych zmian, ale czas leci.'}}
 function kFinal(id){if(K.done)return;const ok_=id===K.dz,bad=kBad();let pts=0;
  if(ok_)pts=Math.max(10,100+(K.lokP||0)-5*(K.lokW||0)+(K.olsn?50:0)-10*Math.max(0,K.briefs-1)-15*bad.length-(K.struckDz?30:0)-20*(K.day-1));
  K.done={id,ok:ok_,pts,bad:bad.length,stage:K.P?'leczenie':'epilog'};if(ok_&&!K.P){save.kruk=Math.max(save.kruk||0,pts);persist()}render();scrollTo(0,0)}
@@ -2955,20 +2955,20 @@ let kT=0,kLoopOn=false;
 function kLoop(){if(kLoopOn)return;kLoopOn=true;let lt=performance.now();const f=ts=>{const cv=$('kcv');if(screen!=='kruk'||!cv){kLoopOn=false;return}
   kT+=Math.min(.1,Math.max(0,(ts-lt)/1000));lt=ts;const c=cv.getContext('2d');c.imageSmoothingEnabled=false;kScene(c,{t:kT});requestAnimationFrame(f)};requestAnimationFrame(f)}
 function kCard(eid,pinned){const e=K.ev[eid],hh=kHintOn(),H=hh&&kHint(eid,hh),src={objaw:'objaw',wywiad:'wywiad, ślad'}[e.src]||e.src;return `<button class="evc${K.sel===eid?' sel':''}${e.nowy?' nowy':''}${(K.glow||[]).includes(eid)?' glow':''}${H?{za:' hz',pr:' hp',brak:' hn'}[H[0]]:''}" data-ev="${eid}"${pinned?' data-pinned="1"':''} aria-pressed="${K.sel===eid}"><span class="src">${src}${e.nowy?' · nowy':''}</span>${e.t}${H?`<span class="ht">${{za:'＋ ZA',pr:'− PRZECIW',brak:'? NIETYPOWE'}[H[0]]}</span>`:''}</button>`}
-function renderKruk(){const el=$('kruk');if(!K){kruNew();return}
- if(K.done&&K.done.stage==='leczenie'){const P=K.P,d=K.done,L=K.lOrd||(K.lOrd=shuf(P.leczenie.map(x=>x.id)));el.innerHTML=`<div class="kk1"><div class="panel"><div class="ttl"><span>LECZENIE</span><span>rozpoznanie: ${hypName(d.id)}</span></div><div class="pb">
+function renderKruk(){const el=$('kruk'),hd=document.querySelector('header');if(hd)el.style.setProperty('--hh',(getComputedStyle(hd).position==='sticky'?hd.offsetHeight:0)+'px');if(!K){kruNew();return}
+ if(K.done&&K.done.stage==='leczenie'){const P=K.P,d=K.done,L=K.lOrd||(K.lOrd=shuf(P.leczenie.map(x=>x.id)));el.innerHTML=`<div class="kk1">${kBedCz()}<div class="panel"><div class="ttl"><span>LECZENIE</span><span>rozpoznanie: ${hypName(d.id)}</span></div><div class="pb">
   <p>${P.pacjent.n} czeka na decyzję. Zaznacz wszystko, co zlecasz, i niczego ponad to. Bez dawek: wystarczy nazwa leczenia.</p>
   <div class="klec">${L.map(id=>{const x=P.leczenie.find(y=>y.id===id);return `<label><input type="checkbox" data-kle="${x.id}"${(K.lSel||[]).includes(x.id)?' checked':''}> ${x.t}${x.op?' <span class="mut">(operacja)</span>':''}</label>`}).join('')}</div>
   <p class="mut">Nic jeszcze nie podano: możesz wrócić do tablicy i zmienić rozpoznanie.</p>
   <div class="row" style="flex-wrap:wrap"><button class="btn undo" id="kBackB">↶ Cofnij rozpoznanie</button><button class="btn pri" id="kTreat">Zatwierdź leczenie</button></div></div></div></div>`;return}
  if(K.done){const D=CHB[K.dz],d=K.done,tr=d.tr;el.innerHTML=`<div class="kk1"><div class="panel"><div class="ttl" style="background:${d.dead?'#c8c8d4':d.ok?'var(--gr)':'var(--ye)'}"><span>${d.dead?'CHORY ZMARŁ':d.ok?'ROZPOZNANIE TRAFNE':'ROZPOZNANIE CHYBIONE'}</span><span>${d.ok?d.pts+' pkt':'0 pkt'}</span></div><div class="pb">
   ${d.dead?`<p class="lbad"><b>Co się stało:</b> ${d.dead}</p>${d.why?`<p>${d.why}</p>`:''}`:''}<p>${d.ok&&d.id?`Rozpoznanie: <b>${D.nazwa}</b>.`:d.id?`Twoje rozpoznanie: <b>${hypName(d.id)}</b>. Prawdziwe: <b>${D.nazwa}</b>.`:`Prawdziwe rozpoznanie: <b>${D.nazwa}</b>.`} Dni: ${K.day}. Odprawy: ${K.briefs}. Błędnie przypięte dowody: ${d.bad}.${K.olsn?' Olśnienie: tak (+50).':''}${K.struckDz?' Skreśliłeś po drodze właściwą hipotezę (−30).':''}</p>${kMedWynik()}
-  ${d.op?`<p><b>Operacja:</b> ${d.op.t.toLowerCase()}, ${d.op.sc} pkt za zabieg.</p>`:''}${d.epi?`<h4>Epilog</h4><p>${d.epi}</p>`:''}${d.dobry&&tr&&tr.miss.length?`<p class="warn">Zespół dopisał to, czego zabrakło w twoich zleceniach: ${tr.miss.map(x=>'„'+x.t+'”').join(', ')}. Chory z tego wyszedł, ale kosztuje to punkty.</p>`:''}${tr?`<h4>Twoje leczenie</h4><ul>${K.P.leczenie.filter(x=>d.lecz.includes(x.id)||x.ok>0).map(x=>`<li class="${x.ok<0?'lbad':d.lecz.includes(x.id)?(x.ok>0?'lok':''):'lbad'}">${d.lecz.includes(x.id)?'✓':'✗ brak:'} ${x.t}${x.ok<0||!d.lecz.includes(x.id)?' — '+x.wyj:''}</li>`).join('')}</ul>${tr.req.length?`<p class="lbad">Zabrakło przed decyzją: ${tr.req.map(e=>'„'+K.ev[e].t+'”').join(', ')}.</p>`:''}${K.harm?`<p class="lbad">Zbędne badania inwazyjne albo szkodliwe: −${5*K.harm} pkt.</p>`:''}${d.late?`<p class="lbad">Za późno: to był pilny przypadek, a decyzja zapadła dopiero ${K.day}. dnia (−30 pkt).${d.ok&&!tr.miss.some(x=>!x.pom)&&!tr.bad.length?' Rozpoznanie i leczenie były dobre: zawiódł tylko czas i dlatego epilog jest zły.':''}</p>`:''}${K.tips?`<p class="mut">Podpowiedzi Kruka: ${K.tips} (−${K.tips*(K.diff==='spec'?10:5)} pkt).</p>`:''}`:''}${kPrzebieg()}
+  ${d.op?`<p><b>Operacja:</b> ${d.op.t.toLowerCase()}, ${d.op.sc} pkt za zabieg.</p>`:''}${d.epi?`<h4>Epilog</h4><p>${d.epi}</p>`:''}${d.dobry&&tr&&tr.miss.length?`<p class="warn">Zespół dopisał to, czego zabrakło w twoich zleceniach: ${tr.miss.map(x=>'„'+x.t+'”').join(', ')}. Chory z tego wyszedł, ale kosztuje to punkty: −${15*tr.miss.length}.</p>`:''}${d.dobry&&tr&&tr.bad.length?`<p class="warn">Zbędne zlecenie: ${tr.bad.map(x=>'„'+x.t+'”').join(', ')}. Nie przesądziło o wyniku, ale chory odczuł skutki: −${25*tr.bad.length} pkt.</p>`:''}${tr?`<h4>Twoje leczenie</h4><ul>${K.P.leczenie.filter(x=>d.lecz.includes(x.id)||x.ok>0).map(x=>`<li class="${x.ok<0?'lbad':d.lecz.includes(x.id)?(x.ok>0?'lok':''):'lbad'}">${d.lecz.includes(x.id)?'✓':'✗ brak:'} ${x.t}${x.ok<0||!d.lecz.includes(x.id)?' — '+x.wyj:''}</li>`).join('')}</ul>${tr.req.length?`<p class="lbad">Zabrakło przed decyzją: ${tr.req.map(e=>'„'+K.ev[e].t+'”').join(', ')}.</p>`:''}${K.harm?`<p class="lbad">Zbędne badania inwazyjne albo szkodliwe: −${5*K.harm} pkt.</p>`:''}${d.late?`<p class="lbad">Za późno: to był pilny przypadek, a decyzja zapadła dopiero ${K.day}. dnia (−30 pkt).${d.ok&&!tr.miss.some(x=>!x.pom)&&!tr.bad.some(x=>!x.maly)?' Rozpoznanie i leczenie były dobre: zawiódł tylko czas i dlatego epilog jest zły.':''}</p>`:''}${K.tips?`<p class="mut">Podpowiedzi Kruka: ${K.tips} (−${K.tips*(K.diff==='spec'?10:5)} pkt).</p>`:''}`:''}${kPrzebieg()}
   <p>${D.skrot}</p><h4>Leczenie</h4><ul>${D.leczenie.dobre.map(x=>`<li>${x}</li>`).join('')}</ul><h4>Pułapki</h4><ul>${D.pulapki.map(x=>`<li>${x}</li>`).join('')}</ul>
   ${kBad().length?`<h4>Błędy na tablicy</h4><ul>${kBad().map(b=>`<li>„${K.ev[b[0]].t}” ${b[2]==='za'?'za hipotezą':'przeciw hipotezie'} „${hypName(b[1])}”${K.ev[b[0]].pul?': '+K.ev[b[0]].pul:''}</li>`).join('')}</ul>`:''}<h4>Źródła</h4><ul>${[...D.zrodla,...((K.P&&K.P.zrodla)||[])].filter((z,i,a)=>a.findIndex(y=>y.url===z.url)===i).map(z=>`<li><a href="${z.url}" target="_blank" rel="noopener">${z.tytul}</a> (${z.wydawca})</li>`).join('')}</ul>
   <div class="row"><button class="btn" data-encn="${D.nazwa}">Hasło w encyklopedii</button>${K.P&&K.P.sceny?'<button class="btn" id="kEpiB">Epilog jeszcze raz</button>':''}<button class="btn pri" id="kNew">${K.P?'Jeszcze raz':'Nowe ćwiczenie'}</button><button class="btn" id="kMenu">Menu</button></div></div></div></div>`;return}
  const team=kTeamHtml(),act=kAct(),nau=kNau(),wyk=act&&CHB[act]&&LEC.find(l=>l.grupa===CHB[act].grupa);
- el.innerHTML=`<div class="kk"><div class="kmain">
+ el.innerHTML=`${kBedCz()}<div class="kk"><div class="kmain">
   ${kTerm()}${kMedPas()}${kLokPanel()}<div class="panel"><div class="ttl"><span>TABLICA RÓŻNICOWA</span><span>dzień ${K.day} · zostało ${kH()} dyżuru</span></div><div class="pb">
    <div class="board" id="board">${K.hyps.length?K.hyps.map(h=>`<div class="hyp${h.x?' x':''}${h.id===act?' act':''}"><h4><button data-kact="${h.id}" aria-pressed="${h.id===act}" title="Weź tę hipotezę na warsztat"><img class="hmini" src="${neuroImg(GDZ[h.id]||[])}" alt="" width="15" height="20">${hypName(h.id)}</button></h4><div class="hb"><button class="btn" data-kbaza="${h.id}" title="Porównaj z bazą chorób i źródłami">Baza</button><button class="btn" data-khs="${h.id}">${h.x?'Przywróć':'Skreśl'}</button><button class="btn" data-khd="${h.id}" title="Zdejmij z tablicy">Zdejmij</button>${kEncBtn(h.id)}${nau&&!h.x?`<button class="btn" data-khint="${h.id}" aria-pressed="${kHintOn()===h.id}">${kHintOn()===h.id?'● ':''}Za i przeciw</button>`:''}<button class="btn pri" data-khf="${h.id}">To jest to</button></div>
     <div class="dz za" data-dz="${h.id}:za" role="button" tabindex="0" aria-label="Za hipotezą ${hypName(h.id)}"><span class="dzl">ZA</span>${K.pins[h.id].za.map(e=>kCard(e,1)).join('')}</div>
@@ -3012,7 +3012,7 @@ function kTalkView(pid,N,extra){const O=K.P.osoby[pid],known=kAllEv(),I=kPersonI
  setTimeout(()=>N.t?VOICE.say(N.t,...kGlos(pid,O)):VOICE.stop(),0);
  const ops=kPyt(pid),newInfo=o=>{const n=O.w[o.do];return n&&n.daje&&!known.includes(n.daje)};
  const evs=known.filter(e=>K.ev[e]).map(e=>{const done=K.shown[pid+':'+e],key=I.ready.some(x=>x[0]===e);return {e,done,key}}).sort((a,b)=>(b.key&&na)-(a.key&&na));
- $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>ROZMOWA: ${O.n.toUpperCase()}</span><span>${O.rola} · ${kCzas()}</span></div><div class="pb">
+ $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>ROZMOWA: ${O.n.toUpperCase()}</span><span>${O.rola} · ${kCzas()}</span></div><div class="pb">${kBedCz()}
   <div class="tport">${ok('port_'+K.cid+'_'+pid)?`<canvas id="kTP" width="96" height="96" role="img" aria-label="${O.n}"></canvas>`:''}<div>${N.py?`<p class="mut" style="margin:0 0 4px">Pytasz: „${N.py}”</p>`:''}<p class="tsay">${N.t?`<b>${O.n}:</b> „${N.t}”`:`<b>${O.n}</b> czeka na kolejne pytanie.`}</p>${extra?`<p class="tgot">${extra}</p>`:''}</div></div>
   <div class="tcol"><div>
   <div class="lbl">1. ZAPYTAJ <span class="mut">(kwadrans za nowe pytanie)</span></div>
@@ -3037,7 +3037,7 @@ const HITD={};
 function hitAt(id,x,y){const H=(window.HIT||{})[id];if(!H)return null;if(!HITD[id]){const a=new Uint8Array(H.w*H.h);H.r.forEach((row,yy)=>{let xx=0;row.split(' ').forEach(s=>{const [k,n]=s.split('.').map(Number);a.fill(k,yy*H.w+xx,yy*H.w+xx+n);xx+=n})});HITD[id]=a}
  x=Math.floor(x);y=Math.floor(y);if(x<0||y<0||x>=H.w||y>=H.h)return null;return H.z[HITD[id][y*H.w+x]]||null}
 const kPlaces=()=>[K.P.wizyta,...(K.P.wizyty||[])].filter(Boolean);
-function kVisit(n){BCTX=null;/* wizyta to nie badanie: bez licznika i bez powrotu do łóżka */const V=kPlaces()[n];if(!V)return;if(K.vis[n]!==K.day){const d=K.day;K.vis[n]=d;kHours(V.h)}const seen={};
+function kVisit(n){BCTX=null;/* wizyta to nie badanie: zegar bez licznika badań i bez powrotu do łóżka */const V=kPlaces()[n];if(!V)return;if(K.vis[n]!==K.day){const d=K.day;K.vis[n]=d;kHours(V.h)}const seen={};
  animBox(V.n.toUpperCase(),V.t,'Najedź kursorem na przedmiot i kliknij, żeby go obejrzeć.',[],320,200,'pointer',(c,dt,st)=>{
   pr(c,BK.bg,0,0,320,200);bgi(c,V.img);
   const z=st.x>-50?hitAt(V.hit,st.x,st.y):null,S=z&&V.strefy[z];cv_cursor(S);
@@ -3072,9 +3072,13 @@ function kBedDone(msg,key,val,bad){const P=K.P,map=(P.bedmap||{})[key],txt=Strin
  const got=ids.filter(id=>kGive(id));const e=$('anT');if(e)e.textContent=(msg||'')+(got.length?' Nowy dowód w skrzynce: '+got.map(id=>`„${K.ev[id].t}”`).join(', ')+'.':'')}
 /* licznik czasu przy łóżku: widoczny też w okienku badania, odświeża się przy każdym ubytku (punkcja zabiera czas etapami) */
 let kUbT=-1e9;
-function kBedCzIn(){const c=K.bcz&&K.bcz.d===K.day?K.bcz:null,nowe=performance.now()-kUbT<1500;
+function kZegIn(){const p=Math.max(2,Math.min(100,K.h/KD().h*100)),nowe=performance.now()-kUbT<1500;
+ return `<span class="tarcza" style="background:conic-gradient(var(--ye) ${p}%,#2e2e4e 0)" aria-hidden="true"></span><span>Dzień ${K.day}: zostało <b>${K.h<1?Math.round(K.h*60)+' min':kH()}</b> dyżuru</span><span class="ktb" aria-hidden="true"><i style="width:${p}%"></i></span>${K.zo?`<span class="ubyt${nowe?' nowe':''}">−${K.zo<60?K.zo+' min':kGodz(K.zo/60)}</span>`:''}${K.done?'<span>zlecenie leczenia nie zabiera czasu</span>':K.P.pilne?`<span>${kPoTerm()?'<b>PO TERMINIE</b>':`na decyzję: <b>${kGodz(kZost())}</b>`}</span>`:`<span>${bdn(kIle())}, złoto do ${kProg(K.P)}</span>`}`}
+function kBedCzIn(){if(!BCTX||K.done)return kZegIn();const c=K.bcz&&K.bcz.d===K.day?K.bcz:null,nowe=performance.now()-kUbT<1500;
  return `<span>Dzień ${K.day}: zostało <b>${K.h<1?Math.round(K.h*60)+' min':kH()}</b></span><span class="ktb" aria-hidden="true"><i style="width:${Math.max(2,Math.min(100,K.h/KD().h*100))}%"></i></span>${c?(c.o?`<span class="ubyt${nowe?' nowe':''}">−${c.o} min</span>`:'')+`<span>badania dziś: ${c.m<60?c.m+' min':kGodz(c.m/60)}</span>`:K.bcz&&nowe?`<span class="ubyt nowe">minął dzień ${K.bcz.d}</span>`:'<span>każde badanie: 15 min</span>'}<span>łącznie ${bdn(kIle())}, złoto do ${kProg(K.P)}</span>`}
-const kBedCz=()=>BCTX&&!BCTX.demo&&screen==='kruk'&&K&&K.P&&!K.done?`<div class="kbcz${K.h<=1?' zle':''}" role="status">${kBedCzIn()}</div>`:'';
+const kZle=()=>K.h<=1||kPoTerm()||(K.P.pilne&&kZost()<=2);
+/* zegar śledztwa: ten sam pasek na tablicy, w rozmowie, na wizycie, przy łóżku i w każdym okienku, dopóki leczenie nie jest zatwierdzone */
+const kBedCz=()=>!(BCTX&&BCTX.demo)&&screen==='kruk'&&K&&K.P&&(!K.done||K.done.stage==='leczenie')?`<div class="kbcz${kZle()?' zle':''}" role="status">${kBedCzIn()}</div>`:'';
 /* medal za oszczędną diagnostykę. Liczą się badania przy łóżku i zlecenia (bez rozmów, wizyt i zleceń z polem bezl).
    Próg = badania niezbędne (dowody z `wymaga` i to, co musi je poprzedzać) + 4 na zwykłe badanie neurologiczne */
 const MEDAL=[null,{n:'brązowy',p:10,i:'medal_braz',d:5},{n:'srebrny',p:20,i:'medal_srebro',d:2},{n:'złoty',p:30,i:'medal_zloto',d:0}];
@@ -3093,7 +3097,7 @@ function kMedZapis(){const d=K.done;if(!d.dobry||!d.medal)return;save.med=save.m
 function kMedWynik(){const d=K.done;if(!K.P||d.ile===undefined||d.dead)return'';const il=`${bdn(d.ile)}, wzorcowo do ${d.prog}`;
  return `<div class="kmed">${d.medal?medImg(d.medal,96):''}<span>${d.medal?`<b>Medal ${MEDAL[d.medal].n}</b> za oszczędną diagnostykę: +${MEDAL[d.medal].p} pkt<br><span class="mut">${il}.${d.medal<3?(K.harm?' Szkodliwe badanie odebrało szansę na więcej.':` Do złota zabrakło oszczędności: ${bdn(d.ile-d.prog)} za dużo.`):' Ani jednego badania na zapas.'}</span>`:`<b>Bez medalu</b><br><span class="mut">${il}. ${!d.dobry?'Medal jest tylko za wyleczonego chorego.':d.tr&&d.tr.req.length?'Zabrakło badania, bez którego nie wolno było decydować.':'Zlecać wszystko umie każdy. Sztuka to wiedzieć, czego nie zlecać.'}</span>`}</span></div>`}
 function kBedMin(m){const d=K.day,B=K.bcz&&K.bcz.d===d?K.bcz:{d,m:0,o:0};B.o=m;B.m+=m;K.bcz=B;kUbT=performance.now();kHours(m/60);
- const e=$('mbox').querySelector('.kbcz');if(e&&!K.done){e.innerHTML=kBedCzIn();e.classList.toggle('zle',K.h<=1)}}
+ const e=$('mbox').querySelector('.kbcz');if(e&&!K.done){e.innerHTML=kBedCzIn();e.classList.toggle('zle',kZle())}}
 const KREG=[['glowa','głowa'],['oczy','oczy'],['twarz','twarz'],['szyja','szyja'],['klatka','klatka piersiowa'],['dlonP','prawa dłoń'],['dlonL','lewa dłoń'],['kolanoP','prawe kolano'],['kolanoL','lewe kolano'],['stopaP','prawa stopa'],['stopaL','lewa stopa'],['brzuch','podbrzusze'],['plecy','plecy']];
 const KTOOLS=['glos','reka','latarka','mlotek','steto','palec','lod','igla','wziernik','lampa','punkcja','rys','karty','spiro','usg','woda'];
 let kTool='glos';
@@ -3119,7 +3123,7 @@ const kUndoN=()=>K.undos===undefined?DIFF[K.diff].undos:K.undos;
 const kUndoOk=()=>!!K.undo&&!K.done&&kUndoN()>0&&K.undo.po===K.min;
 const kUndoBtn=()=>K.P&&kUndoOk()?`<button class="btn undo" data-kundo="1">↶ Cofnij zlecenie: ${K.undo.n}<small>${undoN(kUndoN())}</small></button>`:'';
 function kUndo(){if(!kUndoOk())return;const U=K.undo;kAllEv().filter(e=>!U.ev.includes(e)).forEach(e=>{kUnpin(e);delete K.ev[e].nowy;if(K.sel===e)K.sel=null});
- Object.assign(K,U.st);delete K.ordered[U.id];if(K.szk)K.szk.length=U.szk;K.undos=kUndoN()<99?kUndoN()-1:99;K.undo=null;K.say=`Cofnięte: ${U.n}. Czas i stan chorego wracają do chwili sprzed zlecenia.`;render()}
+ Object.assign(K,U.st);K.zo=0;delete K.ordered[U.id];if(K.szk)K.szk.length=U.szk;K.undos=kUndoN()<99?kUndoN()-1:99;K.undo=null;K.say=`Cofnięte: ${U.n}. Czas i stan chorego wracają do chwili sprzed zlecenia.`;render()}
 /* zlecenia: wynik od razu, ale kosztuje godziny; inwazyjne bez wskazań to szkoda */
 function kOrder(id){const Z=K.P.zlecenia[id];if(!Z||K.ordered[id])return;if(kNagly())return;
  const U={id,n:Z.n,ev:kAllEv(),szk:(K.szk||[]).length,st:{h:K.h,min:K.min||0,day:K.day,harm:K.harm||0,stan:K.stan||0}},po=()=>{U.po=K.min;K.undo=U};
@@ -3139,8 +3143,9 @@ function kTreatGo(sel){K.undo=null;const P=K.P,L=P.leczenie,op=L.find(x=>x.op&&s
  if(K.done.ok)K.done.pts=Math.max(0,K.done.pts+10*(need.length-miss.length)-15*miss.length-25*bad.length-20*req.length-5*(K.harm||0));
  const late=P.pilne&&K.day>P.pilne;K.done.late=late;if(K.done.ok)K.done.pts=Math.max(0,K.done.pts-(K.tips||0)*(K.diff==='spec'?10:5)-(late?30:0)-15*(K.stan||0)+(K.cr==='ok'?10:0));
  {const zab=K.diff==='spec'&&bad.find(x=>x.smierc);if(zab){kDie(zab.smierc,zab.wyj);return}}
- /* zły epilog tylko za brak leczenia kluczowego; pominięte wspomagające (pom) kosztuje punkty, a zespół je dopisuje */
- K.done.dobry=K.done.ok&&!miss.some(x=>!x.pom)&&!bad.length&&!late&&!K.trwale&&(K.stan||0)<2;K.done.epi=K.done.dobry?P.epilog.dobry:P.epilog.zly;K.done.stage='epilog';kMedDaj();
+ /* zły epilog tylko za brak leczenia kluczowego albo decyzję, która mu przeczy. Pominięte wspomagające (pom) i zbędne,
+    ale nierozstrzygające (maly) kosztują punkty i mają własną scenę ze skutkiem; brak czegokolwiek właściwego to brak leczenia */
+ K.done.dobry=K.done.ok&&need.length>miss.length&&!miss.some(x=>!x.pom)&&!bad.some(x=>!x.maly)&&!late&&!K.trwale&&(K.stan||0)<2;K.done.epi=K.done.dobry?P.epilog.dobry:P.epilog.zly;K.done.stage='epilog';kMedDaj();
  if(K.done.ok){save.kd=save.kd||{};save.kd[K.cid]=Math.max(save.kd[K.cid]||0,K.done.pts);persist()}
  if(op&&P.operacja){if(P.operacja.sala&&CASES[P.operacja.sala]){render();kToOR(P.operacja);return}kOperation(P.operacja,0);return}kKoniec()}
 /* operacja: na razie opowiedziana krok po kroku; procedurę do wykonania rękami dodaje etap 16 */
@@ -3207,8 +3212,8 @@ const EPFX={snieg:(c,f)=>{for(let i=0;i<34;i++){const x=(i*47+Math.sin((f+i*9)/2
 function kKto(w){const Q=K.P,R=REZ[w];if(w==='kruk')return{n:'Doc. Kruk',v:['kruk'],img:'kruk_zbliz',z:[1918,6,92,92]};if(w==='tekst')return{n:'',v:null};if(R)return{n:R.n,v:[w==='zielinski'?'rezM':'rezF'],spr:R.spr};
  const O=Q.osoby[w];if(O)return{n:O.n,v:kGlos(w,O),img:ok('port_'+K.cid+'_'+w)?'port_'+K.cid+'_'+w:null};return{n:Q.pacjent.n,v:[/a$/i.test(Q.pacjent.n.split(' ')[0])?'patientF':'patient'],img:ok('port_'+K.cid+'_pac')?'port_'+K.cid+'_pac':null}}
 function kEpilog(){const d=K.done,k=d.dead?'smierc':d.dobry?'dobry':'zly',S0=(K.P.sceny||{})[k];if(!S0)return;let i=0,ch=0,f=0;
- /* dobry epilog poprzedzają sceny pominiętych zaleceń wspomagających (leczenie[].brak = {img, fx, d}) */
- const kl=S=>S.d.map(x=>({S,x})),Q=[...(k==='dobry'&&d.tr?d.tr.miss.filter(x=>x.brak).flatMap(x=>kl(x.brak)):[]),...kl(S0)];
+ /* dobry epilog poprzedzają sceny pominiętych zaleceń (leczenie[].brak) i zbędnych leków (leczenie[].skutek) = {img, fx, d} */
+ const kl=S=>S.d.map(x=>({S,x})),Q=[...(k==='dobry'&&d.tr?[...d.tr.miss.map(x=>x.brak),...d.tr.bad.map(x=>x.skutek)].filter(Boolean).flatMap(kl):[]),...kl(S0)];
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"${k==='dobry'?'':' style="background:#585878;color:#f2f2e4"'}><span>EPILOG</span><span>${K.P.tytul}</span></div><div class="pb"><canvas id="epCv" class="scena" width="320" height="200" role="img" aria-label="Scena epilogu"></canvas>
   <div class="epd"><canvas id="epP" width="384" height="384" aria-hidden="true"></canvas><p id="epT" aria-live="polite"></p></div><div class="row"><button class="btn" id="epS">Pomiń</button><button class="btn pri" id="epN">Dalej</button></div></div>`;openM();
  const c=scCv($('epCv'),320,200,3.2),q=$('epP').getContext('2d');q.imageSmoothingEnabled=false;
@@ -3242,7 +3247,7 @@ function kInit(){const el=$('kruk');
 /* ======================= OKNA ======================= */
 /* okno, którego nie da się zamknąć kliknięciem obok ani Esc (nagły objaw) */
 let modalLock=false;
-function openM(){paused=true;$('modal').hidden=false}
+function openM(){paused=true;$('modal').hidden=false;const z=$('mbox').querySelector('.pb');if(z&&!modalLock&&!z.querySelector('.kbcz'))z.insertAdjacentHTML('afterbegin',kBedCz())}
 function closeM(){$('modal').hidden=true;paused=false}
 function warn(t,go,lab){$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl" style="background:var(--ye)"><span>UWAGA</span></div><div class="pb"><div class="mentor"><canvas id="wspr"></canvas><div><b>dr Halina Zaręba</b><p>${t}</p></div></div><div class="row"><button class="btn pri" id="wBack">Zmienię decyzję</button><button class="btn" id="wGo">${lab}</button></div></div>`;openM();drawMentor($('wspr'));$('wBack').focus();
  $('wBack').onclick=()=>{closeM();render()};$('wGo').onclick=()=>{closeM();go();render()}}
