@@ -212,7 +212,7 @@ Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zo
 7. Testy: `review/test/bad.py <katalog> [m|k|sm|sk]` (zrzuty wszystkich badań) i `review/test/dow.py` (dowody w każdym przypadku).
 
 8. Leżanka, źrenice, dno oka, punkcja, probówki, USG, palec–nos, karty, kartka, spirometr i zbliżenia Kruka (`close_*`, w `HDART`): `tools/grafiki_bad3.py` (surowe w `art/raw/hd2/`). `wr` rysuje całą grafikę w prostokącie układu okienka. Źrenice: `bad_oko` nie ma źrenicy, wielkość i odblask rysuje kod w `popupPupils`. Leżanka `bad_lez_<postać>`: klatki 0–6 kark, 8–14 Brudziński, 16–21 Kernig.
-9. Porażenie twarzy w nowym przypadku: domalowane są tylko obustronne obwodowe (`sm`) i ośrodkowe po prawej (`sk`); inne składa się z połówek i widać szew na ustach.
+9. Porażenia twarzy (`bad_twarz_por`) są domalowane dla wszystkich czterech postaci: obwodowe i ośrodkowe po lewej, po prawej ich odbicie; obustronne obwodowe ma tylko `sm`. Klatki 0–3 składa `grafiki_bad.py`, resztę dokłada `grafiki_bad3.py`, więc po pierwszym uruchom też drugi. Przedmioty (igła, manometr, termometr, ołówek, zasłonka, lupa) to osobne grafiki, a poziom płynu i rtęci rysuje kod.
 
 ## Czwarta faza: wiedza (od 2026-12-24)
 
