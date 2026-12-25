@@ -207,6 +207,11 @@ Pacjent to `bad_fncialo` (tułów bez bliższej ręki: m, k, sm, sk) i `bad_fnre
 ### Rozmowy (od 2026-12-25)
 Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zostaje na ekranie (`kPyt`), pytania pogłębiające pojawiają się pod zadanym, więc odnośniki powrotne do `s` w danych nie są pokazywane.
 
+### Leczenie wspomagające i licznik przy łóżku (od 2026-12-25)
+1. Zły epilog daje tylko brak leczenia **kluczowego** (`ok: 1`). Zalecenie, którego pominięcie nie tłumaczy złego epilogu, ma `pom: true` i własną scenę `brak: {img, fx, d}` (skutek i naprawa przez zespół), graną przed dobrym epilogiem. Punkty przepadają tak samo. Pilnuje tego `check_data.py`.
+2. `kBedCz` pokazuje pozostały czas i koszt ostatniego badania, także w okienku badania. Czas przy łóżku zabieraj tylko przez `kBedMin(minuty)` albo `bAdv`. Kontekst `BCTX` znika po wyjściu od łóżka i na wizycie.
+3. Podgląd: `review/test/epi_pom.py`, `czas.py`; tryby `pom` i `klucz` w `t2.js`.
+
 ### Cofanie (od 2026-12-25)
 1. Klasyczne przypadki: `snapshot(nazwa)` woła się **przed** zmianą stanu (zlecenie, decyzja, zalecenie na OIOM-ie, błąd); `undo` wraca o krok, najwyżej 5 kroków. Limit z `DIFF.undos`: Nauka bez limitu, Rezydent 3, Specjalista 0.
 2. Gabinet Kruka: rozpoznanie cofa się bez kosztu do chwili zatwierdzenia leczenia (`kBackBoard`), ostatnie zlecenie cofa `kUndo` (czas, stan, dowody), dopóki nic innego nie zajęło czasu.

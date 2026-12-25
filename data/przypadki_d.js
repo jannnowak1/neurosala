@@ -418,6 +418,28 @@ window.PRZYPADKI_D = {
     "id": "neuro",
     "t": "Natychmiastowa konsultacja neurochirurgiczna, nie w poniedziałek",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Ten sam dzień, przed operacją. Sala gotowa, chory gotowy, chirurga nie ma."
+      ],
+      [
+       "zielinski",
+       "Nikt do mnie nie zadzwonił. Zobaczyłem nazwisko na planie sali."
+      ],
+      [
+       "kruk",
+       "Operacja bez chirurga. Oszczędnie."
+      ],
+      [
+       "zielinski",
+       "Już się myję. Zdążymy."
+      ]
+     ]
+    },
     "wyj": "Chorego kieruje się do neurochirurga od razu."
    },
    {
@@ -1028,6 +1050,24 @@ window.PRZYPADKI_D = {
     "id": "jedz",
     "t": "Nawodnienie i pomoc w jedzeniu do czasu zabiegu",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "er_old_f",
+     "d": [
+      [
+       "tekst",
+       "Dzień przed zabiegiem. Pani Alicja jest blada i kręci jej się w głowie."
+      ],
+      [
+       "nowicka",
+       "Od czterech dni prawie nie je i nie pije, a w zleceniach nie ma o tym ani słowa."
+      ],
+      [
+       "kruk",
+       "Zajęliśmy się nerwem i zapomnieliśmy, że reszta pacjentki też tu leży. Kroplówka, teraz."
+      ]
+     ]
+    },
     "wyj": "Od czterech dni prawie nie je i nie pije."
    },
    {
@@ -1894,12 +1934,48 @@ window.PRZYPADKI_D = {
     "id": "rodzina",
     "t": "Zbadać i leczyć męża i córkę",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Ten sam wieczór. Henryk i Ola czekają na korytarzu."
+      ],
+      [
+       "corka",
+       "Mnie też boli głowa. Tylko nikt nie pytał."
+      ],
+      [
+       "kruk",
+       "Oddychaliście tym samym powietrzem. Oboje na badanie i pod tlen. Trzeba było to zlecić od razu."
+      ]
+     ]
+    },
     "wyj": "Truli się tym samym powietrzem."
    },
    {
     "id": "hbo",
     "t": "Konsultacja w sprawie tlenoterapii hiperbarycznej (była splątana)",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_noc",
+     "d": [
+      [
+       "tekst",
+       "Późny wieczór. Nowicka przegląda zlecenia."
+      ],
+      [
+       "nowicka",
+       "Pani Teresa była splątana. Nikt nie zapytał ośrodka hiperbarycznego."
+      ],
+      [
+       "kruk",
+       "Zapytać to jeszcze nie znaczy wysłać. Ale zapytać trzeba. Proszę dzwonić."
+      ]
+     ]
+    },
     "wyj": "Zaburzenia świadomości to jedno ze wskazań do rozważenia komory hiperbarycznej."
    },
    {
@@ -4207,6 +4283,28 @@ window.PRZYPADKI_D = {
     "id": "horm",
     "t": "Ocenić i uzupełniać niedobory hormonów, kontrola przysadki po 3 i 6 miesiącach",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Dzień wypisu."
+      ],
+      [
+       "zona",
+       "A jakieś tabletki? Kontrola? Tu nic nie jest napisane."
+      ],
+      [
+       "kruk",
+       "Proszę jeszcze nie wychodzić. Guz siedział w przysadce, a my zapomnieliśmy sprawdzić, czym ona teraz rządzi."
+      ],
+      [
+       "nowicka",
+       "Dopisuję badania hormonów i termin kontroli."
+      ]
+     ]
+    },
     "wyj": "Niedoczynność przysadki może rozwinąć się nagle i utrzymywać po operacji."
    },
    {
@@ -6228,6 +6326,28 @@ window.PRZYPADKI_D = {
     "id": "sanepid",
     "t": "Zgłoszenie do sanepidu i wycofanie pozostałych słoików",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "scene_cellar",
+     "d": [
+      [
+       "tekst",
+       "Następny ranek. Piwnica teściowej."
+      ],
+      [
+       "tesciowa",
+       "Reszta słoików? Stoi. Sąsiadka miała dziś wziąć dwa."
+      ],
+      [
+       "kruk",
+       "Nikt tego nie zgłosił? Proszę dzwonić do sąsiadki, a ja dzwonię do sanepidu."
+      ],
+      [
+       "tekst",
+       "Słoiki wracają nieotwarte."
+      ]
+     ]
+    },
     "wyj": "Z tej samej partii jedzą inni ludzie."
    },
    {
@@ -7395,6 +7515,32 @@ window.PRZYPADKI_D = {
     "id": "acyklo",
     "t": "Acyklowir do czasu wykluczenia opryszczkowego zapalenia mózgu",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "er_young_f",
+     "d": [
+      [
+       "tekst",
+       "Pierwszy wieczór leczenia."
+      ],
+      [
+       "nowicka",
+       "Opryszczki jeszcze nie wykluczyliśmy, a acyklowiru nikt nie zlecił."
+      ],
+      [
+       "kruk",
+       "A gdyby to była ona?"
+      ],
+      [
+       "nowicka",
+       "To właśnie tracilibyśmy czas. Podaję, do wyniku."
+      ],
+      [
+       "tekst",
+       "Wynik jest ujemny. Lek można odstawić."
+      ]
+     ]
+    },
     "wyj": "Dopóki nie ma ujemnego wyniku, leczy się tak, jakby to była opryszczka."
    },
    {
@@ -8260,12 +8406,48 @@ window.PRZYPADKI_D = {
     "id": "dieta",
     "t": "Dieta uboga w miedź i sprawdzenie wody pitnej",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "scene_kitchen",
+     "d": [
+      [
+       "tekst",
+       "Kilka dni po wypisie. Telefon z kuchni państwa Dudków."
+      ],
+      [
+       "matka",
+       "Zrobiłam mu wątróbkę. Na wzmocnienie."
+      ],
+      [
+       "kruk",
+       "Wątróbka to miedź na talerzu. Powinna była to pani usłyszeć od nas przed wypisem. Doktor Nowicka zaraz podyktuje całą listę."
+      ]
+     ]
+    },
     "wyj": "Bez wątróbki, orzechów nerkowca, skorupiaków, grzybów i kakao. Bez suplementów z miedzią."
    },
    {
     "id": "rodzina",
     "t": "Zbadać młodszą siostrę, rodziców i kuzynów",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Dzień wypisu. Młodsza siostra czeka na krześle i czyta."
+      ],
+      [
+       "matka",
+       "Hania? Hania jest zdrowa. Nic jej nie dolega."
+      ],
+      [
+       "kruk",
+       "O jej bracie też tak pani mówiła. Nikt nie zapisał jej na badania. Zapisuję teraz."
+      ]
+     ]
+    },
     "wyj": "Wczesne leczenie działa najlepiej. Siostra może chorować i nie mieć żadnych objawów."
    },
    {
@@ -9040,6 +9222,28 @@ window.PRZYPADKI_D = {
     "id": "szyjazakaz",
     "t": "Żadnych manipulacji szyi, kontrola naczyń",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_szy",
+     "d": [
+      [
+       "tekst",
+       "Tydzień po wypisie. Salon jeszcze zamknięty."
+      ],
+      [
+       "maz",
+       "Kupiłem jej karnet na masaż. Na szyję, taki porządny."
+      ],
+      [
+       "kruk",
+       "W wypisie powinno stać dużymi literami: szyi nie ruszać. Nie stoi. To nasz błąd, nie pański."
+      ],
+      [
+       "pacjentka",
+       "To niech pan dopisze. Adam czyta tylko duże litery."
+      ]
+     ]
+    },
     "wyj": "Zapisz to w wypisie dużymi literami."
    },
    {
@@ -10587,12 +10791,60 @@ window.PRZYPADKI_D = {
     "id": "oko",
     "t": "Ochrona rogówek: krople i zaklejanie oczu na noc",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "er_bor",
+     "d": [
+      [
+       "tekst",
+       "Trzecia noc leczenia. Pan Stanisław śpi z półotwartymi oczami."
+      ],
+      [
+       "pacjent",
+       "Piecze. Jakby mi kto piasku nasypał."
+      ],
+      [
+       "nowicka",
+       "Rogówki wysychają. W zleceniach nie ma ani kropli, ani zaklejania na noc."
+      ],
+      [
+       "kruk",
+       "Uśmiech może wracać tygodniami. Rogówka tyle nie poczeka. Krople, opatrunek i okulista, teraz."
+      ],
+      [
+       "tekst",
+       "Oczy goją się pierwsze, przed uśmiechem."
+      ]
+     ]
+    },
     "wyj": "Oczy, które się nie domykają, wysychają i owrzodzieją szybciej, niż wróci uśmiech."
    },
    {
     "id": "nlpz",
     "t": "Lek przeciwbólowy z grupy NLPZ i monitor EKG",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "er_bor",
+     "d": [
+      [
+       "tekst",
+       "Pierwsza noc z antybiotykiem."
+      ],
+      [
+       "pacjent",
+       "Lek pewnie dobry. Tylko noc taka sama jak poprzednie."
+      ],
+      [
+       "kruk",
+       "Leczymy przyczynę i zapomnieliśmy, że boli dzisiaj."
+      ],
+      [
+       "nowicka",
+       "Dopisuję lek przeciwbólowy i monitor EKG."
+      ]
+     ]
+    },
     "wyj": "Ból ustąpi po leczeniu przyczyny, ale nie tej samej nocy."
    },
    {
@@ -11337,6 +11589,32 @@ window.PRZYPADKI_D = {
     "id": "acyk",
     "t": "Acyklowir dożylnie do czasu wykluczenia opryszczki",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "er_kzm",
+     "d": [
+      [
+       "tekst",
+       "Pierwszy wieczór na oddziale."
+      ],
+      [
+       "nowicka",
+       "Opryszczki nie wykluczyliśmy, a acyklowiru nie ma w zleceniach."
+      ],
+      [
+       "kruk",
+       "Postawiliśmy wszystko na kleszcza. To był jej mózg, nie nasza stawka."
+      ],
+      [
+       "nowicka",
+       "Podaję do czasu wyniku."
+      ],
+      [
+       "tekst",
+       "Wynik w kierunku opryszczki jest ujemny. Lek odstawiono."
+      ]
+     ]
+    },
     "wyj": "Opryszczkowe zapalenie mózgu zabija szybko, a acyklowir ma mało działań niepożądanych. Nie czeka się na wynik, a po jego wykluczeniu lek się odstawia."
    },
    {
@@ -11349,6 +11627,32 @@ window.PRZYPADKI_D = {
     "id": "zgloszenie",
     "t": "Zgłosić zachorowanie i zbadać innych, którzy jedli ser",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_kzm",
+     "d": [
+      [
+       "tekst",
+       "Tydzień później. Podwórko pani Jadwigi."
+      ],
+      [
+       "sasiadka",
+       "Ser? Idzie jak woda. Wczoraj sprzedałam cztery."
+      ],
+      [
+       "kruk",
+       "Nikt pani nie powiedział? To my zapomnieliśmy zgłosić. Proszę nie sprzedawać ani jednego więcej."
+      ],
+      [
+       "sasiadka",
+       "A wnuk? Gorączkował przecież."
+      ],
+      [
+       "kruk",
+       "Wnuka chcę zobaczyć dzisiaj."
+      ]
+     ]
+    },
     "wyj": "Jedno gospodarstwo to nie jeden chory. Wnuk pani Jadwigi też gorączkował."
    },
    {
@@ -12122,6 +12426,28 @@ window.PRZYPADKI_D = {
     "id": "napady",
     "t": "Lek przeciwpadaczkowy, bo był napad",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "er_zyl",
+     "d": [
+      [
+       "tekst",
+       "Druga noc. Krótki napad, potem cisza."
+      ],
+      [
+       "trener",
+       "Znowu ją trzęsło. Mierzyłem czas, bo co innego mogłem."
+      ],
+      [
+       "nowicka",
+       "Jeden napad już miała, a leku przeciwpadaczkowego nikt nie zlecił."
+      ],
+      [
+       "kruk",
+       "Musiała nam przypomnieć sama. Proszę podać."
+      ]
+     ]
+    },
     "wyj": "Napady ma dwie do czterech osób na dziesięć z tą chorobą."
    },
    {
@@ -12878,12 +13204,56 @@ window.PRZYPADKI_D = {
     "id": "nadzor",
     "t": "Nadzór w pierwszej dobie: możliwa reakcja Jarischa-Herxheimera",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "er_kil",
+     "d": [
+      [
+       "tekst",
+       "Kilka godzin po pierwszej dawce."
+      ],
+      [
+       "pacjent",
+       "Zimno. Kto otworzył kulisy?"
+      ],
+      [
+       "zielinski",
+       "Dreszcze i gorączka. Uczulenie? Odstawiamy?"
+      ],
+      [
+       "kruk",
+       "Nie. To reakcja na ginące bakterie. Nie odstawiamy, tylko pilnujemy. Trzeba było pilnować od początku."
+      ]
+     ]
+    },
     "wyj": "Gorączka i dreszcze po pierwszej dawce to nie uczulenie. Przy porażeniu postępującym zdarzają się wtedy napady i udary."
    },
    {
     "id": "kontrola",
     "t": "Kontrolne badania i badanie żony",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Dzień wypisu."
+      ],
+      [
+       "zona",
+       "A ja? Mnie nikt o nic nie zapytał."
+      ],
+      [
+       "kruk",
+       "Przeoczyliśmy to. Powinna się pani zbadać. I wyznaczymy mężowi kontrole."
+      ],
+      [
+       "zona",
+       "Proszę mówić wprost. Trzydzieści lat żyję z dyrygentem."
+      ]
+     ]
+    },
     "wyj": "Skuteczność leczenia sprawdza się w kolejnych miesiącach. Partnerka powinna wiedzieć i się zbadać."
    },
    {
@@ -13685,6 +14055,28 @@ window.PRZYPADKI_D = {
     "id": "tramwaj",
     "t": "Odstawić leki przeciwpadaczkowe pod kontrolą i nie prowadzić tramwaju do wyleczenia",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_ins",
+     "d": [
+      [
+       "tekst",
+       "Kilka dni przed operacją. Pętla, świt."
+      ],
+      [
+       "dyspozytor",
+       "Grafik jest, tramwaj jest. Lekarz niczego nie zabronił."
+      ],
+      [
+       "kruk",
+       "Zabrania teraz. Do operacji żadnego tramwaju. Powinienem był to napisać, a nie tylko pomyśleć."
+      ],
+      [
+       "pacjentka",
+       "Panie Henryku, proszę mnie zdjąć z grafiku."
+      ]
+     ]
+    },
     "wyj": "Padaczki nie ma. Ale do operacji jedno spóźnione śniadanie to tramwaj bez motorniczej."
    },
    {
@@ -14440,6 +14832,24 @@ window.PRZYPADKI_D = {
     "id": "zrodlo",
     "t": "Zawiadomić program: zbadać pozostałych wolontariuszy i kucharza",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_noc",
+     "d": [
+      [
+       "tekst",
+       "Tydzień później. Telefon do koordynatora programu."
+      ],
+      [
+       "koordynator",
+       "Kucharz? Gotuje, jak zawsze. A czemu pan pyta?"
+      ],
+      [
+       "kruk",
+       "Bo trzy osoby z jednej kuchni to nie przypadek. Powinniśmy byli zadzwonić od razu. Proszę zbadać wszystkich, kucharza też."
+      ]
+     ]
+    },
     "wyj": "Jaja pochodzą od człowieka z tasiemcem, nie z talerza z mięsem. Tu są już trzy osoby."
    },
    {
@@ -15143,6 +15553,28 @@ window.PRZYPADKI_D = {
     "id": "hemat",
     "t": "Z hematologiem ograniczyć leki tłumiące odporność",
     "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "er_oph",
+     "d": [
+      [
+       "tekst",
+       "Tydzień po operacji."
+      ],
+      [
+       "nowicka",
+       "Leki tłumiące odporność idą bez zmian. Nikt nie rozmawiał z hematologiem."
+      ],
+      [
+       "kruk",
+       "Wyprosiliśmy lokatora i zostawiliśmy otwarte drzwi."
+      ],
+      [
+       "nowicka",
+       "Dzwonię. Steroidu nie odstawiamy nagle, resztę ustalimy razem."
+      ]
+     ]
+    },
     "wyj": "Osłabiona odporność mogła otworzyć larwie drogę do mózgu. Steroidu nie wolno jednak odstawić nagle."
    },
    {
