@@ -393,23 +393,23 @@
    "file": "char_nurse.png",
    "atlas": "char_nurse.json",
    "size": [
-    48,
-    64
+    64,
+    96
    ],
-   "frames": 2,
-   "fps": 2,
-   "source": "pixellab create_image_pro seed 6013 (kandydat 2) + animate_image seed 7013"
+   "frames": 8,
+   "fps": 4,
+   "source": "pixellab create_image_pro seed 13302 (styl: char_kruk) + animate_image seed 13312: tools/grafiki_tm.py"
   },
   "char_anesthetist": {
    "file": "char_anesthetist.png",
    "atlas": "char_anesthetist.json",
    "size": [
-    48,
-    64
+    64,
+    96
    ],
-   "frames": 2,
-   "fps": 2,
-   "source": "pixellab create_image_pro seed 6014 (kandydat 2) + animate_image seed 7014"
+   "frames": 8,
+   "fps": 4,
+   "source": "pixellab create_image_pro seed 13301 (styl: char_kruk) + animate_image seed 13311: tools/grafiki_tm.py"
   },
   "or_skin_bare": {
    "file": "or_skin_bare.png",
@@ -2923,6 +2923,15 @@
    ],
    "seed": 2604,
    "source": "retrodiffusion rd_pro (etap 26): tools/grafiki_op4.py"
+  },
+  "scene_team": {
+   "file": "scene_team.png",
+   "frames": 1,
+   "size": [
+    160,
+    96
+   ],
+   "source": "retrodiffusion rd_pro__default 160x96 (wariant 1): tools/grafiki_tm.py"
   }
  }
 }
