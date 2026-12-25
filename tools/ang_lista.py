@@ -6,7 +6,7 @@ TL = R / 'review/tl'; TL.mkdir(parents=True, exist_ok=True)
 PL = 'żźćńółęąśŻŹĆĄŚĘŁÓŃ'
 TAG = re.compile(r'^[^<>]*"[^<>]*>|<[^<>]*>|<[^<>]*$')
 POLA = set('t n rola src intro kruk domysl wyj sub tytul m naj zle dobrze dalej spr t0 op pul smierc dobry zly gdzie co pilne nazwa skrot przebieg ciekawostka rob b plyn cisnienie'.split())
-ODRZUC = re.compile(r'\.(zrodla|obraz|id|img|hit|do|daje|za|pr|zle_pr|obj|wym|zanim|h|kto|dz|mylona_z|grupa|fx|sala|start|flag|fig|who|zg|typ|wzor|mod|zrodlo|skutek|mon|url|wymaga|choroby|afazja|tarcza|poziom)(\.|$)|\.op\.\d+\.do|lok\.(gdzie|co|pilne)|GDZIE')
+ODRZUC = re.compile(r'\.(zrodla|obraz|id|img|hit|do|daje|za|pr|zle_pr|obj|wym|zanim|h|kto|dz|mylona_z|grupa|fx|sala|start|flag|fig|who|zg|typ|wzor|mod|zrodlo|mon|url|wymaga|choroby|afazja|tarcza|poziom)(\.|$)|\.op\.\d+\.do|lok\.(gdzie|co|pilne)|GDZIE|nagly\.skutek$')
 
 
 def js(skr, *a):
