@@ -320,7 +320,7 @@ function snap(ctx,w,h){let im;try{im=ctx.getImageData(0,0,w,h)}catch(e){return}c
 const IMG={};let artLeft=0;
 const ARTN=['scene_team','kl_przekroj','kl_krwiak','kl_kosc','kl_opona','kl_skrzep','shu_mozg','shu_cialo','shu_brzuch','shu_zastawka','spi_rtg','spi_plecy','spi_luk','spi_tlo','spi_worek','spi_dysk','tss_nos','tss_zatoka','tss_siodlo','tss_guz','tss_plytka','mvd_kosc','mvd_kat','mvd_plytka','mvd_teflon','lar_kosc','lar_kora','lar_ognisko','lar_szalka','lar_opona','ico_naczyniowe','ico_guz','ico_zapalenie','ico_toksyna','ico_autoimmun','ico_ucisk','ico_plyn','ico_natychmiast','ico_dzis','ico_planowo','map_body','scene_title','port_ces_pacjent','port_ces_brat','port_ces_zona','port_tn_pacjentka','port_tn_corka','port_tn_dentysta','port_co_maz','port_co_corka','port_co_sasiad','port_mg_pacjent','port_mg_zona','port_mg_kierownik','port_nph_corka','port_nph_zona','port_nph_siostra','port_pit_pacjent','port_pit_zona','port_pit_kierowniczka','port_tc_pacjentka','port_tc_corka','port_tc_weterynarz','port_tc_neurolog','scene_er','scene_hall','scene_or','scene_icu','scene_lecture','scene_lightbox','or_skin','or_skin_hair','or_tex_bone','or_tex_muscle','or_dura','or_flap','or_burrhole','or_burrhole_blood','or_plate','or_raney','or_staple','or_tack','or_clots',
  'anim_pupil_left','anim_pupil_right','anim_penlight','anim_arm_drop','anim_hammer','anim_babinski','anim_plantar_normal','anim_mma_bleed','char_mentor','char_professor','char_nurse','char_anesthetist','char_radiologist','char_vascular','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath',
- 'close_eyes_pair','face_front_exam','anim_face_commands','body_sensory_map','eye_slitlamp','fundus_normal','fundus_papilledema','fundus_atrophy','fn_patient','gait_floor_top','back_lp','anim_gait_normal','anim_gait_ataxic','anim_gait_shuffle','romberg_stand','anim_neck_flex','anim_brudzinski','anim_kernig','anim_biceps','anim_ankle','anim_clonus','anim_drink','anim_choke','exam_spiro','exam_usg','exam_paper','exam_cards','lab_csf','icon_finger','icon_pencil','icon_usprobe','icon_ice','scene_kitchen','scene_garage','scene_garden','scene_emg','scene_mri','scene_eeg','scene_office','scene_coffee','close_kruk','exam_chest','or_mvd','or_tss','close_hands','close_nails','close_shoes','scan_ct_thymoma','scan_mr_pituitary','scan_mr_brain','scan_ax_normal','scan_ax_hydro','scan_ax_asym','scan_mr_tc','scan_mr_tn','scan_mr_lumbar',
+ 'close_eyes_pair','face_front_exam','anim_face_commands','body_sensory_map','eye_slitlamp','fundus_normal','fundus_papilledema','fundus_atrophy','scene_fn','fn_body','fn_arm','fn_examiner','gait_floor_top','back_lp','anim_gait_normal','anim_gait_ataxic','anim_gait_shuffle','romberg_stand','anim_neck_flex','anim_brudzinski','anim_kernig','anim_biceps','anim_ankle','anim_clonus','anim_drink','anim_choke','exam_spiro','exam_usg','exam_paper','exam_cards','lab_csf','icon_finger','icon_pencil','icon_usprobe','icon_ice','scene_kitchen','scene_garage','scene_garden','scene_emg','scene_mri','scene_eeg','scene_office','scene_coffee','close_kruk','exam_chest','or_mvd','or_tss','close_hands','close_nails','close_shoes','scan_ct_thymoma','scan_mr_pituitary','scan_mr_brain','scan_ax_normal','scan_ax_hydro','scan_ax_asym','scan_mr_tc','scan_mr_tn','scan_mr_lumbar',
  /* etap 18 */ 'scan_usg_jajnik','scene_cellar','scene_dorm','scene_kitchen_co','close_jar','port_bot_pacjent','port_bot_zona','port_bot_tesciowa','port_bot_realizator','port_nmdar_pacjentka','port_nmdar_matka','port_nmdar_kinga','port_nmdar_psychiatra','port_co_pac','port_nph_pac','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_bot','epi_nmdar','epi_noc','epi_korytarz','epi_puste','epi_okno','epi_oiom','epi_schody','kryzys_oddech','kryzys_telefon','epi_szy','epi_wer','epi_wil','er_young_m','port_szy_masazysta','port_szy_maz','port_szy_pacjentka','port_wer_chirurg','port_wer_pacjent','port_wer_zona','port_wil_majster','port_wil_matka','port_wil_pacjent','scan_mr_wernicke','scan_angio_szyja','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','port_bor_lesniczy','port_bor_pacjent','port_bor_zona','port_cys_koordynator','port_cys_pacjent','port_cys_wspollokatorka','port_ins_dyspozytor','port_ins_maz','port_ins_pacjentka','port_kil_inspicjent','port_kil_pacjent','port_kil_zona','port_kzm_maz','port_kzm_pacjentka','port_kzm_sasiadka','port_oph_herpetolog','port_oph_pacjentka','port_oph_wnuk','port_zyl_matka','port_zyl_pacjentka','port_zyl_trener','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl','scan_tk_zatoka','scan_mrv','scan_mr_zanik','scan_mr_cys','scan_tk_cys','scan_mr_czolo','scan_eus_trzustka'];
 const ICON={graft:'graft',klej:'glue',endo:'endoscope',teflon:'teflon',kleszcz:'rongeur',zastaw:'shunt_valve',tunel:'tunneler',dren:'drain',marker:'marker',skalpel:'scalpel',raney:'raney',haki:'retractor',perf:'perforator',krani:'craniotome',elew:'elevator',ssak:'suction',irr:'irrigation',bip:'bipolar',mono:'monopolar',nici:'suture',plyt:'plates',zszyw:'stapler',glos:'voice',reka:'hand',latarka:'penlight',mlotek:'hammer',steto:'stethoscope',palec:'finger',lod:'ice',igla:'pin_fork',wziernik:'ophthalmoscope',lampa:'slitlamp',punkcja:'lp_needle',rys:'pencil',karty:'cards',spiro:'spirometer',usg:'usprobe',woda:'water'};
 const ok=n=>IMG[n]&&IMG[n].complete&&IMG[n].naturalWidth>0;
@@ -998,20 +998,34 @@ function popupFace(){const f=BED('twarz'),jz=BED('jezyk'),co=coop();let act='',a
  if(!co)bedDone(f.typ==='obwodowe'?'Chory nie spełnia poleceń. W spoczynku kącik ust po jednej stronie opada.':'Chory nie spełnia poleceń. W spoczynku twarz symetryczna.');return null}
 
 /* PALEC na dłoń: próba palec–nos, dysmetria i drżenie zamiarowe */
-function popupFN(sd){const m=BED('mozdzek'),d=(m.pn||{})[sd]||0,co=coop(),Sd=sd==='L'?'Lewa':'Prawa';let tx=120,ty=40,an=-1,tr=[],done=0;
+/* siedzący pacjent z ruchomą bliższą ręką: fn_body (klatka 1 to pacjentka), fn_arm ×4 (ramię, przedramię z dłonią, rękaw), obrót w barku i łokciu.
+   Punkty w pikselach sceny 192×144: B bark, długości ramienia i przedramienia, N nos, K dłoń na kolanie */
+const FNP={B:[50,53],L1:32,L2:34.4,N:[73,37],K:[88,84]},FNC=document.createElement('canvas'),FNO=document.createElement('canvas');
+const fnKob=()=>BCTX&&K&&K.P?/a$/i.test(K.P.pacjent.n.split(' ')[0]):s&&C().pat.sex!=='m';
+function fnPac(c,x,y){const [bx,by]=FNP.B,W=192,H=144;let dx=x-bx,dy=y-by,d=Math.hypot(dx,dy)||1;const m=FNP.L1+FNP.L2-.6;if(d>m){dx*=m/d;dy*=m/d;d=m}
+ const a=Math.atan2(dy,dx)+Math.acos(Math.max(-1,Math.min(1,(d*d+FNP.L1**2-FNP.L2**2)/(2*d*FNP.L1)))),ex=bx+Math.cos(a)*FNP.L1,ey=by+Math.sin(a)*FNP.L1,b=Math.atan2(by+dy-ey,bx+dx-ex);
+ if(ok('fn_body'))c.drawImage(IMG.fn_body,fnKob()?80:0,0,80,136,22,6,80,136);if(!ok('fn_arm'))return;
+ for(const q of[FNC,FNO])if(q.width!==W){q.width=W;q.height=H}const g=FNC.getContext('2d'),o=FNO.getContext('2d');
+ const czesc=(q,i,px,py,r)=>{q.save();q.imageSmoothingEnabled=false;q.translate(px,py);q.rotate(r);q.scale(.25,.25);q.drawImage(IMG.fn_arm,0,i*128,288,128,-58,-58,288,128);q.restore()};
+ g.clearRect(0,0,W,H);czesc(g,0,bx,by,a-Math.atan2(2,32));czesc(g,1,ex,ey,b-Math.atan2(-5,34));
+ /* kontur wokół całej ręki, tak jak na reszcie postaci */
+ o.globalCompositeOperation='source-over';o.clearRect(0,0,W,H);for(const [i,j] of[[1,0],[-1,0],[0,1],[0,-1]])o.drawImage(FNC,i,j);o.globalCompositeOperation='source-in';o.fillStyle='#3b0709';o.fillRect(0,0,W,H);
+ c.drawImage(FNO,0,0);c.drawImage(FNC,0,0);czesc(c,2,bx,by,a-Math.atan2(2,32))}
+function popupFN(sd){const m=BED('mozdzek'),d=(m.pn||{})[sd]||0,co=coop(),Sd=sd==='L'?'Lewa':'Prawa',W=192,le=sd==='L',[bx,by]=FNP.B;let tx=110,ty=48,an=-1,tr=[],done=0,ms=0;
  const txt=d>.3?`${Sd} ręka: ruch niezgrabny, drżenie narasta tuż przed celem, palec mija cel (dysmetria). Objaw móżdżkowy po stronie ${stn(sd)}.`:`${Sd} ręka: ruch płynny, trafia w cel.`;
- animBox('PALEC: PRÓBA PALEC–NOS, '+(sd==='L'?'LEWA':'PRAWA')+' RĘKA','…',co?'Ustaw swój palec (kliknij po prawej stronie), potem poproś: „Proszę dotknąć mojego palca, a potem nosa”.':'Chory nie spełnia poleceń.',[['Dotknij palca i nosa','go']],160,96,'crosshair',(c,dt,st)=>{
-  if(st.down&&an<0&&st.x>90){tx=st.x;ty=Math.max(10,Math.min(86,st.y))}
-  pr(c,BK.bg,0,0,160,96);img(c,'fn_patient');c.save();c.translate(Math.round(tx),0);c.scale(-1,1);img(c,'icon_finger',-21,ty-2);c.restore();
-  const nx=61,ny=11,arm=(x,y)=>{const sx=50,sy=30,dx=x-sx,dy=y-sy,d=Math.min(63,Math.hypot(dx,dy)||1),h=Math.sqrt(Math.max(0,32*32-d*d/4)),mx=sx+dx/2-dy/Math.hypot(dx,dy)*h,my=sy+dy/2+Math.abs(dx/Math.hypot(dx,dy))*h;
-   for(const [w,col] of[[9,BK.ink],[7,BK.sk2],[5,BK.sk]]){for(const [a,b,e,f] of[[sx,sy,mx,my],[mx,my,x-3,y+1]])for(let i=0;i<=24;i++){const q=i/24;pr(c,col,a+(e-a)*q-w/2,b+(f-b)*q-w/2,w,w)}}
-   pell(c,BK.ink,sx,sy,7,8);pell(c,'#acc8ce',sx,sy,6,7);pell(c,'#6a9a82',sx-2,sy+3,3,3);pr(c,BK.ink,x-3,y-2,5,4);pr(c,BK.sk,x-3,y-1,4,2)};
-  if(an>=0){an+=dt*.55;const ph=an%1,leg=Math.floor(an)%2,a=leg?{x:tx,y:ty}:{x:nx,y:ny},b=leg?{x:nx,y:ny}:{x:tx,y:ty},e=ph<.5?2*ph*ph:1-2*(1-ph)**2;
-   let x=a.x+(b.x-a.x)*e,y=a.y+(b.y-a.y)*e;const near=Math.max(0,1-Math.hypot(b.x-x,b.y-y)/40),amp=d*7*near;y+=Math.sin(an*40)*amp;x+=Math.cos(an*33)*amp*.6;
-   if(ph>.75&&d>.3)x+=Math.sign(b.x-a.x)*d*7*Math.sin((ph-.75)/.25*Math.PI);
-   tr.push([x,y]);if(tr.length>300)tr.shift();arm(x,y);for(const p of tr)pr(c,BK.cy,p[0],p[1],1,1);
-   if(an>=4){an=-1;if(!done){done=1;bedDone(txt,'Palec–nos '+sd,d>.3?'dysmetria':'prawidłowo')}}}
-  else for(const p of tr)pr(c,BK.gy,p[0],p[1],1,1)},
+ animBox('PALEC: PRÓBA PALEC–NOS, '+(le?'LEWA':'PRAWA')+' RĘKA','…',co?'Przeciągnij swój palec tam, gdzie chory ma sięgnąć, potem poproś: „Proszę dotknąć mojego palca, a potem nosa”.':'Chory nie spełnia poleceń.',[['Dotknij palca i nosa','go']],W,144,'crosshair',(c,dt,st)=>{
+  /* lewa ręka: ta sama scena w odbiciu, żeby bliżej nas była właściwa strona */
+  if(st.down&&an<0){tx=Math.max(98,Math.min(116,le?W-st.x:st.x));ty=Math.max(26,Math.min(84,st.y));const q=Math.hypot(tx-bx,ty-by),M=FNP.L1+FNP.L2-2;if(q>M){tx=bx+(tx-bx)*M/q;ty=by+(ty-by)*M/q}tr=[]}
+  c.save();if(le){c.translate(W,0);c.scale(-1,1)}img(c,'scene_fn');
+  let [x,y]=FNP.K;const [nx,ny]=FNP.N,[kx,ky]=FNP.K;
+  if(an>=0){an+=dt*.6;const P=[[kx,ky],[tx-1,ty],[nx,ny],[tx-1,ty],[nx,ny],[kx,ky]],i=Math.min(4,Math.floor(an)),ph=Math.min(1,an-i),A=P[i],Z=P[i+1],u=Math.min(1,ph/.86),e=u<.5?2*u*u:1-2*(1-u)**2,cel=i<4;
+   /* między palcem a nosem dłoń idzie lekkim łukiem w dół */
+   x=A[0]+(Z[0]-A[0])*e;y=A[1]+(Z[1]-A[1])*e+(i>0&&cel?Math.sin(e*Math.PI)*5:0);
+   if(cel){const bl=Math.max(0,1-Math.hypot(Z[0]-x,Z[1]-y)/42),amp=d*7*bl;y+=Math.sin(an*37)*amp;x+=Math.cos(an*31)*amp*.5;if(d>.3&&ph>.6)x+=Math.sign(Z[0]-A[0])*d*7*Math.sin((ph-.6)/.4*Math.PI)}
+   if(i>0&&cel){tr.push([x,y]);if(tr.length>400)tr.shift()}
+   if(cel&&ph>.84&&ms!==i+1){ms=i+1;SND.play('tock')}
+   if(an>=5){an=-1;ms=0;[x,y]=FNP.K;if(!done){done=1;bedDone(txt,'Palec–nos '+sd,d>.3?'dysmetria':'prawidłowo')}}}
+  img(c,'fn_examiner',tx-3,ty-1);fnPac(c,x,y);tr.forEach((p,i)=>{if(i%3===0)pr(c,an>=0?BK.cy:BK.gy,p[0],p[1],1,1)});c.restore()},
   ev=>{if(ev==='go'&&co&&an<0){an=0;tr=[];SND.play('rustle')}});
  if(!co)bedDone('Chory nie spełnia poleceń: próby palec–nos nie ocenisz.');return null}
 
@@ -2518,7 +2532,7 @@ function popupCards(){const af=BED('mowa').afazja;if(gcsParts(bG())[1]<4)return 
 /* SPIROMETR: liczenie do 50 i pojemność życiowa. odd {glos 0|1 (głos cichnie), vc 'ok'|'niska'} */
 function popupSpiro(){const o=BED('odd');if(!coop())return noCo('pojemności życiowej');let m='',n=0,t=0;const ds={};
  animBox('ODDECH: LICZENIE DO 50 I SPIROMETR','Najpierw poproś, żeby chory policzył na głos do pięćdziesięciu. Potem niech dmuchnie w spirometr.','Słuchaj, czy głos cichnie i robi się nosowy.',[['Policz do 50','licz'],['Dmuchnij','dm']],160,100,'default',(c,dt)=>{t+=dt;pr(c,BK.bg,0,0,160,100);
-  img(c,m==='dm'?'exam_spiro':'fn_patient',0,4);
+  if(m==='dm')img(c,'exam_spiro',0,4);else{c.save();c.beginPath();c.rect(0,0,160,100);c.clip();img(c,'scene_fn',-20,0);c.translate(-24,-8);fnPac(c,...FNP.K);c.restore()}
   if(m==='licz'){n=Math.min(50,n+dt*8);const k=o.glos?Math.max(.12,1-Math.max(0,n-18)/34):1,v=n<50?k:0;pr(c,BK.ink,84,8,70,40);pr(c,BK.wh,85,9,68,38);pr(c,BK.wh,80,18,6,3);c.font='28px VT323';c.fillStyle=k>.7?BK.ink:k>.4?BK.gy:BK.gy2;c.fillText(String(Math.floor(n)),105,38);
    pr(c,BK.ink,84,54,70,34);for(let i=0;i<34;i++){const h=Math.round(Math.abs(Math.sin(i*1.7+t*19)*Math.sin(i*.4+t*3))*13*v);pr(c,k>.5?BK.gr:BK.ye,86+i*2,71-h,1,2*h+1)}
    if(n>=50&&!ds.l){ds.l=1;bedDone(o.glos?'Doliczył do 50, ale pod koniec głos cichnie i robi się nosowy: męczliwość mięśni gardła. Kontroluj oddech i połykanie.':'Liczy do 50 równym, wyraźnym głosem.','Liczenie do 50',o.glos?'głos cichnie i robi się nosowy':'prawidłowe')}}

@@ -2932,6 +2932,42 @@
     96
    ],
    "source": "retrodiffusion rd_pro__default 160x96 (wariant 1): tools/grafiki_tm.py"
+  },
+  "scene_fn": {
+   "file": "scene_fn.png",
+   "frames": 1,
+   "size": [
+    192,
+    144
+   ],
+   "source": "retrodiffusion rd_pro__default 240x144: tools/grafiki_fn.py"
+  },
+  "fn_body": {
+   "file": "fn_body.png",
+   "frames": 1,
+   "size": [
+    160,
+    136
+   ],
+   "source": "pixellab create_image_pro seed 14001 + edit_image 14011, 14012: tools/grafiki_fn.py"
+  },
+  "fn_arm": {
+   "file": "fn_arm.png",
+   "frames": 1,
+   "size": [
+    288,
+    384
+   ],
+   "source": "wycięta z tego samego obrazu, Scale2x: tools/grafiki_fn.py"
+  },
+  "fn_examiner": {
+   "file": "fn_examiner.png",
+   "frames": 1,
+   "size": [
+    107,
+    31
+   ],
+   "source": "pixellab create_image_pro seed 14021 (wariant 2): tools/grafiki_fn.py"
   }
  }
 }
