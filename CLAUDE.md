@@ -207,7 +207,9 @@ Powitanie (węzeł `start`) pada raz na przypadek. Po odpowiedzi lista pytań zo
 2. Te grafiki mają podwójną gęstość: okienko otwiera się z `sc=2` (ostatni argument `animBox`), a rysuje je `f2`. Układ logiczny i współrzędne kliknięć zostają bez zmian. Tło: `TL` (gęste) albo `TL1` (zwykłe).
 3. Wynik pokazuje się dopiero po wykonaniu badania: `poBad` albo `bedDone`, nigdy w tekście startowym. Napisy na obrazie przez `plk` (plakietka, sama mieści się w kadrze) albo `dymek`.
 4. Porażenia twarzy malowane są w `bad_twarz_por`: obustronne obwodowe (`sm`) i ośrodkowe po prawej (`sk`). Inne połączenia składa kod z połówek, więc do nowego przypadku lepiej domalować klatki.
-5. Testy: `review/test/bad.py <katalog> [m|k|sm|sk]` (zrzuty wszystkich badań) i `review/test/dow.py` (dowody w każdym przypadku).
+5. Zbliżenia (kolano, dwugłowy, skokowy, klonus, podeszwa, ręka, oczy, lampa) mają 256 pikseli szerokości i rysuje je `klat` na całe okienko; składa je `tools/grafiki_bad2.py` (surowe w `art/raw/hd2/`). Kolano: `bad_kolano` to podudzie obrócone o `KAT` stopni, `bad_mlot` to osobna warstwa młoteczka, wysokość wyrzutu liczy kod. Oczy: `bad_oczy` bez tęczówek, `bad_tecz`, szpary powiekowe w `SZP` (wypisuje je skrypt do `szpary.json`; po zmianie grafiki przepisz je do `index.html`).
+6. Najtaniej w PixelLab: cztery klatki kluczowe na jednym arkuszu 512x512 w `edit_image`, potem `animate_image` od pierwszej do ostatniej klatki.
+7. Testy: `review/test/bad.py <katalog> [m|k|sm|sk]` (zrzuty wszystkich badań) i `review/test/dow.py` (dowody w każdym przypadku).
 
 ## Czwarta faza: wiedza (od 2026-12-24)
 
