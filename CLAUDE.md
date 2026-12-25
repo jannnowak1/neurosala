@@ -178,6 +178,11 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 3. Płukanie przewlekłego krwiaka widać w przekroju (`KLW`, `kl_przekroj` + warstwa `kl_krwiak`).
 4. Grafiki: `tools/grafiki_op4.py`. Test: `review/test/klas.py`.
 
+### Sale wykładowe (od 2026-12-25)
+1. Sale mają 320×200 i są pokazywane ×2, tak jak postacie wykładowców (te same piksele). Nie wpisuj ich do `HDART`.
+2. `LECT[kto]`: `at` to położenie postaci (stopy na podłodze obok tablicy), `tab` to wnętrze tablicy, oba w pikselach płótna 640×400. Po podmianie sali popraw oba wpisy.
+3. Rysunek sam dopasowuje się do tablicy (`figBox`). Grafiki: `tools/grafiki_wykl.py`.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
