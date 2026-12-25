@@ -265,7 +265,7 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 .enc article dt{color:var(--ye);margin-top:4px}.enc article dd{margin:0 0 4px 14px}
 .enc article a{color:var(--cy)}
 @media(max-width:660px){.enc{grid-template-columns:minmax(0,1fr)}.enc nav{max-height:180px}}
-.lec canvas{width:100%;display:block;background:#000;image-rendering:pixelated}
+.lec canvas{width:100%;display:block;background:#000;image-rendering:auto}
 .lec .slide{min-height:150px;padding:8px 2px}
 .lec .slide h3{color:var(--ye);font-size:22px}
 .hintbox{background:#000;border:3px solid var(--ye);padding:8px 12px;margin-top:8px}
@@ -320,7 +320,7 @@ function snap(ctx,w,h){let im;try{im=ctx.getImageData(0,0,w,h)}catch(e){return}c
   const q=ART[p];d[i]=q[0];d[i+1]=q[1];d[i+2]=q[2];d[i+3]=255}ctx.putImageData(im,0,0)}
 const IMG={};let artLeft=0;
 const ARTN=['scene_team','kl_przekroj','kl_krwiak','kl_kosc','kl_opona','kl_skrzep','shu_mozg','shu_cialo','shu_brzuch','shu_zastawka','spi_rtg','spi_plecy','spi_luk','spi_tlo','spi_worek','spi_dysk','tss_nos','tss_zatoka','tss_siodlo','tss_guz','tss_plytka','mvd_kosc','mvd_kat','mvd_plytka','mvd_teflon','lar_kosc','lar_kora','lar_ognisko','lar_szalka','lar_opona','ico_naczyniowe','ico_guz','ico_zapalenie','ico_toksyna','ico_autoimmun','ico_ucisk','ico_plyn','ico_natychmiast','ico_dzis','ico_planowo','map_body','scene_title','port_ces_pacjent','port_ces_brat','port_ces_zona','port_tn_pacjentka','port_tn_corka','port_tn_dentysta','port_co_maz','port_co_corka','port_co_sasiad','port_mg_pacjent','port_mg_zona','port_mg_kierownik','port_nph_corka','port_nph_zona','port_nph_siostra','port_pit_pacjent','port_pit_zona','port_pit_kierowniczka','port_tc_pacjentka','port_tc_corka','port_tc_weterynarz','port_tc_neurolog','scene_er','scene_hall','scene_or','scene_icu','scene_lecture','scene_lightbox','or_skin','or_skin_hair','or_tex_bone','or_tex_muscle','or_dura','or_flap','or_burrhole','or_burrhole_blood','or_plate','or_raney','or_staple','or_tack','or_clots',
- 'anim_mma_bleed','char_mentor','char_professor','char_nurse','char_anesthetist','char_radiologist','char_vascular','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath',
+ 'anim_mma_bleed','char_mentor','lek_prof','char_nurse','char_anesthetist','lek_rad','lek_vas','scene_lec_rad','scene_lec_sim','er_young_f','er_old_f','er_old_m','er_mid_f','er_mid_m','char_kruk','char_nowicka','char_zielinski','char_lis','scene_home_bath',
  'face_front_exam','anim_face_commands','body_sensory_map','gait_floor_top','anim_gait_normal','anim_gait_ataxic','anim_gait_shuffle','romberg_stand','anim_drink','anim_choke','exam_spiro','icon_finger','icon_pencil','icon_usprobe','icon_ice','scene_kitchen','scene_garage','scene_garden','scene_emg','scene_mri','scene_eeg','scene_office','scene_coffee','kruk_kawa','kruk_zbliz','exam_chest','or_mvd','or_tss','close_hands','close_nails','close_shoes','scan_ct_thymoma','scan_mr_pituitary','scan_mr_brain','scan_ax_normal','scan_ax_hydro','scan_ax_asym','scan_mr_tc','scan_mr_tn','scan_mr_lumbar',
  /* etap 18 */ 'scan_usg_jajnik','scene_cellar','scene_dorm','scene_kitchen_co','close_jar','port_bot_pacjent','port_bot_zona','port_bot_tesciowa','port_bot_realizator','port_nmdar_pacjentka','port_nmdar_matka','port_nmdar_kinga','port_nmdar_psychiatra','port_co_pac','port_nph_pac','epi_ces','epi_tn','epi_co','epi_mg','epi_nph','epi_pit','epi_tc','epi_bot','epi_nmdar','epi_noc','epi_korytarz','epi_puste','epi_okno','epi_oiom','epi_schody','kryzys_oddech','kryzys_telefon','epi_szy','epi_wer','epi_wil','er_young_m','port_szy_masazysta','port_szy_maz','port_szy_pacjentka','port_wer_chirurg','port_wer_pacjent','port_wer_zona','port_wil_majster','port_wil_matka','port_wil_pacjent','scan_mr_wernicke','scan_angio_szyja','epi_bor','epi_cys','epi_ins','epi_kil','epi_kzm','epi_oph','epi_zyl','er_bor','er_cys','er_ins','er_kil','er_kzm','er_oph','er_zyl','port_bor_lesniczy','port_bor_pacjent','port_bor_zona','port_cys_koordynator','port_cys_pacjent','port_cys_wspollokatorka','port_ins_dyspozytor','port_ins_maz','port_ins_pacjentka','port_kil_inspicjent','port_kil_pacjent','port_kil_zona','port_kzm_maz','port_kzm_pacjentka','port_kzm_sasiadka','port_oph_herpetolog','port_oph_pacjentka','port_oph_wnuk','port_zyl_matka','port_zyl_pacjentka','port_zyl_trener','scene_bor','scene_cys','scene_ins','scene_kil','scene_kzm','scene_oph','scene_zyl','scan_tk_zatoka','scan_mrv','scan_mr_zanik','scan_mr_cys','scan_tk_cys','scan_mr_czolo','scan_eus_trzustka',
  /* badania przy łóżku */ 'bad_twarz_m','bad_twarz_k','bad_twarz_sm','bad_twarz_sk','bad_twarz_por','bad_chod_m','bad_chod_k','bad_chod_sm','bad_chod_sk','bad_chod_szur','bad_chod_pol','bad_romb_m','bad_romb_k','bad_romb_sm','bad_romb_sk','bad_pije_m','bad_spiro_m','bad_cialo_m','bad_pije_sm','bad_spiro_sm','bad_cialo_sm','bad_klatka_m','bad_pije_k','bad_spiro_k','bad_cialo_k','bad_pije_sk','bad_spiro_sk','bad_cialo_sk','bad_klatka_k','bad_tlo','bad_tlo1','bad_podl','bad_steto','bad_wacik',
@@ -707,27 +707,30 @@ function drawFig(c,k,x,y,w,h,fg='#e8f0d8'){c.save();c.translate(x,y);c.strokeSty
  if(k==='g_metab'){O(44,48,38,40);col(Y);c.globalAlpha=.3;O(44,48,36,38,1);c.globalAlpha=1;T('cały mózg',16,52,Y);T('1. cukier',96,20,Y);T('2. sód',96,40);T('3. gazometria',96,60);T('4. tiamina',96,80);T('kto jeszcze choruje?',30,108,R)}
  if(k==='g_nasl'){O(36,40,26,30);O(27,34,4,4,1);O(46,34,4,4,1);c.beginPath();c.arc(36,46,12,.4,2.7);c.stroke();c.setLineDash([3,3]);O(64,46,26,30);c.setLineDash([]);['godziny: majaczenie','sekundy: ucho','gorączka: opony?','obraz OK ≠ zdrowy'].forEach((t,i)=>T(t,98,20+i*22,i===3?R:i%2?fg:Y))}
  c.restore()}
-/* sala wykładowa: scena 320x200 w skali 2, rysunek kredą na tablicy, profesor przy lewej krawędzi tablicy */
+/* sala wykładowa: scena 512x320, układ logiczny 640x400, rysunek kredą na tablicy, profesor przy lewej krawędzi tablicy */
 let hallFig=null,hallF=0;
+/* kolejność klatek: mówienie, pierwszy gest (też mówi), powrót, mówienie, drugi gest, powrót */
+const CG=(a,b)=>Array.from({length:Math.abs(b-a)+1},(_,i)=>a+(b>a?i:-i)),TK=[...CG(0,8),...CG(1,8)],
+ RUCH=[...TK,...CG(9,17),...CG(16,13),...CG(14,17),17,17,...CG(17,9),...TK,...CG(18,26),...CG(25,22),...CG(23,26),26,26,...CG(26,18)],RUCH2=[...TK,...CG(9,17),...CG(18,26),...CG(19,26),...CG(17,9)];
 /* trzech wykładowców: stary profesor z lampą, neuroradiolożka przy ekranie, młody neurochirurg naczyniowy w pracowni */
 const LECT={
- prof:{n:'prof. Wiesław Krajewski',r:'neurochirurg, stara szkoła',bg:'scene_lecture',im:'char_professor',at:[110,176],tab:[246,54,334,168],talk:7,gest:[7,16],fg:'#e8f0d8'},
- rad:{n:'dr Marta Sowińska',r:'neuroradiolożka',bg:'scene_lec_rad',im:'char_radiologist',at:[412,192],tab:[58,34,330,230],talk:9,gest:[9,18],fg:'#d8f0ff'},
- vas:{n:'dr Kacper Brzeziński',r:'neurochirurg naczyniowy',bg:'scene_lec_sim',im:'char_vascular',at:[88,190],tab:[232,30,278,210],talk:9,gest:[9,18],fg:'#c8ffd8'}};
+ prof:{n:'prof. Wiesław Krajewski',r:'neurochirurg, stara szkoła',bg:'scene_lecture',im:'lek_prof',st:60,at:[110,176],tab:[246,54,334,168],ruch:RUCH,fg:'#e8f0d8'},
+ rad:{n:'dr Marta Sowińska',r:'neuroradiolożka',bg:'scene_lec_rad',im:'lek_rad',st:72,at:[412,192],tab:[58,34,330,230],ruch:RUCH,fg:'#d8f0ff'},
+ vas:{n:'dr Kacper Brzeziński',r:'neurochirurg naczyniowy',bg:'scene_lec_sim',im:'lek_vas',st:59,at:[88,190],tab:[232,30,278,210],ruch:RUCH2,fg:'#c8ffd8'}};
 const lectOf=fig=>LECT[(LEC.find(l=>l.fig===fig&&l.id===hallLec)||LEC.find(l=>l.id===hallLec)||{}).who||'prof'];
 let hallLec='';
 /* rzeczywisty obrys rysunku: skalujemy go tak, żeby cały zmieścił się na tablicy */
 const figB={};
 function figBox(k){if(String(k).startsWith('op_')){const g=opSiatka(k);return{x:0,y:0,w:g.w,h:g.h}}if(figB[k])return figB[k];let r={x:0,y:4,w:196,h:112};try{const cv=document.createElement('canvas');cv.width=320;cv.height=200;const c=cv.getContext('2d',{willReadFrequently:true});drawFig(c,k,50,40,190,90);const d=c.getImageData(0,0,320,200).data;let a=320,b=200,e=0,f=0;for(let y=0;y<200;y++)for(let x=0;x<320;x++)if(d[(y*320+x)*4+3]>40){a=Math.min(a,x);e=Math.max(e,x);b=Math.min(b,y);f=Math.max(f,y)}if(e>a)r={x:a-50,y:b-40,w:e-a+1,h:f-b+1}}catch(_){}
  if(!document.fonts||document.fonts.status==='loaded')figB[k]=r;return r}
-function drawHall(cv,fig){if(!cv)return;hallFig=fig;const c=cv.getContext('2d');if(cv.width!==640){cv.width=640;cv.height=400}c.imageSmoothingEnabled=false;const P=lectOf(fig);
+function drawHall(cv,fig){if(!cv)return;hallFig=fig;const c=cv.getContext('2d');if(cv.width!==1024){cv.width=1024;cv.height=640}c.setTransform(1.6,0,0,1.6,0,0);c.imageSmoothingEnabled=false;const P=lectOf(fig);
  c.fillStyle='#3b2a1f';c.fillRect(0,0,640,400);if(ok(P.bg))c.drawImage(IMG[P.bg],0,0,640,400);
  const [x,y,w,h]=P.tab,B=figBox(fig),z=Math.min(w/B.w,h/B.h,1.8);c.save();c.beginPath();c.rect(x,y,w,h);c.clip();c.translate(x+(w-B.w*z)/2-B.x*z,y+(h-B.h*z)/2-B.y*z);c.scale(z,z);drawFig(c,fig,0,0,190,90,P.fg);c.restore();
- /* co ~8 s gest (wskazanie, czaszka, palec w górę), poza tym mówienie */
- const cyc=hallF%48,g=P.gest,gl=g[1]-g[0],i=cyc<gl?g[0]+cyc:(hallF%P.talk);
- /* cień pod stopami: postać stoi na podłodze (piksele x2, jak w tle) */
- c.fillStyle='rgba(8,8,24,.42)';[[24,2],[29,3],[31,3],[27,2],[19,1]].forEach(([r],k)=>c.fillRect(P.at[0]+72-r*2+(k*4),P.at[1]+168+k*2,r*4,2));
- frame(c,P.im,64,96,i,P.at[0],P.at[1],128,192)}
+ const i=P.ruch[hallF%P.ruch.length];
+ /* cień pod stopami: postać stoi na podłodze  */
+ c.fillStyle='rgba(8,8,24,.42)';[[24,2],[29,3],[31,3],[27,2],[19,1]].forEach(([r],k)=>c.fillRect(P.at[0]+P.st-r*2+k*2,P.at[1]+168+k*2,r*4,2));
+ /* klatka 128x160, piksel tła i postaci to 2 piksele płótna 1024x640 */
+ if(ok(P.im)){c.setTransform(2,0,0,2,0,0);c.drawImage(IMG[P.im],i%8*128,Math.floor(i/8)*160,128,160,Math.round(P.at[0]*.8-13),Math.round(P.at[1]*.8-4),128,160)}}
 
 /* ======================= TOMOGRAFIA ======================= */
 /* TK głowy rysowane kodem; sc = {type:'edh'|'edh_s'|'sdh'|'csdh'|'sah'|'tumor'|'none', side:'P'|'L', frac} */

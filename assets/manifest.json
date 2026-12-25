@@ -62,10 +62,10 @@
    "file": "scene_lecture.png",
    "frames": 1,
    "size": [
-    320,
-    200
+    512,
+    320
    ],
-   "source": "retrodiffusion rd_pro__default 320x200: tools/grafiki_wykl.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_wykl.py"
   },
   "scene_lightbox": {
    "file": "scene_lightbox.png",
@@ -2014,19 +2014,19 @@
    "file": "scene_lec_rad.png",
    "frames": 1,
    "size": [
-    320,
-    200
+    512,
+    320
    ],
-   "source": "retrodiffusion rd_pro__default 320x200: tools/grafiki_wykl.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_wykl.py"
   },
   "scene_lec_sim": {
    "file": "scene_lec_sim.png",
    "frames": 1,
    "size": [
-    320,
-    200
+    512,
+    320
    ],
-   "source": "retrodiffusion rd_pro__default 320x200: tools/grafiki_wykl.py"
+   "source": "pixellab edit_image/animate_image: tools/grafiki_wykl.py"
   },
   "epi_szy": {
    "file": "epi_szy.png",
@@ -3632,6 +3632,30 @@
     384
    ],
    "source": "pixellab edit_image/animate_image: tools/grafiki_bad3.py"
+  },
+  "lek_prof": {
+   "file": "lek_prof.png",
+   "size": [
+    1024,
+    640
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_wykl.py"
+  },
+  "lek_rad": {
+   "file": "lek_rad.png",
+   "size": [
+    1024,
+    640
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_wykl.py"
+  },
+  "lek_vas": {
+   "file": "lek_vas.png",
+   "size": [
+    1024,
+    640
+   ],
+   "source": "pixellab edit_image/animate_image: tools/grafiki_wykl.py"
   }
  }
 }
