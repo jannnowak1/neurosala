@@ -166,6 +166,12 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 2. Kolejność kroków według stron Mayfield Brain & Spine (źródła w `pit_op` i `tn_op`).
 3. Grafiki: `tools/grafiki_op2.py`. Różowa śluzówka i guz mają zawężoną paletę (`wezsza`), bo zwykła paletyzacja dawała fiolet i pomarańcz w cieniach.
 
+### Etap 25: zastawka i kręgosłup (od 2026-12-25)
+1. Tryby `shunt` (`nph_op`) i `spine` (`ces_op`) też działają na `SEQ`; stary kod usunięty. Rysuje je `drawOp3`. Silnik kraniotomii obsługuje już tylko krwiaki, otwory i drenaż komorowy.
+2. Nowe pola kroku: `kol` z `kd` (dopuszczalne zejście z toru) i `km` (komunikat błędu), `U` (punkt i kierunek dla `unies`), `out` i `R` (dla `wyjmij`), `at` (dla `razy`).
+3. Worek oponowy to osobna warstwa (`spi_worek` na `spi_tlo`), którą `opWorek` przesuwa razem z korzeniami. Komory na przekroju powiększa `tools/grafiki_op3.py` (`komory`).
+4. Źródła: MedlinePlus (zastawka), Mayfield i RJAH (krążek). Nacięcia żółtego więzadła i końcowej kontroli elewatorem te źródła nie opisują.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
