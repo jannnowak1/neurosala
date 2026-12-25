@@ -2182,7 +2182,9 @@ function larTick(dt){const L=s.or.lar;if(!L||L.st!==11)return;
 const LPT={};
 function larPat(c,col,a){const lv=Math.max(0,Math.min(16,Math.round(a*16))),k=col+lv;if(!LPT[k]){const p=document.createElement('canvas');p.width=p.height=4;const g=p.getContext('2d');g.fillStyle=col;[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5].forEach((b,i)=>{if(b<lv)g.fillRect(i&3,i>>2,1,1)});LPT[k]=p}return c.createPattern(LPT[k],'repeat')}
 const LIC={};function licImg(k){if(!ICON[k])return null;const im=LIC[k]||(LIC[k]=Object.assign(new Image(),{src:'assets/icon_'+ICON[k]+'.png'}));return im.complete&&im.naturalWidth?im:null}
-function larIcon(c,k,x,y){const im=licImg(k);if(im)c.drawImage(im,Math.round(x)-3,Math.round(y)-3)}
+/* czubek narzędzia na ikonie 32x32: [x, y, odbicie w poziomie, odbicie w pionie]; czubek ma wypaść dokładnie pod wskaźnikiem */
+const LTIP={marker:[2,28],skalpel:[29,2,1,1],raney:[16,27],haki:[25,26,1],perf:[2,28],krani:[6,26],elew:[5,27],ssak:[29,28,1],irr:[3,28],bip:[28,27,1],mono:[3,28],nici:[28,3,1],plyt:[15,14],dren:[5,4],zastaw:[15,16],tunel:[29,27,1],endo:[5,6],teflon:[15,18],kleszcz:[4,5],graft:[8,8],klej:[3,4],zszyw:[26,25,1]};
+function larIcon(c,k,x,y){const im=licImg(k);if(!im)return;const [a,b,h,v]=LTIP[k]||[3,3];c.save();c.translate(Math.round(x),Math.round(y));c.scale(h?-1:1,v?-1:1);c.drawImage(im,-a,-b);c.restore()}
 /* robak: łamana z gęstych punktów, trzy przejścia (cień i kontur, ciało z pierścieniami, połysk) */
 function larWorm(c,P,sh){const D=[];for(let i=0;i<P.length-1;i++){const a=P[i],b=P[i+1],n=Math.max(1,Math.ceil(dist(a,b)));for(let j=0;j<n;j++)D.push([Math.round(a.x+(b.x-a.x)*j/n),Math.round(a.y+(b.y-a.y)*j/n)])}
  if(!D.length)return;const N=D.length,w=i=>i<5||i>N-6?1:2;
@@ -3160,7 +3162,7 @@ const EPFX={snieg:(c,f)=>{for(let i=0;i<34;i++){const x=(i*47+Math.sin((f+i*9)/2
  kurz:(c,f)=>{for(let i=0;i<22;i++){const x=(i*61+f*.12*(1+i%2))%320,y=(i*37+Math.sin((f+i*20)/30)*6+200)%150;if((f+i*7)%60<40)pr(c,'#f4cc8c',x,y,1,1)}},
  lampa:(c,f)=>{c.globalAlpha=.05+.03*Math.sin(f/9)+(f%97<3?.06:0);pr(c,'#ffd800',0,0,320,200);c.globalAlpha=1},
  noc:(c,f)=>{for(let i=0;i<14;i++)if((f+i*23)%90<60)pr(c,'#c7d4da',(i*71)%320,(i*13)%40,1,1)},cisza:()=>{}};
-function kKto(w){const Q=K.P,R=REZ[w];if(w==='kruk')return{n:'Doc. Kruk',v:['kruk'],img:'close_kruk',z:[70,8,72,72]};if(w==='tekst')return{n:'',v:null};if(R)return{n:R.n,v:[w==='zielinski'?'rezM':'rezF'],spr:R.spr};
+function kKto(w){const Q=K.P,R=REZ[w];if(w==='kruk')return{n:'Doc. Kruk',v:['kruk'],img:'kruk_zbliz',z:[1918,6,92,92]};if(w==='tekst')return{n:'',v:null};if(R)return{n:R.n,v:[w==='zielinski'?'rezM':'rezF'],spr:R.spr};
  const O=Q.osoby[w];if(O)return{n:O.n,v:kGlos(w,O),img:ok('port_'+K.cid+'_'+w)?'port_'+K.cid+'_'+w:null};return{n:Q.pacjent.n,v:[/a$/i.test(Q.pacjent.n.split(' ')[0])?'patientF':'patient'],img:ok('port_'+K.cid+'_pac')?'port_'+K.cid+'_pac':null}}
 function kEpilog(){const d=K.done,k=d.dead?'smierc':d.dobry?'dobry':'zly',S=(K.P.sceny||{})[k];if(!S)return;let i=0,ch=0,f=0;
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"${k==='dobry'?'':' style="background:#585878;color:#f2f2e4"'}><span>EPILOG</span><span>${K.P.tytul}</span></div><div class="pb"><canvas id="epCv" width="320" height="200" style="width:100%;image-rendering:pixelated" role="img" aria-label="Scena epilogu"></canvas>
