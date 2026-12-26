@@ -5,6 +5,8 @@ from PIL import Image
 
 R = pathlib.Path(__file__).resolve().parent.parent
 RAW, A = R / 'art/raw/lar', R / 'assets'
+from zageszcz import gesty
+RAW = gesty(RAW)  # grube obrazy dostają krawędzie w pełnej gęstości
 WYBOR = {'lar_kosc': ('kosc_1', 2301), 'lar_kora': ('kora_1', 2302), 'lar_ognisko': ('ogn_1', 2303),
          'lar_szalka': ('szalka_0', 2304), 'lar_opona': ('opona_0', 2305)}
 

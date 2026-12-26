@@ -2139,7 +2139,7 @@ const POSN={evd:'Position: on the back, head left',shunt:'Position: on the back,
    w niej żywa, czerwona larwa 80 × 1 mm; otwarto oponę i korę dookoła, innych larw nie było. Obrazy 512×332. */
 const LAE=(x,y,rx,ry,a,b,n)=>Array.from({length:n},(_,i)=>{const t=(a+(b-a)*i/(n-1))*Math.PI/180;return{x:x+rx*Math.cos(t),y:y+ry*Math.sin(t)}});
 const LAT={x:264,y:80},LAP=LAE(264,80,58,43,155,385,43),LAB={x:258,y:165,rx:66,ry:52},LAK=LAE(258,165,66,52,-90,270,41),LAD=LAE(258,165,44,33,150,390,22),
- LAC={x:270,y:150},LAV=[{x:262,y:186},{x:304,y:166},{x:236,y:134}],LAO={x:257,y:166,rx:62,ry:47},LAR_=LAE(257,166,94,82,-90,270,41),LAS_={x:255,y:163},
+ LAC={x:264,y:150},LAV=[{x:266,y:187},{x:287,y:137},{x:231,y:138}],LAO={x:257,y:166,rx:62,ry:47},LAR_=LAE(257,166,94,82,-90,270,41),LAS_={x:255,y:163},
  LAN=[3,8,13,18].map(i=>LAD[i]),LAF=[5,18,31].map(i=>LAK[i]);
 const LAS=[
  ['marker','skora','Take the MARKER and move the cursor over the head while watching NAVIGATION (bottom left corner). When the crosshair hits the lesion on the MRI, click.'],
@@ -2307,7 +2307,7 @@ const SEQ={lar:LAS,
 /* ---------- zastawka i kręgosłup (etap 25) ----------
    zastawka: MedlinePlus “Ventriculoperitoneal shunting” (27.10.2025); kręgosłup: Mayfield “Lumbar discectomy” (01.2021), rozdarcie worka: RJAH “Lumbar discectomy” (05.2024); dostęp 25.12.2026 */
 const LINP=(a,n)=>Array.from({length:n},(_,i)=>{const u=i/(n-1)*(a.length-1),j=Math.min(a.length-2,Math.floor(u)),f=u-j;return{x:a[j][0]+(a[j+1][0]-a[j][0])*f,y:a[j][1]+(a[j+1][1]-a[j][1])*f}}),
- KOT={x:301,y:102},KOP=LINP([[301,67],[304,102],[301,138]],17),HOL={x:262,y:150},MOP=LINP([[194,20],[214,178]],12),ZAV={x:80,y:112},
+ KOT={x:301,y:102},KOP=LINP([[301,67],[304,102],[301,138]],17),HOL={x:262,y:150},MOP=LINP([[195,30],[221,178]],12),ZAV={x:80,y:112},
  TUP=LINP([[82,120],[92,142],[108,160],[132,172],[158,170],[184,160],[212,154],[244,158],[276,166],[308,176],[338,188],[364,200]],18),BRO={x:255,y:166},BRS=[[225,146],[287,150],[256,200]].map(([x,y])=>({x,y})),
  RTD=[[238,71,'L1/L2'],[228,121,'L2/L3'],[226,173,'L3/L4'],[233,226,'L4/L5'],[245,281,'L5/S1']],PLT={x:256,y:216},PLP=LINP([[256,188],[257,216],[256,244]],13),LUE=LAE(255,176,78,84,-90,270,41),LUW=LINP([[255,122],[255,232]],10),
  KRF=[[318,128],[331,156],[313,180],[328,204]],KRS=LINP([[318,108],[322,160],[314,214]],9);
@@ -2481,8 +2481,8 @@ function drawOp3(c,{L,o,st,v,S,now,q,pic,spc}){const skin=(P,T)=>{if(o.closed||S
  if(v==='skora'){pic(o.prep?'or_skin':'or_skin_hair');skin(KOP,KOT);if(MODE()==='evd'&&o.drain){if(S.r==='klik'&&!S.end)larCut(c,KOP,1,'#661014',3);opRura(c,larSpl([DRE,{x:208,y:70},{x:147,y:54},{x:70,y:13},{x:48,y:-10}]));if(o.szew){ln2(c,'#000',DRE.x-6,DRE.y-4,DRE.x+4,DRE.y+6,3);ln2(c,'#40a0ff',DRE.x-6,DRE.y-4,DRE.x+4,DRE.y+6,1)}else larRing(c,DRE,now,8)}larTxt(c,'RIGHT side',410,18,'#40e0ff')}
  else if(v==='plecy'){pic('spi_plecy');skin(PLP,PLT);if(!o.ret){pr(c,'#000',271,215,34,3);pr(c,'#40e0ff',271,216,34,1);larTxt(c,'L4/L5',310,221,'#40e0ff')}larTxt(c,'↑ HEAD',8,18,'#40e0ff')}
  else if(v==='kosc3'){pic('lar_kosc');if(o.dziura){pell(c,'#8e7a58',HOL.x,HOL.y,17,16);pell(c,'#3b2a1f',HOL.x,HOL.y,15,14);pell(c,'#b0786a',HOL.x+1,HOL.y+2,12,11);pell(c,'#d6a38c',HOL.x-2,HOL.y-1,8,7);pell(c,'#f2d4bc',HOL.x-4,HOL.y-4,3,2)}larRing(c,HOL,now,22);larTxt(c,'front →',440,166,'#40e0ff')}
- else if(v==='mozg'){pic('shu_mozg');ln2(c,'#000',193,14,199,52,13);ln2(c,'#2a1a18',193,14,199,52,10);const P=opTor(c,MOP,L,now);if(P.length)opRura(c,[{x:188,y:-4},...P]);
-  larTxt(c,'lateral ventricle',300,176,'#9cd4e0');larTxt(c,'RIGHT',8,18,'#40e0ff');larTxt(c,'LEFT',472,18,'#40e0ff')}
+ else if(v==='mozg'){pic('shu_mozg');ln2(c,'#000',193,30,198,68,13);ln2(c,'#2a1a18',193,30,198,68,10);const P=opTor(c,MOP,L,now);if(P.length)opRura(c,[{x:188,y:-4},...P]);
+  c.font='16px VT323';const kb='lateral ventricle';pr(c,'#0a1c24',322,150,Math.ceil(c.measureText(kb).width)+8,16);larTxt(c,kb,326,162,'#9cd4e0');larTxt(c,'RIGHT',8,18,'#40e0ff');larTxt(c,'LEFT',472,18,'#40e0ff')}
  else if(v==='cialo'){pic('shu_cialo');if(st>6)opRura(c,larSpl([{x:128,y:78},{x:100,y:80},{x:82,y:94},ZAV]));if(st===7){const P=opTor(c,TUP,L,now);if(P.length>1)opRura(c,P)}else if(st>7)opRura(c,TUP);
   if(st>6){const n=st===8&&now-(L.kl||0)<.2;if(ok('shu_zastawka')){c.save();c.translate(ZAV.x,ZAV.y);c.rotate(1.25);c.drawImage(IMG.shu_zastawka,-22,n?-9:-11,44,n?18:22);c.restore()}}
   if(st===8){if((L.nk||0)!==L.n){L.nk=L.n;L.kl=now}larRing(c,ZAV,now,15);const e=TUP[TUP.length-1];if(L.n)for(let i=0;i<3;i++){const u=(now*1.4+i/3)%1;pell(c,'#1e5a8a',e.x+5,e.y+4+u*34,2,3);pell(c,'#9cd4e0',e.x+5,e.y+3+u*34,1,2)}}else if(st===6)larRing(c,ZAV,now,13);

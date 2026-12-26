@@ -268,6 +268,11 @@ Epilog i przyjęcie: klasa `scena`, płótno w skali 3,2 (dwa razy gęściej ni�
 ### Gęstość pikseli (od 2026-12-26)
 Plik 512×320 może mieć w środku dwa razy grubszy piksel (tak było z `er_met`). Po wygenerowaniu sceny porównaj ją z inną w tej samej skali (`review/test/lozko.py`). Sceny z pacjentem rysują się na płótnie 1024×640 z wygładzaniem (`hdS(n)*2`), więc piksele są równe przy każdej szerokości okna.
 
+### Widoki sali w pełnej gęstości (od 2026-12-26)
+1. `tools/grafiki_e29.py` (surowe w `art/raw/e29/`): nowe `lar_kosc`, `lar_kora`, `lar_ognisko`, `mvd_kosc`, `shu_brzuch`, `shu_mozg`; `mvd_kat` i `spi_worek` to stare kadry zagęszczone kodem. Uruchamiaj go po `grafiki_lar.py` i `grafiki_op2.py`–`op4.py`. Paleta jest dzielona na tkanki, obłożenia, stal i płyn (`pal`), dzięki temu naczynia są czerwone, a nie pomarańczowe.
+2. `tools/zageszcz.py`: obraz z pikselem 2×2 dostaje krawędzie w pełnej gęstości bez zmiany kadru i współrzędnych, za darmo. Używaj go, zanim zapłacisz za nową grafikę tylko z powodu grubego piksela. `grubosc()` mierzy: ok. 0,5 pełna gęstość, powyżej 0,65 gruby piksel.
+3. Opis, który w RD Pro zwykle dawał pełną gęstość: „Surgical atlas view from directly above, full-bleed to all edges: … Highly detailed, fine one-pixel linework, delicate shading, realistic medical illustration, no text”. Kadry symetryczne i głębokie (kąt, worek) i tak wychodziły grube.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady

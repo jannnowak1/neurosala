@@ -4,6 +4,8 @@ from PIL import Image, ImageDraw, ImageFilter
 
 R = pathlib.Path(__file__).resolve().parent.parent
 RAW, A = R / 'art/raw/op4', R / 'assets'
+from zageszcz import gesty
+RAW = gesty(RAW)  # grube obrazy dostają krawędzie w pełnej gęstości
 (RAW / 'pal').mkdir(exist_ok=True)
 BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5]
 

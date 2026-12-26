@@ -5,6 +5,8 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 R = pathlib.Path(__file__).resolve().parent.parent
 RAW, A = R / 'art/raw/op2', R / 'assets'
+from zageszcz import gesty
+RAW = gesty(RAW)  # grube obrazy dostają krawędzie w pełnej gęstości
 WYBOR = {'tss_nos': (['nos_0'], 2401), 'tss_zatoka': (['zatoka_0'], 2403), 'tss_siodlo': (['siodlo_0'], 2404),
          'tss_guz': (['frag_0', 'frag_1', 'frag_2'], 2412), 'tss_plytka': (['plytka_kosc'], 0), 'mvd_kosc': (['kosc_0'], 2405), 'mvd_kat': (['kat_0'], 2402),
          'mvd_plytka': (['plytka'], 2407), 'mvd_teflon': (['teflon'], 2408),

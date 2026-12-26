@@ -2616,8 +2616,8 @@
     512,
     332
    ],
-   "source": "retrodiffusion rd_pro__default (etap 23)",
-   "seed": 2301
+   "source": "retrodiffusion rd_pro__default (etap 29)",
+   "seed": 29001
   },
   "lar_kora": {
    "file": "lar_kora.png",
@@ -2626,8 +2626,8 @@
     512,
     332
    ],
-   "source": "retrodiffusion rd_pro__default (etap 23)",
-   "seed": 2302
+   "source": "retrodiffusion rd_pro__default (etap 29)",
+   "seed": 29002
   },
   "lar_ognisko": {
    "file": "lar_ognisko.png",
@@ -2636,8 +2636,8 @@
     512,
     332
    ],
-   "source": "retrodiffusion rd_pro__default (etap 23)",
-   "seed": 2303
+   "source": "retrodiffusion rd_pro__default (etap 29)",
+   "seed": 29013
   },
   "lar_szalka": {
    "file": "lar_szalka.png",
@@ -2706,8 +2706,8 @@
     512,
     332
    ],
-   "seed": 2405,
-   "source": "retrodiffusion rd_pro__default (etap 24)"
+   "source": "retrodiffusion rd_pro__default (etap 29)",
+   "seed": 29004
   },
   "mvd_kat": {
    "file": "mvd_kat.png",
@@ -2716,8 +2716,8 @@
     512,
     332
    ],
-   "seed": 2402,
-   "source": "retrodiffusion rd_pro__default (etap 24)"
+   "source": "retrodiffusion (etap 24), zagęszczone",
+   "seed": 2402
   },
   "mvd_plytka": {
    "file": "mvd_plytka.png",
@@ -2786,8 +2786,8 @@
     512,
     332
    ],
-   "seed": 2501,
-   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+   "source": "retrodiffusion rd_pro__default (etap 29)",
+   "seed": 29016
   },
   "shu_cialo": {
    "file": "shu_cialo.png",
@@ -2806,8 +2806,8 @@
     512,
     332
    ],
-   "seed": 2506,
-   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+   "source": "retrodiffusion rd_pro__default (etap 29)",
+   "seed": 29007
   },
   "shu_zastawka": {
    "file": "shu_zastawka.png",
@@ -2866,8 +2866,8 @@
     512,
     332
    ],
-   "seed": 2504,
-   "source": "retrodiffusion (etap 25): tools/grafiki_op3.py"
+   "source": "retrodiffusion (etap 25), zagęszczone",
+   "seed": 2504
   },
   "spi_dysk": {
    "file": "spi_dysk.png",
