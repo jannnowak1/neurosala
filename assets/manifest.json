@@ -3338,14 +3338,14 @@
    "file": "bad_kolano.png",
    "size": [
     2048,
-    256
+    768
    ],
    "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"
   },
   "bad_mlot": {
    "file": "bad_mlot.png",
    "size": [
-    1024,
+    1792,
     256
    ],
    "source": "pixellab edit_image/animate_image: tools/grafiki_bad2.py"

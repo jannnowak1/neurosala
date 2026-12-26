@@ -943,24 +943,28 @@ function popupArm(sd,weak,txt=''){let done=0,f=8,mode='rest',hold=0;const fps=we
   else if(mode==='lift'){f-=dt*12;if(f<=0){f=0;mode='hold';hold=.6}}
   else if(mode==='hold'){hold-=dt;if(hold<=0)mode='fall'}
   else if(mode==='fall'){f+=dt*fps;if(f>=8){f=8;mode='rest';SND.play('thud');if(!done){done=1;poBad(txt||(weak?Sd+' ręka opada szybko i bezwładnie: niedowład.':Sd+' ręka opada powoli, chory ją kontroluje.'))}}}
-  klat(c,'bad_reka',256,192,Math.round(f),160,120)},
+  klat(c,'bad_reka',256,192,Math.round(f),160,120,sd==='P')},
   ev=>{if(ev==='down'){mode='drag';SND.play('rustle')}if(ev==='up'&&mode==='drag'){if(f<7){mode='hold';hold=.15}else{f=8;mode='rest'}}if(ev==='btn'&&mode==='rest'){mode='lift';SND.play('rustle')}},1.6);return true}
-/* kolano: bad_kolano to podudzie wychylone o KAT stopni, bad_mlot to osobna warstwa młoteczka (0 zamach ... 3 uderzenie); wyrzut A zgodny z opisem w przypadku */
-const KAT=[-5,0,6,12,19,27,35,43];
-function popupKnee(sd,brisk,txt=''){let t=-1,done=0,hit=0;const Sd=sd==='L'?'Lewy':'Prawy',A=/kolanow\S* zniesion/i.test(txt)?0:/kolanow\S* osłabion/i.test(txt)?7:brisk?43:/kolanow\S* żyw[ye]/i.test(txt)?31:19,T=brisk?2.6:1.5;
+/* kolano: bad_kolano to podudzie wychylone o KAT stopni, bad_mlot to osobna warstwa młoteczka (0 zamach ... 6 uderzenie); wyrzut A zgodny z opisem w przypadku.
+   Strony: kolano, stopa i skokowy są narysowane jako PRAWE, ręka i dwugłowy jako LEWE; druga strona to odbicie (ostatni argument klat). */
+const KAT=[...Array(21)].map((_,i)=>i*2-6);
+function popupKnee(sd,brisk,txt=''){let t=-1,done=0,hit=0;const Sd=sd==='L'?'Lewy':'Prawy',A=/kolanow\S* zniesion/i.test(txt)?0:/kolanow\S* osłabion/i.test(txt)?6:brisk?33:/kolanow\S* żyw[ye]/i.test(txt)?26:16,T=brisk?2.6:1.5;
  animBox('MŁOTECZEK: '+Sd.toUpperCase()+' ODRUCH KOLANOWY','Uderz i patrz, jak wysoko unosi się podudzie.',
-  'Kliknij w obrazek: uderzenie młoteczkiem w więzadło rzepki.','Uderz młoteczkiem',96,96,'pointer',(c,dt)=>{let a=0,m=0;
-  if(t>=0){t+=dt;m=t<.18?Math.min(3,Math.floor(t/.05)):t<.26?3:Math.max(0,3-Math.floor((t-.26)/.05));
+  'Kliknij w obrazek: uderzenie młoteczkiem w więzadło rzepki.','Uderz młoteczkiem',96,96,'pointer',(c,dt)=>{let a=0,m=0,q=0;const odb=sd==='L';
+  if(t>=0){t+=dt;m=t<.18?Math.round(6*(t/.18)**2):t<.23?6:Math.max(0,6-Math.floor((t-.23)/.035));
    if(t>=.16&&!hit){hit=1;SND.play('tock')}const u=t-.24;
-   if(u>0){a=u<.2?A*Math.sin(u/.2*Math.PI/2):A*Math.exp(-(u-.2)*(brisk?1.6:3))*Math.cos((u-.2)*(brisk?5.2:6.5));if(u<dt)SND.play('kick')}
+   if(u>0){a=u<.2?A*Math.sin(u/.2*Math.PI/2):A*Math.exp(-(u-.2)*(brisk?2:3))*Math.cos((u-.2)*(brisk?5.2:6.5));if(a<0)a*=.35;/* łydka opiera się o leżankę */q=A?Math.max(0,1-Math.abs(u-.12)/.2)*(A>20?3:2):0;if(u<dt)SND.play('kick')}
    if(t>=1&&!done){done=1;poBad(txt||(brisk?Sd+' odruch kolanowy wyraźnie żywszy niż po drugiej stronie: wzmożone odruchy po stronie niedowładu.':Sd+' odruch kolanowy prawidłowy.'))}
    if(t>T){t=-1;a=0;m=0}}
-  let k=0;KAT.forEach((v,i)=>{if(Math.abs(v-a)<Math.abs(KAT[k]-a))k=i});klat(c,'bad_kolano',256,256,k,96,96);klat(c,'bad_mlot',256,256,m,96,96)},
+  let k=0;KAT.forEach((v,i)=>{if(Math.abs(v-a)<Math.abs(KAT[k]-a))k=i});c.save();if(odb){c.translate(96,0);c.scale(-1,1)}klat(c,'bad_kolano',256,256,k,96,96);
+  /* skurcz mięśnia czworogłowego: górny zarys uda unosi się o 1-3 piksele */
+  if(q>.5&&ok('bad_kolano'))for(let x=82;x<124;x++){const b=Math.round(q*Math.sin((x-82)/42*Math.PI));if(b)c.drawImage(IMG.bad_kolano,k%8*256+x,Math.floor(k/8)*256+76,1,28,x*.375,(76-b)*.375,.375,28*.375)}
+  klat(c,'bad_mlot',256,256,m,96,96);c.restore()},
   ev=>{if((ev==='down'||ev==='btn')&&t<0){t=0;hit=0}},8/3);return true}
 function popupSole(sd,bab,txt=''){let f=-1,done=0;
  animBox('MŁOTECZEK: ODRUCH PODESZWOWY, STOPA '+(sd==='L'?'LEWA':'PRAWA'),'Patrz na paluch: w górę czy w dół?',
   'Przytrzymaj przycisk i pociągnij trzonkiem młoteczka po bocznym brzegu podeszwy.',[['Pociągnij po podeszwie','btn'],['Ścięgno Achillesa, klonus','ach']],128,96,'crosshair',(c,dt,st)=>{
-  if(f>=0){f=Math.min(6.99,f+dt*8);if(f>=6.9&&!done){done=1;poBad(txt||(bab?'Paluch unosi się do góry, palce rozchodzą się wachlarzowato: objaw Babińskiego dodatni.':'Palce zginają się w dół: odruch podeszwowy prawidłowy.'))}}klat(c,'bad_podesz',256,192,(bab?0:8)+(f<0?0:Math.floor(f)),128,96);
+  if(f>=0){f=Math.min(6.99,f+dt*8);if(f>=6.9&&!done){done=1;poBad(txt||(bab?'Paluch unosi się do góry, palce rozchodzą się wachlarzowato: objaw Babińskiego dodatni.':'Palce zginają się w dół: odruch podeszwowy prawidłowy.'))}}klat(c,'bad_podesz',256,192,(bab?0:8)+(f<0?0:Math.floor(f)),128,96,sd==='L');
   if(st.down){c.fillStyle='#ffd800';c.fillRect(Math.round(st.x)-1,Math.round(st.y)-1,3,3)}},
   (ev,st)=>{if(ev==='ach'){popupReflex('sko',sd);return}if(ev==='down')f=-1;if((ev==='move'&&st.down&&st.path>40&&f<0)||ev==='btn'){f=0;SND.play('scratch')}},2);return true}
 /* ======================= BADANIA PRZY ŁÓŻKU (etap 12) ======================= */
@@ -2590,7 +2594,7 @@ function popupReflex(kind,sd,txt){const o=BED('odr'),br=((o[kind]||{})[sd]),lv=b
   if(m==='klon'){let i=0;if(st.down){hold+=dt;ph+=dt;i=kl?(Math.floor(ph*11)%2?0:1):1;if(kl&&Math.floor(ph*5.5)!==Math.floor((ph-dt)*5.5))SND.play('tock');if(hold>1.4&&!dk){dk=1;bedDone(kl?'Stopa rytmicznie podskakuje, dopóki ją trzymasz: utrzymujący się klonus. Świadczy o uszkodzeniu górnego neuronu ruchowego.':'Stopa zostaje spokojna: bez klonusu.','Klonus '+sd,kl?'utrzymujący się':'brak')}}else hold=0;
    klat(c,'bad_klon',256,256,i,96,96,sd==='L');return}
   let i=0;if(t>=0){t+=dt;const D=lv===2?1.05:.75,u=t-.16,top=sko?(lv===2?4:3):lv===2?5:4,p=sko?2:3;i=t<.07?(sko?0:1):t<.16?p-1:t>=D?0:lv===0?(u<.12?p-1:sko?0:1):u<.05?p:u<D-.32?Math.min(top,p+1+(u>.12?1:0)):u<D-.24?p:sko?0:1;if(t>.16&&!dh){dh=1;if(lv)SND.play('kick');exOut(txt,R,Nm+' '+sd,W)}if(t>D)t=-1}
-  klat(c,n,256,256,i,96,96,sd==='L')},
+  klat(c,n,256,256,i,96,96,sko?sd==='L':sd==='P')},
   ev=>{if(ev==='klon'){m='klon';hold=0;$('anT').textContent='Szybko zegnij stopę ku górze i trzymaj: przytrzymaj przycisk myszy na obrazku.';return}if(ev==='pod'){popupSole(sd,/dodatni/.test(String(((s||{}).chart||{})['Babiński']||''))&&!BCTX);return}
    if(ev==='btn'&&m==='klon'){m='hit';return}if((ev==='down'||ev==='btn')&&m==='hit'&&t<0){t=0;dh=0;SND.play('tock')}},8/3);return true}
 /* OŁÓWEK: spirala i zegar. Parametry (BED rys):

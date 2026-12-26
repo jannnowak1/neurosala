@@ -1,6 +1,6 @@
 """Zbliżenia badań (kolano, dwugłowy, skokowy, podeszwa, ręka, oczy, lampa) w wyższej rozdzielczości: art/raw/hd2/ -> assets/.
 
-bad_kolano   256x256, 8 klatek: podudzie wychylone o KAT stopni, bez młoteczka; bad_mlot 256x256, 4 klatki: młoteczek od zamachu do uderzenia
+bad_kolano   256x256, 21 klatek (co 2 stopnie): podudzie wychylone o KAT stopni, za nim nieruchoma druga noga; to noga PRAWA, lewą gra odbija; bad_mlot 256x256, 7 klatek: młoteczek od zamachu do uderzenia
 bad_dwugl    256x256: 0 spoczynek, 1 zamach, 2 uderzenie bez odpowiedzi, 3-5 przedramię unosi się
 bad_skok     256x256: 0 spoczynek, 1 uderzenie, 2-4 stopa opada; bad_klon 256x256: 0-1
 bad_podesz   256x192: 0-6 Babiński, 8-14 zdrowa; bad_reka 256x192: 0 w górze ... 8 na łóżku
@@ -13,7 +13,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from grafiki_bad import arkusz
 R = pathlib.Path(__file__).resolve().parent.parent
 RAW, A, TMP = R / 'art/raw/hd2', R / 'assets', R / 'art/raw/hd2/out'
-KAT = (-5, 0, 6, 12, 19, 27, 35, 43)
+KAT = tuple(range(-6, 35, 2))
 OUT = {}
 def o(n): return Image.open(RAW / f'{n}.png').convert('RGBA')
 
@@ -56,10 +56,15 @@ def kolano():
     czy = (Y > 46) & (Y < 132) & ~grub(m); tlo[czy & (X > 143) & (X < 211)] = sc; tlo[czy & (X > 215) & (X < 239) & (Y > 56)] = ciem; tlo[grub(grub(ml)) & (X < 213)] = sc; tlo[grub(ml) & (X >= 213) & (X < 239)] = ciem
     z = (X >= 238) & (Y >= 60) & (Y < 122); yy = np.where(Y < 90, Y - 38, Y + 50); tlo[z] = a[np.clip(yy, 0, 255), X][z]
     n = grub(grub(m)); g1 = n & (((X < 140) & (Y > 119)) | (Y > 176)); tlo[g1] = t[g1]; tlo[n & ~g1] = sc
+    # kadr przesunięty o KD px w prawo, żeby uniesiona stopa się zmieściła; brakujące tło to odbity brzeg
+    KD = 18; szer = lambda im: (lambda q: (q.paste(im, (0, 0)), q)[1])(Image.new('RGBA', (256 + KD, 256)))
     P = (139, 108); lin = lambda dy: Y > 118 - (X - 122) * .25 + dy
     gora, dol = warstwa(a, m & (~lin(8) | (X < 121))), warstwa(a, m & lin(-7) & (X >= 121)); kl = []
+    # druga noga: ta sama, w cieniu, lekko z przodu i wyżej; nie rusza się
+    dal = np.array(warstwa(a, m & (X > 112))); dal[..., :3] = (dal[..., :3] * np.array([.84, .76, .76])).astype(np.uint8); druga = Image.new('RGBA', (256, 256)); druga.paste(Image.fromarray(dal), (7, -3))
+    Y, X = np.mgrid[:256, :256 + KD]
     for k in KAT:
-        L = Image.new('RGBA', (256, 256)); L.alpha_composite(obrot(dol, k, P)); L.alpha_composite(gora); x = np.array(L); al = x[..., 3] > 0
+        L = szer(obrot(szer(dol), k, P)); L.alpha_composite(szer(gora)); x = np.array(L); al = x[..., 3] > 0
         wn = al.copy(); wn[1:] &= al[:-1]; wn[:-1] &= al[1:]; wn[:, 1:] &= al[:, :-1]; wn[:, :-1] &= al[:, 1:]
         br = al & ~wn & (x[..., :3].astype(int).sum(2) > 240) & (Y > 84) & (X > 84); x[br] = (0x4a, 0x24, 0x20, 255)
         # ciemne resztki konturu wewnątrz kolana -> skóra
@@ -68,10 +73,10 @@ def kolano():
             for yy, xx in zip(*np.nonzero(zl)):
                 v = x[yy-3:yy+4, xx-3:xx+4].reshape(-1, 4); v = v[(v[:, 3] > 0) & (v[:, :3].astype(int).sum(1) > 400)]
                 if len(v): x[yy, xx] = np.median(v, 0)
-        q = Image.fromarray(tlo); q.alpha_composite(Image.fromarray(x)); kl.append(q)
+        q = szer(Image.fromarray(np.uint8(tlo))); q.paste(Image.fromarray(tlo[:, :256 - 1 - KD:-1]), (256, 0)); q.alpha_composite(szer(druga)); q.alpha_composite(Image.fromarray(x)); kl.append(q.crop((KD, 0, KD + 256, 256)))
     OUT['bad_kolano'] = arkusz(kl)
     H = Image.new('RGBA', (300, 256)); h0 = warstwa(a, ml); H.paste(h0.crop((250, 0, 251, 256)).resize((50, 256), 0), (250, 0)); H.paste(h0.crop((0, 0, 251, 256)), (0, 0))
-    OUT['bad_mlot'] = arkusz([obrot(H, k, (205, 100), dx, dy).crop((0, 0, 256, 256)) for k, dx, dy in ((0, 0, 0), (8, 4, 9), (18, 9, 18), (27, 12, 27))])
+    OUT['bad_mlot'] = arkusz([obrot(H, k, (205, 100), dx, dy).crop((KD, 0, KD + 256, 256)) for k, dx, dy in ((i * 4.5, i * 2, round(i * 4.5)) for i in range(7))])
 
 def zapisz(OUT, skad, bez=('bad_dwugl', 'bad_tecz')):
     """Paletyzacja, zapis do assets/ i manifest; żółtawe światło na skórze wraca do odcieni skóry (poza grafikami z listy bez)."""
