@@ -255,6 +255,9 @@ Epilog i przyjęcie: klasa `scena`, płótno w skali 3,2 (dwa razy gęściej ni�
 
 5. Imiona, nazwiska i miejsca są po angielsku: tabela `lang/en_imiona.txt` (polskie=angielskie), nakładana na gotowy tekst. Każda nowa postać potrzebuje tam wpisu. „Pani Ireno” zamienia się samo na „Mrs Orchard” (`zwroty`). Kruk zostaje Krukiem.
 
+### Epilogi w pełnej gęstości (od 2026-12-26)
+`epi_bot`, `epi_tc`, `epi_co`, `epi_wer`: `tools/grafiki_e28.py` (uruchom po `grafiki_512.py` i `grafiki_e18.py`). Śnieg i gwiazdy w epilogu rysują się tylko na szybach z tabeli `EPOK`: nowa scena z oknem i efektem `snieg` albo `noc` potrzebuje wpisu.
+
 ### Operacje od A do Z i prowadzenie w Nauce (od 2026-12-26)
 1. Wykłady o operacjach: teksty w `data/operacje.js` (`OPERACJE`, `PRZYGOTOWANIE`), lista operacji `OPS`, okno `opWyklad`. Pokaz każdego kroku (`opKlatka`) to prawdziwy rysunek z sali na próbnym stanie gry: `opStan` buduje stan przed krokiem, `opRuch` prowadzi narzędzie. Zmiana liczby lub kolejności kroków w `SEQ`, `LAS` albo w klasycznej operacji = zmiana w `data/operacje.js` i `OPK`.
 2. Wykład o operacji jest **zawsze dostępny i darmowy, na każdym poziomie** (życzenie Jana): z menu, z sali i przed operacją u Kruka. Z poziomem znikają tylko podpowiedzi: karta kroku (`opKrok`), celowniki (`opCel`, `larRing`), otwieranie wykładu na bieżącym kroku. Wyjątek: biopsja z „Lokatora” otwiera się po dojściu do operacji, bo zdradza rozwiązanie.

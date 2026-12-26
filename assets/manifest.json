@@ -1672,8 +1672,9 @@
     320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
-   "notes": "Epilog: rodzina przy stole, czujnik na ścianie"
+   "source": "retrodiffusion rd_pro__default (etap 28)",
+   "notes": "Epilog: rodzina, czujnik na ścianie i Kropka",
+   "seed": 28003
   },
   "epi_mg": {
    "file": "epi_mg.png",
@@ -1712,8 +1713,9 @@
     320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
-   "notes": "Epilog: ogród domu opieki i Burek"
+   "source": "retrodiffusion rd_pro__default (etap 28)",
+   "notes": "Epilog: ogród domu opieki, córka i Burek",
+   "seed": 28002
   },
   "epi_bot": {
    "file": "epi_bot.png",
@@ -1722,8 +1724,9 @@
     320
    ],
    "frames": 1,
-   "source": "retrodiffusion rd_pro__default (etap 20: wyzsza rozdzielczosc)",
-   "notes": "Epilog: powrót do radia"
+   "source": "retrodiffusion rd_pro__default (etap 28)",
+   "notes": "Epilog: powrót do radia, teściowa za szybą",
+   "seed": 28001
   },
   "epi_nmdar": {
    "file": "epi_nmdar.png",
@@ -2044,7 +2047,9 @@
     512,
     320
    ],
-   "source": "retrodiffusion rd_pro__default (etap 22)"
+   "source": "retrodiffusion rd_pro__default (etap 28)",
+   "seed": 28004,
+   "notes": "Epilog: kuchnia restauracji po zamknięciu"
   },
   "epi_wil": {
    "file": "epi_wil.png",

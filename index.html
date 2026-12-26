@@ -3323,10 +3323,16 @@ function kPrzebieg(){if(!K.P||!kRisk())return'';const N=K.P.nagly,L=(K.szk||[]).
  if(K.cr&&N)L.push(`<li class="${K.cr==='ok'?'lok':'lbad'}">Nagły objaw: ${N.n}. ${K.cr==='ok'?'Właściwa reakcja na czas (+10 pkt).':'Bez właściwej reakcji na czas.'}</li>`);
  return L.length||K.stan?`<h4>Bezpieczeństwo chorego</h4><p>Stan na koniec: ${K.stan>=3?'zgon':STN[K.stan||0]}${K.stan&&K.stan<3?` (−${15*K.stan} pkt)`:''}.</p><ul>${L.join('')}</ul>`:''}
 /* epilog: scena-grafika i dialog, kwestia po kwestii. P.sceny.{dobry,zly,smierc} = {img, fx, d:[[kto, tekst]]} */
-const EPFX={snieg:(c,f)=>{for(let i=0;i<34;i++){const x=(i*47+Math.sin((f+i*9)/20)*4+320)%320,y=(i*31+f*(.5+i%3*.25))%200;pr(c,'#f2f2e4',x,y,1+(i%5===0),1+(i%5===0))}},
+/* szyby na grafikach epilogów (piksele 512×320: x0, y0, x1, y1): śnieg i gwiazdy tylko za oknem. Po podmianie grafiki popraw */
+const EPOK={epi_bot:[[0,51,39,98],[54,60,92,98]],epi_co:[[67,51,90,87],[102,54,123,88],[127,58,148,90],[67,92,90,126],[102,94,123,126],[127,96,148,109],[67,130,90,166],[102,130,113,158]],
+ epi_gca:[[36,42,68,77],[82,50,112,83],[121,59,149,87],[36,85,68,126],[82,92,112,128],[120,95,128,128],[36,133,68,172],[82,134,112,171]],epi_noc:[[34,0,81,45],[101,0,144,48],[34,57,81,116],[101,60,144,116],[34,124,81,178],[101,124,144,170]]};
+function epFx(c,S,f){const O=EPOK[S.img],F=EPFX[S.fx]||EPFX.cisza;if(!O||S.fx!=='snieg'&&S.fx!=='noc'){F(c,f);return}
+ c.save();c.beginPath();O.forEach(([a,b,x,y])=>c.rect(a/1.6,b/1.6,(x-a)/1.6,(y-b)/1.6));c.clip();const X=Math.min(...O.map(o=>o[0]))/1.6,Y=Math.min(...O.map(o=>o[1]))/1.6;
+ c.translate(X,Y);F(c,f,Math.max(...O.map(o=>o[2]))/1.6-X,Math.max(...O.map(o=>o[3]))/1.6-Y);c.restore()}
+const EPFX={snieg:(c,f,w=320,h=200)=>{for(let i=0;i<34;i++){const x=(i*47+Math.sin((f+i*9)/20)*4+w)%w,y=(i*31+f*(.5+i%3*.25))%h;pr(c,'#f2f2e4',x,y,1+(i%5===0),1+(i%5===0))}},
  kurz:(c,f)=>{for(let i=0;i<22;i++){const x=(i*61+f*.12*(1+i%2))%320,y=(i*37+Math.sin((f+i*20)/30)*6+200)%150;if((f+i*7)%60<40)pr(c,'#f4cc8c',x,y,1,1)}},
  lampa:(c,f)=>{c.globalAlpha=.05+.03*Math.sin(f/9)+(f%97<3?.06:0);pr(c,'#ffd800',0,0,320,200);c.globalAlpha=1},
- noc:(c,f)=>{for(let i=0;i<14;i++)if((f+i*23)%90<60)pr(c,'#c7d4da',(i*71)%320,(i*13)%40,1,1)},cisza:()=>{}};
+ noc:(c,f,w=320,h=40)=>{for(let i=0;i<14;i++)if((f+i*23)%90<60)pr(c,'#c7d4da',(i*71)%w,(i*13)%h,1,1)},cisza:()=>{}};
 function kKto(w){const Q=K.P,R=REZ[w];if(w==='kruk')return{n:'Doc. Kruk',v:['kruk'],img:'kruk_zbliz',z:[1918,6,92,92]};if(w==='tekst')return{n:'',v:null};if(R)return{n:R.n,v:[w==='zielinski'?'rezM':'rezF'],spr:R.spr};
  const O=Q.osoby[w];if(O)return{n:O.n,v:kGlos(w,O),img:ok('port_'+K.cid+'_'+w)?'port_'+K.cid+'_'+w:null};return{n:Q.pacjent.n,v:[/a$/i.test(Q.pacjent.n.split(' ')[0])?'patientF':'patient'],img:ok('port_'+K.cid+'_pac')?'port_'+K.cid+'_pac':null}}
 function kEpilog(){const d=K.done,k=d.dead?'smierc':d.dobry?'dobry':'zly',S0=(K.P.sceny||{})[k];if(!S0)return;let i=0,ch=0,f=0;
@@ -3338,7 +3344,7 @@ function kEpilog(){const d=K.done,k=d.dead?'smierc':d.dobry?'dobry':'zly',S0=(K.
  const line=()=>{ch=0;const [w,t]=Q[i].x,O=kKto(w);pr(q,'#0f3c3c',0,0,384,384);$('epP').style.visibility=O.img||O.spr?'visible':'hidden';if(O.img&&ok(O.img)){const Z=O.z||[0,0,IMG[O.img].naturalWidth,IMG[O.img].naturalHeight];q.drawImage(IMG[O.img],...Z,0,0,384,384)}else if(O.spr&&ok(O.spr))q.drawImage(IMG[O.spr],40,30,48,48,0,0,384,384);
   $('epT').innerHTML=(O.n?`<b>${O.n}:</b> `:'')+'<span id="epL"></span>';$('epN').textContent=i+1<Q.length?'Dalej':'Koniec';if(O.v)VOICE.say(t,...O.v);else VOICE.stop()};
  const fin=()=>{VOICE.stop();closeM();render()};$('epS').onclick=fin;$('epN').onclick=()=>{const t=Q[i].x[1];if(ch<t.length){ch=t.length;return}if(++i<Q.length)line();else fin()};$('epN').focus();
- const tick=()=>{if($('epCv')!==c.canvas||$('modal').hidden)return;f++;const S=Q[i].S;pr(c,BK.bg,0,0,320,200);bgi(c,S.img);(EPFX[S.fx]||EPFX.cisza)(c,f);if(k!=='dobry'){c.globalAlpha=.18;pr(c,'#14142a',0,0,320,200);c.globalAlpha=1}
+ const tick=()=>{if($('epCv')!==c.canvas||$('modal').hidden)return;f++;const S=Q[i].S;pr(c,BK.bg,0,0,320,200);bgi(c,S.img);epFx(c,S,f);if(k!=='dobry'){c.globalAlpha=.18;pr(c,'#14142a',0,0,320,200);c.globalAlpha=1}
   const e=$('epL'),t=Q[i].x[1];if(e&&e.textContent.length<t.length){ch=Math.min(t.length,ch+2);e.textContent=t.slice(0,ch)}setTimeout(tick,50)};line();tick();SND.play(k==='dobry'?'win':'lose')}
 function kAdmission(){const P=K.P;$('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>PRZYJĘCIE</span><span>${P.pacjent.n}, ${P.pacjent.wiek} ${lat(P.pacjent.wiek)}</span></div><div class="pb">
  <canvas id="adCv" class="scena" width="320" height="200" aria-label="Pacjent w izbie przyjęć"></canvas><p>${P.intro}</p><p class="ksay"><b>Kruk:</b> ${P.kruk}</p>
