@@ -56,7 +56,7 @@ Kwoty RD po odjęciu obecnego salda. Bez podatku.
 
 ## Kolejność
 1. **Partia A: 1, 2, 7, 10** (bez nowych operacji), RD ok. 12 USD.
-2. **Partia B: 3, 4** ze wspólną operacją igłową, RD ok. 9 USD.
+2. **Partia B: 3, 4** ze wspólną operacją igłową, RD ok. 9 USD. **Zrobione 2026-12-26: RD 4,04 USD, głosy PL i EN ok. 14,3 tys. znaków.**
 3. **Partia C: 5, 6, 8, 9** z animacjami PixelLab i odbarczeniem, RD ok. 17 USD, po 20 stycznia.
 
 Po każdej partii: test w przeglądarce, nagrania, podgląd dla Jana i decyzja, czy iść dalej.

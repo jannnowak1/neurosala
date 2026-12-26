@@ -1080,7 +1080,23 @@ window.PRZYPADKI_D = {
     "id": "opio",
     "t": "Większa dawka opioidu",
     "maly": true,
-    "skutek": {"img": "er_old_f", "d": [["tekst", "Drugi dzień."], ["corka", "Mama jest senna i skołowana. A napady ma dalej."], ["kruk", "Opioid uśpił wszystko oprócz bólu. Odstawiamy i czekamy na operację."]]},
+    "skutek": {
+     "img": "er_old_f",
+     "d": [
+      [
+       "tekst",
+       "Drugi dzień."
+      ],
+      [
+       "corka",
+       "Mama jest senna i skołowana. A napady ma dalej."
+      ],
+      [
+       "kruk",
+       "Opioid uśpił wszystko oprócz bólu. Odstawiamy i czekamy na operację."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Zwykłe leki przeciwbólowe i opioidy w tej chorobie nie działają."
    },
@@ -1088,7 +1104,23 @@ window.PRZYPADKI_D = {
     "id": "zab",
     "t": "Usunąć kolejny ząb",
     "maly": true,
-    "skutek": {"img": "epi_korytarz", "d": [["tekst", "Telefon z gabinetu dentystycznego."], ["dentysta", "Usunąłem, skoro szpital kazał. Był zdrowy, tak jak poprzednie."], ["kruk", "Operację zleciliśmy właściwą, a ząb poszedł na dokładkę. Nie odrośnie. Nasz podpis pod nim też nie zniknie."]]},
+    "skutek": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Telefon z gabinetu dentystycznego."
+      ],
+      [
+       "dentysta",
+       "Usunąłem, skoro szpital kazał. Był zdrowy, tak jak poprzednie."
+      ],
+      [
+       "kruk",
+       "Operację zleciliśmy właściwą, a ząb poszedł na dokładkę. Nie odrośnie. Nasz podpis pod nim też nie zniknie."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Zęby były zdrowe. Ból pochodzi z nerwu, nie z zęba."
    }
@@ -2000,7 +2032,23 @@ window.PRZYPADKI_D = {
     "id": "abx",
     "t": "Antybiotyk na wszelki wypadek",
     "maly": true,
-    "skutek": {"img": "er_mid_f", "d": [["tekst", "Drugi dzień."], ["nowicka", "Po co jej antybiotyk? Nie ma zakażenia."], ["kruk", "Na wszelki wypadek. To najbardziej zaraźliwa choroba na tym oddziale. Odstawiamy."]]},
+    "skutek": {
+     "img": "er_mid_f",
+     "d": [
+      [
+       "tekst",
+       "Drugi dzień."
+      ],
+      [
+       "nowicka",
+       "Po co jej antybiotyk? Nie ma zakażenia."
+      ],
+      [
+       "kruk",
+       "Na wszelki wypadek. To najbardziej zaraźliwa choroba na tym oddziale. Odstawiamy."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Nie ma zakażenia bakteryjnego. Antybiotyk niczego tu nie leczy."
    }
@@ -2842,7 +2890,27 @@ window.PRZYPADKI_D = {
     "id": "piry",
     "t": "Pirydostygmina",
     "pom": true,
-    "brak": {"img": "er_mid_m", "d": [["tekst", "Pierwszy wieczór na oddziale. Kolacja stygnie."], ["zona", "Powieki znowu mu opadły, a zupy nie może przełknąć. Miał dostać coś na te mięśnie."], ["kruk", "Leczymy chorobę, a o człowieku przy kolacji nikt nie pomyślał. Pirydostygmina. Dziś, nie po obchodzie."], ["tekst", "Po leku pan Zawada kończy kolację sam. Stracił jeden wieczór, którego nie musiał stracić."]]},
+    "brak": {
+     "img": "er_mid_m",
+     "d": [
+      [
+       "tekst",
+       "Pierwszy wieczór na oddziale. Kolacja stygnie."
+      ],
+      [
+       "zona",
+       "Powieki znowu mu opadły, a zupy nie może przełknąć. Miał dostać coś na te mięśnie."
+      ],
+      [
+       "kruk",
+       "Leczymy chorobę, a o człowieku przy kolacji nikt nie pomyślał. Pirydostygmina. Dziś, nie po obchodzie."
+      ],
+      [
+       "tekst",
+       "Po leku pan Zawada kończy kolację sam. Stracił jeden wieczór, którego nie musiał stracić."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Inhibitor cholinoesterazy łagodzi objawy."
    },
@@ -2856,7 +2924,27 @@ window.PRZYPADKI_D = {
     "id": "tymek",
     "t": "Tymektomia: skierować do torakochirurga",
     "pom": true,
-    "brak": {"img": "epi_korytarz", "d": [["tekst", "Dzień wypisu."], ["nowicka", "W wypisie jest guz w śródpiersiu. Nie ma ani słowa, kto ma go usunąć."], ["kruk", "Znaleźliśmy guz i odłożyliśmy go na półkę. Piękna kolekcja. Proszę dzwonić do torakochirurga, zanim pacjent dojdzie do windy."], ["tekst", "Termin konsultacji trafia do wypisu."]]},
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Dzień wypisu."
+      ],
+      [
+       "nowicka",
+       "W wypisie jest guz w śródpiersiu. Nie ma ani słowa, kto ma go usunąć."
+      ],
+      [
+       "kruk",
+       "Znaleźliśmy guz i odłożyliśmy go na półkę. Piękna kolekcja. Proszę dzwonić do torakochirurga, zanim pacjent dojdzie do windy."
+      ],
+      [
+       "tekst",
+       "Termin konsultacji trafia do wypisu."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Przy grasiczaku tymektomia jest wskazana u wszystkich chorych."
    },
@@ -2870,7 +2958,23 @@ window.PRZYPADKI_D = {
     "id": "anty",
     "t": "Antytoksyna botulinowa",
     "maly": true,
-    "skutek": {"img": "er_mid_m", "d": [["tekst", "Wieczór. Kurier z chłodziarką."], ["nowicka", "Przyjechała antytoksyna. Na jad kiełbasiany, którego tu nie ma."], ["kruk", "Gdzieś ktoś może jej dziś naprawdę potrzebować. Proszę nie podawać i odesłać. Z przeprosinami."]]},
+    "skutek": {
+     "img": "er_mid_m",
+     "d": [
+      [
+       "tekst",
+       "Wieczór. Kurier z chłodziarką."
+      ],
+      [
+       "nowicka",
+       "Przyjechała antytoksyna. Na jad kiełbasiany, którego tu nie ma."
+      ],
+      [
+       "kruk",
+       "Gdzieś ktoś może jej dziś naprawdę potrzebować. Proszę nie podawać i odesłać. Z przeprosinami."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "To nie botulizm: objawy trwają od jesieni, nikt inny nie choruje, źrenice reagują."
    },
@@ -5191,7 +5295,27 @@ window.PRZYPADKI_D = {
     "id": "pies",
     "t": "Odrobaczyć Burka i odrobaczać go regularnie",
     "pom": true,
-    "brak": {"img": "scene_garden", "d": [["tekst", "Dwa tygodnie później. Ogród pani Zofii."], ["corka", "Burek przyniósł mysz. Położył pod drzwiami, jak zawsze."], ["kruk", "Leczymy panią Zofię, a o psie nikt nie pamiętał. Jaja mogą dalej trafiać do ogrodu. Ten telefon powinienem był wykonać dwa tygodnie temu."], ["weterynarz", "Przyjadę jutro. I wpiszę go na stałe do kalendarza."]]},
+    "brak": {
+     "img": "scene_garden",
+     "d": [
+      [
+       "tekst",
+       "Dwa tygodnie później. Ogród pani Zofii."
+      ],
+      [
+       "corka",
+       "Burek przyniósł mysz. Położył pod drzwiami, jak zawsze."
+      ],
+      [
+       "kruk",
+       "Leczymy panią Zofię, a o psie nikt nie pamiętał. Jaja mogą dalej trafiać do ogrodu. Ten telefon powinienem był wykonać dwa tygodnie temu."
+      ],
+      [
+       "weterynarz",
+       "Przyjadę jutro. I wpiszę go na stałe do kalendarza."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Autorzy opisu zalecają regularne odrobaczanie psów."
    },
@@ -5211,7 +5335,23 @@ window.PRZYPADKI_D = {
     "id": "abx",
     "t": "Antybiotyk jak w bakteryjnym zapaleniu opon",
     "maly": true,
-    "skutek": {"img": "er_old_f", "d": [["tekst", "Trzeci dzień."], ["lis", "Posiewy jałowe, a antybiotyk dalej leci."], ["kruk", "Bakterii nie ma, a pasożyt antybiotyku nie zauważył. Zauważył go tylko żołądek pani Zofii. Odstawiamy."]]},
+    "skutek": {
+     "img": "er_old_f",
+     "d": [
+      [
+       "tekst",
+       "Trzeci dzień."
+      ],
+      [
+       "lis",
+       "Posiewy jałowe, a antybiotyk dalej leci."
+      ],
+      [
+       "kruk",
+       "Bakterii nie ma, a pasożyt antybiotyku nie zauważył. Zauważył go tylko żołądek pani Zofii. Odstawiamy."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Zapalenie jest jałowe: glukoza prawidłowa, badania mikrobiologiczne ujemne."
    },
@@ -6338,7 +6478,27 @@ window.PRZYPADKI_D = {
     "id": "oddech",
     "t": "Monitorowanie oddechu i pojemności życiowej, OIOM przy pogorszeniu",
     "pom": true,
-    "brak": {"img": "epi_oiom", "d": [["tekst", "Pierwsza noc po antytoksynie."], ["nowicka", "Nikt nie zlecił pomiarów pojemności życiowej. Zmierzyłam sama. Spada."], ["kruk", "Antytoksyna zatrzymuje truciznę. Nie cofa tego, co trucizna już zrobiła. Proszę mierzyć dalej i dzwonić na OIOM."], ["tekst", "Pan Paweł trafia pod respirator w porę. Tym razem dzięki komuś, kto nie czekał na zlecenie."]]},
+    "brak": {
+     "img": "epi_oiom",
+     "d": [
+      [
+       "tekst",
+       "Pierwsza noc po antytoksynie."
+      ],
+      [
+       "nowicka",
+       "Nikt nie zlecił pomiarów pojemności życiowej. Zmierzyłam sama. Spada."
+      ],
+      [
+       "kruk",
+       "Antytoksyna zatrzymuje truciznę. Nie cofa tego, co trucizna już zrobiła. Proszę mierzyć dalej i dzwonić na OIOM."
+      ],
+      [
+       "tekst",
+       "Pan Paweł trafia pod respirator w porę. Tym razem dzięki komuś, kto nie czekał na zlecenie."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Niewydolność oddechowa jest głównym zagrożeniem i może przyjść nagle."
    },
@@ -8487,7 +8647,23 @@ window.PRZYPADKI_D = {
     "id": "odwyk",
     "t": "Skierowanie na terapię uzależnień",
     "maly": true,
-    "skutek": {"img": "epi_korytarz", "d": [["tekst", "Tydzień później."], ["matka", "Przyszło wezwanie na terapię uzależnień. On nie pije, panie docencie!"], ["kruk", "Nie pije. My to wiedzieliśmy, a skierowanie i tak wyszło. Odwołuję je i przepraszam syna. Osobiście, nie pismem."]]},
+    "skutek": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Tydzień później."
+      ],
+      [
+       "matka",
+       "Przyszło wezwanie na terapię uzależnień. On nie pije, panie docencie!"
+      ],
+      [
+       "kruk",
+       "Nie pije. My to wiedzieliśmy, a skierowanie i tak wyszło. Odwołuję je i przepraszam syna. Osobiście, nie pismem."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Alkoholu nie było ani we krwi, ani w wywiadzie. Był tylko w opinii szkoły."
    }
@@ -9238,7 +9414,27 @@ window.PRZYPADKI_D = {
     "id": "udarowy",
     "t": "Oddział udarowy i częsta ocena neurologiczna",
     "pom": true,
-    "brak": {"img": "er_mid_f", "d": [["tekst", "Pierwsza noc. Zwykła sala na końcu korytarza."], ["maz", "Siedzę i patrzę, czy ona się równo uśmiecha. Nikt inny nie patrzy."], ["kruk", "Robi pan to, co powinien robić oddział udarowy. Nie zleciliśmy go. Żonę przenosimy teraz, a pan idzie spać."], ["tekst", "Na oddziale udarowym ktoś zagląda do niej przez całą noc. Mija spokojnie."]]},
+    "brak": {
+     "img": "er_mid_f",
+     "d": [
+      [
+       "tekst",
+       "Pierwsza noc. Zwykła sala na końcu korytarza."
+      ],
+      [
+       "maz",
+       "Siedzę i patrzę, czy ona się równo uśmiecha. Nikt inny nie patrzy."
+      ],
+      [
+       "kruk",
+       "Robi pan to, co powinien robić oddział udarowy. Nie zleciliśmy go. Żonę przenosimy teraz, a pan idzie spać."
+      ],
+      [
+       "tekst",
+       "Na oddziale udarowym ktoś zagląda do niej przez całą noc. Mija spokojnie."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Ból często wyprzedza udar. Te dni trzeba spędzić tam, gdzie ktoś zauważy pierwszą minutę."
    },
@@ -10017,7 +10213,27 @@ window.PRZYPADKI_D = {
     "id": "magnez",
     "t": "Pozostałe witaminy z grupy B, magnez, nawodnienie i elektrolity",
     "pom": true,
-    "brak": {"img": "er_mid_m", "d": [["tekst", "Drugi dzień leczenia."], ["nowicka", "Tiamina idzie. Magnezu, elektrolitów ani reszty witamin nikt nie zlecił."], ["kruk", "Bez magnezu tiamina stoi pod drzwiami i puka. Proszę jej otworzyć."], ["tekst", "Kroplówkę uzupełniono. Poprawa przyszła, tylko później, niż mogła."]]},
+    "brak": {
+     "img": "er_mid_m",
+     "d": [
+      [
+       "tekst",
+       "Drugi dzień leczenia."
+      ],
+      [
+       "nowicka",
+       "Tiamina idzie. Magnezu, elektrolitów ani reszty witamin nikt nie zlecił."
+      ],
+      [
+       "kruk",
+       "Bez magnezu tiamina stoi pod drzwiami i puka. Proszę jej otworzyć."
+      ],
+      [
+       "tekst",
+       "Kroplówkę uzupełniono. Poprawa przyszła, tylko później, niż mogła."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Bez magnezu tiamina nie działa jak trzeba."
    },
@@ -10025,7 +10241,27 @@ window.PRZYPADKI_D = {
     "id": "chirurgia",
     "t": "Kontrola u chirurga i tiamina także po wypisie",
     "pom": true,
-    "brak": {"img": "epi_korytarz", "d": [["tekst", "Dzień wypisu."], ["zona", "Kiedy mamy przyjść? I co z tymi wymiotami? Tu nic nie jest napisane."], ["kruk", "Naprawiliśmy głowę, a żołądek odesłaliśmy do domu bez adresu. Proszę usiąść. Tiamina zostaje, a do chirurga dzwonię przy państwu."], ["chirurg", "Zobaczę go w tym tygodniu."]]},
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Dzień wypisu."
+      ],
+      [
+       "zona",
+       "Kiedy mamy przyjść? I co z tymi wymiotami? Tu nic nie jest napisane."
+      ],
+      [
+       "kruk",
+       "Naprawiliśmy głowę, a żołądek odesłaliśmy do domu bez adresu. Proszę usiąść. Tiamina zostaje, a do chirurga dzwonię przy państwu."
+      ],
+      [
+       "chirurg",
+       "Zobaczę go w tym tygodniu."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Trzeba znaleźć przyczynę wymiotów. Po operacji żołądka tiaminę podaje się jeszcze przez pół roku."
    },
@@ -10885,7 +11121,23 @@ window.PRZYPADKI_D = {
     "id": "rok",
     "t": "Antybiotyk przez rok, dla pewności",
     "maly": true,
-    "skutek": {"img": "epi_korytarz", "d": [["tekst", "Kontrola po leczeniu."], ["zona", "Mąż ma brać antybiotyk do przyszłego roku? Brzuch go już od niego boli."], ["kruk", "Ktoś chciał mieć pewność. Pewność ma skutki uboczne. Kurs był pełny, kończymy."]]},
+    "skutek": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Kontrola po leczeniu."
+      ],
+      [
+       "zona",
+       "Mąż ma brać antybiotyk do przyszłego roku? Brzuch go już od niego boli."
+      ],
+      [
+       "kruk",
+       "Ktoś chciał mieć pewność. Pewność ma skutki uboczne. Kurs był pełny, kończymy."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Przedłużanie leczenia nie pomaga, nawet gdy zmęczenie utrzymuje się miesiącami."
    },
@@ -11651,7 +11903,27 @@ window.PRZYPADKI_D = {
     "id": "objawowe",
     "t": "Leczenie podtrzymujące: płyny, gorączka, nadzór oddechu i napadów",
     "pom": true,
-    "brak": {"img": "er_kzm", "d": [["tekst", "Druga noc. Gorączka rośnie."], ["maz", "Jest rozpalona i od południa nic nie wypiła. Kogo mam wołać?"], ["nowicka", "Płynów ani nadzoru nie ma w zleceniach. Podłączam."], ["kruk", "Na wirusa leku nie ma, więc nikt nie napisał nic. A to, czego nie napisano, było całym leczeniem."]]},
+    "brak": {
+     "img": "er_kzm",
+     "d": [
+      [
+       "tekst",
+       "Druga noc. Gorączka rośnie."
+      ],
+      [
+       "maz",
+       "Jest rozpalona i od południa nic nie wypiła. Kogo mam wołać?"
+      ],
+      [
+       "nowicka",
+       "Płynów ani nadzoru nie ma w zleceniach. Podłączam."
+      ],
+      [
+       "kruk",
+       "Na wirusa leku nie ma, więc nikt nie napisał nic. A to, czego nie napisano, było całym leczeniem."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Na KZM nie ma swoistego leku. Dobra opieka jest całym leczeniem."
    },
@@ -11698,7 +11970,23 @@ window.PRZYPADKI_D = {
     "id": "szczepionka",
     "t": "Podać szczepionkę przeciw KZM, skoro nie była szczepiona",
     "maly": true,
-    "skutek": {"img": "er_kzm", "d": [["tekst", "Ranek. Pielęgniarka z ampułką."], ["nowicka", "Przyszła szczepionka. Pani Lidia jest już zakażona."], ["kruk", "Parasol po burzy. Elegancki, ale nikogo nie wysuszy. Proszę oddać do apteki."]]},
+    "skutek": {
+     "img": "er_kzm",
+     "d": [
+      [
+       "tekst",
+       "Ranek. Pielęgniarka z ampułką."
+      ],
+      [
+       "nowicka",
+       "Przyszła szczepionka. Pani Lidia jest już zakażona."
+      ],
+      [
+       "kruk",
+       "Parasol po burzy. Elegancki, ale nikogo nie wysuszy. Proszę oddać do apteki."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Szczepionka zapobiega. Tu zakażenie już trwa."
    },
@@ -12488,7 +12776,27 @@ window.PRZYPADKI_D = {
     "id": "hormony",
     "t": "Odstawić hormony, nawodnić, zbadać skłonność do zakrzepów",
     "pom": true,
-    "brak": {"img": "er_zyl", "d": [["tekst", "Trzeci dzień. Na szafce leży otwarty listek tabletek."], ["matka", "Bierze je dalej. Nikt nie mówił, żeby przestała."], ["kruk", "Leczymy zakrzep, a obok leży jego współautor. Tabletki odstawiamy dzisiaj. Do tego płyny i badania krzepnięcia."], ["pacjentka", "Zapiszę sobie. Dużymi literami."]]},
+    "brak": {
+     "img": "er_zyl",
+     "d": [
+      [
+       "tekst",
+       "Trzeci dzień. Na szafce leży otwarty listek tabletek."
+      ],
+      [
+       "matka",
+       "Bierze je dalej. Nikt nie mówił, żeby przestała."
+      ],
+      [
+       "kruk",
+       "Leczymy zakrzep, a obok leży jego współautor. Tabletki odstawiamy dzisiaj. Do tego płyny i badania krzepnięcia."
+      ],
+      [
+       "pacjentka",
+       "Zapiszę sobie. Dużymi literami."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Tabletki, odwodnienie i rodzina: trzy przyczyny naraz. Dwie można usunąć dzisiaj."
    },
@@ -14085,7 +14393,27 @@ window.PRZYPADKI_D = {
     "id": "jedz",
     "t": "Do operacji: częste posiłki, w nocy też, i lek hamujący wydzielanie insuliny (diazoksyd)",
     "pom": true,
-    "brak": {"img": "er_ins", "d": [["tekst", "Kilka nocy przed operacją. Czwarta rano."], ["nowicka", "Pani Weronika jest mokra od potu i nie wie, gdzie jest. Cukier bardzo niski."], ["kruk", "Zaplanowaliśmy operację i zapomnieliśmy o kolacji. Glukoza teraz. Potem jedzenie, w nocy też, i lek, który przytrzyma insulinę."], ["tekst", "Po glukozie pani Weronika odpowiada całym zdaniem. Od tej nocy przy łóżku stoi kanapka."]]},
+    "brak": {
+     "img": "er_ins",
+     "d": [
+      [
+       "tekst",
+       "Kilka nocy przed operacją. Czwarta rano."
+      ],
+      [
+       "nowicka",
+       "Pani Weronika jest mokra od potu i nie wie, gdzie jest. Cukier bardzo niski."
+      ],
+      [
+       "kruk",
+       "Zaplanowaliśmy operację i zapomnieliśmy o kolacji. Glukoza teraz. Potem jedzenie, w nocy też, i lek, który przytrzyma insulinę."
+      ],
+      [
+       "tekst",
+       "Po glukozie pani Weronika odpowiada całym zdaniem. Od tej nocy przy łóżku stoi kanapka."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Do czasu zabiegu nie wolno jej głodować. Nocne jedzenie nie było słabością, tylko leczeniem."
    },
@@ -14134,7 +14462,23 @@ window.PRZYPADKI_D = {
     "id": "psych",
     "t": "Psychoterapia napadów czynnościowych",
     "maly": true,
-    "skutek": {"img": "er_ins", "d": [["tekst", "Po pierwszej sesji."], ["maz", "Terapeuta pytał ją o dzieciństwo, a jej drżały ręce. Zjadła cukierka i przeszło."], ["kruk", "Cukierek postawił trafniejsze rozpoznanie niż nasze skierowanie. Sesje odwołujemy."]]},
+    "skutek": {
+     "img": "er_ins",
+     "d": [
+      [
+       "tekst",
+       "Po pierwszej sesji."
+      ],
+      [
+       "maz",
+       "Terapeuta pytał ją o dzieciństwo, a jej drżały ręce. Zjadła cukierka i przeszło."
+      ],
+      [
+       "kruk",
+       "Cukierek postawił trafniejsze rozpoznanie niż nasze skierowanie. Sesje odwołujemy."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Glukoza spada naprawdę. Rozmowa jej nie podniesie."
    }
@@ -14860,7 +15204,27 @@ window.PRZYPADKI_D = {
     "id": "oslona",
     "t": "Najpierw lek przeciwpadaczkowy i steroid",
     "pom": true,
-    "brak": {"img": "er_cys", "d": [["tekst", "Pierwszy wieczór leczenia."], ["wspollokatorka", "Znowu miał napad. Krótki, ale miał."], ["nowicka", "Leku przeciwpadaczkowego i steroidu nie ma w zleceniach."], ["kruk", "Zajęliśmy się lokatorem, a dom się trząsł. Najpierw mózg. Pasożyt poczeka kilka dni."]]},
+    "brak": {
+     "img": "er_cys",
+     "d": [
+      [
+       "tekst",
+       "Pierwszy wieczór leczenia."
+      ],
+      [
+       "wspollokatorka",
+       "Znowu miał napad. Krótki, ale miał."
+      ],
+      [
+       "nowicka",
+       "Leku przeciwpadaczkowego i steroidu nie ma w zleceniach."
+      ],
+      [
+       "kruk",
+       "Zajęliśmy się lokatorem, a dom się trząsł. Najpierw mózg. Pasożyt poczeka kilka dni."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Leczy się napady i obrzęk. Pasożyt może poczekać kilka dni, mózg nie."
    },
@@ -16456,7 +16820,23 @@ window.PRZYPADKI_D = {
     "id": "wegiel",
     "t": "Węgiel aktywowany",
     "maly": true,
-    "skutek": {"img": "er_met", "d": [["tekst", "Oddział intensywnej terapii."], ["nowicka", "Podaliśmy węgiel. Metanol nawet go nie zauważył."], ["kruk", "Węgiel nie wiąże alkoholi. Zyskaliśmy czarną pościel. Dalej już tylko odtrutka i dializa."]]},
+    "skutek": {
+     "img": "er_met",
+     "d": [
+      [
+       "tekst",
+       "Oddział intensywnej terapii."
+      ],
+      [
+       "nowicka",
+       "Podaliśmy węgiel. Metanol nawet go nie zauważył."
+      ],
+      [
+       "kruk",
+       "Węgiel nie wiąże alkoholi. Zyskaliśmy czarną pościel. Dalej już tylko odtrutka i dializa."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Węgiel nie wiąże alkoholi."
    }
@@ -17297,7 +17677,23 @@ window.PRZYPADKI_D = {
     "id": "zab",
     "t": "Usunąć bolące zęby trzonowe",
     "maly": true,
-    "skutek": {"img": "er_gca", "d": [["tekst", "Tydzień później."], ["pacjentka", "Zęby wyrwali, a żuchwa bolała dalej. Przeszło dopiero po steroidzie."], ["kruk", "Zęby były zdrowe, chora była tętnica. Pani zapłaciła za nasz pośpiech dwoma trzonowcami. Przepraszam."]]},
+    "skutek": {
+     "img": "er_gca",
+     "d": [
+      [
+       "tekst",
+       "Tydzień później."
+      ],
+      [
+       "pacjentka",
+       "Zęby wyrwali, a żuchwa bolała dalej. Przeszło dopiero po steroidzie."
+      ],
+      [
+       "kruk",
+       "Zęby były zdrowe, chora była tętnica. Pani zapłaciła za nasz pośpiech dwoma trzonowcami. Przepraszam."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Zęby są zdrowe. Boli niedokrwiony mięsień żuchwy."
    }
@@ -18090,7 +18486,23 @@ window.PRZYPADKI_D = {
     "id": "igg",
     "t": "Immunoglobuliny jak w zespole Guillaina-Barrégo",
     "maly": true,
-    "skutek": {"img": "er_n2o", "d": [["tekst", "Drugi dzień."], ["lis", "Immunoglobuliny zamówione. Na chorobę, której on nie ma."], ["kruk", "Drogie lekarstwo na cudze rozpoznanie. Zwracamy, zanim ktoś je podłączy."]]},
+    "skutek": {
+     "img": "er_n2o",
+     "d": [
+      [
+       "tekst",
+       "Drugi dzień."
+      ],
+      [
+       "lis",
+       "Immunoglobuliny zamówione. Na chorobę, której on nie ma."
+      ],
+      [
+       "kruk",
+       "Drogie lekarstwo na cudze rozpoznanie. Zwracamy, zanim ktoś je podłączy."
+      ]
+     ]
+    },
     "ok": -1,
     "wyj": "Tamta choroba biegnie w dni, odbiera odruchy i nie daje objawu Babińskiego."
    }
@@ -18888,7 +19300,27 @@ window.PRZYPADKI_D = {
     "id": "paliat",
     "t": "Opieka paliatywna: leczenie zrywów, spokój, cisza, dom",
     "pom": true,
-    "brak": {"img": "er_cjd", "d": [["tekst", "Kilka dni później."], ["maz", "W nocy szarpie nią całą. Boi się każdego trzaśnięcia drzwiami."], ["kruk", "Powiedzieliśmy prawdę i wyszliśmy. Przyczyny nie wyleczymy. Zrywy i lęk leczyć umiemy, tylko nikt tego nie zapisał."], ["tekst", "Po lekach pani profesor przesypia noc. Pan Jerzy też."]]},
+    "brak": {
+     "img": "er_cjd",
+     "d": [
+      [
+       "tekst",
+       "Kilka dni później."
+      ],
+      [
+       "maz",
+       "W nocy szarpie nią całą. Boi się każdego trzaśnięcia drzwiami."
+      ],
+      [
+       "kruk",
+       "Powiedzieliśmy prawdę i wyszliśmy. Przyczyny nie wyleczymy. Zrywy i lęk leczyć umiemy, tylko nikt tego nie zapisał."
+      ],
+      [
+       "tekst",
+       "Po lekach pani profesor przesypia noc. Pan Jerzy też."
+      ]
+     ]
+    },
     "ok": 1,
     "wyj": "Leczenia przyczynowego nie ma. Leczenie objawów jest i zmienia wszystko, co jeszcze zostało."
    },
@@ -19204,6 +19636,1743 @@ window.PRZYPADKI_D = {
      ]
     ]
    }
+  }
+ },
+ "rop": {
+  "id": "rop",
+  "tytul": "Fałszywa nuta",
+  "sub": "trębacz fałszuje po raz pierwszy w życiu, a wszyscy patrzą na jego usta",
+  "dz": "ropien_mozgu",
+  "pilne": 2,
+  "poziom": 3,
+  "pacjent": {
+   "n": "Zenon Tarka",
+   "wiek": 52,
+   "img": "er_rop"
+  },
+  "intro": "Czwartek, 16:40. Zenon Tarka (52 lata), trębacz orkiestry strażackiej, zafałszował na pogrzebie. Pierwszy raz od trzydziestu lat. Powietrze ucieka mu lewym kącikiem ust. Od tygodnia boli go głowa, a dziś upuścił ustnik z lewej ręki. W skierowaniu napisano: „porażenie nerwu twarzowego, przewiało go”.",
+  "kruk": "Kruk czyta skierowanie i oddaje je Zielińskiemu dwoma palcami. „Przewiało. Gdyby wiatr robił to ludziom, na Helu nikt by się nie uśmiechał. Panie Zenonie, proszę zmarszczyć czoło. Dziękuję. Czoło gra czysto. Fałszują tylko usta.”",
+  "dowody": {
+   "usta": {
+    "t": "Powietrze ucieka lewym kącikiem ust",
+    "src": "objaw",
+    "obj": "porazenie_twarzowe",
+    "start": true,
+    "za": [
+     "porazenie_bella",
+     "udar_tetniczy",
+     "ropien_mozgu",
+     "glejak"
+    ]
+   },
+   "glowa": {
+    "t": "Od tygodnia ból głowy, najgorszy rano",
+    "src": "objaw",
+    "obj": "bol_glowy",
+    "start": true,
+    "za": [
+     "ropien_mozgu",
+     "glejak",
+     "przerzuty_mozgu"
+    ]
+   },
+   "czolo": {
+    "t": "Czoło marszczy się równo: uszkodzenie leży w mózgu, nie w nerwie",
+    "src": "badanie przy łóżku",
+    "za": [
+     "ropien_mozgu",
+     "glejak",
+     "udar_tetniczy"
+    ],
+    "pr": [
+     "porazenie_bella"
+    ]
+   },
+   "reka": {
+    "t": "Lewa ręka słabsza",
+    "src": "badanie przy łóżku",
+    "obj": "objawy_ogniskowe",
+    "za": [
+     "ropien_mozgu",
+     "glejak",
+     "udar_tetniczy",
+     "przerzuty_mozgu"
+    ],
+    "pr": [
+     "porazenie_bella",
+     "choroba_zeba"
+    ]
+   },
+   "tarcza": {
+    "t": "Zatarte tarcze nerwów wzrokowych: w głowie jest za ciasno",
+    "src": "badanie przy łóżku",
+    "obj": "tarcza_zastoinowa",
+    "za": [
+     "ropien_mozgu",
+     "glejak",
+     "przerzuty_mozgu"
+    ],
+    "pr": [
+     "porazenie_bella",
+     "choroba_zeba"
+    ]
+   },
+   "narasta": {
+    "t": "Fałszuje od trzech tygodni, z próby na próbę gorzej",
+    "src": "rozmowa: kapelmistrz",
+    "za": [
+     "ropien_mozgu",
+     "glejak",
+     "przerzuty_mozgu"
+    ],
+    "pr": [
+     "udar_tetniczy"
+    ]
+   },
+   "zachow": {
+    "t": "Od dwóch tygodni drażliwy i nieuważny, zapomina solówek",
+    "src": "rozmowa: córka",
+    "obj": "zmiana_osobowosci",
+    "za": [
+     "ropien_mozgu",
+     "glejak"
+    ]
+   },
+   "kieszen": {
+    "t": "W kieszeni munduru goździki i pusty blister tabletek przeciwbólowych",
+    "src": "obserwacja",
+    "obj": "bol_zeba",
+    "za": [
+     "choroba_zeba",
+     "ropien_mozgu"
+    ]
+   },
+   "zabprz": {
+    "t": "Przyznaje: ząb boli od dwóch miesięcy, bierze tabletki co kilka godzin",
+    "src": "rozmowa: pacjent",
+    "obj": "bol_zeba",
+    "za": [
+     "choroba_zeba",
+     "ropien_mozgu"
+    ]
+   },
+   "kosz": {
+    "t": "W koszu pełno pustych blistrów. Te tabletki zbijają też gorączkę",
+    "src": "wizyta w remizie",
+    "za": [
+     "ropien_mozgu",
+     "choroba_zeba"
+    ]
+   },
+   "goraczka": {
+    "t": "Bez tabletek pojawiły się dreszcze i gorączka",
+    "src": "obserwacja",
+    "obj": "goraczka",
+    "za": [
+     "ropien_mozgu"
+    ],
+    "pr": [
+     "glejak"
+    ]
+   },
+   "stoma": {
+    "t": "Ropa przy korzeniu górnego zęba",
+    "src": "konsultacja",
+    "za": [
+     "ropien_mozgu",
+     "choroba_zeba"
+    ]
+   },
+   "crp": {
+    "t": "Wskaźniki stanu zapalnego podwyższone tylko trochę",
+    "src": "badanie krwi",
+    "za": [
+     "ropien_mozgu",
+     "choroba_zeba"
+    ]
+   },
+   "mr": {
+    "t": "MR z kontrastem: pierścień w prawym płacie czołowym, wokół obrzęk",
+    "src": "obrazowanie",
+    "za": [
+     "ropien_mozgu",
+     "glejak",
+     "przerzuty_mozgu"
+    ],
+    "pr": [
+     "porazenie_bella",
+     "udar_tetniczy",
+     "choroba_zeba"
+    ]
+   },
+   "dwi": {
+    "t": "Dyfuzja: środek pierścienia świeci. To gęsta ropa, nie martwy guz",
+    "src": "obrazowanie",
+    "za": [
+     "ropien_mozgu"
+    ],
+    "pr": [
+     "glejak",
+     "przerzuty_mozgu"
+    ]
+   },
+   "klatka": {
+    "t": "TK klatki piersiowej i brzucha: guza nie ma",
+    "src": "obrazowanie",
+    "pr": [
+     "przerzuty_mozgu"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjent": {
+    "n": "Zenon Tarka",
+    "rola": "pacjent, 52 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Panie doktorze, pogrzeb był. „Cisza” się nazywa, dwanaście taktów. A ja im zagrałem jak czajnik.",
+      "op": [
+       {
+        "t": "Kiedy to się zaczęło?",
+        "do": "w0"
+       },
+       {
+        "t": "Boli pana coś oprócz głowy?",
+        "do": "w1"
+       },
+       {
+        "t": "Co z lewą ręką?",
+        "do": "w2"
+       }
+      ]
+     },
+     "w0": {
+      "t": "Dzisiaj. No, może trochę wcześniej. Ustnik mi nie leżał. Mówiłem, że to wina ustnika.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "w1": {
+      "t": "Nie. Nic. Zdrowy jestem. (Odwraca prawy policzek od światła.)",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "w2": {
+      "t": "Upuściłem ustnik. Posrebrzany, po ojcu. Trzydzieści lat go nie upuściłem.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "kieszen": {
+      "t": "No dobrze. Ząb. Dwa miesiące. Goździk kładę, tabletkę biorę co parę godzin i gram. Trębacz bez zęba to nie trębacz, rozumie pan? Bałem się, że wyrwą.",
+      "daje": "zabprz"
+     },
+     "mr": {
+      "t": "To mam dziurę w głowie? Od grania?"
+     },
+     "stoma": {
+      "t": "Ale wyrywać nie będziecie? Można leczyć? To trzeba było tak od razu."
+     }
+    },
+    "domysl": "Że to starość. Trębacze tracą usta, piłkarze kolana."
+   },
+   "kapelmistrz": {
+    "n": "Celina Dudek",
+    "rola": "kapelmistrzyni, 60 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Zenek nie fałszuje. Zenkiem stroję resztę orkiestry. Proszę to naprawić przed niedzielą.",
+      "op": [
+       {
+        "t": "Kiedy usłyszała pani pierwszy fałsz?",
+        "do": "w0"
+       },
+       {
+        "t": "Zmienił się poza muzyką?",
+        "do": "w1"
+       }
+      ]
+     },
+     "w0": {
+      "t": "Trzy tygodnie temu, w środę. Potem co próba gorzej. Zapisuję takie rzeczy ołówkiem w nutach. Tydzień temu skończył mi się ołówek.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "narasta"
+     },
+     "w1": {
+      "t": "Nakrzyczał na tubę. Na tubę się nie krzyczy, ona jest wrażliwa.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "kieszen": {
+      "t": "Goździki! A ja myślałam, że to nowa woda po goleniu. Cała sekcja pachniała piernikiem."
+     },
+     "kosz": {
+      "t": "To wszystko jego? Przez dwa miesiące? I ja kazałam mu grać głośniej."
+     }
+    },
+    "domysl": "Że się zakochał. Oni wtedy też wchodzą za wcześnie."
+   },
+   "corka": {
+    "n": "Iga Tarka",
+    "rola": "córka, perkusistka, 24 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Tata mówi, że wszystko gra. Tata od miesiąca nic nie gra. W sensie: nie tak.",
+      "op": [
+       {
+        "t": "Co się zmieniło w domu?",
+        "do": "w0"
+       },
+       {
+        "t": "Miał gorączkę?",
+        "do": "w1"
+       },
+       {
+        "t": "Kiedy był u dentysty?",
+        "do": "w2"
+       }
+      ]
+     },
+     "w0": {
+      "t": "Wybucha o byle co, potem siedzi i patrzy w ścianę. W niedzielę zapomniał własnej solówki. Gra ją, odkąd się urodziłam.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "zachow"
+     },
+     "w1": {
+      "t": "Nie mierzył. Pocił się w nocy, ale mówi, że to kołdra. U nas w domu wszystko jest winą kołdry.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "w2": {
+      "t": "Tata? Tata wchodzi do płonących domów. Do dentysty nie wejdzie.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "zabprz": {
+      "t": "Dwa miesiące?! I jadł zupę, bo „lubi zupę”!"
+     },
+     "dwi": {
+      "t": "Ropa. Z zęba. W głowie. Dobrze. Powiem mu to ja, mnie nie przerwie."
+     }
+    },
+    "domysl": "Myślałam, że udar. Wsadziłam go do auta i jechałam na czerwonych."
+   }
+  },
+  "zblizenie": {
+   "n": "Mundur galowy",
+   "img": "close_mundur",
+   "w": [
+    84,
+    38,
+    15
+   ],
+   "t0": "Mundur wisi na oparciu krzesła. Sznury, guziki, medal za powódź. Kruk nie patrzy na medal.",
+   "t": "Z kieszeni wystaje buteleczka goździków i pusty blister. Kruk wącha. „Goździki. Albo piecze pierniki w lipcu, albo boli go ząb i boi się o tym powiedzieć.”",
+   "daje": "kieszen"
+  },
+  "wizyta": {
+   "n": "Sala prób w remizie",
+   "img": "scene_rop",
+   "hit": "scene_rop",
+   "h": 2,
+   "t": "Krzesła stoją w półkolu. Jedno jest odsunięte. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "mundury": {
+     "n": "szafa z mundurami",
+     "t": "Wszystkie pachną naftaliną. Miejsce po mundurze Zenona pachnie goździkami."
+    },
+    "stolik": {
+     "n": "stolik",
+     "t": "Kubek, spodek z goździkami i buteleczka kropli na zęby. Prawie pusta. Ktoś tu leczył się sam, między marszem a polką."
+    },
+    "kosz": {
+     "n": "kosz na śmieci",
+     "t": "Blister na blistrze. Tabletki przeciwbólowe, które przy okazji zbijają gorączkę. Dlatego nikt jej nie zauważył.",
+     "daje": "kosz"
+    },
+    "pulpit": {
+     "n": "nuty Celiny",
+     "t": "Ołówkowe krzyżyki przy partii trąbki. Trzy tygodnie temu jeden na stronę. Teraz strona jest szara.",
+     "daje": "narasta"
+    },
+    "trabka": {
+     "n": "trąbka",
+     "t": "Wypolerowana, sprawna. Stroi idealnie. To nie instrument fałszuje."
+    },
+    "futeral": {
+     "n": "futerał",
+     "t": "W środku ściereczka i wizytówka dentysty. Zgięta na pół, nigdy nierozłożona."
+    },
+    "helm": {
+     "n": "hełm",
+     "t": "Hełm Zenona z powodzi. Człowiek odważny. Z jednym wyjątkiem."
+    },
+    "dyplomy": {
+     "n": "dyplomy",
+     "t": "Pierwsze miejsce, pierwsze miejsce, wyróżnienie. Pod wyróżnieniem dopisek: „Zenek miał katar”."
+    },
+    "lustro": {
+     "n": "lustro",
+     "t": "Do ćwiczenia zadęcia. Musiał widzieć, że lewy kącik nie trzyma."
+    },
+    "beben": {
+     "n": "bęben",
+     "t": "Bęben Igi. Naklejka: „Nie stukać, śpi”."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Piątek. Tabletki zostały w remizie. W nocy Zenon dostał dreszczy, rano termometr pokazał gorączkę. „To kołdra”, mówi.",
+    "daje": [
+     "goraczka"
+    ]
+   }
+  },
+  "zlecenia": {
+   "tk": {
+    "n": "TK głowy bez kontrastu",
+    "h": 1,
+    "t": "Ciemna plama w prawym płacie czołowym i dużo obrzęku. Krwi nie ma. Co to jest, tego takie badanie nie powie."
+   },
+   "mr": {
+    "n": "MR głowy z kontrastem",
+    "h": 2,
+    "t": "Gładki pierścień w prawym płacie czołowym, wokół obrzęk. Pierścień robi ropień, robi go też guz z martwym środkiem. Trzeba ich czymś rozróżnić.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_ropien",
+     "w": [
+      45,
+      39,
+      13
+     ]
+    }
+   },
+   "dwi": {
+    "n": "MR: obrazowanie dyfuzyjne",
+    "h": 1,
+    "t": "Środek pierścienia świeci. Woda nie może się tam swobodnie ruszać, bo tkwi w gęstej ropie. Martwy środek guza zwykle tak nie świeci.",
+    "daje": "dwi",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_dwi_ropien",
+     "w": [
+      45,
+      39,
+      13
+     ]
+    }
+   },
+   "stoma": {
+    "n": "Konsultacja stomatologiczna",
+    "h": 1,
+    "t": "Zenon otwiera usta dopiero, gdy Iga bierze go za rękę. Górny ząb po prawej jest zniszczony, przy korzeniu zbiera się ropa.",
+    "daje": "stoma"
+   },
+   "crp": {
+    "n": "Morfologia i wskaźniki stanu zapalnego",
+    "h": 1,
+    "t": "Podwyższone, ale nieznacznie. Przy ropniu mózgu krew potrafi milczeć.",
+    "daje": "crp"
+   },
+   "klatka": {
+    "n": "TK klatki piersiowej i brzucha",
+    "h": 2,
+    "t": "Guza, który mógłby dać przerzut, nie widać.",
+    "daje": "klatka"
+   },
+   "punkcja": {
+    "n": "Punkcja lędźwiowa",
+    "h": 1,
+    "t": "Punkcja przerwana.",
+    "ryz": {
+     "id": "punkcja_przy_ropniu",
+     "fx": "zrenica",
+     "t": "Po pierwszych kroplach Zenon przestaje odpowiadać, a prawa źrenica się poszerza. Ropień rozpychał mózg od góry, a my otworzyliśmy odpływ na dole."
+    }
+   },
+   "bell": {
+    "n": "Leczenie „przewianego nerwu” i kontrola za dwa tygodnie",
+    "h": 2,
+    "t": "Nerw był zdrowy od początku. Kłopot jest gdzie indziej i rośnie.",
+    "szkoda": 1
+   }
+  },
+  "leczenie": [
+   {
+    "id": "igla",
+    "t": "Neurochirurg: odciągnąć ropę igłą i wysłać ją na posiew",
+    "ok": 1,
+    "op": 1,
+    "wyj": "Ropień jest duży i uciska mózg. Igła zmniejsza ucisk i mówi, z jaką bakterią walczymy."
+   },
+   {
+    "id": "anty",
+    "t": "Antybiotyki od razu, potem dobrane do posiewu, przez wiele tygodni",
+    "ok": 1,
+    "wyj": "Bez nich ropa wróci. Zaczyna się od razu, zwykle na kilka tygodni, i sprawdza obrazem, czy ropień maleje."
+   },
+   {
+    "id": "zab",
+    "t": "Wyleczyć chory ząb",
+    "ok": 1,
+    "pom": true,
+    "wyj": "Stamtąd przyszły bakterie. Zostawione źródło może wysłać następne.",
+    "brak": {
+     "img": "er_rop",
+     "d": [
+      [
+       "tekst",
+       "Dziesięć dni po operacji."
+      ],
+      [
+       "corka",
+       "Tata znowu je zupę. I pachnie goździkami."
+      ],
+      [
+       "nowicka",
+       "Zęba nikt nie leczył. Nie ma go w zaleceniach."
+      ],
+      [
+       "kruk",
+       "Wypompowaliśmy piwnicę i zostawiliśmy odkręcony kran. Dentysta, dziś. Pan Zenon może trzymać córkę za rękę."
+      ]
+     ]
+    }
+   },
+   {
+    "id": "aed",
+    "t": "Lek zapobiegający napadom padaczkowym",
+    "ok": 1,
+    "pom": true,
+    "wyj": "Ropień drażni korę mózgu. Napady są częste, więc zapobiega się im z wyprzedzeniem.",
+    "brak": {
+     "img": "er_rop",
+     "d": [
+      [
+       "tekst",
+       "Trzecia noc po operacji."
+      ],
+      [
+       "zielinski",
+       "Miał napad. Krótki, już po wszystkim. Leku przeciwpadaczkowego nie zleciliśmy."
+      ],
+      [
+       "kruk",
+       "Kora płata czołowego po ropniu jest drażliwa jak pan przed śniadaniem. Lek proszę włączyć teraz i to zapamiętać."
+      ]
+     ]
+    }
+   },
+   {
+    "id": "steroid",
+    "t": "Sam steroid na obrzęk i kontrola za miesiąc",
+    "ok": -1,
+    "wyj": "Steroid bywa potrzebny na krótko, przy groźnym obrzęku. Sam, bez antybiotyku i odciągnięcia ropy, niczego nie leczy.",
+    "smierc": "Obrzęk na chwilę zmalał, a bakterie dostały wolną rękę. Nieleczony ropień pękł do komór mózgu."
+   },
+   {
+    "id": "naswietl",
+    "t": "Radioterapia jak w glejaku",
+    "ok": -1,
+    "wyj": "Pierścień to nie wyrok. Dyfuzja pokazała ropę, a ropy się nie naświetla."
+   },
+   {
+    "id": "dom",
+    "t": "Antybiotyk na ząb i do domu",
+    "ok": -1,
+    "wyj": "Ząb to tylko początek drogi. Bakterie są już w mózgu, a tam potrzeba szpitala, igły i tygodni leczenia."
+   }
+  ],
+  "wymaga": [
+   "mr",
+   "dwi"
+  ],
+  "bed": {
+   "twarz": {
+    "typ": "osrodkowe",
+    "strona": "L"
+   },
+   "dno": {
+    "tarcza": "zastoinowa"
+   },
+   "lp": {
+    "masa": true,
+    "cisnienie": "podwyższone",
+    "plyn": "przejrzysty i bezbarwny",
+    "upust": false
+   },
+   "rys": {
+    "sp": {
+     "seed": 29,
+     "drz": 0.2
+    },
+    "zg": {
+     "kolo": 0.4
+    },
+    "op": "Spirala równa. Zegar narysował byle jak, choć jest dokładny z natury. Nie poprawił."
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Przytomny, trochę spowolniały. Odpowiada celnie, tylko o pół taktu za późno."
+   },
+   "reka:dlonP": "Siła prawidłowa.",
+   "reka:dlonL": {
+    "t": "Lewa ręka słabsza, uniesiona powoli opada. Palce od wentyli nie nadążają.",
+    "daje": "reka"
+   },
+   "mlotek:kolanoP": "Odruch kolanowy prawidłowy.",
+   "mlotek:kolanoL": "Odruch kolanowy żywszy niż po prawej.",
+   "steto:klatka": "Serce i płuca bez zmian. Płuca trębacza."
+  },
+  "bedmap": {
+   "Nerw twarzowy": "czolo",
+   "Dno oka": {
+    "zastoinowa": "tarcza"
+   }
+  },
+  "odprawa": [
+   {
+    "kto": "zielinski",
+    "h": "porazenie_bella",
+    "t": "Krzywe usta, przewianie, pogrzeb na wietrze. Porażenie Bella, wypisujemy.",
+    "spr": "Poproś, żeby zmarszczył czoło.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "udar_tetniczy",
+    "t": "Kącik ust i ręka po tej samej stronie. Udar, dopóki nie udowodnimy, że nie.",
+    "spr": "Zapytaj kapelmistrzynię, kiedy to się zaczęło.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "glejak",
+    "t": "Poranny ból głowy i zmiana charakteru. Coś rośnie w płacie czołowym.",
+    "spr": "MR z kontrastem.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "choroba_zeba",
+    "t": "A może to po prostu ząb? Spuchnięty policzek też krzywi usta.",
+    "spr": "Ząb nie osłabia ręki. Sprawdź siłę.",
+    "etap": 2
+   },
+   {
+    "kto": "nowicka",
+    "h": "przerzuty_mozgu",
+    "t": "Po pięćdziesiątce pierścień w mózgu to często przerzut.",
+    "spr": "TK klatki i brzucha albo dyfuzja.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "ropien_mozgu",
+    "t": "Ząb, tabletki, które zbijają gorączkę, i pierścień. Tam nie ma guza, tam jest ropa.",
+    "spr": "MR z dyfuzją. I pod żadnym pozorem punkcja.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg"
+   ],
+   "co": [
+    "zapalenie"
+   ],
+   "pilne": [
+    "natychmiast",
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Czoło pracuje, usta i ręka po lewej nie. Nerw jest niewinny. Szukajcie wyżej, po drugiej stronie.",
+    "co": "Rośnie jak guz, ale pachnie goździkami. Kto przyniósł to do głowy i skąd?",
+    "pilne": "Mózg ma twarde ściany. Ropa nie negocjuje. Dzisiaj, nie w poniedziałek."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "kieszen"
+    ],
+    "t": "W kantynie wykipiał gar. Kucharka wyłącza czujnik dymu i wraca do krojenia. Gar dymi dalej.",
+    "m": "Tak się leczy ząb tabletkami. Alarm milczy, wszyscy zadowoleni, kuchnia płonie. Co jeszcze wyciszyły te tabletki?"
+   },
+   {
+    "wym": [
+     "mr"
+    ],
+    "t": "Zieliński wygrzebuje z szuflady dwa identyczne pudełka po ciastkach. W jednym są ciastka, w drugim nici.",
+    "m": "Każdy widzi pudełko i już się oblizuje. Pierścień to pudełko. Pan zamiast zgadywać niech potrząśnie. Rezonans to umie, trzeba go tylko poprosić."
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Brain Abscess",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-10",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/brain-abscess",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Brain abscess",
+    "wydawca": "NHS",
+    "url": "https://www.nhs.uk/conditions/brain-abscess/",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Brain abscess",
+    "wydawca": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/article/000783.htm",
+    "dostep": "2026-12-26"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "wgłobienie mózgu",
+   "po": 3,
+   "fx": "zrenica",
+   "mon": {
+    "hr": 48,
+    "spo2": 93
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/brain-abscess",
+   "t": "Zenon wymiotuje i osuwa się na poduszkę. Tętno zwalnia, prawa źrenica jest szersza od lewej. Iga przestaje stukać palcami w poręcz.",
+   "op": [
+    {
+     "t": "Udrożnić drogi oddechowe, lek zmniejszający obrzęk mózgu i neurochirurg natychmiast",
+     "ok": 1,
+     "wyj": "Źrenica powoli się zwęża. Zyskaliśmy godziny, nie dni."
+    },
+    {
+     "t": "Punkcja lędźwiowa, żeby obniżyć ciśnienie",
+     "ok": -1,
+     "wyj": "Upuszczenie płynu od dołu wciąga mózg w otwór czaszki."
+    },
+    {
+     "t": "Tabletka przeciwbólowa i spokój",
+     "ok": 0,
+     "wyj": "Tabletki już raz przykryły objawy."
+    },
+    {
+     "t": "Położyć płasko i czekać na wyniki krwi",
+     "ok": -1,
+     "wyj": "W tej pozycji ciśnienie w głowie rośnie, a krew i tak niewiele powie."
+    }
+   ],
+   "dalej": "Zenon nie reaguje już na trąbkę z telefonu córki.",
+   "dobrze": "Punkcji przy ropniu się nie robi. Ucisk zmniejsza się od góry.",
+   "zle": "Ropień zepchnął mózg szybciej, niż zdążyliśmy pomóc."
+  },
+  "zwloka": {
+   "od": 3,
+   "t": "Zenon śpi coraz dłużej, a lewa ręka leży tam, gdzie się ją położy.",
+   "smierc": "Ropień pękł do komór mózgu, zanim ktokolwiek zdecydował, co z nim zrobić."
+  },
+  "epilog": {
+   "dobry": "Z igły wyszła ropa, a z posiewu bakteria, która zwykle mieszka w ustach. Po kilku tygodniach antybiotyków pierścień zniknął. Ząb został wyleczony. We wrześniu Zenon zagrał „Ciszę” jeszcze raz, dla tej samej rodziny.",
+   "zly": "Zenon przeżył, ale kącik ust nie wrócił. Stroi teraz instrumenty młodszym. Słuch ma dalej najlepszy w powiecie.",
+   "smierc": "Orkiestra gra na pogrzebie. W partii trąbki Celina zostawiła dwanaście taktów pauzy."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_rop",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Wrzesień. Rynek, niedziela."
+     ],
+     [
+      "kapelmistrz",
+      "Zenek, jeszcze raz od dwunastego. Za ładnie."
+     ],
+     [
+      "corka",
+      "Tata był u dentysty. Sam. Potem zadzwonił, żeby się pochwalić."
+     ],
+     [
+      "pacjent",
+      "Straszniejsze niż pożar. Ale mają tam radio, i ktoś fałszował."
+     ],
+     [
+      "kruk",
+      "A głowa?"
+     ],
+     [
+      "pacjent",
+      "Pusta, panie docencie. Lekarze potwierdzili."
+     ],
+     [
+      "kruk",
+      "Pierwszy raz w tym szpitalu to dobra wiadomość."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Pół roku później. Korytarz poradni."
+     ],
+     [
+      "pacjent",
+      "Mówią, że mogę klaskać. Do rytmu."
+     ],
+     [
+      "corka",
+      "Trąbkę trzyma w szafie. Co niedzielę ją poleruje."
+     ],
+     [
+      "kruk",
+      "Wiedzieliśmy, że czoło jest zdrowe. To wystarczyło, żeby szukać dalej. I nie wystarczyło nam."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_rop_smierc",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Sala prób. Na krześle leży trąbka."
+     ],
+     [
+      "kapelmistrz",
+      "Od niego stroiłam wszystkich. Teraz nie wiem, od kogo."
+     ],
+     [
+      "lis",
+      "Dwa miesiące bał się powiedzieć o zębie."
+     ],
+     [
+      "kruk",
+      "Nam powiedział. Ustami, ręką i goździkami. Byliśmy za wolni."
+     ]
+    ]
+   }
+  },
+  "operacja": {
+   "n": "Aspiracja ropnia igłą",
+   "sala": "rop_op",
+   "kroki": [
+    "Zenon podpisuje zgodę i prosi, żeby nie ruszać zęba, dopóki śpi. Iga obiecuje pilnować.",
+    "Nawigacja nakłada rezonans na głowę. Punkt wejścia wypada wysoko na prawym czole. Małe cięcie i jeden otwór.",
+    "Igła idzie po linii na ekranie. Opór torebki, potem nagły luz.",
+    "Strzykawka powoli napełnia się gęstą, żółtą ropą. Na ekranie pierścień się zapada.",
+    "Dwie probówki jadą do laboratorium. Antybiotyk już płynie.",
+    "Igła wychodzi tą samą drogą, kilka zszywek i koniec. Wieczorem Zenon próbuje gwizdać."
+   ]
+  }
+ },
+ "chl": {
+  "id": "chl",
+  "tytul": "Sztuczka ze znikaniem",
+  "sub": "iluzjonistka upuszcza karty, a jej guz mózgu zniknął bez śladu",
+  "dz": "chloniak_oun",
+  "poziom": 4,
+  "pacjent": {
+   "n": "Aurelia Srebrna",
+   "wiek": 68,
+   "img": "er_chl"
+  },
+  "intro": "Środa, 18:20. Aurelia Srebrna (68 lat), emerytowana iluzjonistka, upuściła karty na urodzinach wnuka sąsiadki. Dwa miesiące temu lekarz znalazł u niej guz mózgu, a po tygodniu leczenia guz zniknął. Wypisano ją jako cud. Od trzech tygodni myli kolejność sztuczek, a lewa ręka gubi asy.",
+  "kruk": "Kruk ogląda wypis pod światło, jakby szukał znaku wodnego. „Guz zniknął. Oklaski. Pani Aurelio, gdy w pani numerze znikał gołąb, to gdzie był?” „W rękawie, kochany.” „Dziękuję. Zieliński, szukamy rękawa.”",
+  "dowody": {
+   "karty": {
+    "t": "Lewa ręka upuszcza karty",
+    "src": "objaw",
+    "obj": "objawy_ogniskowe",
+    "start": true,
+    "za": [
+     "chloniak_oun",
+     "glejak",
+     "przerzuty_mozgu",
+     "stwardnienie_rozsiane"
+    ]
+   },
+   "zniklo": {
+    "t": "Dwa miesiące temu guz mózgu, który po tygodniu leczenia zniknął",
+    "src": "objaw",
+    "start": true,
+    "za": [
+     "chloniak_oun",
+     "stwardnienie_rozsiane"
+    ]
+   },
+   "gubi": {
+    "t": "Od trzech tygodni myli kolejność sztuczek, z dnia na dzień gorzej",
+    "src": "rozmowa: asystent",
+    "obj": "zmiana_osobowosci",
+    "za": [
+     "chloniak_oun",
+     "glejak",
+     "przerzuty_mozgu"
+    ],
+    "pr": [
+     "otepienie_czolowo_skroniowe"
+    ]
+   },
+   "mety": {
+    "t": "W prawym oku od miesięcy pływają „duchy”: męty",
+    "src": "rozmowa: pacjentka",
+    "obj": "zaburzenia_widzenia",
+    "za": [
+     "chloniak_oun"
+    ]
+   },
+   "steroid": {
+    "t": "Guz zniknął po steroidzie. Steroid odstawiono, objawy wróciły",
+    "src": "rozmowa: lekarz",
+    "za": [
+     "chloniak_oun",
+     "stwardnienie_rozsiane"
+    ],
+    "pr": [
+     "glejak"
+    ]
+   },
+   "bezbio": {
+    "t": "Biopsji nigdy nie zrobiono",
+    "src": "rozmowa: lekarz",
+    "za": [
+     "chloniak_oun"
+    ]
+   },
+   "reka": {
+    "t": "Lewa ręka słabsza i wolniejsza",
+    "src": "badanie przy łóżku",
+    "obj": "objawy_ogniskowe",
+    "za": [
+     "chloniak_oun",
+     "glejak",
+     "przerzuty_mozgu"
+    ]
+   },
+   "zegar": {
+    "t": "Zegar niedokończony: gubi plan w połowie",
+    "src": "badanie przy łóżku",
+    "obj": "zaburzenia_wykonawcze",
+    "za": [
+     "chloniak_oun",
+     "glejak",
+     "otepienie_czolowo_skroniowe"
+    ]
+   },
+   "asy": {
+    "t": "Karty leżą zawsze pod lewą dłonią, prawa tasuje bezbłędnie",
+    "src": "obserwacja",
+    "za": [
+     "chloniak_oun",
+     "glejak"
+    ],
+    "pr": [
+     "otepienie_czolowo_skroniowe"
+    ]
+   },
+   "notes": {
+    "t": "W notesie dziennik: tydzień tabletek dobry, potem pismo się rozpada",
+    "src": "wizyta na strychu",
+    "za": [
+     "chloniak_oun",
+     "stwardnienie_rozsiane"
+    ]
+   },
+   "stare": {
+    "t": "Stary rezonans: przed steroidem duża zmiana, tydzień po nim ledwie cień",
+    "src": "obrazowanie",
+    "za": [
+     "chloniak_oun",
+     "stwardnienie_rozsiane"
+    ],
+    "pr": [
+     "glejak",
+     "przerzuty_mozgu"
+    ]
+   },
+   "mr": {
+    "t": "Nowy MR: zmiana wróciła, świeci równo i przechodzi na drugą półkulę",
+    "src": "obrazowanie",
+    "za": [
+     "chloniak_oun",
+     "glejak"
+    ],
+    "pr": [
+     "stwardnienie_rozsiane",
+     "otepienie_czolowo_skroniowe",
+     "toksoplazmoza_mozgu"
+    ]
+   },
+   "oko": {
+    "t": "Okulista: w ciele szklistym prawego oka pływają podejrzane komórki",
+    "src": "konsultacja",
+    "za": [
+     "chloniak_oun"
+    ],
+    "pr": [
+     "glejak"
+    ]
+   },
+   "hiv": {
+    "t": "Test HIV ujemny",
+    "src": "badanie krwi",
+    "pr": [
+     "toksoplazmoza_mozgu"
+    ]
+   },
+   "cialo": {
+    "t": "PET-TK całego ciała: poza mózgiem czysto",
+    "src": "obrazowanie",
+    "za": [
+     "chloniak_oun"
+    ],
+    "pr": [
+     "przerzuty_mozgu"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjentka": {
+    "n": "Aurelia Srebrna",
+    "rola": "pacjentka, 68 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Proszę wybrać kartę. Dowolną. Ta, co leży na podłodze, też się liczy.",
+      "op": [
+       {
+        "t": "Co się dzieje z rękami?",
+        "do": "w0"
+       },
+       {
+        "t": "A oczy? Dobrze pani widzi?",
+        "do": "w1"
+       },
+       {
+        "t": "Jak się pani czuła, gdy guz zniknął?",
+        "do": "w2"
+       }
+      ]
+     },
+     "w0": {
+      "t": "Prawa pamięta wszystko. Lewa zachowuje się jak asystent w pierwszym tygodniu pracy.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "w1": {
+      "t": "W prawym mam duchy. Szare nitki, pływają, gdy patrzę w niebo. Od zimy. Nikt nie pytał, więc uznałam, że to mój prywatny numer.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "mety"
+     },
+     "w2": {
+      "t": "Cudownie! Cały tydzień. Potem ktoś powoli gasił światła na widowni.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "stare": {
+      "t": "Ach. Czyli on tylko wszedł za kotarę. Znam to, kochany. Robiłam tak dwa razy dziennie."
+     },
+     "mr": {
+      "t": "Wrócił na scenę. Bez zapowiedzi. Brak profesjonalizmu."
+     },
+     "notes": {
+      "t": "Czytał pan? Proszę nikomu nie mówić, jak działa szafa."
+     }
+    },
+    "domysl": "Że publiczność przestała klaskać i dlatego się mylę. To łatwiejsze niż prawda."
+   },
+   "asystent": {
+    "n": "Feliks Motyl",
+    "rola": "asystent sceniczny, 71 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Czterdzieści lat przecinała mnie na pół. Ani razu się nie pomyliła. W sobotę zapomniała mnie złożyć.",
+      "op": [
+       {
+        "t": "Od kiedy się myli?",
+        "do": "w0"
+       },
+       {
+        "t": "Co było dwa miesiące temu?",
+        "do": "w1"
+       },
+       {
+        "t": "Czy zmienił się jej charakter?",
+        "do": "w2"
+       }
+      ]
+     },
+     "w0": {
+      "t": "Od trzech tygodni. Najpierw jedna sztuczka, potem dwie. Teraz stoi z chustką w ręku i nie wie, co miało z niej wyjść.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "gubi"
+     },
+     "w1": {
+      "t": "To samo, tylko krócej. Doktor dał tabletki i po tygodniu tasowała jak dawniej. Płakałem. We fraku.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "w2": {
+      "t": "Nie. Dalej jest niemożliwa.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "asy": {
+      "t": "Lewa. Tak. Podsuwałem jej karty z prawej i udawałem, że to nowy numer."
+     },
+     "steroid": {
+      "t": "Czyli te tabletki nie leczyły? Tylko zasłaniały?"
+     }
+    },
+    "domysl": "Że to trema. Po siedemdziesiątce wraca, mówią."
+   },
+   "lekarz": {
+    "n": "Adrian Kosiński",
+    "rola": "lekarz ze szpitala powiatowego, telefon, 44 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Pani Srebrna? Pamiętam. Mój najlepszy wynik w tym roku. Guz zniknął w tydzień.",
+      "op": [
+       {
+        "t": "Co jej pan podał?",
+        "do": "w0"
+       },
+       {
+        "t": "Co wykazała biopsja?",
+        "do": "w1"
+       }
+      ]
+     },
+     "w0": {
+      "t": "Steroid na obrzęk. Standard. A tu proszę, zmiana znika. Czasem ma się rękę.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "steroid"
+     },
+     "w1": {
+      "t": "Jaka biopsja? Nie było już czego nakłuwać.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "bezbio"
+     }
+    },
+    "przedstaw": {
+     "mr": {
+      "t": "Wróciła? W tym samym miejscu? (cisza) Pokazywałem ten przypadek na konferencji. Jako sukces."
+     },
+     "oko": {
+      "t": "O mętach mówiła. Zapisałem „zaćma?”. Ze znakiem zapytania, na swoją obronę."
+     }
+    },
+    "domysl": "Ognisko zapalne. Skoro steroid pomógł, to było zapalenie. Logiczne."
+   }
+  },
+  "zblizenie": {
+   "n": "Karty na kocu",
+   "img": "close_karty",
+   "w": [
+    128,
+    74,
+    20
+   ],
+   "t0": "Aurelia tasuje dla Kruka. Dla publiczności to rozrzucona talia. Kruk nie patrzy na asa, tylko na to, skąd spadają karty.",
+   "t": "Wszystkie opadły spod lewej dłoni. Prawa trzyma wachlarz bez drgnięcia. „Pamięć nie gubi kart jedną ręką”, mówi Kruk. „Kto napisze »otępienie«, ten zje kartkę.”",
+   "daje": "asy"
+  },
+  "wizyta": {
+   "n": "Strych Aurelii",
+   "img": "scene_chl",
+   "hit": "scene_chl",
+   "h": 2,
+   "t": "Feliks otwiera drzwi z ukłonem, z przyzwyczajenia. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "szafa": {
+     "n": "szafa do znikania",
+     "t": "Lustro ustawione pod kątem. Osoba stoi w środku, a widownia widzi pustą szafę. Nic nie znika. Tylko nie widać."
+    },
+    "koperta": {
+     "n": "koperta z kliszą",
+     "t": "Opis starego rezonansu: „zmiana ustąpiła całkowicie”. Trzy wykrzykniki, odręcznie. Samych zdjęć trzeba zażądać ze szpitala powiatowego."
+    },
+    "notes": {
+     "n": "notes i okulary",
+     "t": "Dziennik sztuczek. W tygodniu z tabletkami pismo równe jak druk. Potem litery rosną, linie opadają, ostatni wpis urywa się w pół słowa.",
+     "daje": "notes"
+    },
+    "tabletki": {
+     "n": "buteleczka tabletek",
+     "t": "Steroid z poprzedniego szpitala. Pusta od pięciu tygodni. Skończyły się tabletki i skończył się cud."
+    },
+    "stol": {
+     "n": "stolik z kartami",
+     "t": "Próba z wczoraj. Po prawej karty w wachlarzu, po lewej na podłodze."
+    },
+    "golab": {
+     "n": "gołąb",
+     "t": "Nazywa się Sułtan. Jest tu codziennie, tylko nikt nie wie, że drzwiczki nie mają zamka."
+    },
+    "chusty": {
+     "n": "chusty",
+     "t": "Związane w złej kolejności. Feliks poprawia je po kryjomu."
+    },
+    "okno": {
+     "n": "okno",
+     "t": "Tu siada i patrzy w niebo. Na jasnym tle męty widać najlepiej."
+    },
+    "plakat": {
+     "n": "stary plakat",
+     "t": "Wyblakł zupełnie. Feliks mówi, że kiedyś było na nim: „Wielka Aurelia. Nic nie ginie”."
+    },
+    "roslina": {
+     "n": "zwiędła roślina",
+     "t": "Podlewała ją codziennie. Do zeszłego miesiąca."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Czwartek. Aurelia zapomniała, która karta była pacjenta z sąsiedniego łóżka. Przeprosiła i oddała mu całą talię.",
+    "daje": [
+     "karty"
+    ]
+   }
+  },
+  "zlecenia": {
+   "stare": {
+    "n": "Sprowadzić zdjęcia ze szpitala powiatowego",
+    "h": 1,
+    "t": "Dwa rezonanse w odstępie tygodnia. Na pierwszym duża zmiana przy komorze. Na drugim, po steroidzie, ledwie cień. Cień, nie nic.",
+    "daje": "stare",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_znikl",
+     "w": [
+      54,
+      46,
+      10
+     ]
+    }
+   },
+   "mr": {
+    "n": "Nowy MR głowy z kontrastem",
+    "h": 2,
+    "t": "Zmiana wróciła w to samo miejsce. Świeci równo, bez dziury w środku, i przechodzi przez spoidło na drugą stronę.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_chloniak",
+     "w": [
+      55,
+      45,
+      16
+     ]
+    }
+   },
+   "oko": {
+    "n": "Okulista: lampa szczelinowa i ciało szkliste",
+    "h": 1,
+    "t": "W ciele szklistym prawego oka pływają skupiska komórek. „Duchy” pani Aurelii są prawdziwe. Oko i mózg bywają wtedy zajęte tą samą chorobą.",
+    "daje": "oko"
+   },
+   "hiv": {
+    "n": "Test HIV",
+    "h": 1,
+    "t": "Ujemny.",
+    "daje": "hiv"
+   },
+   "cialo": {
+    "n": "PET-TK całego ciała",
+    "h": 2,
+    "t": "Poza mózgiem czysto. Nie ma skąd być przerzutu.",
+    "daje": "cialo"
+   },
+   "eeg": {
+    "n": "EEG",
+    "h": 1,
+    "t": "Fale wolne po prawej z przodu. Coś tam przeszkadza, ale zapis nie powie, co.",
+    "obraz": {
+     "typ": "eeg",
+     "k": "wolne"
+    }
+   },
+   "sterydy": {
+    "n": "Steroid od razu, bo ostatnio pomógł",
+    "h": 1,
+    "t": "Steroid wstrzymany.",
+    "ryz": {
+     "id": "steroid_przed_biopsja",
+     "fx": "",
+     "t": "Po dobie Aurelia tasuje jak dawniej, a na kontrolnym obrazie zmiana blednie. Igła nie ma w co trafić. Trzeba odstawić lek i czekać, aż guz wróci, a on wraca mocniejszy."
+    }
+   },
+   "otep": {
+    "n": "Testy pamięci i skierowanie do poradni otępień",
+    "h": 2,
+    "t": "Termin za cztery miesiące. Pani Aurelia zapisuje go lewą ręką. Nieczytelnie.",
+    "szkoda": 1
+   }
+  },
+  "leczenie": [
+   {
+    "id": "biopsja",
+    "t": "Biopsja igłowa zmiany, bez steroidu przed zabiegiem",
+    "ok": 1,
+    "op": 1,
+    "wyj": "Tylko tkanka powie, co to jest. Steroid mógłby zatrzeć wynik, więc czeka."
+   },
+   {
+    "id": "mtx",
+    "t": "Po wyniku: chemioterapia oparta na metotreksacie",
+    "ok": 1,
+    "wyj": "To podstawa leczenia chłoniaka mózgu. Prowadzi je hematolog w szpitalu."
+   },
+   {
+    "id": "potem",
+    "t": "Steroid dopiero po pobraniu wycinków",
+    "ok": 1,
+    "pom": true,
+    "wyj": "Zmniejszy obrzęk i objawy, a wyniku już nie zepsuje.",
+    "brak": {
+     "img": "er_chl",
+     "d": [
+      [
+       "tekst",
+       "Dzień po biopsji."
+      ],
+      [
+       "asystent",
+       "Głowa ją boli i ręka znów słabsza. Można jej jakoś ulżyć?"
+      ],
+      [
+       "lis",
+       "Steroidu nie ma w zleceniach. Baliśmy się go tak bardzo, że zapomnieliśmy włączyć go potem."
+      ],
+      [
+       "kruk",
+       "Przed biopsją był złodziejem dowodów. Po biopsji jest lekiem. Różnica wynosi jeden dzień. Proszę włączyć."
+      ]
+     ]
+    }
+   },
+   {
+    "id": "zasieg",
+    "t": "Sprawdzić zasięg: oczy, płyn mózgowo-rdzeniowy i resztę ciała",
+    "ok": 1,
+    "pom": true,
+    "wyj": "Chłoniak lubi oko i płyn. Od zasięgu zależy plan leczenia.",
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Trzeci tydzień chemioterapii."
+      ],
+      [
+       "pacjentka",
+       "Karty wracają. Duchy w oku zostały."
+      ],
+      [
+       "nowicka",
+       "Oka nikt nie sprawdził przed leczeniem. Hematolog pyta dlaczego."
+      ],
+      [
+       "kruk",
+       "Bo szukaliśmy gościa w salonie, a jego płaszcz wisiał w przedpokoju. Okulista dziś, plan do poprawki."
+      ]
+     ]
+    }
+   },
+   {
+    "id": "znowu",
+    "t": "Powtórzyć steroid i wypisać, gdy zmiana zniknie",
+    "ok": -1,
+    "wyj": "Zniknie. I wróci. To już raz widzieliśmy.",
+    "smierc": "Guz zniknął po raz drugi i po raz drugi wszyscy odetchnęli. Trzeciego występu Aurelia nie doczekała."
+   },
+   {
+    "id": "wyciac",
+    "t": "Otworzyć czaszkę i wyciąć zmianę w całości",
+    "ok": -1,
+    "wyj": "Chłoniak jest rozsiany po mózgu, a wycięcie nie poprawia wyników. Leży głęboko, więc szkody byłyby pewne."
+   },
+   {
+    "id": "czekaj",
+    "t": "Kontrola za pół roku, skoro już raz zniknął",
+    "ok": -1,
+    "wyj": "W trzy tygodnie zabrał lewą rękę i kolejność sztuczek. Pół roku to za długo."
+   }
+  ],
+  "wymaga": [
+   "mr",
+   "steroid"
+  ],
+  "bed": {
+   "lp": {
+    "masa": true,
+    "cisnienie": "podwyższone",
+    "plyn": "przejrzysty i bezbarwny",
+    "upust": false
+   },
+   "rys": {
+    "sp": {
+     "seed": 17,
+     "atak": 0.35,
+     "drz": 0.25
+    },
+    "zg": {
+     "uklad": "polowa",
+     "wsk": "brak",
+     "kolo": 0.7
+    },
+    "op": "Spirala chwiejna. Zegar niedokończony: w połowie zapomniała, co rysuje, i dorysowała królika."
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Przytomna, urocza, gubi wątek. Datę zna, porządku dnia już nie."
+   },
+   "reka:dlonP": "Siła i zręczność prawidłowe. Moneta znika między palcami.",
+   "reka:dlonL": {
+    "t": "Lewa ręka słabsza i niezgrabna. Moneta wypada.",
+    "daje": "reka"
+   },
+   "mlotek:kolanoP": "Odruch kolanowy prawidłowy.",
+   "mlotek:kolanoL": "Odruch kolanowy żywszy niż po prawej.",
+   "steto:klatka": "Serce i płuca bez zmian."
+  },
+  "bedmap": {
+   "Spirala i zegar": "zegar"
+  },
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "stwardnienie_rozsiane",
+    "t": "Zmiana w mózgu, która znika po steroidzie. Ognisko demielinizacji potrafi udawać guz.",
+    "spr": "Nowy MR. W tym wieku pierwszy rzut to rzadkość.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "otepienie_czolowo_skroniowe",
+    "t": "Sześćdziesiąt osiem lat, myli kolejność, traci plan. Otępienie.",
+    "spr": "Otępienie nie przychodzi w trzy tygodnie i nie wybiera jednej ręki.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "glejak",
+    "t": "Guz był i wrócił. Glejak lubi przechodzić na drugą półkulę.",
+    "spr": "Glejak nie znika po steroidzie. Sprowadź stare zdjęcia.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "toksoplazmoza_mozgu",
+    "t": "Zmiana, która się pojawia i znika, to może zakażenie przy słabej odporności.",
+    "spr": "Test HIV.",
+    "etap": 2
+   },
+   {
+    "kto": "nowicka",
+    "h": "przerzuty_mozgu",
+    "t": "W tym wieku najczęstszy guz mózgu to przerzut.",
+    "spr": "PET-TK całego ciała.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "chloniak_oun",
+    "t": "Znika po steroidzie, wraca, a w oku pływają komórki. Chłoniak. Nie wyleczony, tylko schowany.",
+    "spr": "Biopsja, zanim ktokolwiek poda steroid.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg",
+    "komory"
+   ],
+   "co": [
+    "guz"
+   ],
+   "pilne": [
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Plan się rozsypuje i lewa ręka gubi karty. Prawa półkula, głęboko, z przodu, tuż przy komorze.",
+    "co": "Zapalenie po steroidzie zwykle się uspokaja. To się schowało i wróciło głodne. Co tak robi?",
+    "pilne": "Trzy tygodnie i już nie zna kolejności. Nie w nocy na sygnale, ale też nie za miesiąc."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "zniklo"
+    ],
+    "t": "Zieliński chowa pączka przed Nowicką do szuflady. „Zniknął”, mówi. Z szuflady sypie się cukier puder.",
+    "m": "Pączek nie wyzdrowiał. Pączek jest w szufladzie. Kto zamknął szufladę pani Aurelii i czym?"
+   },
+   {
+    "wym": [
+     "steroid"
+    ],
+    "t": "Sprzątaczka myje szybę w pracowni. Lis jęczy: na szybie był odcisk palca, którego szukała cały dzień.",
+    "m": "Czysto, pięknie i po dowodach. Steroid też tak sprząta. Najpierw odcisk, potem ścierka. Kto tu trzyma ścierkę?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Primary Brain Lymphomas",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-05",
+    "url": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/primary-brain-lymphomas",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Primary CNS Lymphoma Treatment",
+    "wydawca": "National Cancer Institute",
+    "url": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Central nervous system (CNS) lymphoma",
+    "wydawca": "Lymphoma Action",
+    "url": "https://lymphoma-action.org.uk/types-lymphoma/central-nervous-system-cns-lymphoma",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Biopsy for brain and spinal cord tumours",
+    "wydawca": "Cancer Research UK",
+    "url": "https://www.cancerresearchuk.org/about-cancer/brain-tumours/getting-diagnosed/tests/biopsy",
+    "dostep": "2026-12-26"
+   }
+  ],
+  "niesmiertelny": false,
+  "nagly": {
+   "n": "napad drgawkowy",
+   "po": 4,
+   "fx": "drgawki",
+   "mon": {
+    "hr": 126,
+    "spo2": 90
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+   "t": "Lewa dłoń Aurelii zaczyna drgać, jakby sama tasowała. Potem sztywnieje całe ciało. Feliks myśli przez sekundę, że to numer.",
+   "op": [
+    {
+     "t": "Ułożyć na boku, chronić głowę, tlen i lek przerywający napad, gdy nie mija",
+     "ok": 1,
+     "wyj": "Drgawki ustają. Aurelia otwiera oczy: „Czy były brawa?”"
+    },
+    {
+     "t": "Od razu steroid, bo to na pewno obrzęk",
+     "ok": -1,
+     "wyj": "Napadu nie przerwie, a jutrzejszej biopsji może odebrać sens."
+    },
+    {
+     "t": "Włożyć coś między zęby i przytrzymać ręce",
+     "ok": -1,
+     "wyj": "Tak łamie się zęby i kości. Chorego się chroni, nie unieruchamia."
+    },
+    {
+     "t": "Poczekać, sztuczka zaraz się skończy",
+     "ok": 0,
+     "wyj": "Czas biegnie, a oddech jest coraz płytszy."
+    }
+   ],
+   "dalej": "Napad nie ustaje. Feliks już wie, że to nie numer.",
+   "dobrze": "Guz drażni korę mózgu. Napad się leczy, a przed biopsją dalej bez steroidu.",
+   "zle": "Napad trwał za długo."
+  },
+  "zwloka": {
+   "od": 4,
+   "t": "Aurelia nie umie dziś zapiąć guzika lewą ręką. Udaje, że to część numeru.",
+   "smierc": "Guz rósł każdego dnia, a decyzja nie zapadała. Obrzęk zamknął scenę."
+  },
+  "epilog": {
+   "dobry": "Cztery okruszki wystarczyły: chłoniak. Po cyklach chemioterapii zmiana zniknęła jeszcze raz, tym razem pod kontrolą. Aurelia wie, że może wrócić, i przychodzi na każde badanie. Doktor Kosiński zmienił tytuł wykładu na „Guz, który się schował”.",
+   "zly": "Rozpoznanie przyszło późno. Leczenie zatrzymało chorobę, ale lewa ręka już nie tasuje. Feliks nauczył się trzymać za nią połowę talii.",
+   "smierc": "Na strychu Feliks otworzył klatkę. Gołąb wyleciał, zrobił koło nad dachem i wrócił na swoje miejsce."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_chl",
+    "fx": "lampa",
+    "d": [
+     [
+      "tekst",
+      "Grudzień. Świetlica szpitalna, występ dla oddziału."
+     ],
+     [
+      "asystent",
+      "Panie i panowie, Wielka Aurelia! Tym razem w kolejności!"
+     ],
+     [
+      "pacjentka",
+      "Proszę wybrać kartę, docencie. I proszę jej nie analizować."
+     ],
+     [
+      "kruk",
+      "Dama kier. Trzyma ją pani w lewej ręce."
+     ],
+     [
+      "pacjentka",
+      "W lewej. Właśnie na to miał pan patrzeć."
+     ],
+     [
+      "lekarz",
+      "Przyjechałem przeprosić. I zapytać, jak działa szafa."
+     ],
+     [
+      "kruk",
+      "Tak samo jak pański steroid. Nic nie znika. Tylko nie widać."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_okno",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Wiosna. Sala z oknem na park."
+     ],
+     [
+      "asystent",
+      "Trzymam karty, ona mówi, co z nimi robić. Nowy numer. Na cztery ręce, z czego trzy sprawne."
+     ],
+     [
+      "pacjentka",
+      "Najgorsze nie jest to, że nie umiem. Najgorsze, że pamiętam, jak umiałam."
+     ],
+     [
+      "kruk",
+      "Mieliśmy to w rękach. Dowód był w wypisie, w pierwszym zdaniu."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_puste",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Puste łóżko. Na poduszce jedna karta, zakryta."
+     ],
+     [
+      "lis",
+      "Nie odwrócę jej."
+     ],
+     [
+      "asystent",
+      "To dama kier. Zawsze była dama kier."
+     ],
+     [
+      "kruk",
+      "Raz nas uprzedził, że umie znikać. Powinniśmy byli zapytać, dokąd."
+     ]
+    ]
+   }
+  },
+  "operacja": {
+   "n": "Biopsja igłowa mózgu",
+   "sala": "chl_op",
+   "kroki": [
+    "Aurelia podpisuje zgodę prawą ręką. „Mała dziurka i coś wyjmujecie? Skromny numer, ale szanuję.”",
+    "Steroidu nie dostała. Kruk sprawdza kartę zleceń trzy razy, na oczach wszystkich.",
+    "Nawigacja wyznacza drogę do zmiany przy komorze. Małe cięcie, jeden otwór.",
+    "Igła dochodzi do celu. Cztery wycinki, każdy z innej strony, cieńsze niż ziarnko ryżu.",
+    "Patolog dzwoni na salę: materiału wystarczy, komórki podejrzane. Pełny wynik później.",
+    "Igła na zewnątrz, kilka zszywek. Aurelia budzi się i pyta, z którego rękawa to wyjęli."
+   ]
   }
  }
 };

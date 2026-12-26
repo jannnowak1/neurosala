@@ -239,6 +239,12 @@ Kolano, stopa (podeszwa, skokowy, klonus) są narysowane jako **prawe**, ręka i
 1. Gotowe: `met` (metanol), `gca` (olbrzymiokomórkowe zapalenie tętnic), `n2o` (niedobór B12 po podtlenku azotu), `cjd` (choroba Creutzfeldta-Jakoba). Razem 23. Plan partii B i C: `docs/BUDZET-10-PRZYPADKOW.md`. Grafiki: `tools/grafiki_e27.py` (surowe w `art/raw/e27/`), przejścia: `review/test/run2.py`, zrzuty: `review/test/e27.py`.
 2. Nowe typy tarczy na dnie oka: `przekrwiona`, `blada_obrzek`.
 
+### Etap 28: partia B, operacja igłowa i kroplówki (od 2026-12-26)
+1. Gotowe: `rop` (ropień mózgu od zęba) i `chl` (pierwotny chłoniak, który znika po steroidzie). Razem 25. Grafiki: `tools/grafiki_e30.py` (surowe w `art/raw/e30/`).
+2. Operacja igłowa: tryby `aspi` (`rop_op`) i `biop` (`chl_op`) na `SEQ`, pięć pierwszych kroków wspólnych z zastawką (`igKr`). Widok `prze` to przekrój `iga_mozg`; ropień, zmianę, igłę i strzykawkę rysuje kod. Współrzędne w pikselach obrazu: `IGC` cel, `IGP` tor, `STZ` tłok, `IGQ` probówki, `IGW` wycinki, `IGS` szkiełko.
+3. Kroplówki: przedostatni slajd każdego wykładu o operacji (`PLYNY` i pole `leki` w `data/operacje.js`; nowa operacja musi je mieć). W operacjach `SEQ` i `lar` ciśnienie raz spada po znieczuleniu (`o.dip`: 1 trwa, 2 wyrównane), pomaga `nacl` albo `nora`, krew nie. Niewyrównane do końca = błąd w `finishClose`.
+4. Testy: `op2.py <katalog> rop chl`, `wykl_op.py aspi biop`, dowolny zrzut: `echo "<js>" | review/test/zq.py <nazwa> [--en]`. Do `run2.py` i `runen.py` podaj pełną ścieżkę katalogu, w którym leży kopia `t2.js`.
+
 ### Głos Kruka (od 2026-12-26)
 Kruk jest sarkastyczny i mocny (życzenie Jana). Drwi z papierów, pośpiechu, rutyny i zespołu, **nigdy z cierpiącego chorego**. W złych i śmiertelnych epilogach jest poważny. Każda kwestia w gabinecie i na przerwie na kawę niesie prawdziwą wskazówkę, a docinek może odwoływać się tylko do faktów z przypadku. Bez powiedzonek z seriali.
 

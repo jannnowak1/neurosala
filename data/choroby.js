@@ -7309,6 +7309,18 @@ window.CHOROBY = [
     "aktualizacja": "2026-10",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/brain-abscess",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Brain abscess",
+    "wydawca": "NHS",
+    "url": "https://www.nhs.uk/conditions/brain-abscess/",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Brain abscess",
+    "wydawca": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/article/000783.htm",
+    "dostep": "2026-12-26"
    }
   ],
   "przy_lozku": [
@@ -7320,6 +7332,39 @@ window.CHOROBY = [
      "typ": "eeg",
      "k": "wolne"
     }
+   },
+   {
+    "b": "rys",
+    "t": "Zegar niedbały, z odstępami: chory jest spowolniały i nieuważny.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/brain-abscess",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 29,
+       "drz": 0.2
+      },
+      "zg": {
+       "kolo": 0.4
+      },
+      "op": "Spirala równa, zegar niedbały."
+     }
+    }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "punkcja_przy_ropniu",
+    "b": "Punkcja lędźwiowa",
+    "t": "Przy ropniu mózgu punkcji się nie robi: może wywołać wgłobienie, a płyn i tak nie wskaże rozpoznania.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/brain-abscess"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "wgłobienie mózgu",
+    "t": "Senność, wymioty, zwolnienie tętna i nierówne źrenice, gdy ropień z obrzękiem spycha mózg.",
+    "rob": "Drożność dróg oddechowych, leki zmniejszające obrzęk, pilna pomoc neurochirurga.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/brain-abscess"
    }
   ]
  },
@@ -10414,6 +10459,31 @@ window.CHOROBY = [
     "aktualizacja": "2026-05",
     "url": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/primary-brain-lymphomas",
     "dostep": "2026-12-24"
+   },
+   {
+    "tytul": "Primary CNS Lymphoma Treatment",
+    "wydawca": "National Cancer Institute",
+    "url": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Central nervous system (CNS) lymphoma",
+    "wydawca": "Lymphoma Action",
+    "url": "https://lymphoma-action.org.uk/types-lymphoma/central-nervous-system-cns-lymphoma",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Biopsy for brain and spinal cord tumours",
+    "wydawca": "Cancer Research UK",
+    "url": "https://www.cancerresearchuk.org/about-cancer/brain-tumours/getting-diagnosed/tests/biopsy",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-24"
    }
   ],
   "przy_lozku": [
@@ -10436,6 +10506,22 @@ window.CHOROBY = [
       "op": "Spirala chwiejna. Zegar niedokończony: brakuje połowy cyfr i wskazówek."
      }
     }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "steroid_przed_biopsja",
+    "b": "Steroid przed biopsją",
+    "t": "Steroid niszczy część komórek chłoniaka, zmiana blednie, a biopsja może wyjść fałszywie ujemna.",
+    "zrodlo": "https://www.msdmanuals.com/professional/oncology/central-nervous-system-tumors/primary-brain-lymphomas"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "napad drgawkowy",
+    "t": "Guz drażni korę mózgu i może wywołać napad.",
+    "rob": "Pozycja na boku, ochrona głowy, lek przerywający napad, gdy nie mija.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders"
    }
   ]
  },

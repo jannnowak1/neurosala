@@ -3948,6 +3948,213 @@
     320
    ],
    "source": "retrodiffusion rd_pro__default (etap 27)"
+  },
+  "close_karty": {
+   "file": "close_karty.png",
+   "frames": 1,
+   "size": [
+    256,
+    160
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "close_mundur": {
+   "file": "close_mundur.png",
+   "frames": 1,
+   "size": [
+    256,
+    160
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "epi_chl": {
+   "file": "epi_chl.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "epi_rop": {
+   "file": "epi_rop.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "epi_rop_smierc": {
+   "file": "epi_rop_smierc.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "er_chl": {
+   "file": "er_chl.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "er_rop": {
+   "file": "er_rop.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "port_chl_asystent": {
+   "file": "port_chl_asystent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "port_chl_lekarz": {
+   "file": "port_chl_lekarz.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "port_chl_pacjentka": {
+   "file": "port_chl_pacjentka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "port_rop_corka": {
+   "file": "port_rop_corka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "port_rop_kapelmistrz": {
+   "file": "port_rop_kapelmistrz.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "port_rop_pacjent": {
+   "file": "port_rop_pacjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "scene_chl": {
+   "file": "scene_chl.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "scene_rop": {
+   "file": "scene_rop.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "scan_mr_ropien": {
+   "file": "scan_mr_ropien.png",
+   "frames": 1,
+   "size": [
+    256,
+    256
+   ],
+   "source": "kod: tools/grafiki_e30.py"
+  },
+  "scan_dwi_ropien": {
+   "file": "scan_dwi_ropien.png",
+   "frames": 1,
+   "size": [
+    256,
+    256
+   ],
+   "source": "kod: tools/grafiki_e30.py"
+  },
+  "scan_mr_chloniak": {
+   "file": "scan_mr_chloniak.png",
+   "frames": 1,
+   "size": [
+    256,
+    256
+   ],
+   "source": "kod: tools/grafiki_e30.py"
+  },
+  "scan_mr_znikl": {
+   "file": "scan_mr_znikl.png",
+   "frames": 1,
+   "size": [
+    256,
+    256
+   ],
+   "source": "kod: tools/grafiki_e30.py"
+  },
+  "iga_ropa": {
+   "file": "iga_ropa.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "iga_tkanka": {
+   "file": "iga_tkanka.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "iga_mozg": {
+   "file": "iga_mozg.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "retrodiffusion rd_pro__default (etap 28)"
+  },
+  "icon_biopsy_needle": {
+   "file": "icon_biopsy_needle.png",
+   "frames": 1,
+   "size": [
+    32,
+    32
+   ],
+   "source": "kod: tools/grafiki_e30.py"
   }
  }
 }

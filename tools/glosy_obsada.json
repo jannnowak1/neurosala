@@ -23,5 +23,7 @@
  "met": {"pacjent": ["Marek", "Tq9w09mAjuFKRAZRcBR5"], "zona": ["Małgorzata", "TnepOWvCpmm2lVT4EIHB"], "szwagier": ["Adam (chrypka)", "o11yegU3CL24TZ1qcm6b"]},
  "gca": {"pacjentka": ["Anna Kuś", "rOk6tNRlYkN5FHUSM4ct"], "corka": ["Agnieszka Kot", "MX6IV6xmGDct81jFQY2X"], "piekarz": ["Krzysztof (chrypka)", "NlMGPUVoOXudfCuGbRiH"]},
  "n2o": {"pacjent": ["Dawid", "jFuC9cNVx2OxelAYNQBf"], "hania": ["Hanna", "LKjktk79o744Wyu5bcuy"], "bruno": ["Hubert", "KhfdX4niDeMJpuDrWRaF"]},
- "cjd": {"pacjentka": ["Agnieszka (miękka)", "73Iw2lbVd27GNnvvfXaU"], "maz": ["Rafał (spokojny)", "CLuTGacrAhcIhaJslbXt"], "ola": ["Kinga (narratorka)", "tEwWzoGGtj3RRZXjjUCZ"]}
+ "cjd": {"pacjentka": ["Agnieszka (miękka)", "73Iw2lbVd27GNnvvfXaU"], "maz": ["Rafał (spokojny)", "CLuTGacrAhcIhaJslbXt"], "ola": ["Kinga (narratorka)", "tEwWzoGGtj3RRZXjjUCZ"]},
+ "rop": {"pacjent": ["Piotr (głęboki)", "S1uaQ66tHSeCjgsWYpGI"], "kapelmistrz": ["Anita", "k57R6Grdv9LrYgiz4ga2"], "corka": ["Aleksandra (żywa)", "8EWWaNTDrqObI22Gvo1q"]},
+ "chl": {"pacjentka": ["Jola (aktorka)", "mgxZQ8b1CA0Zl9YUTX8Z"], "asystent": ["Cezary", "a0dqNixIRHh8WNiryxzp"], "lekarz": ["Daniel (spokojny)", "xAVsdcJvD1uegu8lFEE2"]}
 }
