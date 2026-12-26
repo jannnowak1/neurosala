@@ -61,7 +61,9 @@ def kolano():
     P = (139, 108); lin = lambda dy: Y > 118 - (X - 122) * .25 + dy
     gora, dol = warstwa(a, m & (~lin(8) | (X < 121))), warstwa(a, m & lin(-7) & (X >= 121)); kl = []
     # druga noga: ta sama, w cieniu, lekko z przodu i wyżej; nie rusza się
-    dal = np.array(warstwa(a, m & (X > 112))); dal[..., :3] = (dal[..., :3] * np.array([.84, .76, .76])).astype(np.uint8); druga = Image.new('RGBA', (256, 256)); druga.paste(Image.fromarray(dal), (7, -3))
+    dal = np.array(warstwa(a, m & (X > 74))); dal[..., :3] = (dal[..., :3] * np.array([.84, .76, .76])).astype(np.uint8); druga = Image.new('RGBA', (256, 256))
+    for x in range(249):  # udo wychodzi spod koszuli: przy jej brzegu schowane za bliższą nogą, dalej coraz wyżej
+        u = min(1, max(0, (x - 76) / 44)); druga.paste(Image.fromarray(dal[:, x:x + 1]), (x + 7, round(3 - 6 * u * u * (3 - 2 * u))))
     Y, X = np.mgrid[:256, :256 + KD]
     for k in KAT:
         L = szer(obrot(szer(dol), k, P)); L.alpha_composite(szer(gora)); x = np.array(L); al = x[..., 3] > 0
