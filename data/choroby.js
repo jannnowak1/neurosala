@@ -7059,14 +7059,35 @@ window.CHOROBY = [
     "wydawca": "Frontiers in Neurology",
     "aktualizacja": "2022-01",
     "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.791014/full",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-26"
    },
    {
     "tytul": "Hyponatremia",
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2026-11",
     "url": "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "The importance of early immunotherapy in patients with faciobrachial dystonic seizures",
+    "wydawca": "Brain",
+    "aktualizacja": "2018-02",
+    "url": "https://academic.oup.com/brain/article/141/2/348/4774624",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "LGI1/CASPR2-antibody encephalitis",
+    "wydawca": "Encephalitis International",
+    "aktualizacja": "2025-04",
+    "url": "https://www.encephalitis.info/types-of-encephalitis/autoimmune-encephalitis/lgi1-caspr2-antibody-encephalitis/",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-26"
    }
   ],
   "przy_lozku": [
@@ -7098,6 +7119,30 @@ window.CHOROBY = [
       "op": "Spirala chwiejna. Zegar niedokończony: brakuje połowy cyfr i wskazówek."
      }
     }
+   },
+   {
+    "b": "patrz",
+    "t": "Sekundowy skurcz ręki i tej samej strony twarzy, wiele razy dziennie, przy zachowanej przytomności.",
+    "zrodlo": "https://academic.oup.com/brain/article/141/2/348/4774624",
+    "bed": {
+     "napad": "P"
+    }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "szybki_sod",
+    "b": "Szybkie wyrównanie niskiego sodu",
+    "t": "Zbyt szybkie podniesienie sodu może trwale uszkodzić pień mózgu (zespół demielinizacji osmotycznej).",
+    "zrodlo": "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Duży napad drgawkowy",
+    "t": "Po tygodniach krótkich skurczów mogą dołączyć napady uogólnione.",
+    "rob": "Ułożyć na boku, chronić głowę, podać tlen, mierzyć czas, przerwać napad lekiem.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders"
    }
   ]
  },
@@ -9383,7 +9428,28 @@ window.CHOROBY = [
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2024-01",
     "url": "https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/myotonic-dystrophy",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Anaesthetic guidance for patients with Myotonic Dystrophy",
+    "wydawca": "Scottish Muscle Network, NHS Scotland",
+    "aktualizacja": "2026-03",
+    "url": "https://www.nn.nhs.scot/smn/wp-content/uploads/sites/25/2023/07/NSD610-018.14-SMN-Anaesthetic-guidance-for-patients-with-Myotonic-Dystrophy.pdf",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Myotonic Dystrophy: Medical Management",
+    "wydawca": "Muscular Dystrophy Association",
+    "aktualizacja": "",
+    "url": "https://www.mda.org/disease/myotonic-dystrophy/medical-management/adult-dm1-dm2-juvenile-dm1",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Myotonic Dystrophy: Causes and Inheritance",
+    "wydawca": "Muscular Dystrophy Association",
+    "aktualizacja": "",
+    "url": "https://www.mda.org/disease/myotonic-dystrophy/causes-inheritance",
+    "dostep": "2026-12-26"
    }
   ],
   "przy_lozku": [
@@ -9396,6 +9462,63 @@ window.CHOROBY = [
       "typ": "kaszel"
      }
     }
+   },
+   {
+    "b": "uscisk",
+    "t": "Po mocnym uścisku palce prostują się dopiero po kilku sekundach (miotonia).",
+    "zrodlo": "https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/myotonic-dystrophy",
+    "bed": {
+     "uscisk": 1
+    }
+   },
+   {
+    "b": "emg",
+    "n": "EMG: wyładowania miotoniczne",
+    "t": "Po rozluźnieniu mięsień nie milknie od razu, zapis narasta i opada.",
+    "zrodlo": "https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/myotonic-dystrophy",
+    "obraz": {
+     "typ": "emg",
+     "k": "miotonia"
+    }
+   },
+   {
+    "b": "ekg",
+    "t": "Wydłużony odstęp między skurczem przedsionków a skurczem komór: zwolnione przewodzenie.",
+    "zrodlo": "https://www.mda.org/disease/myotonic-dystrophy/medical-management/adult-dm1-dm2-juvenile-dm1",
+    "obraz": {
+     "typ": "ekg",
+     "k": "blok"
+    }
+   },
+   {
+    "b": "rys",
+    "t": "Rysunek zwykle prawidłowy, za to ołówek trudno odłożyć.",
+    "zrodlo": "https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/myotonic-dystrophy",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 53
+      },
+      "zg": {},
+      "op": "Rysunek poprawny. Potem pan Eryk oddaje ołówek. Oddaje go. Oddaje. Oddał."
+     }
+    }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "suksametonium",
+    "b": "Suksametonium i zwykłe znieczulenie",
+    "t": "Lek zwiotczający może wywołać skurcz miotoniczny: szczęka się zaciska, klatka sztywnieje i nie da się wentylować. Po zabiegu grozi niewydolność oddechu.",
+    "zrodlo": "https://www.nn.nhs.scot/smn/wp-content/uploads/sites/25/2023/07/NSD610-018.14-SMN-Anaesthetic-guidance-for-patients-with-Myotonic-Dystrophy.pdf"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Blok serca",
+    "t": "Choroba uszkadza układ przewodzący serca. Blok może się ujawnić omdleniem albo nagłą śmiercią.",
+    "rob": "Położyć płasko, wezwać zespół reanimacyjny, przygotować stymulację.",
+    "zrodlo": "https://www.mda.org/disease/myotonic-dystrophy/medical-management/adult-dm1-dm2-juvenile-dm1"
    }
   ]
  },
@@ -9942,21 +10065,100 @@ window.CHOROBY = [
   "ciekawostka": "W dużym przeglądzie badań MR typ I znaleziono mniej więcej u jednej na tysiąc trzysta osób.",
   "zrodla": [
    {
-    "tytul": "pi_chi",
+    "tytul": "Chiari Malformations",
     "wydawca": "Patient.info Professional",
     "aktualizacja": "2023-04",
     "url": "https://patient.info/doctor/neurology/chiari-malformations",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-26"
    },
    {
     "tytul": "Craniocervical Junction Abnormalities",
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2025-05",
     "url": "https://www.msdmanuals.com/professional/neurologic-disorders/craniocervical-junction-abnormalities/craniocervical-junction-abnormalities",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Syrinx of the Spinal Cord or Brain Stem",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-03",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/syrinx-of-the-spinal-cord-or-brain-stem",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Posterior fossa decompression with duraplasty in Chiari surgery: A technical note",
+    "wydawca": "Revista da Associação Médica Brasileira",
+    "aktualizacja": "2017",
+    "url": "https://www.scielo.br/j/ramb/a/Q7LPkvwJshnVLHCN8dtLhtf/?lang=en",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Lumbar Puncture (Spinal Tap)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture-spinal-tap",
+    "dostep": "2026-12-26"
    }
   ],
-  "przy_lozku": []
+  "przy_lozku": [
+   {
+    "b": "czucie",
+    "t": "Przy jamie w rdzeniu: na barkach i rękach brak czucia bólu i temperatury, dotyk zachowany.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/syrinx-of-the-spinal-cord-or-brain-stem",
+    "bed": {
+     "czucie": {
+      "wzor": "peleryna",
+      "mod": "bol"
+     }
+    }
+   },
+   {
+    "b": "dwuglowy",
+    "t": "Przy jamie w rdzeniu szyjnym odruchy w rękach słabną albo znikają.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/syrinx-of-the-spinal-cord-or-brain-stem",
+    "bed": {
+     "odr": {
+      "bic": {
+       "P": 0,
+       "L": 0
+      }
+     }
+    }
+   },
+   {
+    "b": "rys",
+    "t": "Słaba dłoń gorzej prowadzi ołówek, liczenie i układ cyfr bez zarzutu.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/syrinx-of-the-spinal-cord-or-brain-stem",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 29,
+       "drz": 0.2
+      },
+      "zg": {
+       "kolo": 0.3
+      },
+      "op": "Zegar kompletny, linia miejscami drży: słaba dłoń gorzej prowadzi ołówek. Głowa liczy bez zarzutu."
+     }
+    }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "punkcja_chiari",
+    "b": "Punkcja lędźwiowa przy zatkanym otworze wielkim",
+    "t": "Upust płynu na dole może wcisnąć migdałki głębiej w otwór wielki. Najpierw obraz podstawy czaszki.",
+    "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture-spinal-tap"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Omdlenie i zaburzenia oddechu",
+    "t": "Ucisk na pień mózgu może powodować omdlenia przy kaszlu i bezdechy.",
+    "rob": "Udrożnić drogi oddechowe z głową w osi, wspomagać oddech, pilnie wezwać neurochirurga.",
+    "zrodlo": "https://patient.info/doctor/neurology/chiari-malformations"
+   }
+  ]
  },
  {
   "id": "ucisk_rdzenia",
@@ -12504,10 +12706,88 @@ window.CHOROBY = [
     "wydawca": "MSD Manual Professional Edition",
     "aktualizacja": "2026-06",
     "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder",
-    "dostep": "2026-12-24"
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Functional Limb Weakness",
+    "wydawca": "neurosymptoms.org (J. Stone)",
+    "aktualizacja": "",
+    "url": "https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-limb-weakness/",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Functional/Dissociative Seizures",
+    "wydawca": "neurosymptoms.org (J. Stone)",
+    "aktualizacja": "",
+    "url": "https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-dissociative-seizures/",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Physiotherapy and Exercise",
+    "wydawca": "neurosymptoms.org (J. Stone)",
+    "aktualizacja": "",
+    "url": "https://neurosymptoms.org/en/treatment/physiotherapy-exercise/",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "FND is not imagined",
+    "wydawca": "neurosymptoms.org (J. Stone)",
+    "aktualizacja": "",
+    "url": "https://neurosymptoms.org/en/causes/fnd-is-not-imagined/",
+    "dostep": "2026-12-26"
    }
   ],
-  "przy_lozku": []
+  "przy_lozku": [
+   {
+    "b": "hoover",
+    "t": "Słaba noga nie naciska na polecenie, a naciska z pełną siłą, gdy chory unosi drugą.",
+    "zrodlo": "https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-limb-weakness/",
+    "bed": {
+     "hoover": "L"
+    }
+   },
+   {
+    "b": "chod",
+    "t": "Noga ciągnięta za sobą po podłodze, bez zataczania półkola.",
+    "zrodlo": "https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-limb-weakness/",
+    "bed": {
+     "mozdzek": {
+      "chod": "wleczony",
+      "strona": "L"
+     }
+    }
+   },
+   {
+    "b": "rys",
+    "t": "Spirala i zegar prawidłowe.",
+    "zrodlo": "https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder",
+    "bed": {
+     "rys": {
+      "sp": {
+       "seed": 71
+      },
+      "zg": {},
+      "op": "Spirala i zegar bez zarzutu. Na środku zegara Oliwia dorysowała kopertę."
+     }
+    }
+   }
+  ],
+  "szkodzi": [
+   {
+    "id": "kolejne_badania",
+    "b": "Kolejne badania bez wskazań",
+    "t": "Powtarzanie badań utrwala lęk i odwleka leczenie. Przypadkowe, nieistotne znaleziska potrafią nasilić objawy.",
+    "zrodlo": "https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder"
+   }
+  ],
+  "nagle": [
+   {
+    "n": "Napad czynnościowy",
+    "t": "Drżenie całego ciała, oczy zwykle zamknięte, saturacja prawidłowa. Leki przeciwpadaczkowe nie działają, a w dużych dawkach zagrażają oddechowi.",
+    "rob": "Zostać przy chorym, chronić przed urazem, mówić spokojnie, obserwować oddech.",
+    "zrodlo": "https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-dissociative-seizures/"
+   }
+  ]
  },
  {
   "id": "psychoza",

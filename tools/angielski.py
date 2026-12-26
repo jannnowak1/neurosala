@@ -30,11 +30,11 @@ def zwroty(p):
 
 
 # podciągi wyników badań w bedmap (silnik sprawdza, czy wynik je zawiera)
-BEDMAP = {'siodłowe': 'saddle', 'prawidłowe': 'normal', 'prawidłowy': 'normal', 'nie odwodzi': 'does not abduct', 'męczliwość': 'fatigability',
+BEDMAP = {'': '', 'siodłowe': 'saddle', 'prawidłowe': 'normal', 'prawidłowy': 'normal', 'nie odwodzi': 'does not abduct', 'męczliwość': 'fatigability',
           'dodatnia': 'positive', 'dodatni': 'positive', 'ujemna': 'negative', 'kaszel': 'cough', 'magnetyczny': 'magnetic', 'Po upuście': 'After the tap',
           'ataktyczny': 'ataxic', 'bez sztywn': 'absent', 'pierścień': 'ring', 'Hornera': 'Horner', 'oczopląs poziomy': 'nystagmus: horizontal',
           'szerokiej podstawie': 'broad-based', 'Obie połowy': 'Both halves', 'obecna': 'present', 'zastoinowa': 'papilloedema', 'zaburzone': 'impaired',
-          'przekrwiona': 'hyperaemic', 'blada': 'pale', 'równe': 'equal', 'Argyll': 'Argyll'}
+          'przekrwiona': 'hyperaemic', 'blada': 'pale', 'równe': 'equal', 'Argyll': 'Argyll', 'peleryna': 'cape', 'oczopląs pionowy': 'nystagmus: vertical', 'skurcz': 'jerk', 'opóźnione': 'delayed', 'bez męczliwości': 'no fatigability', 'po podłodze': 'along the floor'}
 BEZ = re.compile(r'\.bed\.(?!.*(\.op|lp\.cisnienie|lp\.plyn)$)|\.d\.\d+\.0$|\.osoby\.[^.]+\.(v|glos)$|\.(kategoria|grupa|czestosc|od|kiedy)$|(?<!wsk)\.(co|gdzie|pilne)$')
 
 # miejsca, w których słownik nie wystarcza: (polski kod, angielski kod); każdy musi wystąpić
@@ -94,6 +94,7 @@ LATY = [x for x in LATY if x] + [
     ("' i '", "' and '"), (">Dalej: ", ">Next: "), (", aktualizacja", ", updated"), ("<span>LECZENIE<", "<span>TREATMENT<"), (">rozpoznanie: ", ">diagnosis: "),
     ('aria-label="Pacjent na sali nadzoru', 'aria-label="Patient in the monitoring unit'), ('aria-label="Szukaj w encyklopedii', 'aria-label="Search the encyclopedia'),
     ('placeholder="Szukaj: choroba, objaw, lek…', 'placeholder="Search: disease, sign, drug…'), ("ptxt(c,'saturacja'", "ptxt(c,'saturation'"), ("plk(c,'manometr'", "plk(c,'manometer'"),
+    ("plk(c,'P',20,60", "plk(c,'R',20,60"), ("plk(c,'P',N===", "plk(c,'R',N==="), ("zimno:'zimno'", "zimno:'cold'"), ("startsWith('Patrz')", "startsWith('Watch')"), ("""?'dodatni, noga '+(lew?'lewa':'prawa'):'ujemny')}""", """?'positive, leg: '+(lew?'left':'right'):'negative')}"""),
     ("'kliknij'", "'click'"), ('<span class="dzl">ZA<', '<span class="dzl">FOR<'), ("larTxt(c,'otrzewna'", "larTxt(c,'peritoneum'"), ("larTxt(c,'brzuch'", "larTxt(c,'belly'"), ("larTxt(c,'plecy'", "larTxt(c,'back'"),
     ("['wziernik','Oftalmoskop'", "['wziernik','Fundoscope'") if "['wziernik','Oftalmoskop'" in ZR else None,
     ("oczy:'oczy'", "oczy:'eyes'"),     ("['oczy','oczy']", "['oczy','eyes']"), ("['twarz','twarz']", "['twarz','face']"), ("['szyja','szyja']", "['szyja','neck']"), ("'podbrzusze']", "'lower abdomen']"), ("'plecy']", "'back']"),

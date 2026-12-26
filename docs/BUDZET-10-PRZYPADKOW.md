@@ -60,3 +60,7 @@ Kwoty RD po odjęciu obecnego salda. Bez podatku.
 3. **Partia C: 5, 6, 8, 9** z animacjami PixelLab i odbarczeniem, RD ok. 17 USD, po 20 stycznia.
 
 Po każdej partii: test w przeglądarce, nagrania, podgląd dla Jana i decyzja, czy iść dalej.
+
+**Zgoda Jana z 2026-12-26: partia C od razu**, bez czekania do 20 stycznia. Limity: RD do 14,45 USD, PixelLab do 10,88 USD kredytu, obecne kredyty ElevenLabs. Powyżej: zapytać.
+
+**Partia C zrobiona 2026-12-26:** RD ok. 7,49 USD (saldo 6,96 USD), PixelLab ok. 10,3 USD kredytu (zostało ok. 0,60 USD), głosy PL i EN 33,5 tys. znaków. Wszystkie dziesięć przypadków gotowe.

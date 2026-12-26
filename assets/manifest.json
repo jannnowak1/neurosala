@@ -4155,6 +4155,393 @@
     32
    ],
    "source": "kod: tools/grafiki_e30.py"
+  },
+  "close_chi": {
+   "file": "close_chi.png",
+   "frames": 1,
+   "size": [
+    256,
+    160
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "close_fnd": {
+   "file": "close_fnd.png",
+   "frames": 1,
+   "size": [
+    256,
+    160
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "close_lgi": {
+   "file": "close_lgi.png",
+   "frames": 1,
+   "size": [
+    256,
+    160
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "close_myo": {
+   "file": "close_myo.png",
+   "frames": 1,
+   "size": [
+    256,
+    160
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "epi_chi": {
+   "file": "epi_chi.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "epi_fnd": {
+   "file": "epi_fnd.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "epi_lgi": {
+   "file": "epi_lgi.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "epi_myo": {
+   "file": "epi_myo.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "er_chi": {
+   "file": "er_chi.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "er_fnd": {
+   "file": "er_fnd.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "er_lgi": {
+   "file": "er_lgi.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "er_myo": {
+   "file": "er_myo.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_chi_inspektor": {
+   "file": "port_chi_inspektor.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_chi_kasjerka": {
+   "file": "port_chi_kasjerka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_chi_pacjentka": {
+   "file": "port_chi_pacjentka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_fnd_lekarka": {
+   "file": "port_fnd_lekarka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_fnd_pacjentka": {
+   "file": "port_fnd_pacjentka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_fnd_partner": {
+   "file": "port_fnd_partner.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_lgi_czeladnik": {
+   "file": "port_lgi_czeladnik.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_lgi_pacjent": {
+   "file": "port_lgi_pacjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_lgi_zona": {
+   "file": "port_lgi_zona.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_myo_matka": {
+   "file": "port_myo_matka.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_myo_pacjent": {
+   "file": "port_myo_pacjent.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "port_myo_siostra": {
+   "file": "port_myo_siostra.png",
+   "frames": 1,
+   "size": [
+    192,
+    192
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "scene_chi": {
+   "file": "scene_chi.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "scene_fnd": {
+   "file": "scene_fnd.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "scene_lgi": {
+   "file": "scene_lgi.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "scene_myo": {
+   "file": "scene_myo.png",
+   "frames": 1,
+   "size": [
+    512,
+    320
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "scan_mr_chiari": {
+   "file": "scan_mr_chiari.png",
+   "frames": 1,
+   "size": [
+    256,
+    256
+   ],
+   "source": "kod: tools/grafiki_e31.py"
+  },
+  "scan_mr_lgi": {
+   "file": "scan_mr_lgi.png",
+   "frames": 1,
+   "size": [
+    256,
+    256
+   ],
+   "source": "kod: tools/grafiki_e31.py"
+  },
+  "bad_uscisk": {
+   "file": "bad_uscisk.png",
+   "frames": 9,
+   "size": [
+    2304,
+    192
+   ],
+   "source": "pixellab (etap 29)"
+  },
+  "bad_hoover": {
+   "file": "bad_hoover.png",
+   "frames": 9,
+   "size": [
+    2304,
+    192
+   ],
+   "source": "pixellab (etap 29)"
+  },
+  "bad_napad": {
+   "file": "bad_napad.png",
+   "frames": 5,
+   "size": [
+    1280,
+    192
+   ],
+   "source": "pixellab (etap 29)"
+  },
+  "bad_patrz": {
+   "file": "bad_patrz.png",
+   "frames": 4,
+   "size": [
+    1024,
+    192
+   ],
+   "source": "pixellab (etap 29)"
+  },
+  "dek_skora": {
+   "file": "dek_skora.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "dek_kosc": {
+   "file": "dek_kosc.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "dek_migd": {
+   "file": "dek_migd.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "dek_opona": {
+   "file": "dek_opona.png",
+   "frames": 1,
+   "size": [
+    512,
+    332
+   ],
+   "source": "kod: tools/grafiki_e31.py"
+  },
+  "ico_geny": {
+   "file": "ico_geny.png",
+   "frames": 1,
+   "size": [
+    64,
+    64
+   ],
+   "source": "kod: tools/grafiki_e31.py"
+  },
+  "ico_dzialanie": {
+   "file": "ico_dzialanie.png",
+   "frames": 1,
+   "size": [
+    64,
+    64
+   ],
+   "source": "kod: tools/grafiki_e31.py"
+  },
+  "icon_grip": {
+   "file": "icon_grip.png",
+   "frames": 1,
+   "size": [
+    32,
+    32
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "icon_eye": {
+   "file": "icon_eye.png",
+   "frames": 1,
+   "size": [
+    32,
+    32
+   ],
+   "source": "retrodiffusion (etap 29)"
+  },
+  "icon_heel": {
+   "file": "icon_heel.png",
+   "frames": 1,
+   "size": [
+    32,
+    32
+   ],
+   "source": "retrodiffusion (etap 29)"
   }
  }
 }

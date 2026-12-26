@@ -245,6 +245,15 @@ Kolano, stopa (podeszwa, skokowy, klonus) są narysowane jako **prawe**, ręka i
 3. Kroplówki: przedostatni slajd każdego wykładu o operacji (`PLYNY` i pole `leki` w `data/operacje.js`; nowa operacja musi je mieć). W operacjach `SEQ` i `lar` ciśnienie raz spada po znieczuleniu (`o.dip`: 1 trwa, 2 wyrównane), pomaga `nacl` albo `nora`, krew nie. Niewyrównane do końca = błąd w `finishClose`.
 4. Testy: `op2.py <katalog> rop chl`, `wykl_op.py aspi biop`, dowolny zrzut: `echo "<js>" | review/test/zq.py <nazwa> [--en]`. Do `run2.py` i `runen.py` podaj pełną ścieżkę katalogu, w którym leży kopia `t2.js`.
 
+### Etap 29: partia C, odbarczenie Chiariego i limit błędów (od 2026-12-26)
+1. Gotowe: `chi` (Chiari z jamistością), `lgi` (zapalenie limbiczne anty-LGI1), `myo` (dystrofia miotoniczna), `fnd` (niedowład czynnościowy). Razem 29. Grafiki: `tools/grafiki_e31.py` (surowe w `art/raw/e31/`).
+2. Nowe badania i pola `bed`: `napad` (`P`/`L`, obserwacja `popupPatrz`), `uscisk` (`popupUscisk`, miotonia), `hoover` (`P`/`L`, strona słabej nogi, `popupHoover`), `czucie.wzor: 'peleryna'` (ból i zimno bez dotyku), chód `wleczony`. Są tylko u Kruka, nie w klasycznej izbie. Wyniki `kObraz`: EMG `miotonia`, EKG `blok`.
+3. Operacja `dek` (`chi_op`): 11 kroków na `SEQ`, stałe `DK*` w pikselach obrazu, widoki `dek_*`.
+4. **Limit błędów** (życzenie Jana): `DIFF.spec.lim = 3`. Trzeci błąd na sali kończy operację (`opLimit`), dokańcza ją dr Zaręba, wynik najwyżej 30, u Kruka zły epilog. Liczą się tylko błędy od wejścia na salę (`s.m0`).
+5. Ćwiczenia operacji mają wybór poziomu nad listą (`cwD`, `opCwicz(cid, lv)`), nie zmieniają rekordu ani zapisu.
+6. Przypadek z `niesmiertelny` i nagłym objawem potrzebuje `nagly.skutek: 'trwale'` albo sceny śmierci (`check_data.py`).
+7. Teksty ogólne w tłumaczeniu są wspólne („Give him water”): przy kobiecie dopisz własne tłumaczenie w `lang/en/<przypadek>.json`.
+
 ### Głos Kruka (od 2026-12-26)
 Kruk jest sarkastyczny i mocny (życzenie Jana). Drwi z papierów, pośpiechu, rutyny i zespołu, **nigdy z cierpiącego chorego**. W złych i śmiertelnych epilogach jest poważny. Każda kwestia w gabinecie i na przerwie na kawę niesie prawdziwą wskazówkę, a docinek może odwoływać się tylko do faktów z przypadku. Bez powiedzonek z seriali.
 

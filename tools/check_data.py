@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MAX_LAT = 3
 REG = {'mozg', 'komory', 'przysadka', 'pien', 'nerwy', 'rdzen', 'ogon', 'obwod', 'zlacze', 'uklad'}
-CO = {'naczyniowe', 'guz', 'zapalenie', 'toksyna', 'autoimmun', 'ucisk', 'plyn'}
+CO = {'naczyniowe', 'guz', 'zapalenie', 'toksyna', 'autoimmun', 'ucisk', 'plyn', 'geny', 'dzialanie'}
 PIL = {'natychmiast', 'dzis', 'planowo'}
 DAWKA = re.compile(r'\b\d+([.,]\d+)?\s?(mg|mcg|µg|j\.m\.|IU)(?!\s?/\s?(dl|l|ml)\b)(/kg|/h|/d(ob)?ę)?\b', re.I)
 
@@ -225,6 +225,8 @@ def main():
                 err.append(f'{cid}: {nn}: źródło nagłego objawu spoza bazy choroby')
             if N_.get('fx') not in {'drgawki', 'oddech', 'zapasc', 'nogi', 'zrenica', 'telefon', None}:
                 err.append(f'{cid}: {nn}: nieznany efekt {N_.get("fx")}')
+        if P.get('nagly') and P.get('niesmiertelny') and P['nagly'].get('skutek') != 'trwale' and not P.get('sceny', {}).get('smierc'):
+            err.append(f'{cid}: nagły objaw kończy się śmiercią, a przypadek nie ma sceny śmierci (skutek: trwale?)')
         if P.get('nagly') and not CH.get(P.get('dz'), {}).get('nagle'):
             err.append(f'{cid}: nagły objaw bez wpisu nagle w {P.get("dz")}')
         SC = P.get('sceny') or {}

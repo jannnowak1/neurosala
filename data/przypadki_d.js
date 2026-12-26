@@ -21374,5 +21374,3563 @@ window.PRZYPADKI_D = {
     "Igła na zewnątrz, kilka zszywek. Aurelia budzi się i pyta, z którego rękawa to wyjęli."
    ]
   }
+ },
+ "chi": {
+  "id": "chi",
+  "tytul": "Gorąca chochla",
+  "sub": "kucharka parzy ręce i dowiaduje się o tym od gości",
+  "dz": "chiari",
+  "poziom": 3,
+  "pacjent": {
+   "n": "Bogna Rondel",
+   "wiek": 38,
+   "img": "er_chi"
+  },
+  "intro": "Wtorek, po porze obiadowej. Bogna Rondel (38 lat), szefowa kuchni w barze mlecznym „Pod Chochlą”. Trzecie oparzenie w tym miesiącu i znów nic nie poczuła. Do tego talerze lecą jej z rąk, a przy śmiechu boli ją tył głowy. Inspektor napisał: „rażąca nieostrożność”.",
+  "kruk": "Kruk kładzie na dłoni pani Bogny dwie łyżeczki. Jedna przyjechała z lodówki, druga prosto z herbaty. Pani Bogna mówi, że obie są ładne. Kruk: „Ładne. A która parzy? Proszę państwa, inspektor widzi tu nieostrożność. Ja widzę kobietę, której odcięto alarm przeciwpożarowy, a potem ukarano ją za pożar.”",
+  "dowody": {
+   "oparz": {
+    "t": "Parzy dłonie i nie czuje bólu",
+    "src": "objaw",
+    "obj": "bezbolesne_oparzenia",
+    "start": true,
+    "za": [
+     "chiari",
+     "neuropatia_obwodowa"
+    ]
+   },
+   "potylica": {
+    "t": "Tył głowy boli przy śmiechu, kaszlu i dźwiganiu garów",
+    "src": "objaw",
+    "obj": "bol_potylicy",
+    "start": true,
+    "za": [
+     "chiari"
+    ]
+   },
+   "talerze": {
+    "t": "Od wiosny wypadają jej talerze z rąk",
+    "src": "objaw",
+    "obj": "niezgrabne_dlonie",
+    "start": true,
+    "za": [
+     "chiari",
+     "mielopatia_szyjna",
+     "ciesn_nadgarstka"
+    ]
+   },
+   "lata": {
+    "t": "Pierwsze oparzenie bez bólu miała już trzy lata temu",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "chiari"
+    ],
+    "pr": [
+     "stwardnienie_rozsiane"
+    ]
+   },
+   "krztusi": {
+    "t": "Krztusi się własną zupą",
+    "src": "rozmowa: kasjerka",
+    "obj": "dysfagia",
+    "za": [
+     "chiari"
+    ],
+    "pr": [
+     "ciesn_nadgarstka",
+     "neuropatia_obwodowa"
+    ]
+   },
+   "zimno": {
+    "t": "Mróz na barkach też jej nie obchodzi: zimą wychodzi po dostawę w podkoszulku",
+    "src": "rozmowa: kasjerka",
+    "za": [
+     "chiari"
+    ],
+    "pr": [
+     "ciesn_nadgarstka"
+    ]
+   },
+   "kubek": {
+    "t": "Obejmuje kubek z wrzątkiem, jakby był letni",
+    "src": "obserwacja Kruka",
+    "za": [
+     "chiari",
+     "neuropatia_obwodowa"
+    ],
+    "pr": [
+     "napieciowy_bol_glowy"
+    ]
+   },
+   "apteczka": {
+    "t": "W apteczce co tydzień nowe opakowanie plastrów na oparzenia",
+    "src": "wizyta: bar",
+    "za": [
+     "chiari",
+     "neuropatia_obwodowa"
+    ]
+   },
+   "protokol": {
+    "t": "Dwanaście oparzeń w protokołach, wszystkie na dłoniach i przedramionach, ani jednego krzyku",
+    "src": "rozmowa: inspektor",
+    "za": [
+     "chiari"
+    ]
+   },
+   "czucie": {
+    "t": "„Peleryna”: barki i ręce nie czują ukłucia ani zimna, a dotyk czują",
+    "src": "badanie przy łóżku",
+    "obj": "rozszczepienie_czucia",
+    "za": [
+     "chiari"
+    ],
+    "pr": [
+     "ciesn_nadgarstka",
+     "neuropatia_obwodowa",
+     "napieciowy_bol_glowy"
+    ]
+   },
+   "odruchy": {
+    "t": "Odruchy w rękach zniesione, w nogach żywe",
+    "src": "badanie przy łóżku",
+    "za": [
+     "chiari",
+     "mielopatia_szyjna"
+    ],
+    "pr": [
+     "neuropatia_obwodowa",
+     "ciesn_nadgarstka",
+     "napieciowy_bol_glowy"
+    ]
+   },
+   "oczoplas": {
+    "t": "Oczy drżą przy patrzeniu w górę i w dół",
+    "src": "badanie przy łóżku",
+    "obj": "oczoplas",
+    "za": [
+     "chiari",
+     "stwardnienie_rozsiane"
+    ],
+    "pr": [
+     "ciesn_nadgarstka",
+     "mielopatia_szyjna"
+    ]
+   },
+   "mr": {
+    "t": "MR szyi: migdałki móżdżku w kanale kręgowym, a w rdzeniu długa jama z płynem",
+    "src": "obrazowanie",
+    "za": [
+     "chiari"
+    ],
+    "pr": [
+     "mielopatia_szyjna",
+     "stwardnienie_rozsiane"
+    ]
+   },
+   "bezguza": {
+    "t": "MR całego rdzenia z kontrastem: jama jest, guza nie ma",
+    "src": "obrazowanie",
+    "za": [
+     "chiari"
+    ],
+    "pr": [
+     "stwardnienie_rozsiane"
+    ]
+   },
+   "emg": {
+    "t": "Przewodzenie w nerwach nadgarstka prawidłowe",
+    "src": "badanie elektrofizjologiczne",
+    "pr": [
+     "ciesn_nadgarstka",
+     "neuropatia_obwodowa"
+    ]
+   },
+   "cukier": {
+    "t": "Cukier i witamina B12 prawidłowe",
+    "src": "badanie krwi",
+    "pr": [
+     "neuropatia_obwodowa"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjentka": {
+    "n": "Bogna Rondel",
+    "rola": "pacjentka, 38 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Dziesięć minut, panie doktorze. Mam sto dwadzieścia pierogów na jutro, a one same się nie skleją.",
+      "op": [
+       {
+        "t": "Jak doszło do oparzenia?",
+        "do": "oparz"
+       },
+       {
+        "t": "Kiedy boli głowa?",
+        "do": "glowa"
+       },
+       {
+        "t": "Co się dzieje z rękami?",
+        "do": "rece"
+       }
+      ]
+     },
+     "oparz": {
+      "t": "Zdjęłam garnek z ognia. Normalnie, rękami. Dopiero Gienia krzyknęła, że coś się pali. To byłam ja.",
+      "op": [
+       {
+        "t": "Kiedy zdarzyło się to pierwszy raz?",
+        "do": "pierwsze"
+       },
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "pierwsze": {
+      "t": "Trzy lata temu. Śmiałam się, że mam ręce kucharki. Mama mówiła, że to zawodowe. Do pięćdziesiątki będę wyjmować z piekarnika bez ścierki.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "lata"
+     },
+     "glowa": {
+      "t": "Jak się śmieję. Albo kichnę. Od karku w górę, jakby ktoś mnie zdzielił patelnią. Trwa chwilę i puszcza. Dlatego ostatnio słucham tylko smutnych piosenek.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "rece": {
+      "t": "Chudną. Reszta nie chce, a ręce chudną. Nóż mi się obraca w palcach. Nóż! Trzymam go od piętnastego roku życia.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "mr": {
+      "t": "Jama? W środku? To co tam jest, skoro mnie tam nie ma?"
+     },
+     "czucie": {
+      "t": "Czyli nie jestem nieostrożna. Może mi pan to dać na piśmie? Dla Pacuły."
+     },
+     "kubek": {
+      "t": "Gorący? (patrzy na kubek i odstawia go powoli) Myślałam, że wystygł."
+     }
+    },
+    "domysl": "Że się zużyłam. Jak ścierka."
+   },
+   "kasjerka": {
+    "n": "Gienia Balbina",
+    "rola": "kasjerka z baru, 61 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Ja ją znam od obierania ziemniaków. Ona nie jest roztargniona. Ona pamięta, kto w dziewięćdziesiątym ósmym nie dopłacił za kompot.",
+      "op": [
+       {
+        "t": "Czy coś zmieniło się przy jedzeniu?",
+        "do": "je"
+       },
+       {
+        "t": "Zauważyła pani coś dziwnego poza kuchnią?",
+        "do": "zima"
+       },
+       {
+        "t": "Czy ona się śmieje?",
+        "do": "smiech"
+       }
+      ]
+     },
+     "je": {
+      "t": "Krztusi się. Zupą! Własną! Łyżka, kaszel, łyżka, kaszel. Mówi, że za dużo pieprzu. Ja próbowałam. Pieprzu jest w sam raz.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "krztusi"
+     },
+     "zima": {
+      "t": "W styczniu, minus piętnaście, wychodzi po mleko w podkoszulku. Ramiona sine, a ona pyta, czemu zamknęłam okno.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "zimno"
+     },
+     "smiech": {
+      "t": "Kiedyś na całą salę. Teraz łapie się za kark i robi się biała. Raz oparła się o lodówkę i przez chwilę nie wiedziała, gdzie jest.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "oparz": {
+      "t": "Trzecie w tym miesiącu. Ja wiem kiedy, bo ja kupuję plastry."
+     },
+     "mr": {
+      "t": "Móżdżek jej zjechał? Zawsze mówiłam, żeby tyle nie dźwigała."
+     },
+     "protokol": {
+      "t": "Pacuła! On liczy oparzenia, a nie policzył, że ani razu nie krzyknęła."
+     }
+    },
+    "domysl": "Że ją coś ściska od środka. I że to nie jest żal za byłym mężem."
+   },
+   "inspektor": {
+    "n": "Gustaw Pacuła",
+    "rola": "inspektor BHP, 55 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Dwanaście zdarzeń. Dwanaście pouczeń. Regulamin wisi na ścianie, na wysokości wzroku, zalaminowany.",
+      "op": [
+       {
+        "t": "Co pan zapisał w protokołach?",
+        "do": "co"
+       },
+       {
+        "t": "Co jej grozi?",
+        "do": "kara"
+       }
+      ]
+     },
+     "co": {
+      "t": "Pracownica chwyta naczynia bez rękawic. Pouczona. Chwyta ponownie. Pouczona. Trzeci raz pouczyłem ją wielkimi literami.",
+      "op": [
+       {
+        "t": "Czy choć raz krzyknęła z bólu?",
+        "do": "krzyk"
+       },
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "krzyk": {
+      "t": "(wertuje) Zdarzenie pierwsze: dalsza praca. Drugie: dalsza praca. Dwunaste… też. (zdejmuje okulary) W rubryce „reakcja” mam dwanaście kresek.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "protokol"
+     },
+     "kara": {
+      "t": "Zakaz pracy przy kuchni. Do odwołania. Odwołanie rozpatruję ja.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "czucie": {
+      "t": "Nie czuje? To znaczy, że moje rękawice… że ona nie wiedziała, kiedy je założyć. Dwanaście razy pisałem i ani razu nie zapytałem.",
+      "daje": "protokol"
+     },
+     "apteczka": {
+      "t": "Plastry mają termin ważności? Sprawdzę. (po chwili) Przepraszam. To z przyzwyczajenia."
+     }
+    },
+    "domysl": "Lekceważenie przepisów. Choroba nie ma swojej rubryki."
+   }
+  },
+  "zblizenie": {
+   "n": "Dłonie i kubek",
+   "img": "close_chi",
+   "w": [
+    103,
+    48,
+    20
+   ],
+   "t0": "Pani Bogna dostała herbatę i czeka. Wszyscy patrzą na plastry. Kruk patrzy na coś innego.",
+   "t": "Para bucha z kubka, a dłoń leży na nim spokojnie, jakby był letni. „Plaster mówi, co się stało”, mruczy Kruk. „Kubek mówi, dlaczego.”",
+   "daje": "kubek"
+  },
+  "wizyta": {
+   "n": "Bar mleczny „Pod Chochlą”",
+   "img": "scene_chi",
+   "hit": "scene_chi",
+   "h": 2,
+   "t": "Kuchnia po obiedzie. Pachnie koperkiem i zmywaniem. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "okienko": {
+     "n": "okienko na salę",
+     "t": "Goście jedzą i zerkają. Nikt nie pyta, co z kucharką. Trzech pyta, co z kompotem."
+    },
+    "polka": {
+     "n": "półka z przyprawami",
+     "t": "Pieprz, ziele angielskie, liść laurowy. Pieprzu ubywa zwyczajnie. To nie od pieprzu się krztusi."
+    },
+    "garnek": {
+     "n": "garnek na kuchence",
+     "t": "Uchwyty rozgrzane tak, że Zieliński sprawdza je palcem. Raz. Pani Bogna podnosiła je codziennie, gołymi rękami.",
+     "daje": "protokol"
+    },
+    "rekawice": {
+     "n": "rękawice kuchenne",
+     "t": "Nowe, z metką. Kto nie czuje gorąca, ten nie wie, kiedy je założyć."
+    },
+    "deska": {
+     "n": "deska z marchewką",
+     "t": "Plasterki na początku równe jak monety. Im dalej, tym grubsze i ukośne. Dłoń męczy się i słabnie."
+    },
+    "apteczka": {
+     "n": "apteczka",
+     "t": "Plastry na oparzenia, siedem pustych pudełek. Środków przeciwbólowych nikt nawet nie otworzył.",
+     "daje": "apteczka"
+    },
+    "zlew": {
+     "n": "zlew",
+     "t": "Woda paruje. Gienia mówi, że po Bognie zawsze musi dolewać zimnej, bo nikt inny ręki nie włoży."
+    },
+    "talerz": {
+     "n": "rozbity talerz",
+     "t": "Dzisiejszy. W kącie stoi karton z poprzednimi, od wiosny uzbierało się na małe wesele."
+    },
+    "stolek": {
+     "n": "stołek z gazetą",
+     "t": "Artykuł o barze: „Szefowa z żelaza”. Zdjęcie sprzed roku. Ręce ma na nim o połowę grubsze."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Środa. Ktoś na sali opowiedział dowcip o teściowej. Pani Bogna zaśmiała się, zbladła i przez minutę trzymała głowę obiema rękami. Potem poprosiła, żeby więcej nie żartować."
+   }
+  },
+  "zlecenia": {
+   "mr": {
+    "n": "MR szyi i podstawy czaszki",
+    "h": 2,
+    "t": "Dolne części móżdżku, migdałki, wchodzą jak korek w otwór wielki. Płyn nie ma którędy przepływać. Pod spodem, w samym środku rdzenia, ciągnie się długa ciemna jama.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_chiari",
+     "w": [
+      84,
+      45,
+      12
+     ]
+    }
+   },
+   "mrc": {
+    "n": "MR całego rdzenia i głowy z kontrastem",
+    "h": 2,
+    "t": "Jama kończy się w odcinku piersiowym. Nic się w niej nie wzmacnia, guza nie ma. Komory mózgu zwykłej wielkości.",
+    "daje": "bezguza"
+   },
+   "emg": {
+    "n": "EMG i przewodnictwo nerwów dłoni",
+    "h": 2,
+    "t": "Nerwy w nadgarstkach przewodzą prawidłowo. Dłonie słabną, ale powód leży wyżej.",
+    "daje": "emg",
+    "obraz": {
+     "typ": "emg",
+     "k": "norma"
+    }
+   },
+   "cukier": {
+    "n": "Cukier i witamina B12",
+    "h": 1,
+    "t": "W normie. Nerwy w dłoniach nie mają się na co skarżyć.",
+    "daje": "cukier"
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa",
+    "h": 1,
+    "t": "Płyn pobrany.",
+    "szkoda": 1,
+    "ryz": {
+     "id": "punkcja_chiari",
+     "fx": "oddech",
+     "t": "Igła w lędźwiach, płyn spływa kroplami. Na dole ciśnienie spada, u góry zostaje, a korek w otworze wielkim wciska się głębiej. Pani Bogna mówi, że boli ją kark. Potem przestaje mówić i oddycha coraz rzadziej."
+    }
+   }
+  },
+  "leczenie": [
+   {
+    "id": "oper",
+    "t": "Odbarczenie: zdjąć kość przy otworze wielkim i łuk pierwszego kręgu, poszerzyć oponę",
+    "ok": 1,
+    "op": 1,
+    "wyj": "Są objawy i jest jama w rdzeniu. Trzeba zrobić miejsce, żeby płyn znów płynął. To jedyne leczenie, które działa na przyczynę."
+   },
+   {
+    "id": "rece",
+    "t": "Ochrona rąk: termometr w kuchni, rękawice zawsze, rehabilitacja dłoni",
+    "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Trzy tygodnie po operacji. Korytarz przychodni."
+      ],
+      [
+       "kasjerka",
+       "Głowa nie boli, śmieje się na całą salę. A wczoraj oparła łokieć na blasze i rozmawiała o rabarbarze."
+      ],
+      [
+       "kruk",
+       "Naprawiliśmy hydraulikę i pogratulowaliśmy sobie. Nikt nie powiedział pani Bognie, że alarm dalej nie działa."
+      ],
+      [
+       "nowicka",
+       "Termometr, rękawice, lista. Zaniosę sama."
+      ],
+      [
+       "tekst",
+       "Oparzenie zagoiło się bez śladu. Termometr wisi teraz nad kuchenką."
+      ]
+     ]
+    },
+    "wyj": "Operacja ma zatrzymać chorobę, ale czucie bólu może nie wrócić. Ręce trzeba chronić oczami i nawykiem."
+   },
+   {
+    "id": "kontr",
+    "t": "Kontrolny rezonans i badanie neurologiczne po operacji",
+    "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_okno",
+     "d": [
+      [
+       "tekst",
+       "Pół roku później."
+      ],
+      [
+       "pacjentka",
+       "Znowu gorzej trzymam nóż. Kontroli nikt mi nie zapisał, to pomyślałam, że jestem zdrowa."
+      ],
+      [
+       "kruk",
+       "Rozumowanie bez zarzutu. Zarzut mam do wypisu. Kończy się słowem „powodzenia”."
+      ],
+      [
+       "lis",
+       "Rezonans dziś po południu. Jama nie urosła, trzeba wrócić do ćwiczeń."
+      ],
+      [
+       "tekst",
+       "Ręce wzmocniły się po rehabilitacji. Termin następnej kontroli wpisano długopisem."
+      ]
+     ]
+    },
+    "wyj": "Jama powinna się zmniejszyć, ale może nawrócić. Sprawdza się to obrazem, a nie nadzieją."
+   },
+   {
+    "id": "nastaw",
+    "t": "Nastawianie kręgów szyi u kręgarza",
+    "ok": -1,
+    "wyj": "Rdzeń jest ściśnięty między kością a migdałkami. Gwałtowne szarpnięcie szyją to ostatnia rzecz, której mu potrzeba."
+   },
+   {
+    "id": "czekaj",
+    "t": "Leki przeciwbólowe i kontrola za rok",
+    "ok": -1,
+    "wyj": "Za rok jama będzie dłuższa. Tego, co zniszczy, operacja zwykle już nie odda."
+   },
+   {
+    "id": "ciesn",
+    "t": "Operacja cieśni obu nadgarstków",
+    "ok": -1,
+    "wyj": "Nerwy w nadgarstkach są zdrowe. To byłaby bardzo staranna operacja niewłaściwego końca ręki."
+   }
+  ],
+  "wymaga": [
+   "czucie",
+   "mr"
+  ],
+  "bed": {
+   "czucie": {
+    "wzor": "peleryna",
+    "mod": "bol"
+   },
+   "odr": {
+    "bic": {
+     "P": 0,
+     "L": 0
+    },
+    "sko": {
+     "P": 2,
+     "L": 2
+    },
+    "klonus": {
+     "P": 0,
+     "L": 0
+    }
+   },
+   "oczy": {
+    "oczoplas": "pionowy"
+   },
+   "polyk": {
+    "typ": "kaszel"
+   },
+   "rys": {
+    "sp": {
+     "seed": 29,
+     "drz": 0.2
+    },
+    "zg": {
+     "kolo": 0.3
+    },
+    "op": "Zegar kompletny, linia miejscami drży: słaba dłoń gorzej prowadzi ołówek. Głowa liczy bez zarzutu."
+   },
+   "lp": {
+    "masa": true,
+    "cisnienie": "podwyższone",
+    "plyn": "przejrzysty i bezbarwny",
+    "upust": false
+   },
+   "opony": {
+    "kark": 0,
+    "kernig": 0,
+    "brudz": 0
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Przytomna i rzeczowa. Pyta, kto dziś pilnuje rosołu."
+   },
+   "reka:dlonP": "Uścisk słaby. Między kciukiem a palcem wskazującym widać dołek: mięsień zanikł. Na przedramieniu stare blizny po oparzeniach.",
+   "reka:dlonL": "Uścisk słaby, mięśnie dłoni szczuplejsze. Dwie blizny, o których nie pamięta.",
+   "mlotek:kolanoP": "Odruch kolanowy żywy.",
+   "mlotek:kolanoL": "Odruch kolanowy żywy.",
+   "steto:klatka": "Serce i płuca bez zmian.",
+   "reka:glowa": "Bez gorączki. Dotykana potylica nie boli. Boli przy kaszlu."
+  },
+  "bedmap": {
+   "Czucie": {
+    "peleryna": "czucie"
+   },
+   "Odruch dwugłowy P": {
+    "": "odruchy"
+   },
+   "Odruch dwugłowy L": {
+    "": "odruchy"
+   },
+   "Ruchy gałek": {
+    "oczopląs pionowy": "oczoplas"
+   },
+   "Połykanie wody": {
+    "kaszel": "krztusi"
+   }
+  },
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "ciesn_nadgarstka",
+    "t": "Dłonie, gary, dwadzieścia lat krojenia. Klasyczna cieśń nadgarstka, i to obustronna.",
+    "spr": "Przewodnictwo w nadgarstkach. I czy barki też nie czują.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "napieciowy_bol_glowy",
+    "t": "Kobieta stoi przy garach od piątej rano. Mnie też by bolał kark. A oparzenia ma, bo się spieszy.",
+    "spr": "Igłą. Pośpiech nie znieczula.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "stwardnienie_rozsiane",
+    "t": "Czucie, ręce, oczy. Kilka miejsc naraz. Boję się rozsianego.",
+    "spr": "Rezonans. I pytanie, od ilu lat to trwa.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "mielopatia_szyjna",
+    "t": "Słabe ręce, żywe nogi. Zwyrodnienie szyi uciska rdzeń, to się trzyma kupy.",
+    "spr": "MR szyi. Bólu przy śmiechu mi to nie tłumaczy.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "neuropatia_obwodowa",
+    "t": "Nie czuje oparzeń, jak mój wujek z cukrzycą. Wujek chodził po gwoździach.",
+    "spr": "Cukier i stopy. Wujek nie czuł najpierw stóp.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "chiari",
+    "t": "Ból od kaszlu siedzi u góry. Peleryna bez bólu siedzi w rdzeniu. Coś zatyka przejście między jednym a drugim.",
+    "spr": "MR szyi razem z podstawą czaszki.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "rdzen",
+    "pien"
+   ],
+   "co": [
+    "ucisk",
+    "plyn"
+   ],
+   "pilne": [
+    "planowo",
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Dotyk czuje, bólu nie. Obie ręce naraz, a stopy zdrowe. W nerwach te włókna idą razem. Gdzie się rozchodzą?",
+    "co": "Kaszel podnosi ciśnienie płynu i wtedy boli. Czyli płyn chce przejść, a coś stoi w drzwiach.",
+    "pilne": "Trwa to trzy lata, więc nie na sygnale. Ale każdy miesiąc zabiera kawałek dłoni i już go nie oddaje."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "potylica"
+    ],
+    "t": "W stołówce ktoś wciska za duży korek do butelki po oleju. Kruk uderza w dno dłonią. Korek siada głębiej.",
+    "m": "Kaszel robi dokładnie to samo. Pcha z góry na korek. Co w czaszce może być korkiem, panie Zieliński? Oprócz pana?"
+   },
+   {
+    "wym": [
+     "czucie"
+    ],
+    "t": "Pielęgniarka narzuca pani Bognie szpitalną pelerynkę. Kruk obrysowuje ją palcem: barki, ramiona, dłonie. „Dokładnie tyle”, mówi.",
+    "m": "Choroba uszyła jej pelerynę. Od środka. Bólu nie ma, dotyk jest. Tylko jedno miejsce kroi czucie w ten sposób."
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Chiari Malformations",
+    "wydawca": "Patient.info Professional",
+    "aktualizacja": "2023-04",
+    "url": "https://patient.info/doctor/neurology/chiari-malformations",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Syrinx of the Spinal Cord or Brain Stem",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-03",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/syrinx-of-the-spinal-cord-or-brain-stem",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Posterior fossa decompression with duraplasty in Chiari surgery: A technical note",
+    "wydawca": "Revista da Associação Médica Brasileira",
+    "aktualizacja": "2017",
+    "url": "https://www.scielo.br/j/ramb/a/Q7LPkvwJshnVLHCN8dtLhtf/?lang=en",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Lumbar Puncture (Spinal Tap)",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-12",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-tests-and-procedures/lumbar-puncture-spinal-tap",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Craniocervical Junction Abnormalities",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2025-05",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/craniocervical-junction-abnormalities/craniocervical-junction-abnormalities",
+    "dostep": "2026-12-26"
+   }
+  ],
+  "nagly": {
+   "n": "omdlenie i bezdech po kaszlu",
+   "po": 4,
+   "fx": "oddech",
+   "mon": {
+    "hr": 48,
+    "spo2": 84
+   },
+   "zrodlo": "https://patient.info/doctor/neurology/chiari-malformations",
+   "t": "Pani Bogna krztusi się herbatą. Kaszle raz, drugi, łapie się za kark i osuwa na poduszkę. Klatka piersiowa stoi.",
+   "op": [
+    {
+     "t": "Wezwać pomoc, udrożnić drogi oddechowe z głową w osi, wspomagać oddech workiem",
+     "ok": 1,
+     "wyj": "Trzy wdechy z worka i rusza własny. „Mówiłam, że za gorące”, szepcze pani Bogna."
+    },
+    {
+     "t": "Odgiąć głowę mocno do tyłu i czekać",
+     "ok": -1,
+     "wyj": "Szyi się tu nie odgina: migdałki właśnie uciskają pień mózgu."
+    },
+    {
+     "t": "Poklepać po plecach, zakrztusiła się",
+     "ok": 0,
+     "wyj": "Herbata dawno zeszła. Oddechu dalej nie ma."
+    },
+    {
+     "t": "Podać wodę do popicia",
+     "ok": -1,
+     "wyj": "Nieprzytomnemu nie podaje się niczego do ust."
+    }
+   ],
+   "dalej": "Wargi sinieją.",
+   "dobrze": "Kaszel wcisnął korek w pień mózgu. Od teraz dieta z zagęszczaczem i miejsce bliżej dyżurki.",
+   "zle": "Oddech wrócił późno."
+  },
+  "zwloka": {
+   "od": 5,
+   "t": "Pani Bogna nie potrafi dziś utrzymać łyżki. Prosi Gienię, żeby nikomu nie mówiła.",
+   "smierc": "Migdałki zacisnęły się na pniu mózgu w nocy, przy zwykłym kaszlu. Decyzja miała zapaść rano."
+  },
+  "epilog": {
+   "dobry": "Kość zdjęta, płyn płynie. Jama w rdzeniu zmalała, głowa nie boli, a „Pod Chochlą” znowu słychać śmiech. Ból w palcach nie wrócił. Pracuje za niego termometr i Gienia, która krzyczy „gorące!” przy każdym garnku.",
+   "zly": "Głowa bolała coraz rzadziej, bo pani Bogna przestała się śmiać. Dłonie osłabły na dobre. Pierogi lepi teraz Gienia. Wychodzą krzywe.",
+   "smierc": "W barze zgaszono palnik pod rosołem. Pierwszy raz od dwudziestu lat."
+  },
+  "operacja": {
+   "n": "Odbarczenie tylnego dołu czaszki",
+   "sala": "chi_op",
+   "kroki": [
+    "Pani Bogna podpisuje zgodę wolno, z długopisem w całej pięści. „Tylko niech pan nie robi za dużej dziury. Mam tam przepisy”.",
+    "Ułożenie na brzuchu, głowa w uchwycie, szyja lekko zgięta.",
+    "Cięcie w linii środkowej, od potylicy do drugiego kręgu. Mięśnie na boki.",
+    "Okienko w kości potylicznej otwiera otwór wielki. Łuk pierwszego kręgu znika. Opona pod spodem zaczyna tętnić.",
+    "Opona nacięta. Dwa migdałki siedzą tam, gdzie powinien być tylko rdzeń.",
+    "Łata z własnej okostnej poszerza worek. Płyn przepływa. Szew szczelny, skóra zamknięta."
+   ]
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_chi",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Marzec. Kuchnia baru „Pod Chochlą”."
+     ],
+     [
+      "kasjerka",
+      "Gorące! Bogna, gorące!"
+     ],
+     [
+      "pacjentka",
+      "Widzę, Gieniu. Osiemdziesiąt siedem stopni, na termometrze. Mam oczy."
+     ],
+     [
+      "kruk",
+      "Rosół?"
+     ],
+     [
+      "pacjentka",
+      "Pomidorowa. Na koszt firmy. Pan inspektor zapłacił."
+     ],
+     [
+      "inspektor",
+      "Dodałem do protokołu rubrykę. „Czy zapytano poszkodowanego, dlaczego”."
+     ],
+     [
+      "kruk",
+      "Trzydzieści lat walczę o tę rubrykę w szpitalu. A wystarczyło zatrudnić kogoś z zupą."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_okno",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Jesień. Sala z oknem na park."
+     ],
+     [
+      "kasjerka",
+      "Przyniosłam pierogi. Moje, więc nie obiecuję."
+     ],
+     [
+      "pacjentka",
+      "Smakują dobrze, Gieniu. Tylko karmić mnie nie musisz. Jeszcze nie."
+     ],
+     [
+      "kruk",
+      "Trzy lata mówiły nam o tym jej ręce. Czytaliśmy protokoły."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_puste",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Puste łóżko. Na szafce stoi termos z zupą."
+     ],
+     [
+      "kasjerka",
+      "Jeszcze ciepła. Sprawdziłam za nią."
+     ],
+     [
+      "inspektor",
+      "Dwanaście protokołów. Pod każdym mój podpis."
+     ],
+     [
+      "kruk",
+      "Pan przynajmniej przyszedł. My mieliśmy ją na oddziale."
+     ]
+    ]
+   }
+  }
+ },
+ "lgi": {
+  "id": "lgi",
+  "tytul": "Czterdzieści siedem kresek",
+  "sub": "zegarmistrzowi co kwadrans wypada pęseta, zawsze na jedną sekundę",
+  "dz": "limbiczne_zapalenie_mozgu",
+  "poziom": 4,
+  "pacjent": {
+   "n": "Klemens Kukułka",
+   "wiek": 64,
+   "img": "er_lgi"
+  },
+  "intro": "Czwartek, rano. Klemens Kukułka (64 lata), zegarmistrz. Od sześciu tygodni wypada mu z ręki pęseta. Od czterech gubi wczorajszy dzień. Miesiąc temu dostał lek przeciwpadaczkowy, a po nim wysypkę. Pęseta wypada dalej.",
+  "kruk": "Kruk siada przy łóżku ze stoperem i milczy. Mija jedenaście minut. Prawa ręka pana Klemensa szarpie się w górę, kącik ust ucieka w bok i już po wszystkim. Kruk: „Jedna sekunda. W karcie napisano: »chory roztargniony«. Roztargniony jest ten, kto to pisał. Zegarek chodzi, proszę państwa. Tylko coś w nim przeskakuje.”",
+  "dowody": {
+   "peseta": {
+    "t": "Pęseta wypada z prawej ręki dziesiątki razy dziennie",
+    "src": "objaw",
+    "obj": "dystonia",
+    "start": true,
+    "za": [
+     "limbiczne_zapalenie_mozgu",
+     "padaczka",
+     "tia"
+    ]
+   },
+   "pamiec": {
+    "t": "Trzeci raz w tym tygodniu naprawił ten sam zegar",
+    "src": "objaw",
+    "obj": "zaburzenia_pamieci",
+    "start": true,
+    "za": [
+     "limbiczne_zapalenie_mozgu",
+     "otepienie",
+     "cjd"
+    ]
+   },
+   "lek": {
+    "t": "Lek przeciwpadaczkowy nie zatrzymał ani jednego skurczu, za to dał wysypkę",
+    "src": "objaw",
+    "start": true,
+    "za": [
+     "limbiczne_zapalenie_mozgu"
+    ],
+    "pr": [
+     "padaczka"
+    ]
+   },
+   "tempo": {
+    "t": "Jeszcze sześć tygodni temu był zupełnie zdrowy",
+    "src": "rozmowa: żona",
+    "obj": "stopniowe_pogarszanie",
+    "za": [
+     "limbiczne_zapalenie_mozgu",
+     "cjd"
+    ],
+    "pr": [
+     "otepienie"
+    ]
+   },
+   "sen": {
+    "t": "W nocy krzyczy, siada i nakręca powietrze",
+    "src": "rozmowa: żona",
+    "obj": "zaburzenia_snu",
+    "za": [
+     "limbiczne_zapalenie_mozgu"
+    ]
+   },
+   "sol": {
+    "t": "Soli wszystko, herbatę też, i mówi, że nie czuje różnicy",
+    "src": "rozmowa: żona",
+    "za": [
+     "hiponatremia"
+    ]
+   },
+   "grymas": {
+    "t": "Razem z ręką zawsze szarpie się prawy kącik ust",
+    "src": "rozmowa: czeladnik",
+    "za": [
+     "limbiczne_zapalenie_mozgu",
+     "padaczka"
+    ],
+    "pr": [
+     "hiponatremia"
+    ]
+   },
+   "kreski": {
+    "t": "Czterdzieści siedem kresek jednego dnia: każda to upuszczona pęseta",
+    "src": "obserwacja Kruka",
+    "za": [
+     "limbiczne_zapalenie_mozgu"
+    ],
+    "pr": [
+     "tia"
+    ]
+   },
+   "zegary": {
+    "t": "Trzy kukułki rozkręcone w tym samym miejscu, przy każdej ta sama kartka",
+    "src": "wizyta: warsztat",
+    "za": [
+     "limbiczne_zapalenie_mozgu",
+     "otepienie"
+    ]
+   },
+   "skurcz": {
+    "t": "Skurcz prawej ręki i prawej połowy twarzy, trwa sekundę, przytomność zachowana",
+    "src": "badanie przy łóżku",
+    "za": [
+     "limbiczne_zapalenie_mozgu"
+    ],
+    "pr": [
+     "tia",
+     "otepienie",
+     "cjd",
+     "hiponatremia"
+    ]
+   },
+   "zegar": {
+    "t": "Na rysunku zegarmistrza brakuje połowy cyfr",
+    "src": "badanie przy łóżku",
+    "za": [
+     "limbiczne_zapalenie_mozgu",
+     "otepienie",
+     "cjd"
+    ]
+   },
+   "sod": {
+    "t": "Sód we krwi niski, a leków odwadniających nie bierze",
+    "src": "badanie krwi",
+    "za": [
+     "limbiczne_zapalenie_mozgu",
+     "hiponatremia"
+    ]
+   },
+   "mr": {
+    "t": "MR: jaśniejsze przyśrodkowe części płatów skroniowych, kora poza nimi czysta",
+    "src": "obrazowanie",
+    "za": [
+     "limbiczne_zapalenie_mozgu"
+    ],
+    "pr": [
+     "cjd",
+     "tia",
+     "otepienie"
+    ]
+   },
+   "eeg": {
+    "t": "EEG: skurcz nagrany, w zapisie prawie nic",
+    "src": "badanie elektrofizjologiczne",
+    "za": [
+     "limbiczne_zapalenie_mozgu"
+    ],
+    "pr": [
+     "cjd"
+    ]
+   },
+   "plyn": {
+    "t": "Płyn mózgowo-rdzeniowy prawidłowy",
+    "src": "badanie płynu"
+   },
+   "lgi1": {
+    "t": "Przeciwciała anty-LGI1 we krwi dodatnie",
+    "src": "badanie krwi",
+    "za": [
+     "limbiczne_zapalenie_mozgu"
+    ],
+    "pr": [
+     "cjd",
+     "otepienie",
+     "padaczka",
+     "hiponatremia",
+     "tia"
+    ]
+   },
+   "guz": {
+    "t": "TK klatki piersiowej i brzucha: guza nie widać",
+    "src": "obrazowanie"
+   }
+  },
+  "osoby": {
+   "pacjent": {
+    "n": "Klemens Kukułka",
+    "rola": "pacjent, 64 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Dzień dobry. Czy my się już poznaliśmy? Bo jeśli tak, to przepraszam, a jeśli nie, to też przepraszam.",
+      "op": [
+       {
+        "t": "Co się dzieje z ręką?",
+        "do": "reka"
+       },
+       {
+        "t": "Co pan dziś jadł na śniadanie?",
+        "do": "co"
+       },
+       {
+        "t": "Pamięta pan ostatni naprawiony zegar?",
+        "do": "zegar"
+       }
+      ]
+     },
+     "reka": {
+      "t": "Skacze. Jak wychwyt, który opuszcza ząb. Raz i znowu idzie równo. W zegarku wiedziałbym, gdzie szukać.",
+      "op": [
+       {
+        "t": "Ile razy dziennie?",
+        "do": "ile"
+       },
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "ile": {
+      "t": "Liczę. Mam to w notesie. (sięga do kieszeni) Miałem notes. Czy ja miałem notes?",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "co": {
+      "t": "(długo patrzy na żonę) Coś… okrągłego.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "zegar": {
+      "t": "Kukułka z Ustronia. Skończyłem wczoraj. (żona kręci głową) To było trzeci raz?",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "kreski": {
+      "t": "Mój notes. Czterdzieści siedem. To był dobry dzień czy zły?"
+     },
+     "lgi1": {
+      "t": "Moje własne ciało sypie mi piasek w tryby? Po tylu latach współpracy?"
+     },
+     "mr": {
+      "t": "O, tu jest usterka. Widać. Usterka, którą widać, to już połowa naprawy."
+     }
+    },
+    "domysl": "Że trzeba mnie wyczyścić, naoliwić i złożyć od nowa. Tylko kto ma takie małe śrubokręty?"
+   },
+   "zona": {
+    "n": "Honorata Kukułka",
+    "rola": "żona, 61 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Czterdzieści lat słucham, jak wszystko w domu tyka. Teraz tyka wszystko oprócz niego.",
+      "op": [
+       {
+        "t": "Kiedy to się zaczęło?",
+        "do": "kiedy"
+       },
+       {
+        "t": "Jak sypia?",
+        "do": "noc"
+       },
+       {
+        "t": "Coś zmieniło się przy stole?",
+        "do": "je"
+       },
+       {
+        "t": "Co powiedział poprzedni lekarz?",
+        "do": "lek"
+       }
+      ]
+     },
+     "kiedy": {
+      "t": "We wrześniu był zdrowy. Zdrowy! Kłócił się ze mną o datę naszego ślubu i miał rację. Sześć tygodni i nie wie, który jest rok.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "tempo"
+     },
+     "noc": {
+      "t": "Nie sypia. Siada w ciemności i nakręca coś, czego nie ma. Krzyczy, że się spóźni. Rano nic nie pamięta.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "sen"
+     },
+     "je": {
+      "t": "Soli. Wszystko soli. W poniedziałek posolił herbatę i wypił do dna.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "sol"
+     },
+     "lek": {
+      "t": "Że padaczka. Dał tabletki, wyszły czerwone plamy na całych plecach. A ręka jak skakała, tak skacze.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "skurcz": {
+      "t": "To małe szarpnięcie? Ja myślałam, że on się tak do mnie uśmiecha. Krzywo, ale zawsze."
+     },
+     "sod": {
+      "t": "Mało soli? A ja mu chowałam solniczkę!"
+     },
+     "lgi1": {
+      "t": "To się leczy? Proszę powtórzyć. Proszę to powiedzieć jeszcze raz, powoli."
+     }
+    },
+    "domysl": "Że odchodzi. Kawałek co noc. A ja nie wiem, gdzie on to odkłada."
+   },
+   "czeladnik": {
+    "n": "Tymon Wskaz",
+    "rola": "czeladnik, 23 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Szef mnie uczy, że zegar zawsze mówi, co mu dolega. Tylko trzeba przestać gadać. No to przestałem i patrzyłem.",
+      "op": [
+       {
+        "t": "Co pan zauważył?",
+        "do": "co"
+       },
+       {
+        "t": "Jak idzie praca?",
+        "do": "praca"
+       },
+       {
+        "t": "Ktoś jeszcze o tym wie?",
+        "do": "konkurencja"
+       }
+      ]
+     },
+     "co": {
+      "t": "Ręka i usta. Zawsze razem i zawsze prawa strona. Jakby ktoś pociągnął za jeden sznurek. Nagrałem telefonem, ale to trwa tyle co mrugnięcie.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "grymas"
+     },
+     "praca": {
+      "t": "Rozkręca to, co złożył. Potem składa. Klienci myślą, że taki dokładny. Trzy tygodnie poprawiam po nim nocami i nic mu nie mówię.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "konkurencja": {
+      "t": "Majster Pilch z drugiej strony rynku. Przyszedł, popatrzył i powiedział: „Uczeń też mi tak upuszczał, a okazało się, że miedź”. Tylko że u szefa ręka nie drży. Ona skacze.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "kreski": {
+      "t": "To szefa notes. On stawia kreskę, zanim podniesie pęsetę. A nad ustami mu w tej samej chwili drga. Zawsze.",
+      "daje": "grymas"
+     },
+     "zegary": {
+      "t": "Wiedziałem, że pan to znajdzie. Proszę nie mówić szefowi, że poprawiałem."
+     }
+    },
+    "domysl": "Że to nie starość. Starość się nie wyrabia w sekundę."
+   }
+  },
+  "zblizenie": {
+   "n": "Notes na stole",
+   "img": "close_lgi",
+   "w": [
+    71,
+    47,
+    21
+   ],
+   "t0": "Rzeczy pana Klemensa z warsztatu. Wszyscy podziwiają zegarek. Kruk go odsuwa.",
+   "t": "Kreski, po pięć, równe jak ząbki koła. Czterdzieści siedem w jeden dzień. „Żaden zator nie przychodzi czterdzieści siedem razy dziennie”, mówi Kruk. „Tyle razy przychodzi tylko prąd.”",
+   "daje": "kreski"
+  },
+  "wizyta": {
+   "n": "Warsztat pana Klemensa",
+   "img": "scene_lgi",
+   "hit": "scene_lgi",
+   "h": 2,
+   "t": "Sto zegarów i każdy ma swoje zdanie. Tymon zapala lampę nad stołem. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "stojacy": {
+     "n": "zegar stojący",
+     "t": "Chodzi co do sekundy. Naprawiony w sierpniu, przez zdrowego człowieka."
+    },
+    "kukulki": {
+     "n": "ściana kukułek",
+     "t": "Trzy kukułki bez wskazówek, wszystkie rozkręcone do tego samego trybu. Przy każdej kartka: „Zacząć od sprężyny”. To samo pismo, trzy różne dni.",
+     "daje": "zegary"
+    },
+    "stol": {
+     "n": "stół warsztatowy",
+     "t": "Pod blatem Tymon przykleił siatkę. Wpada w nią wszystko, co szef upuści. Dziś są tam dwie śrubki i pęseta."
+    },
+    "okno": {
+     "n": "okno na rynek",
+     "t": "Naprzeciwko szyld: „E. Pilch, zegary”. Konkurencja od trzydziestu lat. Wczoraj przyniosła rosół."
+    },
+    "kalendarz": {
+     "n": "kalendarz",
+     "t": "We wrześniu każdy dzień skreślony równo. W październiku co drugi. W listopadzie dwa razy skreślony ten sam wtorek."
+    },
+    "kapelusz": {
+     "n": "kapelusz",
+     "t": "W środku kartka z adresem. Własnym. Pani Honorata wszyła ją dwa tygodnie temu."
+    },
+    "imbryk": {
+     "n": "imbryk i filiżanki",
+     "t": "Cztery filiżanki zalane jedna po drugiej, żadna nietknięta. Obok solniczka, prawie pusta.",
+     "daje": "sol"
+    },
+    "lozko": {
+     "n": "łóżko polowe",
+     "t": "Tu Tymon poprawia nocami robotę szefa. Pod poduszką lista: co naprawione, co naprawione drugi raz."
+    },
+    "trybiki": {
+     "n": "trybiki na podłodze",
+     "t": "Dwadzieścia trzy. Każdy spadł, gdy ręka zrobiła swoje. Leżą w promieniu jednego szarpnięcia."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Piątek. Pan Klemens przywitał Kruka trzeci raz tego ranka. Za każdym razem równie uprzejmie."
+   }
+  },
+  "zlecenia": {
+   "prz": {
+    "n": "Przeciwciała przeciw neuronom, z anty-LGI1",
+    "h": 6,
+    "t": "Anty-LGI1 dodatnie we krwi. Własny układ odpornościowy pana Klemensa atakuje białko, które uspokaja neurony.",
+    "daje": "lgi1"
+   },
+   "mr": {
+    "n": "MR głowy",
+    "h": 2,
+    "t": "Przyśrodkowe części płatów skroniowych jaśniejsze, po lewej wyraźniej. Tu mózg zapisuje wczorajszy dzień. Kora poza tym czysta.",
+    "daje": "mr",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_lgi",
+     "w": [
+      81,
+      78,
+      11
+     ]
+    }
+   },
+   "eeg": {
+    "n": "EEG",
+    "h": 1,
+    "t": "W trakcie zapisu ręka skoczyła dwa razy. Aparat prawie tego nie zauważył. Zdarza się to przy tych skurczach i niczego nie wyklucza.",
+    "daje": "eeg",
+    "obraz": {
+     "typ": "eeg",
+     "k": "norma"
+    }
+   },
+   "sod": {
+    "n": "Sód i reszta elektrolitów",
+    "h": 1,
+    "t": "Sód niski. Nerki zdrowe, leków odwadniających brak. Zagadka, która sama w sobie jest wskazówką.",
+    "daje": "sod"
+   },
+   "lp": {
+    "n": "Punkcja lędźwiowa",
+    "h": 1,
+    "t": "Płyn przejrzysty, bez cech zapalenia. W tej chorobie bywa tak często i to niczego nie wyklucza.",
+    "daje": "plyn",
+    "obraz": {
+     "typ": "plyn",
+     "k": "przejrzysty"
+    }
+   },
+   "guz": {
+    "n": "TK klatki piersiowej i brzucha",
+    "h": 2,
+    "t": "Guza nie widać. U niewielkiej części chorych stoi za tym nowotwór, więc trzeba było sprawdzić.",
+    "daje": "guz"
+   },
+   "sol": {
+    "n": "Szybkie wyrównanie sodu stężoną solą, do wieczora",
+    "h": 4,
+    "t": "Sód wyrównany.",
+    "szkoda": 1,
+    "ryz": {
+     "id": "szybki_sod",
+     "fx": "zapasc",
+     "t": "Wieczorem wynik jest książkowy i ktoś przybija piątkę. Potem pan Klemens zaczyna mówić jak przez watę i nie może przełknąć śliny. Sód, który wyrównano za szybko, uszkadza pień mózgu."
+    }
+   }
+  },
+  "leczenie": [
+   {
+    "id": "immuno",
+    "t": "Immunoterapia od razu: steroid, a z nim immunoglobuliny albo plazmafereza",
+    "ok": 1,
+    "wyj": "To przeciwciała sypią piasek w tryby, więc trzeba uciszyć przeciwciała. Im wcześniej, tym więcej wróci pamięci."
+   },
+   {
+    "id": "powoli",
+    "t": "Sód wyrównywać powoli, z częstą kontrolą",
+    "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_oiom",
+     "d": [
+      [
+       "tekst",
+       "Druga noc leczenia."
+      ],
+      [
+       "nowicka",
+       "Sód spadł jeszcze niżej. Był napad, duży. Opanowany."
+      ],
+      [
+       "kruk",
+       "Leczyliśmy wielką, rzadką chorobę z łaciną w nazwie. Sód był na tej samej kartce, linijkę niżej."
+      ],
+      [
+       "zona",
+       "A ja mu znowu schowałam solniczkę."
+      ],
+      [
+       "kruk",
+       "Pani jedna patrzyła na sól. Proszę nie przepraszać."
+      ],
+      [
+       "tekst",
+       "Sód wyrównano powoli, w trzy dni. Drugiego napadu nie było."
+      ]
+     ]
+    },
+    "wyj": "Niski sód wynika z choroby. Podnosi się go ostrożnie, bo pośpiech uszkadza mózg."
+   },
+   {
+    "id": "kontr",
+    "t": "Kontrole przez lata: pamięć, nawroty, szukanie nowotworu",
+    "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_noc",
+     "d": [
+      [
+       "tekst",
+       "Rok później. Światło w warsztacie, późny wieczór."
+      ],
+      [
+       "czeladnik",
+       "Szef upuścił dziś pęsetę. Dwa razy. Powiedział, że śliska."
+      ],
+      [
+       "kruk",
+       "Śliska. Ulubione rozpoznanie wszystkich, którym nikt nie wyznaczył kontroli."
+      ],
+      [
+       "zona",
+       "Myślałam, że to już zawsze będzie dobrze."
+      ],
+      [
+       "lis",
+       "Będzie. Tylko teraz z kalendarzem."
+      ],
+      [
+       "tekst",
+       "Nawrót złapano po czterech dniach. Pęseta trzyma się ręki."
+      ]
+     ]
+    },
+    "wyj": "Choroba wraca u części osób. Szybko wyłapany nawrót leczy się szybko."
+   },
+   {
+    "id": "trzy",
+    "t": "Dołożyć drugi i trzeci lek przeciwpadaczkowy",
+    "ok": -1,
+    "wyj": "Te skurcze prawie nie słuchają leków przeciwpadaczkowych. Każdy następny lek to szansa na następną wysypkę."
+   },
+   {
+    "id": "dom",
+    "t": "Tabletki na pamięć i kontrola za pół roku",
+    "ok": -1,
+    "wyj": "Za pół roku to, co zapalenie zniszczy, już nie wróci. Tę „demencję” da się leczyć, ale teraz."
+   },
+   {
+    "id": "opas",
+    "t": "Opaska na nadgarstek i zakaz pracy z pęsetą",
+    "ok": -1,
+    "wyj": "Pęseta jest zdrowa. Zawsze była."
+   }
+  ],
+  "wymaga": [
+   "skurcz",
+   "lgi1"
+  ],
+  "bed": {
+   "napad": "P",
+   "rys": {
+    "sp": {
+     "seed": 41,
+     "atak": 0.12
+    },
+    "zg": {
+     "uklad": "polowa",
+     "wsk": "brak",
+     "kolo": 0.4
+    },
+    "op": "Spirala równa, ręka zegarmistrza. Zegar urywa się na szóstce: pan Klemens zapomniał, co rysuje. „Komuś to naprawiałem”, mówi."
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "przejrzysty i bezbarwny",
+    "upust": false
+   },
+   "opony": {
+    "kark": 0,
+    "kernig": 0,
+    "brudz": 0
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Przytomny, uprzejmy. Rok myli, miesiąca nie zna. Trzy słowa powtarza od razu, po minucie nie pamięta, że były jakieś słowa."
+   },
+   "reka:dlonP": "Siła prawidłowa. W połowie badania ręka szarpie się sama, na mgnienie. Żeby to dobrze zobaczyć, trzeba usiąść i patrzeć.",
+   "reka:dlonL": "Siła i zręczność prawidłowe.",
+   "mlotek:kolanoP": "Odruch kolanowy prawidłowy.",
+   "mlotek:kolanoL": "Odruch kolanowy prawidłowy.",
+   "steto:klatka": "Serce miarowe. „Dobrze chodzi?”, pyta pan Klemens.",
+   "reka:glowa": "Czoło chłodne. Bez gorączki."
+  },
+  "bedmap": {
+   "Obserwacja": {
+    "skurcz": "skurcz"
+   },
+   "Spirala i zegar": "zegar",
+   "Punkcja lędźwiowa": "plyn"
+  },
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "padaczka",
+    "t": "Krótkie, zawsze takie same, po jednej stronie. To padaczka. Tylko dawka za mała.",
+    "spr": "Czy lek cokolwiek zmienił. Choćby jedną kreskę.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "otepienie",
+    "t": "Sześćdziesiąt cztery lata, naprawia trzy razy to samo. Mój dziadek opowiadał trzy razy to samo i żył dziewięćdziesiąt lat.",
+    "spr": "Kalendarz. Dziadek nie zaczął w sześć tygodni.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "tia",
+    "t": "Ręka i twarz po jednej stronie, na chwilę. Boję się, że to ostrzeżenie przed udarem.",
+    "spr": "Policzyć, ile razy dziennie.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "hiponatremia",
+    "t": "Niski sód daje splątanie i napady. Jedna liczba tłumaczy wszystko.",
+    "spr": "Czy sód potrafi szarpać tylko prawą stroną.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "cjd",
+    "t": "Szybkie otępienie i szarpnięcia. Pani profesor od taśm też szybko. Proszę powiedzieć, że nie.",
+    "spr": "Dyfuzja w rezonansie. I przeciwciała, bo to się leczy.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "limbiczne_zapalenie_mozgu",
+    "t": "Skurcz ręki i ust na sekundę, pamięć w tygodnie i niski sód. Trzy rzeczy, jedno przeciwciało.",
+    "spr": "Anty-LGI1. I leczyć, zanim zapomni żonę.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg"
+   ],
+   "co": [
+    "autoimmun"
+   ],
+   "pilne": [
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Gubi wczoraj, a nie dzieciństwo. Budzi się w nocy. Szarpie mu jedną stronę. Które miejsce zapisuje dzień i leży tuż obok ruchu?",
+    "co": "Bez gorączki, płyn czysty, a zaczęło się nagle u zdrowego. Kto jeszcze potrafi zaatakować mózg, jeśli nie zarazek?",
+    "pilne": "Pamięć nie czeka na wolny termin. Każdy tydzień skurczów to tydzień, którego nie odzyska."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "kreski"
+    ],
+    "t": "Zegar w gabinecie opuszcza jedno tyknięcie. Zieliński puka w szkło. Nic. Kruk czeka. Po chwili znowu brak jednego.",
+    "m": "Kto puka, ten nie zobaczy. Kto usiądzie i poczeka, ten policzy. Czy ktoś z państwa usiadł przy panu Klemensie na dłużej niż trzy minuty?"
+   },
+   {
+    "wym": [
+     "sod"
+    ],
+    "t": "W stołówce ktoś odkłada pustą solniczkę na półkę z pełnymi. Kruk bierze ją do ręki i nie oddaje.",
+    "m": "Zepsuta pamięć i brak soli. Państwo leczą to w dwóch różnych klinikach. A jeśli jeden złodziej okradł oba piętra?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "The importance of early immunotherapy in patients with faciobrachial dystonic seizures",
+    "wydawca": "Brain",
+    "aktualizacja": "2018-02",
+    "url": "https://academic.oup.com/brain/article/141/2/348/4774624",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "LGI1/CASPR2-antibody encephalitis",
+    "wydawca": "Encephalitis International",
+    "aktualizacja": "2025-04",
+    "url": "https://www.encephalitis.info/types-of-encephalitis/autoimmune-encephalitis/lgi1-caspr2-antibody-encephalitis/",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Clinical Features and Therapeutic Effects of Anti-leucine-rich Glioma Inactivated 1 Encephalitis: A Systematic Review",
+    "wydawca": "Frontiers in Neurology",
+    "aktualizacja": "2022-01",
+    "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.791014/full",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Hyponatremia",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Seizure Disorders",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-11",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+    "dostep": "2026-12-26"
+   }
+  ],
+  "niesmiertelny": true,
+  "nagly": {
+   "n": "napad drgawkowy",
+   "po": 4,
+   "fx": "drgawki",
+   "mon": {
+    "hr": 128,
+    "spo2": 89
+   },
+   "zrodlo": "https://www.msdmanuals.com/professional/neurologic-disorders/seizure-disorders/seizure-disorders",
+   "skutek": "trwale",
+   "t": "Ręka pana Klemensa skacze jak zwykle. Tym razem nie opada. Szarpie cała prawa strona, a potem całe ciało.",
+   "op": [
+    {
+     "t": "Na bok, chronić głowę, tlen, liczyć czas, przygotować lek przerywający napad",
+     "ok": 1,
+     "wyj": "Mija po minucie. Pani Honorata liczyła na głos, równo jak metronom."
+    },
+    {
+     "t": "Szybko wlać stężoną sól, bo sód jest niski",
+     "ok": -1,
+     "wyj": "Tak gwałtowna zmiana sodu może trwale uszkodzić pień mózgu. Najpierw oddech i przerwanie napadu."
+    },
+    {
+     "t": "Przytrzymać mu ręce",
+     "ok": 0,
+     "wyj": "Mięśnie pracują dalej, tylko teraz pod naciskiem."
+    },
+    {
+     "t": "Włożyć drewnianą szpatułkę między zęby",
+     "ok": -1,
+     "wyj": "Szpatułka pęka. Do ust nie wkłada się niczego."
+    }
+   ],
+   "dalej": "Napad trwa. Wargi robią się sine.",
+   "dobrze": "Od małych skurczów do dużego napadu jest jeden krok. Dlatego nie wolno czekać z leczeniem.",
+   "zle": "Napad trwał długo. Rano pan Klemens nie poznał Tymona."
+  },
+  "zwloka": {
+   "od": 4,
+   "t": "Pan Klemens zapytał dziś panią Honoratę, czy ktoś po nią przyjedzie."
+  },
+  "epilog": {
+   "dobry": "Pierwszy dzień bez kreski przyszedł po dwóch tygodniach. Potem wrócił kalendarz, a po nim nazwiska klientów. Jesieni pan Klemens nie odzyskał. Mówi, że to jedyny kwartał, za który nie wystawił rachunku.",
+   "zly": "Skurcze w końcu ustały, same. Zabrały ze sobą pamięć. Pan Klemens siedzi w warsztacie i słucha, jak tyka. Pyta czasem, czyje to zegary."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_lgi",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Luty. Warsztat, dwunasta w południe. Sto zegarów bije naraz."
+     ],
+     [
+      "pacjent",
+      "Docencie, pański zegarek. Spóźniał się cztery minuty na dobę."
+     ],
+     [
+      "kruk",
+      "Od jedenastu lat. Lubiłem go takim."
+     ],
+     [
+      "czeladnik",
+      "Szef złożył go za jednym razem. Sprawdziłem w nocy. Nie było czego poprawiać."
+     ],
+     [
+      "zona",
+      "I wie, jaki dziś dzień. Rano powiedział mi: środa, Honorato, twoje imieniny. Były w styczniu."
+     ],
+     [
+      "kruk",
+      "Środa się zgadza. Reszta to nie choroba, proszę pani. Reszta to małżeństwo."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_okno",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Wiosna. Dom opieki, pokój z widokiem na ogród."
+     ],
+     [
+      "zona",
+      "Przyniosłam mu kukułkę. Nakręca ją ładnie. Potem pyta, jak mam na imię."
+     ],
+     [
+      "czeladnik",
+      "Zostawiłem szyld bez zmian. „K. Kukułka”."
+     ],
+     [
+      "kruk",
+      "Jedna sekunda, czterdzieści siedem razy dziennie. Mieliśmy czterdzieści siedem szans dziennie."
+     ]
+    ]
+   }
+  }
+ },
+ "myo": {
+  "id": "myo",
+  "tytul": "Uścisk dłoni",
+  "sub": "kandydat na burmistrza ściska wyborcom ręce i nie może ich puścić",
+  "dz": "dystrofia_miotoniczna",
+  "pilne": 1,
+  "poziom": 3,
+  "pacjent": {
+   "n": "Eryk Mocny",
+   "wiek": 36,
+   "img": "er_myo"
+  },
+  "intro": "Poniedziałek, rano. Eryk Mocny (36 lat), kandydat na burmistrza. Jutro o ósmej ma mieć wycięty pęcherzyk żółciowy. Anestezjolog zauważył, że pacjent nie puścił jego dłoni na powitanie, i poprosił o konsultację. Dopisał: „pewnie nic, ale nie zasnę”.",
+  "kruk": "Kruk podaje kandydatowi rękę. Pan Eryk ściska ją serdecznie. Ściska dalej. Mija chwila, uśmiech gaśnie, a palce wciąż trzymają. Kruk: „Proszę się nie wstydzić, panie Eryku. Polityk, który nie umie puścić, to nic nowego. Ale u pana to nie charakter. To mięsień.”",
+  "dowody": {
+   "dlugo": {
+    "t": "Ludzie mówią, że „za długo trzyma rękę”",
+    "src": "objaw",
+    "obj": "miotonia",
+    "start": true,
+    "za": [
+     "dystrofia_miotoniczna"
+    ]
+   },
+   "slaby": {
+    "t": "Nie odkręca słoików, potyka się o krawężniki",
+    "src": "objaw",
+    "obj": "oslabienie_ogolne",
+    "start": true,
+    "za": [
+     "dystrofia_miotoniczna",
+     "miastenia",
+     "zapalenie_miesni",
+     "sla"
+    ]
+   },
+   "zasypia": {
+    "t": "Zasypia na własnych wiecach",
+    "src": "objaw",
+    "obj": "zaburzenia_snu",
+    "start": true,
+    "za": [
+     "dystrofia_miotoniczna"
+    ]
+   },
+   "jutro": {
+    "t": "Jutro o ósmej operacja pęcherzyka w znieczuleniu ogólnym",
+    "src": "dokumentacja",
+    "start": true
+   },
+   "klamka": {
+    "t": "Rano nie może puścić klamki, a na mrozie dłoń nie otwiera się wcale",
+    "src": "rozmowa: pacjent",
+    "za": [
+     "dystrofia_miotoniczna"
+    ],
+    "pr": [
+     "miastenia",
+     "sla"
+    ]
+   },
+   "szkola": {
+    "t": "Tak samo było już w szkole: nauczyciel kazał mu „oddać kredę”",
+    "src": "rozmowa: matka",
+    "za": [
+     "dystrofia_miotoniczna"
+    ],
+    "pr": [
+     "tezec",
+     "sla",
+     "zapalenie_miesni"
+    ]
+   },
+   "zacma": {
+    "t": "Matka miała zaćmę przed pięćdziesiątką i też „długo puszcza” filiżankę",
+    "src": "rozmowa: matka",
+    "za": [
+     "dystrofia_miotoniczna"
+    ],
+    "pr": [
+     "miastenia",
+     "zapalenie_miesni",
+     "tezec",
+     "porazenie_strzalkowego"
+    ]
+   },
+   "siostra": {
+    "t": "Siostra jest w siódmym miesiącu ciąży i rano „odkleja” palce od szczotki",
+    "src": "rozmowa: siostra",
+    "za": [
+     "dystrofia_miotoniczna"
+    ]
+   },
+   "portrety": {
+    "t": "Trzy pokolenia na portretach: ta sama szczupła twarz, zapadnięte skronie, ciężkie powieki",
+    "src": "wizyta: dom rodzinny",
+    "za": [
+     "dystrofia_miotoniczna"
+    ]
+   },
+   "porecz": {
+    "t": "Dłoń wciąż zaciśnięta na poręczy, choć pan Eryk dawno chce ją zabrać",
+    "src": "obserwacja Kruka",
+    "za": [
+     "dystrofia_miotoniczna"
+    ],
+    "pr": [
+     "miastenia"
+    ]
+   },
+   "uscisk": {
+    "t": "Uścisk: palce prostują się powoli, przez kilka długich sekund",
+    "src": "badanie przy łóżku",
+    "obj": "miotonia",
+    "za": [
+     "dystrofia_miotoniczna"
+    ],
+    "pr": [
+     "miastenia",
+     "sla",
+     "zapalenie_miesni",
+     "porazenie_strzalkowego"
+    ]
+   },
+   "powieki": {
+    "t": "Powieki opadają stale, ale się nie męczą",
+    "src": "badanie przy łóżku",
+    "za": [
+     "dystrofia_miotoniczna"
+    ],
+    "pr": [
+     "miastenia"
+    ]
+   },
+   "ekg": {
+    "t": "EKG: przewodzenie między przedsionkami a komorami zwolnione",
+    "src": "badanie serca",
+    "za": [
+     "dystrofia_miotoniczna"
+    ],
+    "pr": [
+     "porazenie_strzalkowego"
+    ]
+   },
+   "emg": {
+    "t": "EMG: serie wyładowań miotonicznych, mięsień długo nie milknie",
+    "src": "badanie elektrofizjologiczne",
+    "za": [
+     "dystrofia_miotoniczna"
+    ],
+    "pr": [
+     "sla",
+     "miastenia",
+     "zapalenie_miesni"
+    ]
+   },
+   "ach": {
+    "t": "Przeciwciała przeciw receptorom acetylocholiny ujemne",
+    "src": "badanie krwi",
+    "pr": [
+     "miastenia"
+    ]
+   },
+   "dna": {
+    "t": "Badanie DNA: dystrofia miotoniczna potwierdzona",
+    "src": "badanie genetyczne",
+    "za": [
+     "dystrofia_miotoniczna"
+    ],
+    "pr": [
+     "sla",
+     "miastenia",
+     "zapalenie_miesni",
+     "tezec",
+     "porazenie_strzalkowego"
+    ]
+   }
+  },
+  "osoby": {
+   "pacjent": {
+    "n": "Eryk Mocny",
+    "rola": "pacjent, 36 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Mocny. Nazwisko zobowiązuje, prawda? (wyciąga rękę, potem ją chowa) Lepiej się ukłonię.",
+      "op": [
+       {
+        "t": "Dlaczego nie podaje pan ręki?",
+        "do": "reka"
+       },
+       {
+        "t": "Podobno zasypia pan na wiecach?",
+        "do": "sen"
+       },
+       {
+        "t": "Zemdlał pan kiedyś?",
+        "do": "serce"
+       }
+      ]
+     },
+     "reka": {
+      "t": "Bo potem nie wiem, jak skończyć. Kolega z listy żartuje, że trzymam elektorat. A ja stoję i czekam, aż mi palce pozwolą.",
+      "op": [
+       {
+        "t": "Kiedy jest najgorzej?",
+        "do": "kiedy"
+       },
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "kiedy": {
+      "t": "Rano. Klamka od łazienki trzyma mnie jak pies. A zimą? Na jarmarku wziąłem kiełbasę i oddałem ją dopiero w ciepłym aucie.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "klamka"
+     },
+     "sen": {
+      "t": "Na swoich! Na cudzych to jeszcze rozumiem. Śpię osiem godzin i w południe jestem jak po nocnej zmianie.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "serce": {
+      "t": "Raz, na schodach ratusza. Prasa napisała, że ze wzruszenia.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "uscisk": {
+      "t": "Zmierzył pan? I to nie jest normalne? Myślałem, że wszyscy tak mają, tylko lepiej to kryją."
+     },
+     "ekg": {
+      "t": "Serce też nie puszcza? Ja tylko pęcherzyk przyszedłem oddać."
+     },
+     "dna": {
+      "t": "Czyli mam to od urodzenia. A Nadia? Ona rodzi za dwa miesiące. Doktorze, najpierw Nadia."
+     }
+    },
+    "domysl": "Stres. Kampania. Jutro wytną mi kamienie i będzie po kłopocie."
+   },
+   "matka": {
+    "n": "Ludwika Mocna",
+    "rola": "matka, 61 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "U nas wszyscy mają mocny uścisk. Dziadek witał się tak, że listonosz zostawiał listy na płocie.",
+      "op": [
+       {
+        "t": "Jaki był jako dziecko?",
+        "do": "dziecko"
+       },
+       {
+        "t": "A pani zdrowie?",
+        "do": "oczy"
+       },
+       {
+        "t": "Na co zmarł dziadek?",
+        "do": "dziadek"
+       }
+      ]
+     },
+     "dziecko": {
+      "t": "Grzeczny. Tylko kredy nie oddawał. Nauczyciel krzyczał: „Mocny, oddaj kredę!”, a on płakał, że oddaje. Myślałam, że uparty po mężu.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "szkola"
+     },
+     "oczy": {
+      "t": "Zdrowa jestem. Zaćmę mi usunęli, jak miałam czterdzieści siedem lat. Doktor się dziwił, że tak młodo. A filiżankę odstawiam długo, bo lubię.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "zacma"
+     },
+     "dziadek": {
+      "t": "Na serce. We śnie. Mężczyźni u nas krótko żyją, za to porządnie się witają.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "zacma": {
+      "t": "Czterdzieści siedem, tak. To coś znaczy? Ja myślałam, że to od haftowania."
+     },
+     "dna": {
+      "t": "To ode mnie? (chowa dłonie pod torebkę) Dałam mu nazwisko, dom i to."
+     },
+     "portrety": {
+      "t": "Wszyscy podobni, prawda? Fotograf mówił, że ma z nami łatwo: jedna mina na trzy pokolenia."
+     }
+    },
+    "domysl": "Że się przepracował. My się wszyscy przepracowujemy."
+   },
+   "siostra": {
+    "n": "Nadia Mocna",
+    "rola": "siostra, 29 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Proszę się nie przejmować brzuchem. Jestem w siódmym miesiącu i jako jedyna w rodzinie mówię, co myślę.",
+      "op": [
+       {
+        "t": "Pani dłonie puszczają od razu?",
+        "do": "rece"
+       },
+       {
+        "t": "Co pani zauważyła u brata?",
+        "do": "brat"
+       },
+       {
+        "t": "Czy ktoś w poradni pytał o choroby w rodzinie?",
+        "do": "dziecko"
+       }
+      ]
+     },
+     "rece": {
+      "t": "(patrzy na rękę) Rano odklejam palce od szczotki do włosów. Po jednym. Myślałam, że to opuchlizna ciążowa.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "siostra"
+     },
+     "brat": {
+      "t": "Schudła mu twarz. Tylko twarz. Na plakacie grafik dorysował mu policzki. Powiedzieli, że tak będzie bardziej prezydencko.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "dziecko": {
+      "t": "Pytali. Mama odpowiedziała za mnie: „U nas wszyscy zdrowi”.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "uscisk": {
+      "t": "Pokażę panu coś. (ściska poręcz krzesła, liczy) Raz… dwa… trzy… cztery… Teraz puściło. To samo, prawda?",
+      "daje": "siostra"
+     },
+     "dna": {
+      "t": "Mogę to przekazać dziecku. Dobrze. Powiedział pan to jak człowiek. Kto mi teraz powie, co dalej?"
+     },
+     "jutro": {
+      "t": "Jutro ósma. Pan ma minę, jakby to był termin egzekucji."
+     }
+    },
+    "domysl": "Że w tej rodzinie nikt nigdy nie powie głośno, że coś jest nie tak."
+   }
+  },
+  "zblizenie": {
+   "n": "Dłoń na poręczy",
+   "img": "close_myo",
+   "w": [
+    76,
+    65,
+    20
+   ],
+   "t0": "Pan Eryk opowiada o programie wyborczym. Zespół ogląda kotylion. Kruk ogląda poręcz.",
+   "t": "Pan Eryk chce sięgnąć po długopis, ale dłoń go nie słucha i trzyma poręcz. Palce puszczają po kolei, bardzo powoli. „Zacisnąć umie każdy”, mówi Kruk. „Zdrowie poznaje się po puszczaniu.”",
+   "daje": "porecz"
+  },
+  "wizyta": {
+   "n": "Dom rodziny Mocnych",
+   "img": "scene_myo",
+   "hit": "scene_myo",
+   "h": 2,
+   "t": "Salon, w którym odbywa się kampania, obiad i cała reszta. Pani Ludwika długo nie puszcza klamki. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "drzwi": {
+     "n": "drzwi z klamką",
+     "t": "Klamka owinięta flanelą. „Bo zimna”, mówi pani Ludwika. Na zimnej dłoń zaciska się jeszcze mocniej.",
+     "daje": "klamka"
+    },
+    "wieszak": {
+     "n": "wieszak",
+     "t": "Trzy pary butów. Czubki zdarte u wszystkich trojga. W tym domu nikt nie unosi stóp wysoko."
+    },
+    "portrety": {
+     "n": "portrety rodzinne",
+     "t": "Dziadek, matka, Eryk. Szczupłe twarze, zapadnięte skronie, ciężkie powieki, wysokie czoła. Malarze byli różni.",
+     "daje": "portrety"
+    },
+    "kredens": {
+     "n": "kredens",
+     "t": "Okulary po operacji zaćmy, krople, słój ogórków. Na wieczku słoja ślady kombinerek.",
+     "daje": "zacma"
+    },
+    "album": {
+     "n": "stół z albumem",
+     "t": "Wycinek z gazetki szkolnej: „Eryk M. i kreda”. Klasa się śmieje. On nie.",
+     "daje": "szkola"
+    },
+    "fotel": {
+     "n": "fotel dziadka",
+     "t": "Nikt w nim nie siada. Zasnął w nim po obiedzie i już się nie obudził. Miał pięćdziesiąt jeden lat."
+    },
+    "telewizor": {
+     "n": "telewizor",
+     "t": "Leci nagrana debata. W trzydziestej minucie kandydat Mocny przysypia na stojąco. Komentator chwali spokój."
+    },
+    "kolyska": {
+     "n": "kołyska",
+     "t": "Świeżo pomalowana. Nadia mówi, że zostały jeszcze dwa miesiące. Kruk patrzy na kołyskę dłużej niż na portrety."
+    },
+    "plakaty": {
+     "n": "rulony plakatów",
+     "t": "„MOCNY UŚCISK, MOCNE MIASTO”. Hasło wymyślił sam. Nie wiedział, że to wywiad lekarski."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Wtorek, przed ósmą. Blok operacyjny dzwoni i pyta, czy pan Mocny może już zjechać."
+   }
+  },
+  "zlecenia": {
+   "ekg": {
+    "n": "EKG",
+    "h": 1,
+    "t": "Przerwa między skurczem przedsionków a skurczem komór za długa. Pan Eryk nic nie czuje. Przy tej chorobie to częste, i właśnie dlatego groźne.",
+    "daje": "ekg",
+    "obraz": {
+     "typ": "ekg",
+     "k": "blok"
+    }
+   },
+   "emg": {
+    "n": "EMG",
+    "h": 2,
+    "t": "Igła w mięśniu, polecenie „rozluźnić”. Mięsień nie słucha i trajkocze dalej, coraz ciszej.",
+    "daje": "emg",
+    "obraz": {
+     "typ": "emg",
+     "k": "miotonia"
+    }
+   },
+   "ach": {
+    "n": "Przeciwciała przeciw receptorom acetylocholiny",
+    "h": 6,
+    "t": "Ujemne.",
+    "daje": "ach"
+   },
+   "dna": {
+    "n": "Badanie DNA w kierunku dystrofii miotonicznej",
+    "h": 6,
+    "t": "Potwierdzona. Dziedziczy się po jednym z rodziców, a w kolejnych pokoleniach często zaczyna się wcześniej.",
+    "daje": "dna"
+   },
+   "tk": {
+    "n": "TK głowy",
+    "h": 1,
+    "t": "Prawidłowe. Kruk pyta, czy głowa kandydata puszcza z opóźnieniem, czy może jednak ręka.",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_ax_normal",
+     "tk": 1
+    }
+   },
+   "zgoda": {
+    "n": "Podpisać zgodę na jutrzejsze znieczulenie, bez zmian w planie",
+    "h": 1,
+    "t": "Podpisane.",
+    "szkoda": 1,
+    "ryz": {
+     "id": "suksametonium",
+     "fx": "oddech",
+     "t": "Blok przyspiesza termin. Lek zwiotczający, standardowy, taki jak u wszystkich. Mięśnie pana Eryka robią odwrotnie: szczęka zaciska się, klatka sztywnieje. Rurki nie ma jak włożyć, a powietrza jak wtłoczyć."
+    }
+   }
+  },
+  "leczenie": [
+   {
+    "id": "plan",
+    "t": "Wstrzymać jutrzejszą operację, aż anestezjolog ułoży osobny plan: bez suksametonium, w cieple, z miejscem na intensywnej terapii",
+    "ok": 1,
+    "wyj": "Dla tego chorego zwykłe znieczulenie jest groźniejsze niż kamienie. Pęcherzyk może poczekać kilka tygodni."
+   },
+   {
+    "id": "kardio",
+    "t": "Kardiolog przed zabiegiem, a potem co rok: Holter, echo serca, decyzja o stymulatorze",
+    "ok": 1,
+    "wyj": "Zaburzenia przewodzenia nie bolą i nie ostrzegają. Trzeba ich szukać, zanim same dadzą znać."
+   },
+   {
+    "id": "rodz",
+    "t": "Poradnia genetyczna dla rodziny, najpierw siostra w ciąży",
+    "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Dwa miesiące później. Korytarz oddziału noworodków."
+      ],
+      [
+       "siostra",
+       "Urodziła się wiotka. Nie płakała. Wszyscy biegali i nikt nie wiedział, czego szuka."
+      ],
+      [
+       "kruk",
+       "My wiedzieliśmy. Od dwóch miesięcy. Leczyliśmy pana Eryka i zapomnieliśmy, że choroba ma nazwisko. Rodowe."
+      ],
+      [
+       "lis",
+       "Neonatolodzy dostali całą dokumentację. Mała oddycha już sama."
+      ],
+      [
+       "siostra",
+       "Ma mocny uścisk. Tak, wiem. Wszyscy to teraz mówią."
+      ],
+      [
+       "tekst",
+       "Cała rodzina jest już pod opieką poradni."
+      ]
+     ]
+    },
+    "wyj": "U dziecka chorej matki choroba może zacząć się od urodzenia i być ciężka. Położnicy muszą o tym wiedzieć przed porodem."
+   },
+   {
+    "id": "ortezy",
+    "t": "Ortezy na opadające stopy, rehabilitacja, ocena oddychania we śnie",
+    "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_noc",
+     "d": [
+      [
+       "tekst",
+       "Miesiąc później, wieczór po debacie."
+      ],
+      [
+       "pacjent",
+       "Potknąłem się na schodach ratusza. Znowu. Tym razem z kamerą."
+      ],
+      [
+       "kruk",
+       "Zabezpieczyliśmy panu serce i znieczulenie. O nogach, na których to wszystko stoi, nikt nie pomyślał. Drobiazg."
+      ],
+      [
+       "nowicka",
+       "Ortezy będą w piątek. Badanie snu w poniedziałek."
+      ],
+      [
+       "tekst",
+       "Skręcona kostka zagoiła się przed wyborami."
+      ]
+     ]
+    },
+    "wyj": "Choroby to nie zatrzyma, ale upadki i senność da się zmniejszyć."
+   },
+   {
+    "id": "krocej",
+    "t": "Operować jutro, tylko krócej i delikatniej",
+    "ok": -1,
+    "wyj": "Choroba nie patrzy na zegarek. Groźny jest lek zwiotczający i godziny po wybudzeniu, a nie długość cięcia.",
+    "smierc": "Wybudził się i zapadł w sen. Oddech słabł po cichu, już na zwykłej sali. Serce opuściło jedno uderzenie, potem następne."
+   },
+   {
+    "id": "miast",
+    "t": "Leki na miastenię, na próbę",
+    "ok": -1,
+    "wyj": "Przeciwciał nie ma, a mięsień nie męczy się, tylko nie puszcza. Te leki mogą nasilić miotonię."
+   },
+   {
+    "id": "zakaz",
+    "t": "Zakaz publicznych wystąpień i podawania ręki przez rok",
+    "ok": -1,
+    "maly": true,
+    "wyj": "Zbędne. Choroba nie szkodzi od ściskania rąk, a człowiek ma swoje życie.",
+    "skutek": {
+     "img": "epi_korytarz",
+     "fx": "cisza",
+     "d": [
+      [
+       "tekst",
+       "Tydzień później. Korytarz."
+      ],
+      [
+       "pacjent",
+       "Siedzę w domu, jak pan kazał. Mama przynosi mi rosół i patrzy, jakbym umierał."
+      ],
+      [
+       "kruk",
+       "Kto to panu zalecił? A. My. Odwołuję. Pan ma chorobę mięśni, a nie karę."
+      ],
+      [
+       "tekst",
+       "Zakaz cofnięto. Kampania straciła siedem dni i zyskała zdanie „wracam mocny”."
+      ]
+     ]
+    }
+   }
+  ],
+  "wymaga": [
+   "uscisk",
+   "ekg"
+  ],
+  "bed": {
+   "uscisk": 1,
+   "oczy": {
+    "opad": {
+     "P": 0.3,
+     "L": 0.3
+    }
+   },
+   "polyk": {
+    "typ": "kaszel"
+   },
+   "rys": {
+    "sp": {
+     "seed": 53
+    },
+    "zg": {},
+    "op": "Rysunek poprawny. Potem pan Eryk oddaje ołówek. Oddaje go. Oddaje. Oddał."
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "przejrzysty i bezbarwny",
+    "upust": false
+   },
+   "opony": {
+    "kark": 0,
+    "kernig": 0,
+    "brudz": 0
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Przytomny, uprzejmy, ziewa. Głos lekko nosowy. Na pytanie o rok odpowiada hasłem wyborczym."
+   },
+   "reka:dlonP": "Siła palców słaba, barki mocne. Zwykle słabną najpierw barki. Tu jest odwrotnie.",
+   "reka:dlonL": "Siła palców słaba, barki mocne.",
+   "mlotek:kolanoP": "Odruch kolanowy słaby, ale jest.",
+   "mlotek:kolanoL": "Odruch kolanowy słaby, ale jest.",
+   "steto:klatka": "Serce wolne, miarowe. Wolniejsze, niż wypada w kampanii.",
+   "reka:glowa": "Skronie zapadnięte, mięśnie żucia cienkie. Bez gorączki."
+  },
+  "bedmap": {
+   "Uścisk dłoni": {
+    "opóźnione": "uscisk"
+   },
+   "Ruchy gałek": {
+    "bez męczliwości": "powieki"
+   }
+  },
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "miastenia",
+    "t": "Opadające powieki, słabość, zmęczenie. Miastenia, podręcznikowa.",
+    "spr": "Czy powieki męczą się z minuty na minutę. I przeciwciała.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "porazenie_strzalkowego",
+    "t": "Na debatach siedzi z nogą na nodze. Ucisnął sobie nerw i się potyka. Załatwione przed obiadem.",
+    "spr": "Czy nerw w nodze wyjaśnia rękę na klamce.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "sla",
+    "t": "Chudną dłonie, opadają stopy, trudno mu mówić. Nie chcę wypowiadać tej nazwy.",
+    "spr": "EMG. I od kiedy to naprawdę trwa.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "zapalenie_miesni",
+    "t": "Słabe mięśnie bez zaburzeń czucia. Może to zapalenie mięśni?",
+    "spr": "Które mięśnie słabną. Tam zwykle barki i biodra, a on ma słabe palce.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "tezec",
+    "t": "Szczęka, ręka, wszystko się zaciska. Kosił trawę do spotu wyborczego, mógł się skaleczyć!",
+    "spr": "Spytać matkę o szkołę. Tężec nie chodzi do podstawówki.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "dystrofia_miotoniczna",
+    "t": "Mięsień zaciska się dobrze, tylko nie umie skończyć. A matka ma zaćmę i ten sam uścisk.",
+    "spr": "Uścisk, EKG i telefon do anestezjologa. W odwrotnej kolejności.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "obwod",
+    "zlacze"
+   ],
+   "co": [
+    "geny"
+   ],
+   "pilne": [
+    "natychmiast",
+    "dzis"
+   ],
+   "wsk": {
+    "gdzie": "Głowa pracuje, czucie jest. Rozkaz „puść” dochodzi. Nie wykonuje go sam wykonawca. Czyli kto?",
+    "co": "Dziadek, matka, syn, a teraz szczotka do włosów siostry. Zarazek tak nie dziedziczy.",
+    "pilne": "Choroba trwa trzydzieści lat i poczeka. Blok operacyjny o ósmej nie poczeka."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "klamka"
+    ],
+    "t": "Drzwi do windy zacinają się na Zielińskim. Trzymają, trzymają i nagle puszczają. Zieliński mówi, że to mechanizm.",
+    "m": "Właśnie. Zamknąć potrafią. Otwieranie im nie idzie. A teraz niech pan sobie wyobrazi, że tak zacina się serce."
+   },
+   {
+    "wym": [
+     "uscisk",
+     "jutro"
+    ],
+    "t": "Na tablicy bloku ktoś dopisał kredą: „Mocny, 8:00, standard”. Kruk ściera ostatnie słowo rękawem.",
+    "m": "Standard to lek, który działa na wszystkich. On nie jest wszyscy. Kto z państwa zadzwoni na blok, zanim zrobi to prokurator?"
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Myotonic Dystrophy",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2024-01",
+    "url": "https://www.msdmanuals.com/professional/pediatrics/inherited-muscular-disorders/myotonic-dystrophy",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Anaesthetic guidance for patients with Myotonic Dystrophy",
+    "wydawca": "Scottish Muscle Network, NHS Scotland",
+    "aktualizacja": "2026-03",
+    "url": "https://www.nn.nhs.scot/smn/wp-content/uploads/sites/25/2023/07/NSD610-018.14-SMN-Anaesthetic-guidance-for-patients-with-Myotonic-Dystrophy.pdf",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Myotonic Dystrophy: Medical Management",
+    "wydawca": "Muscular Dystrophy Association",
+    "aktualizacja": "",
+    "url": "https://www.mda.org/disease/myotonic-dystrophy/medical-management/adult-dm1-dm2-juvenile-dm1",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Myotonic Dystrophy: Causes and Inheritance",
+    "wydawca": "Muscular Dystrophy Association",
+    "aktualizacja": "",
+    "url": "https://www.mda.org/disease/myotonic-dystrophy/causes-inheritance",
+    "dostep": "2026-12-26"
+   }
+  ],
+  "nagly": {
+   "n": "omdlenie, serce zwalnia",
+   "po": 4,
+   "fx": "zapasc",
+   "mon": {
+    "hr": 28,
+    "spo2": 90
+   },
+   "zrodlo": "https://www.mda.org/disease/myotonic-dystrophy/medical-management/adult-dm1-dm2-juvenile-dm1",
+   "t": "Pan Eryk zaczyna zdanie o drogach gminnych i nie kończy. Monitor liczy coraz wolniej. Trzydzieści. Dwadzieścia osiem.",
+   "op": [
+    {
+     "t": "Położyć płasko, wezwać zespół reanimacyjny i przygotować stymulację serca",
+     "ok": 1,
+     "wyj": "Elektrody na klatce, impuls, kolejny. Serce łapie rytm. „…oraz chodniki”, kończy pan Eryk."
+    },
+    {
+     "t": "Posadzić i podać kawę, przysnął jak na wiecu",
+     "ok": -1,
+     "wyj": "To nie sen. Mózg nie dostaje krwi, a na siedząco dostaje jej jeszcze mniej."
+    },
+    {
+     "t": "Ścisnąć go za rękę i mówić głośno",
+     "ok": 0,
+     "wyj": "Ściska z wzajemnością. Tętno dalej spada."
+    },
+    {
+     "t": "Poczekać na kardiologa, będzie po obchodzie",
+     "ok": 0,
+     "wyj": "Obchód trwa godzinę. Serce tyle nie poczeka."
+    }
+   ],
+   "dalej": "Tętno zero. Raz uderzyło. Zero.",
+   "dobrze": "Tak wygląda blok przewodzenia. Dziadek miał go w fotelu, a nikt nie patrzył na monitor.",
+   "zle": "Serce wróciło późno."
+  },
+  "zwloka": {
+   "od": 2,
+   "t": "Blok operacyjny dzwoni drugi raz. Pana Eryka ubrano już w zieloną koszulę.",
+   "smierc": "Nikt nie odwołał operacji. O ósmej podano standardowe znieczulenie. Konsultacja leżała na biurku, niedokończona."
+  },
+  "epilog": {
+   "dobry": "Pęcherzyk wycięto po sześciu tygodniach, w ciepłej sali, bez zakazanego leku, z miejscem na intensywnej terapii. Pan Eryk ma stymulator, ortezy i dwanaście głosów przewagi. Córka Nadii urodziła się w szpitalu, w którym wszyscy wiedzieli, na co czekają.",
+   "zly": "Operacja odbyła się w terminie. Pan Eryk trzy tygodnie oddychał z respiratorem. Wybory wygrał ktoś, kto umiał puszczać.",
+   "smierc": "Plakaty wisiały jeszcze miesiąc. „Mocny uścisk”. Nikt nie chciał ich zdejmować."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_myo",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Wiosna. Rynek, zaprzysiężenie."
+     ],
+     [
+      "kruk",
+      "Panie burmistrzu. Gratuluję."
+     ],
+     [
+      "pacjent",
+      "Proszę się nie obrazić, docencie. Ręki nie podam. Trzymam je za plecami, razem."
+     ],
+     [
+      "siostra",
+      "To jest Mela. Ma dwa miesiące i trzech lekarzy. Wszyscy wiedzieli przed nią."
+     ],
+     [
+      "matka",
+      "A ja byłam u kardiologa. Pierwszy raz w życiu. Powiedział, że dobrze, że przyszłam. Nikt mi tak dawno nie powiedział."
+     ],
+     [
+      "kruk",
+      "Anestezjolog, który pana przysłał, napisał: „pewnie nic, ale nie zasnę”. Oprawiłem to. Wisi nad ekspresem."
+     ],
+     [
+      "pacjent",
+      "To zdanie jest warte więcej głosów niż mój program."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_oiom",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Intensywna terapia, trzeci tydzień."
+     ],
+     [
+      "siostra",
+      "Trzyma mnie za rękę. Nie wiem, czy chce, czy nie może puścić."
+     ],
+     [
+      "matka",
+      "Mówiłam, że u nas wszyscy zdrowi. Pytali mnie, a ja tak powiedziałam."
+     ],
+     [
+      "kruk",
+      "Pani mogła nie wiedzieć. My podaliśmy mu rękę i wiedzieliśmy."
+     ]
+    ]
+   },
+   "smierc": {
+    "img": "epi_puste",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Pusta sala. Na poręczy łóżka kotylion."
+     ],
+     [
+      "siostra",
+      "Powiedzieli, że to był mały zabieg."
+     ],
+     [
+      "kruk",
+      "Bo był. Tylko chory nie był standardowy. Jeden człowiek z tego szpitala nie mógł przez to spać i poprosił nas o pomoc."
+     ],
+     [
+      "tekst",
+      "Kruk otwiera szufladę pod termosem i dopisuje nazwisko."
+     ]
+    ]
+   }
+  }
+ },
+ "fnd": {
+  "id": "fnd",
+  "tytul": "Noga, która zapomniała",
+  "sub": "listonoszka nie chodzi, badania są prawidłowe, a w karcie ktoś napisał „symuluje”",
+  "dz": "zaburzenia_czynnosciowe",
+  "poziom": 2,
+  "pacjent": {
+   "n": "Oliwia Skoczna",
+   "wiek": 29,
+   "img": "er_fnd"
+  },
+  "intro": "Piątek, przed południem. Oliwia Skoczna (29 lat), listonoszka. Trzy tygodnie temu wywróciła się na rowerze i stłukła biodro. Od tamtej pory lewa noga nie rusza. Trzy szpitale, trzy wypisy. W ostatnim jedno słowo: „symulacja”.",
+  "kruk": "Kruk czyta wypis na głos, dochodzi do słowa „symulacja” i wyjmuje długopis. Skreśla je starannie, dwa razy. Kruk: „W tym szpitalu symuluje tylko drukarka w rejestracji. Udaje, że działa. Pani Oliwio, wierzę pani nodze. Teraz zapytamy ją, czego zapomniała.”",
+  "dowody": {
+   "noga": {
+    "t": "Lewa noga nie słucha od upadku z roweru",
+    "src": "objaw",
+    "obj": "niedowlad_nog",
+    "start": true,
+    "za": [
+     "zaburzenia_czynnosciowe",
+     "ucisk_rdzenia",
+     "udar_tetniczy",
+     "rwa_kulszowa",
+     "porazenie_strzalkowego"
+    ]
+   },
+   "biodro": {
+    "t": "Trzy tygodnie temu stłuczone biodro, bez złamania",
+    "src": "objaw",
+    "start": true,
+    "za": [
+     "zaburzenia_czynnosciowe",
+     "ucisk_rdzenia",
+     "rwa_kulszowa"
+    ]
+   },
+   "karta": {
+    "t": "W karcie z poprzedniego szpitala: „symulacja”",
+    "src": "dokumentacja",
+    "start": true
+   },
+   "strach": {
+    "t": "Po upadku przez minutę myślała, że nie czuje nóg",
+    "src": "rozmowa: pacjentka",
+    "za": [
+     "zaburzenia_czynnosciowe"
+    ]
+   },
+   "bol": {
+    "t": "Ból nie schodzi z pleców do stopy, siedział tylko w biodrze i minął",
+    "src": "rozmowa: pacjentka",
+    "pr": [
+     "rwa_kulszowa"
+    ]
+   },
+   "kot": {
+    "t": "Gdy kot wyskoczył na poręcz balkonu, zrobiła cztery kroki, zanim zdążyła o tym pomyśleć",
+    "src": "rozmowa: partner",
+    "obj": "niezgodnosc_objawow",
+    "za": [
+     "zaburzenia_czynnosciowe"
+    ],
+    "pr": [
+     "udar_tetniczy",
+     "ucisk_rdzenia",
+     "porazenie_strzalkowego"
+    ]
+   },
+   "mata": {
+    "t": "Na macie do tańca, przy muzyce, lewa stopa trafia w strzałki",
+    "src": "wizyta: mieszkanie",
+    "obj": "niezgodnosc_objawow",
+    "za": [
+     "zaburzenia_czynnosciowe"
+    ],
+    "pr": [
+     "ucisk_rdzenia",
+     "porazenie_strzalkowego"
+    ]
+   },
+   "but": {
+    "t": "Lewy but starty na czubku: noga jedzie po ziemi jak wózek bez kółka",
+    "src": "obserwacja Kruka",
+    "za": [
+     "zaburzenia_czynnosciowe",
+     "porazenie_strzalkowego"
+    ]
+   },
+   "hoover": {
+    "t": "Objaw Hoovera: „bezwładna” noga naciska z pełną siłą, gdy Oliwia unosi drugą",
+    "src": "badanie przy łóżku",
+    "za": [
+     "zaburzenia_czynnosciowe"
+    ],
+    "pr": [
+     "udar_tetniczy",
+     "ucisk_rdzenia",
+     "stwardnienie_rozsiane",
+     "rwa_kulszowa",
+     "porazenie_strzalkowego"
+    ]
+   },
+   "odruchy": {
+    "t": "Odruchy w obu nogach takie same",
+    "src": "badanie przy łóżku",
+    "za": [
+     "zaburzenia_czynnosciowe"
+    ],
+    "pr": [
+     "ucisk_rdzenia",
+     "udar_tetniczy",
+     "rwa_kulszowa"
+    ]
+   },
+   "chod": {
+    "t": "Ciągnie nogę za sobą po podłodze, nie zatacza nią półkola",
+    "src": "badanie przy łóżku",
+    "za": [
+     "zaburzenia_czynnosciowe"
+    ],
+    "pr": [
+     "udar_tetniczy"
+    ]
+   },
+   "stare": {
+    "t": "Dwa poprzednie rezonanse, głowy i kręgosłupa, obejrzane na nowo: czyste",
+    "src": "obrazowanie",
+    "pr": [
+     "ucisk_rdzenia",
+     "stwardnienie_rozsiane",
+     "udar_tetniczy"
+    ]
+   },
+   "emg": {
+    "t": "Nerw strzałkowy przewodzi prawidłowo",
+    "src": "badanie elektrofizjologiczne",
+    "pr": [
+     "porazenie_strzalkowego",
+     "rwa_kulszowa"
+    ]
+   },
+   "grot": {
+    "t": "Doktor Grot badała ją cztery minuty i nie sprawdziła objawu Hoovera",
+    "src": "rozmowa: doktor Grot"
+   }
+  },
+  "osoby": {
+   "pacjentka": {
+    "n": "Oliwia Skoczna",
+    "rola": "pacjentka, 29 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Zanim pan zapyta: nie, nie wymyśliłam tego. Pytali już trzy razy.",
+      "op": [
+       {
+        "t": "Jak doszło do upadku?",
+        "do": "jak"
+       },
+       {
+        "t": "Boli?",
+        "do": "bol"
+       },
+       {
+        "t": "Jak pani sobie radzi?",
+        "do": "praca"
+       }
+      ]
+     },
+     "jak": {
+      "t": "Pies, krawężnik, kierownica. Leżałam na jezdni i przez minutę nie czułam nóg. Obu. Myślałam: to koniec. Potem prawa wróciła.",
+      "op": [
+       {
+        "t": "A lewa?",
+        "do": "lewa"
+       },
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "strach"
+     },
+     "lewa": {
+      "t": "Lewa też wróciła. Na chwilę. A w szpitalu spojrzałam na nią, kazałam jej się ruszyć i nic. Jakbym zapomniała hasła.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "bol": {
+      "t": "Bolało biodro, tydzień. Przeszło. Pleców nie czuję, w stopę nie strzela. Mogłabym chodzić. Gdyby ona chciała.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "bol"
+     },
+     "praca": {
+      "t": "Siedzę. Mój rejon ma sto osiemdziesiąt skrzynek. Przejęłam go po panu Gajdzie, znam każdego psa. Teraz listy nosi ktoś, kto myli piętra.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "hoover": {
+      "t": "Zaraz. Ona nacisnęła? Sama? (patrzy na nogę) To ona działa. To ona cały czas działa!"
+     },
+     "kot": {
+      "t": "Bałam się panu powiedzieć. Pomyśli pan, że udaję."
+     },
+     "karta": {
+      "t": "Wiem, co tam jest napisane. Czytałam w tramwaju. Musiałam usiąść, a i tak siedziałam."
+     }
+    },
+    "domysl": "Że wariuję. Albo że kłamię i sama o tym nie wiem."
+   },
+   "partner": {
+    "n": "Wiktor Wolny",
+    "rola": "partner, 33 lata",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Noszę ją na trzecie piętro. Nie narzekam, tylko mówię, że to nie jest symulacja. Nikt nie symuluje mojego kręgosłupa.",
+      "op": [
+       {
+        "t": "Czy noga choć raz się ruszyła?",
+        "do": "kot"
+       },
+       {
+        "t": "Jaka była przed wypadkiem?",
+        "do": "przed"
+       }
+      ]
+     },
+     "kot": {
+      "t": "(zerka na drzwi) Kot wskoczył na poręcz balkonu. Trzecie piętro. Oliwia była przy nim pierwsza. Cztery kroki. Potem spojrzała w dół i noga się pod nią złożyła.",
+      "op": [
+       {
+        "t": "Dlaczego nikt nam o tym nie powiedział?",
+        "do": "mowic"
+       },
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "kot"
+     },
+     "mowic": {
+      "t": "Bo wiem, jak to brzmi. A ja widziałem jej twarz. Ona była bardziej zdziwiona niż kot.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "przed": {
+      "t": "Tańczyła. W kuchni, w windzie, na poczcie. Ma w domu matę do tańca i rekord całej klatki schodowej.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "mata": {
+      "t": "Włączyłem muzykę, żeby jej było weselej. Siedziała na kanapie i lewa stopa… no, ona tańczyła. Zgasiłem, bo się przestraszyłem."
+     },
+     "hoover": {
+      "t": "Czyli to się da naprawić? Bez krojenia?"
+     },
+     "karta": {
+      "t": "Kto to napisał? Nie, nie będę nikogo bił. Chcę mu tylko wnieść coś ciężkiego na trzecie piętro."
+     }
+    },
+    "domysl": "Że ta noga się obraziła. I że trzeba ją jakoś przeprosić."
+   },
+   "lekarka": {
+    "n": "Edyta Grot",
+    "rola": "neurolog z poprzedniego szpitala, przez telefon, 50 lat",
+    "start": "s",
+    "w": {
+     "s": {
+      "t": "Skoczna? Rezonanse czyste. Człowiek zdrowy, a nie chodzi. Proszę samemu dopowiedzieć resztę.",
+      "op": [
+       {
+        "t": "Jak pani ją badała?",
+        "do": "badala"
+       },
+       {
+        "t": "Dlaczego „symulacja”?",
+        "do": "slowo"
+       },
+       {
+        "t": "Może pani przysłać zdjęcia?",
+        "do": "zdjecia"
+       }
+      ]
+     },
+     "badala": {
+      "t": "Kazałam unieść nogę. Nie uniosła. Cztery minuty, proszę pana. Za drzwiami miałam udar.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ],
+      "daje": "grot"
+     },
+     "slowo": {
+      "t": "Bo formularz ma jedno okienko. „Nie wiem” się w nim nie zmieściło. (cisza) To nie jest dobra odpowiedź, prawda?",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "zdjecia": {
+      "t": "Wyślę. Oba rezonanse są porządne. Do nich nie mam zastrzeżeń.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     }
+    },
+    "przedstaw": {
+     "hoover": {
+      "t": "Hoovera nie sprawdziłam. (długa cisza) To trwa pół minuty. Miałam cztery.",
+      "daje": "grot"
+     },
+     "kot": {
+      "t": "Czyli jednak chodzi! …A, rozumiem. Chodzi, dopóki nie patrzy. Dwadzieścia lat mówiłam na to „przyłapana”."
+     },
+     "stare": {
+      "t": "Proszę bardzo. Czyste jak łza. Tylko że czyste zdjęcie nie jest rozpoznaniem. Wiem. Teraz wiem."
+     }
+    },
+    "domysl": "Że przyjdzie rozprawa o odszkodowanie. Zawsze przychodzi. (po chwili) U niej jeszcze nie przyszła."
+   }
+  },
+  "zblizenie": {
+   "n": "Buty listonoszki",
+   "img": "close_fnd",
+   "w": [
+    106,
+    56,
+    19
+   ],
+   "t0": "Dobre buty, służbowe. Zespół mówi, że zwykłe. Kruk ustawia je obok siebie.",
+   "t": "Lewy czubek starty do jasnej skóry, prawy jak nowy. „Kto udaje, ten oszczędza buty”, mówi Kruk. „Ona ciągnie tę nogę także wtedy, gdy nikt nie patrzy.”",
+   "daje": "but"
+  },
+  "wizyta": {
+   "n": "Mieszkanie na trzecim piętrze",
+   "img": "scene_fnd",
+   "hit": "scene_fnd",
+   "h": 2,
+   "t": "Dwa pokoje, jeden rower, jeden kot. Wiktor przeprasza za wózek, jakby to był gość. Kliknij w to, co chcesz obejrzeć.",
+   "strefy": {
+    "kask": {
+     "n": "kask",
+     "t": "Pęknięty z lewej strony. Zrobił swoje. Głowa cała."
+    },
+    "rower": {
+     "n": "rower",
+     "t": "Kierownica wyprostowana, łańcuch nasmarowany. Wiktor robi to co niedzielę. „Żeby na nią czekał”, mówi."
+    },
+    "balkon": {
+     "n": "drzwi balkonowe",
+     "t": "Od kanapy do poręczy dokładnie cztery kroki. Kruk je odmierza, liczy na głos i nic więcej nie mówi.",
+     "daje": "kot"
+    },
+    "medale": {
+     "n": "medale",
+     "t": "Bieg listonoszy, trzy lata z rzędu. Na ostatnim zdjęciu Oliwia przeskakuje nad psem."
+    },
+    "lustro": {
+     "n": "lustro",
+     "t": "Zasłaniała je kocem. Wiktor mówi, że nie może patrzeć na tę nogę. A noga działa najlepiej właśnie wtedy, gdy nikt na nią nie patrzy."
+    },
+    "stolik": {
+     "n": "stolik z papierami",
+     "t": "Trzy wypisy. Pierwszy: „obserwacja”. Drugi: „bez odchyleń”. Trzeci: „symulacja”. Nikt nie napisał, co jej jest."
+    },
+    "mata": {
+     "n": "mata do tańca",
+     "t": "Wiktor włącza muzykę. Oliwia siedzi, śmieje się z czegoś i lewa stopa sama trafia w strzałkę. Raz, drugi. Potem ona patrzy w dół i koniec.",
+     "daje": "mata"
+    },
+    "wozek": {
+     "n": "wózek",
+     "t": "Wypożyczony na miesiąc. Na oparciu wisi torba listonoszki. Pusta."
+    },
+    "kot": {
+     "n": "kot",
+     "t": "Nazywa się Polecony. Śpi. Nie poczuwa się do niczego."
+    },
+    "buty": {
+     "n": "buty przy drzwiach",
+     "t": "Do biegania. Czyste od trzech tygodni."
+    }
+   }
+  },
+  "dni": {
+   "2": {
+    "t": "Sobota. Oliwia pyta pielęgniarkę, czy też myśli, że ona udaje. Pielęgniarka mówi, że nie. Oliwia nie wierzy."
+   }
+  },
+  "zlecenia": {
+   "stare": {
+    "n": "Sprowadzić i obejrzeć oba stare rezonanse",
+    "h": 1,
+    "t": "Głowa i cały kręgosłup, dobra jakość, świeżo po wypadku. Obejrzane obraz po obrazie: rdzeń wolny, mózg czysty. Powtarzać nie ma czego.",
+    "daje": "stare",
+    "obraz": {
+     "typ": "skan",
+     "img": "scan_mr_brain"
+    }
+   },
+   "emg": {
+    "n": "Przewodnictwo nerwu strzałkowego",
+    "h": 2,
+    "t": "Prawidłowe. Kabel cały, prąd dochodzi.",
+    "daje": "emg",
+    "obraz": {
+     "typ": "emg",
+     "k": "norma"
+    }
+   },
+   "mr3": {
+    "n": "Trzeci rezonans, na wszelki wypadek",
+    "h": 2,
+    "t": "Zrobione.",
+    "szkoda": 1,
+    "ryz": {
+     "id": "kolejne_badania",
+     "zanim": [],
+     "fx": "telefon",
+     "t": "Rezonans pokazuje drobną torbielkę bez żadnego znaczenia. Oliwia czyta słowo „torbiel” o drugiej w nocy, w telefonie. Rano nie rusza też prawą nogą."
+    }
+   },
+   "krew": {
+    "n": "Morfologia, elektrolity, kinaza kreatynowa",
+    "h": 1,
+    "t": "W normie. Kruk pyta, czy krew też posądzamy o symulację."
+   }
+  },
+  "leczenie": [
+   {
+    "id": "nazwa",
+    "t": "Nazwać rozpoznanie wprost i pokazać Oliwii objaw Hoovera na jej własnej nodze",
+    "ok": 1,
+    "wyj": "To zaburzenie czynnościowe. Nic nie jest uszkodzone, zawodzi sterowanie. Kto zobaczy, że noga działa, ten ma od czego zacząć."
+   },
+   {
+    "id": "fizjo",
+    "t": "Fizjoterapia, która uczy ruchu bez patrzenia na nogę",
+    "ok": 1,
+    "wyj": "Rytm, muzyka, chód tyłem. Uwaga idzie gdzie indziej, a noga robi swoje. Ćwiczenia siłowe nie są tu potrzebne, siła jest."
+   },
+   {
+    "id": "jeden",
+    "t": "Jeden lekarz prowadzący i umówiona kontrola",
+    "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_korytarz",
+     "d": [
+      [
+       "tekst",
+       "Dwa miesiące później. Izba przyjęć, inna zmiana."
+      ],
+      [
+       "pacjentka",
+       "Noga dalej chodzi. Ale wczoraj zadrżała i spanikowałam. Nie wiedziałam, do kogo zadzwonić, to przyjechałam."
+      ],
+      [
+       "kruk",
+       "I nowy lekarz właśnie zleca pani czwarty rezonans. Oczywiście. Wypisaliśmy panią znakomicie i donikąd."
+      ],
+      [
+       "nowicka",
+       "Mój numer. Kontrola co miesiąc. Dzwonić przed paniką, nie po."
+      ],
+      [
+       "tekst",
+       "Czwartego rezonansu nie zrobiono. Drżenie minęło w windzie."
+      ]
+     ]
+    },
+    "wyj": "Kolejny szpital zacznie od zera. Umówiona wizyta mówi: nie odsyłamy pani."
+   },
+   {
+    "id": "cbt",
+    "t": "Psychoterapia poznawczo-behawioralna, jeśli Oliwia zechce",
+    "ok": 1,
+    "pom": true,
+    "brak": {
+     "img": "epi_noc",
+     "d": [
+      [
+       "tekst",
+       "Miesiąc później, wieczór."
+      ],
+      [
+       "partner",
+       "Chodzi. Ale na rower nie wsiądzie. Mówi, że słyszy tamtego psa."
+      ],
+      [
+       "kruk",
+       "Nauczyliśmy nogę chodzić. Strachu nikt nie zapytał, dokąd się wybiera."
+      ],
+      [
+       "lis",
+       "Znam kogoś, kto się na tym zna. Pierwsza wizyta w środę."
+      ],
+      [
+       "tekst",
+       "Po sześciu spotkaniach Oliwia objechała kwartał. Pies szczekał. Pojechała dalej."
+      ]
+     ]
+    },
+    "wyj": "Nie dlatego, że to „nerwy”. Pomaga przerwać krąg: lęk, sprawdzanie, zacięcie."
+   },
+   {
+    "id": "nic",
+    "t": "Powiedzieć, że badania są dobre i nic jej nie jest",
+    "ok": -1,
+    "wyj": "Nie chodzi od trzech tygodni. „Nic pani nie jest” znaczy dla niej tyle co „nie wierzymy pani”."
+   },
+   {
+    "id": "steryd",
+    "t": "Steryd dożylnie, na próbę",
+    "ok": -1,
+    "wyj": "Zapalenia nie ma. Są za to skutki uboczne i nowy powód, żeby myśleć, że coś się tam jednak pali."
+   }
+  ],
+  "wymaga": [
+   "hoover",
+   "stare"
+  ],
+  "bed": {
+   "hoover": "L",
+   "mozdzek": {
+    "chod": "wleczony",
+    "strona": "L"
+   },
+   "rys": {
+    "sp": {
+     "seed": 71
+    },
+    "zg": {},
+    "op": "Spirala i zegar bez zarzutu. Na środku zegara Oliwia dorysowała kopertę."
+   },
+   "lp": {
+    "masa": false,
+    "cisnienie": "prawidłowe",
+    "plyn": "przejrzysty i bezbarwny",
+    "upust": false
+   },
+   "opony": {
+    "kark": 0,
+    "kernig": 0,
+    "brudz": 0
+   }
+  },
+  "exam": {
+   "glos:glowa": {
+    "t": "Przytomna, rzeczowa, zmęczona tłumaczeniem się."
+   },
+   "reka:dlonP": "Siła i zręczność prawidłowe.",
+   "reka:dlonL": "Siła i zręczność prawidłowe.",
+   "mlotek:kolanoP": "Odruch kolanowy prawidłowy.",
+   "mlotek:kolanoL": {
+    "t": "Odruch kolanowy żwawy, taki sam jak po prawej. Uszkodzony nerw albo rdzeń tak nie odpowiada.",
+    "daje": "odruchy"
+   },
+   "steto:klatka": "Serce szybkie z nerwów, miarowe. Płuca czyste.",
+   "reka:glowa": "Bez gorączki, bez guzów i bez obrażeń."
+  },
+  "bedmap": {
+   "Objaw Hoovera": {
+    "dodatni": "hoover"
+   },
+   "Chód": {
+    "po podłodze": "chod"
+   }
+  },
+  "odprawa": [
+   {
+    "kto": "nowicka",
+    "h": "ucisk_rdzenia",
+    "t": "Upadek i noga bez władzy. Zanim cokolwiek innego: rdzeń. Tego nie wolno przeoczyć.",
+    "spr": "Stare rezonanse i odruchy. Potem mogę spać.",
+    "etap": 1
+   },
+   {
+    "kto": "zielinski",
+    "h": "porazenie_strzalkowego",
+    "t": "Uderzyła bokiem kolana o ramę. Nerw strzałkowy, stopa opada, but się ściera. Widziałem to u kolarza.",
+    "spr": "Przewodnictwo. Kolarz nie ruszał stopą, ale biodrem tak.",
+    "etap": 1
+   },
+   {
+    "kto": "lis",
+    "h": "stwardnienie_rozsiane",
+    "t": "Młoda kobieta i nagle noga. Pierwszy rzut może tak wyglądać.",
+    "spr": "Rezonans głowy. On już jest, tylko trzeba go obejrzeć.",
+    "etap": 1
+   },
+   {
+    "kto": "nowicka",
+    "h": "udar_tetniczy",
+    "t": "Uraz szyi, rozwarstwienie, udar. Dwadzieścia dziewięć lat przed tym nie chroni.",
+    "spr": "Chód. Po udarze noga zatacza półkole.",
+    "etap": 2
+   },
+   {
+    "kto": "zielinski",
+    "h": "rwa_kulszowa",
+    "t": "Biodro, plecy, noga. Moja ciotka z rwą też nie wstawała. Do obiadu.",
+    "spr": "Zapytać, czy strzela w stopę. Ciotce strzelało.",
+    "etap": 2
+   },
+   {
+    "kto": "lis",
+    "h": "zaburzenia_czynnosciowe",
+    "t": "Noga działa, gdy ona o niej nie myśli. To nie jest kłamstwo. To jest rozpoznanie i ma swoje objawy.",
+    "spr": "Objaw Hoovera. Pokazać jej, nie tylko sobie.",
+    "etap": 2
+   }
+  ],
+  "lok": {
+   "gdzie": [
+    "mozg"
+   ],
+   "co": [
+    "dzialanie"
+   ],
+   "pilne": [
+    "dzis",
+    "planowo"
+   ],
+   "wsk": {
+    "gdzie": "Odruch jest, nerw przewodzi, rdzeń wolny. Noga rusza się do kota i do muzyki, a na rozkaz nie. Kto wydaje rozkazy?",
+    "co": "Nic nie krwawi, nic nie uciska, nic się nie pali. Sprzęt sprawny. Co jeszcze może się zepsuć w dobrej maszynie?",
+    "pilne": "Życiu nic nie grozi. Ale każdy tydzień z etykietą „symuluje” robi z niej chorą na zawsze."
+   }
+  },
+  "przeblyski": [
+   {
+    "wym": [
+     "kot"
+    ],
+    "t": "Zieliński nagle zapomina PIN do ekspresu, którego używa od lat. Odwraca się, rozmawia o meczu, a palce same wpisują kod.",
+    "m": "Palce pamiętały. Przeszkadzał im pan. Teraz proszę zamienić ekspres na nogę i przestać się śmiać."
+   },
+   {
+    "wym": [
+     "karta"
+    ],
+    "t": "Kruk zbiera ze stołu trzy wypisy, układa jeden na drugim i patrzy pod światło. „Trzy warstwy papieru i ani jednego rozpoznania”.",
+    "m": "Wszyscy napisali, czego nie znaleźli. Czy ktoś szukał czegoś, co JEST? Ten objaw da się wykazać. W pół minuty, gołą ręką."
+   }
+  ],
+  "zrodla": [
+   {
+    "tytul": "Functional Neurological Symptom Disorder",
+    "wydawca": "MSD Manual Professional Edition",
+    "aktualizacja": "2026-06",
+    "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Functional Limb Weakness",
+    "wydawca": "neurosymptoms.org (J. Stone)",
+    "aktualizacja": "",
+    "url": "https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-limb-weakness/",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Functional/Dissociative Seizures",
+    "wydawca": "neurosymptoms.org (J. Stone)",
+    "aktualizacja": "",
+    "url": "https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-dissociative-seizures/",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "Physiotherapy and Exercise",
+    "wydawca": "neurosymptoms.org (J. Stone)",
+    "aktualizacja": "",
+    "url": "https://neurosymptoms.org/en/treatment/physiotherapy-exercise/",
+    "dostep": "2026-12-26"
+   },
+   {
+    "tytul": "FND is not imagined",
+    "wydawca": "neurosymptoms.org (J. Stone)",
+    "aktualizacja": "",
+    "url": "https://neurosymptoms.org/en/causes/fnd-is-not-imagined/",
+    "dostep": "2026-12-26"
+   }
+  ],
+  "niesmiertelny": true,
+  "nagly": {
+   "n": "napad czynnościowy",
+   "po": 4,
+   "fx": "drgawki",
+   "mon": {
+    "hr": 112,
+    "spo2": 98
+   },
+   "zrodlo": "https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-dissociative-seizures/",
+   "skutek": "trwale",
+   "t": "Zza zasłony słychać: „to ta, co udaje”. Oliwia zamyka oczy i zaczyna się trząść. Głowa rzuca się na boki, powieki są mocno zaciśnięte. Mija druga minuta. Saturacja 98.",
+   "op": [
+    {
+     "t": "Zostać przy niej, chronić przed urazem, mówić spokojnie, obserwować oddech i saturację",
+     "ok": 1,
+     "wyj": "Głos Lis, cichy i równy. Drżenie słabnie, przychodzą łzy, potem oddech. Nikt jej niczego nie podał."
+    },
+    {
+     "t": "Lek przerywający napad, potem drugi, potem rurka i respirator",
+     "ok": -1,
+     "wyj": "To nie padaczka i leki na nią nie działają. Mogą za to zatrzymać oddech, który do tej pory był dobry."
+    },
+    {
+     "t": "Powiedzieć stanowczo, żeby przestała",
+     "ok": -1,
+     "wyj": "Nie robi tego celowo. Trzęsie się mocniej."
+    },
+    {
+     "t": "Przytrzymać ją z całej siły",
+     "ok": 0,
+     "wyj": "Pod uciskiem drżenie rośnie. Zostają siniaki."
+    }
+   ],
+   "dalej": "Trzęsie się dalej. Oddycha dobrze, ale jest przerażona.",
+   "dobrze": "Oczy zaciśnięte, głowa na boki, saturacja dobra. To napad, tylko innego rodzaju, i też jest prawdziwy.",
+   "zle": "Napad minął sam. Zaufanie nie wróci tak łatwo."
+  },
+  "zwloka": {
+   "od": 4,
+   "t": "Oliwia pyta, czy może wypisać się na własne żądanie. Mówi, że czwarte „nic pani nie jest” usłyszy już w domu."
+  },
+  "epilog": {
+   "dobry": "Najpierw chodziła tyłem, bo tyłem noga nie pamiętała, że nie umie. Potem do muzyki, potem po pocztę. Po dziesięciu tygodniach wróciła do swojego rejonu. Doktor Grot sprawdza teraz objaw Hoovera u każdego. Trwa to pół minuty.",
+   "zly": "Czwarty wypis, czwarty raz bez rozpoznania. Wózek przestał być wypożyczony. Rower Wiktor oddał sąsiadce."
+  },
+  "sceny": {
+   "dobry": {
+    "img": "epi_fnd",
+    "fx": "kurz",
+    "d": [
+     [
+      "tekst",
+      "Maj. Ulica, siódma rano."
+     ],
+     [
+      "pacjentka",
+      "Polecony dla docenta Kruka! Proszę pokwitować."
+     ],
+     [
+      "kruk",
+      "Od kogo?"
+     ],
+     [
+      "pacjentka",
+      "Od doktor Grot. Czytałam w windzie, przepraszam. Jest tam słowo „przepraszam”."
+     ],
+     [
+      "partner",
+      "Wczoraj pobiła mój rekord na macie. Obiema nogami."
+     ],
+     [
+      "kruk",
+      "A noga?"
+     ],
+     [
+      "pacjentka",
+      "Nie wiem. Dzisiaj o niej nie myślałam."
+     ],
+     [
+      "kruk",
+      "To najlepszy wynik badania, jaki widziałem w tym roku."
+     ]
+    ]
+   },
+   "zly": {
+    "img": "epi_korytarz",
+    "fx": "cisza",
+    "d": [
+     [
+      "tekst",
+      "Rok później. Korytarz, komisja orzecznicza."
+     ],
+     [
+      "pacjentka",
+      "Pytali, czy na pewno nie mogę. Powiedziałam, że już nie wiem."
+     ],
+     [
+      "partner",
+      "Noszę ją na trzecie. Przyzwyczaiłem się. To jest najgorsze."
+     ],
+     [
+      "kruk",
+      "Noga była zdrowa. Zepsuło się coś innego: nikt jej tego nie pokazał. Zabrakło nam pół minuty."
+     ]
+    ]
+   }
+  }
  }
 };

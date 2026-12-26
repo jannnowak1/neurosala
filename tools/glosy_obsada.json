@@ -25,5 +25,25 @@
  "n2o": {"pacjent": ["Dawid", "jFuC9cNVx2OxelAYNQBf"], "hania": ["Hanna", "LKjktk79o744Wyu5bcuy"], "bruno": ["Hubert", "KhfdX4niDeMJpuDrWRaF"]},
  "cjd": {"pacjentka": ["Agnieszka (miękka)", "73Iw2lbVd27GNnvvfXaU"], "maz": ["Rafał (spokojny)", "CLuTGacrAhcIhaJslbXt"], "ola": ["Kinga (narratorka)", "tEwWzoGGtj3RRZXjjUCZ"]},
  "rop": {"pacjent": ["Piotr (głęboki)", "S1uaQ66tHSeCjgsWYpGI"], "kapelmistrz": ["Anita", "k57R6Grdv9LrYgiz4ga2"], "corka": ["Aleksandra (żywa)", "8EWWaNTDrqObI22Gvo1q"]},
- "chl": {"pacjentka": ["Jola (aktorka)", "mgxZQ8b1CA0Zl9YUTX8Z"], "asystent": ["Cezary", "a0dqNixIRHh8WNiryxzp"], "lekarz": ["Daniel (spokojny)", "xAVsdcJvD1uegu8lFEE2"]}
+ "chl": {"pacjentka": ["Jola (aktorka)", "mgxZQ8b1CA0Zl9YUTX8Z"], "asystent": ["Cezary", "a0dqNixIRHh8WNiryxzp"], "lekarz": ["Daniel (spokojny)", "xAVsdcJvD1uegu8lFEE2"]},
+  "chi": {
+    "pacjentka": ["Tabaza", "mm5VPgPEmjoD9MmwFLFW"],
+    "kasjerka": ["Manuela (chrypka)", "tXEHqBtFaAFFrbHCXPSh"],
+    "inspektor": ["Paweł (dojrzały)", "OyB9t957VxUtN0puqGPg"]
+  },
+  "lgi": {
+    "pacjent": ["Edmund", "o3G3wOQ1hQ513RtGHo6Z"],
+    "zona": ["Pola", "lqJpYZ185uAhVny7fXot"],
+    "czeladnik": ["Jerzy (młody)", "XKJsKliiz249nqhxRTTK"]
+  },
+  "myo": {
+    "pacjent": ["Patryk (przekonujący)", "Lyzn1HYNQ1Hd1e402hvP"],
+    "matka": ["Lena (aksamitna)", "d26eMDXtCFizSzBVHFFS"],
+    "siostra": ["Klara", "bbmn0Y0Nfq3JSdGEZw3G"]
+  },
+  "fnd": {
+    "pacjentka": ["Weronika", "ZrIglAg8qumzXuvlNzWL"],
+    "partner": ["Matt (rozmowny)", "853X4BjOscPIWJYTmuYo"],
+    "lekarka": ["Melania", "ITNQJp1lNjWbRXyrydj4"]
+  }
 }

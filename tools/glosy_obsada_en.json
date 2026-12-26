@@ -25,5 +25,25 @@
  "n2o": {"pacjent": ["James", "yBXjgyIwt8fF3slvxWZi"], "hania": ["Molly", "jkSXBeN4g5pNelNQ3YWw"], "bruno": ["Ryan", "50y2RdLRjpTShM4ZFm5D"]},
  "cjd": {"pacjentka": ["Katherine", "NtS6nEHDYMQC9QczMQuq"], "maz": ["AK", "y0SYydk17lMbUIUvSf3N"], "ola": ["Shelley", "4CrZuIW9am7gYAxgo2Af"]},
  "rop": {"pacjent": ["Hector", "dgkKQcJqyy5AP0dqleUU"], "kapelmistrz": ["Nicola", "2Cg6E8rBwJfseh8Mk7sj"], "corka": ["Amelia", "ZF6FPAbjXT4488VcRRnw"]},
- "chl": {"pacjentka": ["Zoe", "nNHdKuRwLYP6fJo9dWXI"], "asystent": ["Oliver", "L1aJrPa7pLJEyYlh3Ilq"], "lekarz": ["James (gładki)", "fATgBRI8wg5KkDFg8vBd"]}
+ "chl": {"pacjentka": ["Zoe", "nNHdKuRwLYP6fJo9dWXI"], "asystent": ["Oliver", "L1aJrPa7pLJEyYlh3Ilq"], "lekarz": ["James (gładki)", "fATgBRI8wg5KkDFg8vBd"]},
+  "chi": {
+    "pacjentka": ["Laura (szkocka)", "XaIM9neHiD6g6r88bMbY"],
+    "kasjerka": ["Beckie", "SpA6eNczAK7oucJPiPpw"],
+    "inspektor": ["Nigel", "l9yjqAhh8GXv7ZJxsLZO"]
+  },
+  "lgi": {
+    "pacjent": ["Alan", "06Te1sUCUc98TG97R9be"],
+    "zona": ["Lynda", "SB13jgWjPxi4e4JoTT1H"],
+    "czeladnik": ["Josh", "JxfH70f7jvYhi0DKD8Xs"]
+  },
+  "myo": {
+    "pacjent": ["Clyde", "wyWA56cQNU2KqUW4eCsI"],
+    "matka": ["Samara", "19STyYD15bswVz51nqLf"],
+    "siostra": ["Shelby", "rfkTsdZrVWEVhDycUYn9"]
+  },
+  "fnd": {
+    "pacjentka": ["Emily", "odyUrTN5HMVKujvVAgWW"],
+    "partner": ["Hamish", "MAy1fRIg5hTqbhiwOUyh"],
+    "lekarka": ["Adela", "ptBd2v6mebIps3ZQEXD7"]
+  }
 }

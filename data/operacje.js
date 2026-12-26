@@ -21,6 +21,23 @@ window.PLYNY = [
  ['glu', 'Pułapka. Po zużyciu cukru zostaje sama woda, która wnika do mózgu i nasila obrzęk.', 'Przy chorym mózgu przeciwwskazana.']];
 window.ZRODLO_PLYNY = {tytul: 'Traumatic Brain Injury', wydawca: 'MSD Manual Professional Edition', url: 'https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi', dostep: '2026-12-26'};
 window.OPERACJE = {
+dek: {t: 'Odbarczenie tylnego dołu czaszki',
+ cel: 'Dolne części móżdżku, migdałki, wpadły w otwór wielki jak korek. Płyn mózgowo-rdzeniowy nie może swobodnie przepływać, a w rdzeniu powstaje jama. Operacja robi miejsce: zdejmuje kość, która ściska, i poszerza oponę.',
+ kroki: [
+  ['Marker: linia środkowa', 'Dostęp idzie dokładnie środkiem karku. Mięśnie prawej i lewej strony spotykają się tam w pasmie, które prawie nie krwawi.', 'Zejście w bok oznacza krwawienie z mięśni i zbliża do tętnic kręgowych.'],
+  ['Skalpel: cięcie skóry', 'Cięcie od potylicy w dół karku odsłania tył czaszki i dwa pierwsze kręgi.', 'Prowadź po linii. Najpierw time-out.'],
+  ['Haki: odsunięcie mięśni', 'Rozchylają mięśnie karku. Widać kość potyliczną, otwór wielki i łuk pierwszego kręgu.', ''],
+  ['Elewator: płatek okostnej', 'Okostna to cienka błona na kości. Kawałek pobrany teraz posłuży na końcu jako łata do opony. Własnej tkanki organizm nie odrzuci.', 'Pobierz ją z gładkiej kości u góry pola, zanim zaczniesz wiercić.'],
+  ['Perforator: kość przy otworze wielkim', 'Tylny brzeg otworu wielkiego ściska migdałki. Jego usunięcie to główna część odbarczenia.', 'Okno ma być szerokie u dołu, ale niezbyt duże. Przez zbyt duże móżdżek może opaść.'],
+  ['Perforator: łuk pierwszego kręgu', 'Migdałki sięgają niżej niż czaszka, więc trzeba też otworzyć pierwszy krąg od tyłu.', 'Tnij blisko środka. Dalej na bok, za brzegiem łuku, biegnie tętnica kręgowa.'],
+  ['Skalpel: otwarcie opony', 'Sama kość często nie wystarcza, bo opona też jest ciasna. Po jej otwarciu widać migdałki.', 'Tuż pod oponą leżą móżdżek i rdzeń przedłużony, który steruje oddechem. Tnij płytko.'],
+  ['Irygacja: czy płyn krąży', 'Sprawdzasz, czy między migdałkami a rdzeniem pojawił się swobodny przepływ. O to chodzi w całej operacji.', 'Od tej chwili nic ostrego w polu.'],
+  ['Przeszczep: łata z okostnej', 'Wstawiona w otwartą oponę poszerza worek i zostawia miejsce na stałe.', 'Ma leżeć luźno. Napięta łata znowu by uciskała.'],
+  ['Nici: wszycie łaty', 'Szew dookoła zamyka przestrzeń z płynem.', 'Musi być szczelny. Wyciek płynu to najważniejsze powikłanie tej operacji.'],
+  ['Nici: mięśnie i skóra', 'Mięśnie zszyte warstwami osłaniają miejsce bez kości.', 'Kości się nie wstawia: miejsce, które zajmowała, ma zostać wolne.']],
+ leki: 'Gdy po znieczuleniu spadnie ciśnienie, pomaga sól fizjologiczna albo noradrenalina. Mannitol nie jest potrzebny: tu ciasno jest w otworze wielkim, a miejsce robi chirurg.',
+ koniec: 'Ból przy kaszlu zwykle ustępuje, a jama w rdzeniu maleje z czasem. Utracone czucie bólu może nie wrócić, więc ręce trzeba chronić. Przejrzysty płyn z rany, gorączka albo narastający ból głowy to powód do pilnego kontaktu z oddziałem.',
+ zrodla: [{tytul: 'Posterior fossa decompression with duraplasty in Chiari surgery: A technical note', wydawca: 'Revista da Associação Médica Brasileira', url: 'https://www.scielo.br/j/ramb/a/Q7LPkvwJshnVLHCN8dtLhtf/?lang=en', dostep: '2026-12-26'}, {tytul: 'Chiari Malformations', wydawca: 'Patient.info Professional', url: 'https://patient.info/doctor/neurology/chiari-malformations', dostep: '2026-12-26'}, {tytul: 'Syrinx of the Spinal Cord or Brain Stem', wydawca: 'MSD Manual Professional Edition', url: 'https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/syrinx-of-the-spinal-cord-or-brain-stem', dostep: '2026-12-26'}]},
 aspi: {t: 'Ropień mózgu: aspiracja igłą',
  cel: 'Ropień to zbiornik ropy w grubej torebce. Uciska mózg i może pęknąć. Antybiotyk słabo przenika do środka, a bez próbki nie wiadomo, z jaką bakterią walczy. Cienka igła załatwia dwie sprawy naraz: odciąga ropę i daje materiał na posiew.',
  kroki: [
