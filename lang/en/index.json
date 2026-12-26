@@ -2846,5 +2846,14 @@
 "</article></div>\n <div class=\"row\"><button class=\"btn\" id=\"eL\">Sala wykładowa</button><button class=\"btn pri\" id=\"eX\">": "</article></div>\n <div class=\"row\"><button class=\"btn\" id=\"eL\">Lecture hall</button><button class=\"btn pri\" id=\"eX\">",
 "Dźwięk: ": "Sound: ",
 "wł.": "on",
-"wył.": "off"
+"wył.": "off",
+"Ciśnienie leci na łeb! Daj mi krew albo chociaż sól fizjologiczną. I zatamuj to krwawienie.": "The pressure is crashing! Give me blood, or at least saline. And stop that bleeding.",
+"Sól fizjologiczna leci szeroko. Kupi nam chwilę, ale krew dalej ucieka.": "Saline is running wide open. It buys us a moment, but the blood is still going.",
+"Poszło. To tylko pomost: mózg trzeba odbarczyć.": "It's in. That's only a bridge: the brain has to be decompressed.",
+"Włączam noradrenalinę, ale przy takim krwawieniu to tylko na chwilę. Potrzebuję krwi.": "Starting noradrenaline, but with bleeding like this it won't hold for long. I need blood.",
+"Tętno przyspiesza, tracimy objętość. Daj mi krew.": "The pulse is climbing, we're losing volume. Give me blood.",
+". Chory z tego wyszedł, ale kosztuje to punkty: −": ". The patient came through, but it costs points: −",
+"<p class=\"warn\">Zbędne zlecenie: ": "<p class=\"warn\">Unnecessary order: ",
+". Nie przesądziło o wyniku, ale chory odczuł skutki: −": ". It did not decide the outcome, but the patient felt the effects: −",
+"USG pęcherza": "Bladder ultrasound"
 }

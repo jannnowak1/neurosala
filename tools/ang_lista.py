@@ -9,6 +9,11 @@ POLA = set('t n rola src intro kruk domysl wyj sub tytul m naj zle dobrze dalej 
 ODRZUC = re.compile(r'\.(zrodla|obraz|id|img|hit|do|daje|za|pr|zle_pr|obj|wym|zanim|h|kto|dz|mylona_z|grupa|fx|sala|start|flag|fig|who|zg|typ|wzor|mod|zrodlo|mon|url|wymaga|choroby|afazja|tarcza|poziom)(\.|$)|\.op\.\d+\.do|lok\.(gdzie|co|pilne)|GDZIE|nagly\.skutek$')
 
 
+def norm(p):
+    """identyfikator w ścieżce (węzeł rozmowy, zlecenie) nie decyduje, czy tekst się tłumaczy"""
+    return re.sub(r'\.(w|zlecenia|dowody|strefy|osoby|przedstaw|exam|wizyty|HASLA|CHOROBY|sceny)\.[^.]+(?=\.)', r'.\1.*', p)
+
+
 def js(skr, *a):
     return json.loads(subprocess.run(['deno', 'run', '-A', '--node-modules-dir=none', str(R / 'tools' / skr), *map(str, a)], capture_output=True, check=True).stdout.decode('utf-8'))
 
@@ -30,12 +35,13 @@ def teksty(naz):
     if naz == 'index':
         A = json.loads((R / 'lang/en/index_lista.json').read_text(encoding='utf-8')) if (R / 'lang/en/index_lista.json').exists() else []
         return A
-    out = {}
+    out, poz = {}, {}  # poz: teksty dopisane później, na końcu, żeby nie ruszyć numeracji
     def w(o, p):
         if isinstance(o, str):
             k = p.rsplit('.', 1)[-1]
-            if ODRZUC.search(p) and not re.search(r'lok\.wsk', p): return
-            if re.search('[A-Za-z' + PL + ']{2}', o) and not o.startswith('http'): out.setdefault(o, p)
+            odrz = ODRZUC.search(p) and not re.search(r'lok\.wsk', p)
+            if ODRZUC.search(norm(p)) and not re.search(r'lok\.wsk', p): return
+            if re.search('[A-Za-z' + PL + ']{2}', o) and not o.startswith('http'): (poz if odrz else out).setdefault(o, p)
         elif isinstance(o, dict):
             for k, v in o.items(): w(v, f'{p}.{k}')
         elif isinstance(o, list):
@@ -45,8 +51,8 @@ def teksty(naz):
     w(D['PRZYPADKI_D'][kl] if kl else D, '')
     if kl: # w scenach pierwszy element pary to mówiący
         kto = set(D['PRZYPADKI_D'][kl]['osoby']) | {'kruk', 'tekst', 'nowicka', 'zielinski', 'lis', 'pac'}
-        for x in kto: out.pop(x, None)
-    return list(out)
+        for x in kto: out.pop(x, None); poz.pop(x, None)
+    return list({**out, **poz})
 
 
 def main():

@@ -1,0 +1,23 @@
+{
+"<html lang=\"pl\">": "<html lang=\"en\">",
+"<title>Neurosala: sala operacyjna</title>": "<title>Neurosala: the operating theatre</title>",
+"<small>symulator neurochirurgii</small>": "<small>neurosurgery simulator</small>",
+"Dźwięk: wł.</button>": "Sound: on</button>",
+"id=\"bLec\">Sala wykładowa</button>": "id=\"bLec\">Lecture hall</button>",
+"id=\"bEnc\">Encyklopedia</button>": "id=\"bEnc\">Encyclopedia</button>",
+"<a class=\"btn\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\">English</a>": "<a class=\"btn\" href=\"index.html\" lang=\"pl\" hreflang=\"pl\">Polski</a>",
+"<span>SZPITAL UNIWERSYTECKI</span><span>NOCNY DYŻUR</span>": "<span>UNIVERSITY HOSPITAL</span><span>NIGHT SHIFT</span>",
+"aria-label=\"Szpital Uniwersytecki nocą, w deszczu\"": "aria-label=\"The University Hospital at night, in the rain\"",
+"<h1>Ty trzymasz skalpel</h1>": "<h1>You hold the scalpel</h1>",
+"Szpital Uniwersytecki w Nowej Woli, nocny dyżur na neurochirurgii. Zbadaj pacjenta, obejrzyj klisze, zdecyduj i operuj. Sam wybierasz narzędzia z tacki, sam tniesz i wiercisz, a pacjent na stole żyje w czasie rzeczywistym.": "The University Hospital in Nowa Wola, night shift in neurosurgery. Examine the patient, read the films, decide and operate. You pick the instruments from the tray, you cut and you drill, while the patient on the table lives in real time.",
+"Utknąłeś? W każdej chwili możesz przypomnieć sobie wykład profesora Krajewskiego albo zajrzeć do encyklopedii.": "Stuck? At any moment you can recall Professor Krajewski's lecture or look in the encyclopedia.",
+"POZIOM TRUDNOŚCI": "DIFFICULTY",
+"<div class=\"lbl\">PRZYPADKI</div>": "<div class=\"lbl\">CASES</div>",
+"<div class=\"lbl\">TRYB DETEKTYWA</div>": "<div class=\"lbl\">DETECTIVE MODE</div>",
+"<b>Gabinet doc. Kruka</b><span>ćwiczenie przy tablicy różnicowej: choroba z bazy, dowody, odprawa z zespołem</span>": "<b>Dr Kruk's office</b><span>practice at the differential board: a disease from the files, evidence, a briefing with the team</span>",
+"      <p class=\"mut\" style=\"font-size:18px\"><a href=\"klasyczna.html\" style=\"color:var(--cy)\">Wersja klasyczna (bez trybu detektywa)</a></p>\n": "",
+"Gra edukacyjna. Pacjent jest fikcyjny, a procedura uproszczona; gra nie służy do podejmowania decyzji medycznych.": "An educational game. The patients are fictional and the procedures simplified; it is not for making medical decisions.",
+"aria-label=\"Gabinet doc. Kruka: tablica różnicowa\"": "aria-label=\"Dr Kruk's office: the differential board\"",
+"aria-label=\"Zapis EKG i pletyzmografii\"": "aria-label=\"ECG and pleth trace\"",
+"aria-label=\"Panel: zlecenia, karta, zespół, dziennik\"": "aria-label=\"Panel: orders, chart, team, log\""
+}
