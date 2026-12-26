@@ -87,6 +87,8 @@ def main():
             err.append(f'przypadek {cid}: rozpoznanie {P.get("dz")} nie ma rekordu w bazie')
         if not P.get('zrodla'):
             err.append(f'przypadek {cid}: brak źródeł')
+        if not re.search('Kruk: „[^”]+”', P.get('kruk') or ''):
+            err.append(f'przypadek {cid}: powitanie bez „Kruk: „…””, więc byłoby nieme')
         ev = P.get('dowody', {})
         dostepne = {k for k, e in ev.items() if e.get('start')}
         for k, e in ev.items():

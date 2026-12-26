@@ -19651,7 +19651,7 @@ window.PRZYPADKI_D = {
    "img": "er_rop"
   },
   "intro": "Czwartek, 16:40. Zenon Tarka (52 lata), trębacz orkiestry strażackiej, zafałszował na pogrzebie. Pierwszy raz od trzydziestu lat. Powietrze ucieka mu lewym kącikiem ust. Od tygodnia boli go głowa, a dziś upuścił ustnik z lewej ręki. W skierowaniu napisano: „porażenie nerwu twarzowego, przewiało go”.",
-  "kruk": "Kruk czyta skierowanie i oddaje je Zielińskiemu dwoma palcami. „Przewiało. Gdyby wiatr robił to ludziom, na Helu nikt by się nie uśmiechał. Panie Zenonie, proszę zmarszczyć czoło. Dziękuję. Czoło gra czysto. Fałszują tylko usta.”",
+  "kruk": "Kruk czyta skierowanie i oddaje je Zielińskiemu dwoma palcami. Kruk: „Przewiało. Gdyby wiatr robił to ludziom, na Helu nikt by się nie uśmiechał. Panie Zenonie, proszę zmarszczyć czoło. Dziękuję. Czoło gra czysto. Fałszują tylko usta.”",
   "dowody": {
    "usta": {
     "t": "Powietrze ucieka lewym kącikiem ust",
@@ -20525,7 +20525,7 @@ window.PRZYPADKI_D = {
    "img": "er_chl"
   },
   "intro": "Środa, 18:20. Aurelia Srebrna (68 lat), emerytowana iluzjonistka, upuściła karty na urodzinach wnuka sąsiadki. Dwa miesiące temu lekarz znalazł u niej guz mózgu, a po tygodniu leczenia guz zniknął. Wypisano ją jako cud. Od trzech tygodni myli kolejność sztuczek, a lewa ręka gubi asy.",
-  "kruk": "Kruk ogląda wypis pod światło, jakby szukał znaku wodnego. „Guz zniknął. Oklaski. Pani Aurelio, gdy w pani numerze znikał gołąb, to gdzie był?” „W rękawie, kochany.” „Dziękuję. Zieliński, szukamy rękawa.”",
+  "kruk": "Kruk ogląda wypis pod światło, jakby szukał znaku wodnego, i pyta, gdzie był gołąb, gdy znikał w jej numerze. Aurelia mruga: w rękawie, kochany. Kruk: „Guz zniknął. Oklaski. Gołąb też znikał, dwa razy dziennie, a siedział w rękawie. Zieliński, szukamy rękawa.”",
   "dowody": {
    "karty": {
     "t": "Lewa ręka upuszcza karty",
