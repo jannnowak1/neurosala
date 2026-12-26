@@ -41,7 +41,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .kst{border:2px solid var(--gr);padding:2px 8px}.kst.st1{border-color:var(--ye)}.kst.st2{border-color:#ff5a4e}
 .crb{height:12px;background:#14142a;border:2px solid #f2f2e4;margin:4px 0}.crb i{display:block;height:100%;width:100%;background:#d4141a}.kcr .topt{display:grid;gap:6px}
 /* sceny na całe okno: płótno rysowane 2x gęściej i wygładzone przy zmniejszaniu (równe piksele przy każdej szerokości); wysokość tak, by nie przewijać */
-.scena{display:block;margin:0 auto;width:min(100%,max(320px,calc((100vh - 330px)*1.6)))}
+#kbCv,#pcv,#icuc,#crCv,#heroArt,#lbs{image-rendering:auto}.scena{display:block;margin:0 auto;width:min(100%,max(320px,calc((100vh - 330px)*1.6)))}
 .mbox:has(#epCv),.mbox:has(#adCv){width:auto;max-width:min(96vw,max(720px,calc((100vh - 330px)*1.6 + 34px)))}
 .epd{display:grid;grid-template-columns:132px 1fr;gap:14px;align-items:start;min-height:134px;margin-top:8px}.epd canvas{width:128px;height:128px;border:2px solid #14142a}.epd p{margin:0;font-size:1.05em}
 /* ustawienia głosów i test wymowy */
@@ -353,7 +353,7 @@ const ZOOMHD={scene_er:{g:[213,69,110,85],n:[198,222,140,98],z:[233,92,70,54]},
  er_young_m:{g:[200,53,110,85],n:[185,222,140,98],z:[220,74,70,54]},
  er_young_f:{g:[196,102,110,85],n:[181,243,140,77],z:[216,125,70,54]},
  er_bor:{g:[201,36,110,85],n:[186,222,140,98],z:[221,54,70,54]},
- er_met:{g:[202,42,110,85],n:[185,222,140,98],z:[222,57,70,54]},
+ er_met:{g:[201,64,110,85],n:[180,222,140,98],z:[221,74,70,54]},
  er_gca:{g:[152,88,110,85],n:[288,212,140,98],z:[173,96,70,54]},
  er_n2o:{g:[202,30,110,85],n:[185,222,140,98],z:[222,45,70,54]},
  er_cjd:{g:[200,36,110,85],n:[185,222,140,98],z:[220,47,70,54]},
@@ -371,7 +371,7 @@ function scCv(cv,w,h,s){cv.width=Math.round(w*s);cv.height=Math.round(h*s);const
 const bgi=(c,n)=>{if(!ok(n))return;const t=c.getTransform();c.setTransform(1,0,0,1,0,0);c.drawImage(IMG[n],0,0,c.canvas.width,c.canvas.height);c.setTransform(t)};
 /* klatka atlasu (sheet.py: 8 kolumn) */
 function frame(c,n,fw,fh,i,x,y,dw=fw,dh=fh){if(!ok(n))return;c.drawImage(IMG[n],(i%8)*fw,Math.floor(i/8)*fh,fw,fh,Math.round(x),Math.round(y),dw,dh)}
-function sceneCv(id,n){const cv=$(id);if(!cv)return;const c=scCv(cv,320,200,hdS(n));c.fillStyle='#14142a';c.fillRect(0,0,320,200);bgi(c,n);return c}
+function sceneCv(id,n){const cv=$(id);if(!cv)return;const c=scCv(cv,320,200,hdS(n)*2);c.fillStyle='#14142a';c.fillRect(0,0,320,200);bgi(c,n);return c}
 function iconImg(k){if(ICON[k])return `<img src="assets/icon_${ICON[k]}.png" alt="" width="32" height="32">`;const t=ERTOOLS.find(x=>x[0]===k);return `<svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" style="color:#14142a">${t?t[2]:''}</svg>`}
 /* ======================= DŹWIĘK: synteza Web Audio w stylu kart z lat 90 ======================= */
 const SND=(()=>{let ac=null,master=null,nb=null,on=(()=>{try{return localStorage.getItem('neurosalaSnd')!=='0'}catch(e){return true}})();const last={};
@@ -857,7 +857,7 @@ function patientSVG(){
  <g class="rg" data-reg="kolanoL"><ellipse cx="178" cy="150" rx="10" ry="6"/></g>
  <g class="rg" data-reg="stopaP"><ellipse cx="137" cy="171" rx="12" ry="9"/></g>
  <g class="rg" data-reg="stopaL"><ellipse cx="183" cy="171" rx="12" ry="9"/></g></g></svg>`}
-function drawPatient(){const cv=$('pcv');if(!cv||cv.dataset.ok)return;const sn0=C().pat.scene,s0=hdS(sn0);cv.width=Math.round(320*s0);cv.height=Math.round(200*s0);const c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.fillStyle='#14142a';c.fillRect(0,0,cv.width,cv.height);const sn=sn0;if(ok(sn)){c.drawImage(IMG[sn],0,0,cv.width,cv.height);cv.dataset.ok=1}}
+function drawPatient(){const cv=$('pcv');if(!cv||cv.dataset.ok)return;const sn0=C().pat.scene,s0=hdS(sn0)*2;cv.width=Math.round(320*s0);cv.height=Math.round(200*s0);const c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.fillStyle='#14142a';c.fillRect(0,0,cv.width,cv.height);const sn=sn0;if(ok(sn)){c.drawImage(IMG[sn],0,0,cv.width,cv.height);cv.dataset.ok=1}}
 function erAct(reg){if(!tool){say('Najpierw wybierz narzędzie z pasa obok pacjenta.',1);render();return}
  const k=tool+':'+reg,h=C().exam[k]||BEDX[k]||BEDX[tool+':*'];let t=1,msg='Nic istotnego tym sposobem nie stwierdzasz.',bad=1;
  if(h){const [E,V,M]=gcsParts(s.gcsF);const r=h({E,V,M,g:Math.round(s.gcsF)});if(r===null){advance(t);checkDeath();render();return}if(r){msg=r;bad=0}}else t=.5;
@@ -3110,7 +3110,7 @@ function kBed(msg){const P=K.P;K.bst=K.bst||{flags:{},f:{},t:0};
   <div class="lbl">GDZIE</div><div class="kbr">${KREG.map(r=>`<button class="btn" data-kbr="${r[0]}">${r[1]}</button>`).join('')}</div></div></div>
   <p id="kbRes" aria-live="polite" style="min-height:2.4em;margin:8px 0">${msg||'Wybierz narzędzie, potem część ciała. Każde badanie to kwadrans dyżuru.'}</p>
   <div class="row"><button class="btn pri" id="kbX">Wróć do gabinetu</button></div></div>`;openM();
- const c=scCv($('kbCv'),320,200,hdS(P.pacjent.img));pr(c,BK.bg,0,0,320,200);bgi(c,P.pacjent.img);
+ const c=scCv($('kbCv'),320,200,hdS(P.pacjent.img)*2);pr(c,BK.bg,0,0,320,200);bgi(c,P.pacjent.img);
  $('mbox').querySelectorAll('[data-kbt]').forEach(b=>b.onclick=()=>{kTool=b.dataset.kbt;SND.play('pick');$('mbox').querySelectorAll('[data-kbt]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
  $('mbox').querySelectorAll('[data-kbr]').forEach(b=>b.onclick=()=>kStop(.25,()=>kBedAct(b.dataset.kbr)));
  $('kbX').onclick=()=>{BCTX=null;closeM();render()}}
@@ -3189,7 +3189,7 @@ function kKryzys(N,done,main){SND.play('alarm');VOICE.stop();const L=shuf(N.op.m
   kMonitor('crCv',ok?{hr:84,spo2:97}:{...(N.mon||{}),fx:N.fx});$('crX').onclick=()=>{modalLock=false;done()};$('crX').focus()};
  show(N.t);let lt=performance.now(),beep=0;tm=setInterval(()=>{if(!K||screen!=='kruk'){clearInterval(tm);modalLock=false;return}const n=performance.now(),dt=(n-lt)/1000;lt=n;if(document.hidden||over)return;t-=dt;const e=$('crT'),b=$('crB');if(e)e.textContent=Math.max(0,Math.ceil(t))+' s';if(b)b.style.width=Math.max(0,t/limit*100)+'%';if((beep+=dt)>1){beep=0;SND.play('beep',88)}if(t<=0)fail(null)},100)}
 /* łóżko chorego i monitor: fx = drgawki, oddech, zapasc, nogi, zrenica, telefon */
-function kMonitor(id,m){const cv=$(id),P=K.P,c=scCv(cv,320,130,hdS(m.fx==='telefon'?null:P.pacjent.img)),hr=m.hr||110,sp=m.spo2||90;let f=0,x=0,ph=0,py=0;const tr=[];
+function kMonitor(id,m){const cv=$(id),P=K.P,c=scCv(cv,320,130,hdS(m.fx==='telefon'?null:P.pacjent.img)*2),hr=m.hr||110,sp=m.spo2||90;let f=0,x=0,ph=0,py=0;const tr=[];
  const fig=m.fx==='telefon'?null:P.pacjent.img;const dr=()=>{if($(id)!==cv)return;f++;const sh=m.fx==='drgawki'?[0,2,-1,-2,1][f%5]:0;pr(c,BK.bg,0,0,320,130);
   if(fig&&ok(fig)){const Z=ZOOMHD[fig],zf=ok(fig)?IMG[fig].naturalWidth/320:1,zoom=Z?(m.fx==='nogi'?Z.n:m.fx==='zrenica'?Z.z:Z.g):(m.fx==='nogi'?[90,92,140,108]:m.fx==='zrenica'?[125,20,70,54]:[90,14,140,108]).map(v=>Math.round(v*zf)),dy=m.fx==='oddech'||!m.fx?Math.sin(f/14)*(m.fx?.6:1.2):0;c.drawImage(IMG[fig],zoom[0],zoom[1],zoom[2],zoom[3],sh,Math.round(dy)-2,172,134);
    if(m.fx==='oddech'&&f%40<28){c.globalAlpha=.16;pr(c,'#2a7af2',0,0,172,130);c.globalAlpha=1}

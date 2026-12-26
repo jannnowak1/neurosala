@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 R = pathlib.Path(__file__).resolve().parent.parent
 RAW, A = R / 'art/raw/e27', R / 'assets'
 BK, WH, G1, G2, G3, DK = (0, 0, 0), (242, 242, 228), (200, 200, 212), (144, 144, 168), (88, 88, 120), (46, 46, 78)
-WYBOR = {'er_met': 1, 'er_gca': 1, 'er_n2o': 1, 'er_cjd': 0, 'scene_met': 1, 'scene_gca': 0, 'scene_n2o': 1, 'scene_cjd': 1}
+WYBOR = {'er_met': 5, 'er_gca': 1, 'er_n2o': 1, 'er_cjd': 0, 'scene_met': 1, 'scene_gca': 0, 'scene_n2o': 1, 'scene_cjd': 1}
 ZIEL = [(31, 74, 46), (47, 106, 64), (78, 138, 90), (134, 200, 144), (232, 240, 216)]
 
 
