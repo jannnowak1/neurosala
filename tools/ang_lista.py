@@ -46,7 +46,7 @@ def teksty(naz):
             for k, v in o.items(): w(v, f'{p}.{k}')
         elif isinstance(o, list):
             for i, v in enumerate(o): w(v, f'{p}.{i}')
-    f, kl = {'choroby': ('choroby', None), 'wiedza': ('wiedza', None)}.get(naz, ('przypadki_d', naz))
+    f, kl = {'choroby': ('choroby', None), 'wiedza': ('wiedza', None), 'operacje': ('operacje', None)}.get(naz, ('przypadki_d', naz))
     D = js('ang_dane.js', R / f'data/{f}.js')
     w(D['PRZYPADKI_D'][kl] if kl else D, '')
     if kl: # w scenach pierwszy element pary to mówiący

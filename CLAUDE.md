@@ -138,7 +138,7 @@ Grafiki składa `tools/etap17_grafiki.py`, dane sprawdza `python tools/check_dat
 ### Etap 20: wyższa rozdzielczość grafik (od 2026-12-24)
 1. **Sceny 512×320** (gabinet Kruka 512×192): izby przyjęć, epilogi, kryzysy, wizyty domowe, hol, OIOM, sale wykładowe, ekran tytułowy. Gra dalej liczy wszystko w układzie logicznym 320×200: lista `HDART` w `index.html` mówi, które grafiki są w podwójnej skali, `scCv`/`bgi`/`hdS` skalują płótno, `pt()` zwraca współrzędne logiczne, więc maski stref (`art/masks/`, 320×200) i kliknięcia zostają bez zmian.
 2. **Portrety 192×192** zamiast 96×96 (`port_*`), kadr liczony z `naturalWidth`.
-3. **Siatka części ciała** w klasycznej izbie (`patientSVG`) jest przesuwana i skalowana do figury na grafice: `POZA[id] = [dx, dy, skala]`. Zbliżenia w kryzysie: `ZOOMHD[id] = {g: głowa, n: nogi, z: źrenica}` w pikselach grafiki. Po każdej nowej izbie przyjęć sprawdź nakładkę (`tools/` + arkusz podglądu) i popraw oba wpisy.
+3. **Siatka części ciała** w klasycznej izbie (`patientSVG`) ma osobne wymiary dla każdej grafiki: tabela `POZA` (opis nad nią). Zbliżenia w kryzysie: `ZOOMHD[id] = {g: głowa, n: nogi, z: źrenica}` w pikselach grafiki. Po każdej nowej izbie przyjęć sprawdź nakładkę (`tools/` + arkusz podglądu) i popraw oba wpisy.
 4. **Skrypty:** `tools/grafiki_512.py` (paletyzacja, kopiowanie do `assets/`, manifest z CRLF, wpis do `HDART`), `tools/maski_512.py` (prostokąty stref → maski → `hitmask.py`).
 5. Pacjent w izbie przyjęć zawsze w kadrze z góry, głowa u góry na osi, stopy odkryte: inaczej siatka części ciała nie pasuje.
 
@@ -254,6 +254,13 @@ Epilog i przyjęcie: klasa `scena`, płótno w skali 3,2 (dwa razy gęściej ni�
 4. Styl: pisownia brytyjska, bez dawek, Kruk mówi pełnymi formami i krótkimi zdaniami (`docs/KRUK.md`). Zapis gry w toku jest osobny (`neurosalaGryEn`), rekordy wspólne.
 
 5. Imiona, nazwiska i miejsca są po angielsku: tabela `lang/en_imiona.txt` (polskie=angielskie), nakładana na gotowy tekst. Każda nowa postać potrzebuje tam wpisu. „Pani Ireno” zamienia się samo na „Mrs Orchard” (`zwroty`). Kruk zostaje Krukiem.
+
+### Operacje od A do Z i prowadzenie w Nauce (od 2026-12-26)
+1. Wykłady o operacjach: teksty w `data/operacje.js` (`OPERACJE`, `PRZYGOTOWANIE`), lista operacji `OPS`, okno `opWyklad`. Pokaz każdego kroku (`opKlatka`) to prawdziwy rysunek z sali na próbnym stanie gry: `opStan` buduje stan przed krokiem, `opRuch` prowadzi narzędzie. Zmiana liczby lub kolejności kroków w `SEQ`, `LAS` albo w klasycznej operacji = zmiana w `data/operacje.js` i `OPK`.
+2. Wykład o operacji jest **zawsze dostępny i darmowy, na każdym poziomie** (życzenie Jana): z menu, z sali i przed operacją u Kruka. Z poziomem znikają tylko podpowiedzi: karta kroku (`opKrok`), celowniki (`opCel`, `larRing`), otwieranie wykładu na bieżącym kroku. Wyjątek: biopsja z „Lokatora” otwiera się po dojściu do operacji, bo zdradza rozwiązanie.
+3. „Ćwicz” (`opCwicz`) uruchamia samą operację na poziomie Nauka z flagą `s.cw`: bez zapisu partii i bez rekordu.
+4. Klasyczna izba: strefy ciała w `POZA`, osobno dla każdej grafiki, w pikselach 512×320. Po zmianie grafiki pacjenta uruchom `review/test/strefy.py`.
+5. Testy: `review/test/wykl_op.py` (każdy krok, arkusze `review/wo_*.png`), `prow.py` (karta kroku a stan operacji, ćwiczenie), oba także z `--en`.
 
 ### Gęstość pikseli (od 2026-12-26)
 Plik 512×320 może mieć w środku dwa razy grubszy piksel (tak było z `er_met`). Po wygenerowaniu sceny porównaj ją z inną w tej samej skali (`review/test/lozko.py`). Sceny z pacjentem rysują się na płótnie 1024×640 z wygładzaniem (`hdS(n)*2`), więc piksele są równe przy każdej szerokości okna.

@@ -20,5 +20,6 @@
 "aria-label=\"Zapis EKG i pletyzmografii\"": "aria-label=\"ECG and pleth trace\"",
 "aria-label=\"Panel: zlecenia, karta, zespół, dziennik\"": "aria-label=\"Panel: orders, chart, team, log\"",
 "<div class=\"lbl\">JĘZYK / LANGUAGE</div>": "<div class=\"lbl\">LANGUAGE / JĘZYK</div>",
-"<div class=\"jez\"><a class=\"btn\" href=\"index.html\" lang=\"pl\" hreflang=\"pl\" aria-current=\"true\">Polski</a><a class=\"btn\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\">English</a></div>": "<div class=\"jez\"><a class=\"btn\" href=\"index.html\" lang=\"pl\" hreflang=\"pl\">Polski</a><a class=\"btn\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\" aria-current=\"true\">English</a></div>"
+"<div class=\"jez\"><a class=\"btn\" href=\"index.html\" lang=\"pl\" hreflang=\"pl\" aria-current=\"true\">Polski</a><a class=\"btn\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\">English</a></div>": "<div class=\"jez\"><a class=\"btn\" href=\"index.html\" lang=\"pl\" hreflang=\"pl\">Polski</a><a class=\"btn\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\" aria-current=\"true\">English</a></div>",
+"<b>Operacje od A do Z</b><span>wykłady z pokazem każdego kroku i ćwiczenie samej operacji na poziomie Nauka</span>": "<b>Operations from A to Z</b><span>lectures that demonstrate every step, and practice of the operation alone on the Learner level</span>"
 }

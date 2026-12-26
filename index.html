@@ -90,6 +90,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
       <div class="diffs" id="diffs"></div>
       <div class="lbl">PRZYPADKI</div>
       <div id="cases"></div>
+      <button class="btn case" id="bOpe"><span class="num">✚</span><span><b>Operacje od A do Z</b><span>wykłady z pokazem każdego kroku i ćwiczenie samej operacji na poziomie Nauka</span></span><em></em></button>
       <div class="lbl">TRYB DETEKTYWA</div>
       <div id="kcases"></div>
       <button class="btn case" id="bKruk"><span class="num">?</span><span><b>Gabinet doc. Kruka</b><span>ćwiczenie przy tablicy różnicowej: choroba z bazy, dowody, odprawa z zespołem</span></span><em id="kBest"></em></button>
@@ -226,7 +227,13 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .pview svg{position:absolute;inset:0;width:100%;height:100%}
 .pview svg .rg{cursor:pointer}
 .pview svg .rg *{fill:#ffd800;fill-opacity:0;stroke:none}
-.pview svg .rg:hover *{fill-opacity:.18;stroke:#ffd800;stroke-width:.8;stroke-dasharray:2 2}
+.pview svg .rg:hover *{fill-opacity:.22;stroke:#ffd800;stroke-width:1.3;stroke-dasharray:3 3}
+.pview svg .rg.cel *{stroke:#ffd800;stroke-width:1.6;animation:cel 1s steps(2) infinite}@keyframes cel{50%{fill-opacity:.4}}
+.krok{font:700 14px var(--px);color:var(--ye);margin:3px 0!important}.pcd summary{cursor:pointer;color:var(--gr);font-size:17px}@media(min-width:701px){.pcd summary{display:none}}.pc{margin-top:4px!important}.pc b{font:inherit;color:var(--gr)}.pc.uw b{color:var(--ye)}
+.opw{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(280px,1fr);gap:14px;align-items:start}@media(max-width:900px){.opw{grid-template-columns:minmax(0,1fr)}}
+.lec .opw canvas#opC{width:100%;border:2px solid #000;image-rendering:auto}.opm{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:end}.lec .opm canvas{width:96px;height:120px;background:none;image-rendering:auto}.opm h3{color:var(--ye);font-size:22px;margin:0}
+.opw p{margin:8px 0}.opi{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}.opi .btn{min-height:40px;min-width:40px;padding:2px 4px;margin:0;font-size:12px;display:flex;flex-direction:column;align-items:center}.opi img{width:24px;height:24px}
+.opl{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;align-items:center;margin:4px 0}.opl span span{display:block}@media(max-width:560px){.opl{grid-template-columns:1fr 1fr}.opl>span{grid-column:1/-1}}
 .hov{font:18px var(--vt);color:var(--ye);text-align:center;min-height:22px}
 .belt{display:grid;grid-template-columns:1fr 1fr;gap:5px;align-content:start}
 .tb{display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 2px;min-height:54px;text-align:center;font-size:12px;line-height:1.05}
@@ -291,6 +298,7 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 <script src="data/choroby.js?v=db5ffe1b"></script>
 <script src="data/przypadki_d.js?v=d8bb7c9c"></script>
 <script src="data/wiedza.js?v=606e7e56"></script>
+<script src="data/operacje.js?v=beacd244"></script>
 <script src="data/glosy.js?v=db697b17"></script>
 <script src="assets/scene_home_bath.hit.js"></script>
 <script src="assets/scene_kitchen.hit.js"></script>
@@ -364,7 +372,15 @@ const ZOOMHD={scene_er:{g:[213,69,110,85],n:[198,222,140,98],z:[233,92,70,54]},
  er_cys:{g:[201,33,110,85],n:[186,222,140,98],z:[221,51,70,54]},
  er_oph:{g:[201,53,110,85],n:[182,206,140,98],z:[221,71,70,54]}};
 /* przesunięcie siatki części ciała do figury na grafikach 512x320: [dx,dy,skala] */
-const POZA={scene_er:[46,40,.76],er_mid_f:[24,28,.83],er_mid_m:[30,21,.89],er_old_f:[42,47,.75],er_old_m:[42,43,.76],er_young_f:[43,62,.71]};
+/* części ciała na każdej izbie osobno, w pikselach grafiki 512×320: m oś ciała, g głowa [y, rx, ry], o oczy [y0, y1, pół szer.], t twarz i usta, s szyja,
+   k klatka, r prawa ręka od rękawa do palców, n kolano [odległość od osi, y], p prawa stopa [x0, y0, x1, y1]. Lewa strona to odbicie względem osi. Podgląd: review/test/strefy.py */
+const POZA={
+ scene_er:{m:256.2,g:[102,13,17],o:[97,105,11],t:[105,114,9],s:[114,133,13],k:[134,178,21],r:[223,152,233,156,228,180,227,200,219,205,212,199,216,182],n:[17,218],p:[225,236,247,268]},
+ er_young_f:{m:256,g:[104,22,19],o:[100,110,13],t:[110,120,10],s:[120,142,17],k:[143,188,24],r:[218,158,230,163,222,182,214,200,214,212,205,219,196,212,197,202,205,190],n:[17,226],p:[217,252,244,293]},
+ er_old_f:{m:256.3,g:[100,23,23],o:[97,107,13],t:[107,120,12],s:[121,133,14],k:[134,180,27],r:[211,157,227,164,219,186,209,203,209,214,199,223,190,218,191,204,199,190],n:[17,224],p:[213,248,243,285]},
+ er_old_m:{m:256,g:[91,15,21],o:[86,95,12],t:[95,109,12],s:[110,121,14],k:[122,168,24],r:[216,143,229,148,225,166,221,184,222,198,214,207,204,201,205,188,211,170],n:[17,218],p:[219,244,244,275]},
+ er_mid_f:{m:255.7,g:[93,21,21],o:[88,97,12],t:[97,109,11],s:[110,122,13],k:[123,170,25],r:[209,148,224,153,219,171,214,186,215,199,205,207,197,201,198,188,204,172],n:[17,218],p:[217,245,244,284]},
+ er_mid_m:{m:256.2,g:[91,15,20],o:[84,93,12],t:[93,108,12],s:[109,121,14],k:[122,170,26],r:[212,147,227,152,223,171,217,190,218,204,208,216,199,207,200,192,206,172],n:[17,224],p:[212,254,243,288]}};
 /* canvas o logicznym rozmiarze w x h, rysowany w skali s (1 albo 1,6) */
 function scCv(cv,w,h,s){cv.width=Math.round(w*s);cv.height=Math.round(h*s);const c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.setTransform(s,0,0,s,0,0);return c}
 /* tło sceny: zawsze na całe płótno, w pełnej rozdzielczości grafiki */
@@ -794,7 +810,7 @@ const kTouched=()=>!!(K.min>0||K.lok||K.done||kPinned(K)||K.hyps.some(h=>h.x||!(
 const GKEY='neurosalaGry';let gLast='',gBad=false;
 const gAll=()=>{try{return JSON.parse(localStorage.getItem(GKEY))||{}}catch(e){return{}}};
 const gPut=a=>{try{localStorage.setItem(GKEY,JSON.stringify(a));gBad=false}catch(e){gBad=true}};
-const gKey=()=>screen==='game'&&s?(s.kret?'d:'+s.kret:'c:'+s.cid):screen==='kruk'&&K?(K.P?'d:'+K.cid:'cw'):null;
+const gKey=()=>screen==='game'&&s?s.cw?null:(s.kret?'d:'+s.kret:'c:'+s.cid):screen==='kruk'&&K?(K.P?'d:'+K.cid:'cw'):null;
 function autosave(){const k=gKey();if(!k)return;const kr=screen==='kruk',end=!kr&&s.scene==='end';
  const over=kr?K.done&&K.done.stage==='epilog':end&&!s.kret&&!(s.dead&&s.snap&&s.undos>0),touched=kr?kTouched():s.kret||s.t>0||s.log.length>1;
  if(over){gDrop(k);return}if(!touched)return;
@@ -844,19 +860,12 @@ const ERTOOLS=[['glos','Głos','<path d="M5 10v4h4l5 4V6L9 10H5zM17 8a5 5 0 010 
  ['rys','Spirala, zegar',''],['karty','Karty',''],['spiro','Spirometr',''],['usg','USG pęcherza',''],['woda','Woda','']];
 const REGN={kolanoP:'prawe kolano',kolanoL:'lewe kolano',glowa:'głowa',oczy:'oczy',twarz:'twarz i usta',szyja:'szyja (kołnierz)',klatka:'klatka piersiowa',dlonP:'prawa dłoń',dlonL:'lewa dłoń',stopaP:'prawa stopa',stopaL:'lewa stopa'};
 function patientSVG(){
- const Z=POZA[C().pat.scene],tr=Z?` transform="translate(${Z[0]},${Z[1]}) scale(${Z[2]})"`:'';
- return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Pacjent na łóżku. Wybierz narzędzie i kliknij w część ciała."><g${tr}>
- <g class="rg" data-reg="glowa"><ellipse cx="160" cy="39" rx="17" ry="17"/></g>
- <g class="rg" data-reg="oczy"><rect x="149" y="40" width="22" height="8"/></g>
- <g class="rg" data-reg="twarz"><rect x="152" y="48" width="16" height="10"/></g>
- <g class="rg" data-reg="szyja"><rect x="147" y="58" width="26" height="9"/></g>
- <g class="rg" data-reg="klatka"><rect x="134" y="68" width="52" height="44"/></g>
- <g class="rg" data-reg="dlonP"><polygon points="124,80 133,84 126,116 129,128 121,134 112,128 116,116"/></g>
- <g class="rg" data-reg="dlonL"><polygon points="196,80 187,84 194,116 191,128 199,134 208,128 204,116"/></g>
- <g class="rg" data-reg="kolanoP"><ellipse cx="143" cy="150" rx="10" ry="6"/></g>
- <g class="rg" data-reg="kolanoL"><ellipse cx="178" cy="150" rx="10" ry="6"/></g>
- <g class="rg" data-reg="stopaP"><ellipse cx="137" cy="171" rx="12" ry="9"/></g>
- <g class="rg" data-reg="stopaL"><ellipse cx="183" cy="171" rx="12" ry="9"/></g></g></svg>`}
+ const Z=POZA[C().pat.scene]||POZA.er_mid_m,m=Z.m,R=(a,h)=>`<rect x="${m-h[2]}" y="${h[0]}" width="${2*h[2]}" height="${h[1]-h[0]}" rx="${a}"/>`,
+  G=(id,x)=>`<g class="rg" data-reg="${id}">${x}</g>`,ryj=f=>{let t='';for(let i=0;i<Z.r.length;i+=2)t+=(f?2*m-Z.r[i]:Z.r[i])+','+Z.r[i+1]+' ';return `<polygon points="${t}"/>`},
+  st=f=>`<rect x="${f?2*m-Z.p[2]:Z.p[0]}" y="${Z.p[1]}" width="${Z.p[2]-Z.p[0]}" height="${Z.p[3]-Z.p[1]}" rx="5"/>`,ko=d=>`<ellipse cx="${m+d*Z.n[0]}" cy="${Z.n[1]}" rx="14" ry="10"/>`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320" role="img" aria-label="Pacjent na łóżku. Wybierz narzędzie i kliknij w część ciała.">${G('klatka',R(6,Z.k))}${G('szyja',R(3,Z.s))}${G('glowa',`<ellipse cx="${m}" cy="${Z.g[0]}" rx="${Z.g[1]}" ry="${Z.g[2]}"/>`)}${G('twarz',R(3,Z.t))}${G('oczy',R(3,Z.o))}${G('dlonP',ryj(0))}${G('dlonL',ryj(1))}${G('kolanoP',ko(-1))}${G('kolanoL',ko(1))}${G('stopaP',st(0))}${G('stopaL',st(1))}</svg>`}
+/* Nauka: gdy właściwe narzędzie jest w ręku, miejsce, w które trzeba kliknąć, mruga */
+const RCEL={glos:['twarz'],reka:['dlonP','dlonL'],latarka:['oczy'],mlotek:['kolanoP','kolanoL','stopaP','stopaL'],steto:['klatka'],wziernik:['oczy'],lampa:['oczy'],lod:['oczy']};
 function drawPatient(){const cv=$('pcv');if(!cv||cv.dataset.ok)return;const sn0=C().pat.scene,s0=hdS(sn0)*2;cv.width=Math.round(320*s0);cv.height=Math.round(200*s0);const c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.fillStyle='#14142a';c.fillRect(0,0,cv.width,cv.height);const sn=sn0;if(ok(sn)){c.drawImage(IMG[sn],0,0,cv.width,cv.height);cv.dataset.ok=1}}
 function erAct(reg){if(!tool){say('Najpierw wybierz narzędzie z pasa obok pacjenta.',1);render();return}
  const k=tool+':'+reg,h=C().exam[k]||BEDX[k]||BEDX[tool+':*'];let t=1,msg='Nic istotnego tym sposobem nie stwierdzasz.',bad=1;
@@ -1733,6 +1742,7 @@ function renderER(){const c=C(),rows=c.ord.reduce((a,o)=>{(a[o.g]=a[o.g]||[]).pu
   $('psvg').innerHTML=patientSVG();$('psvg').addEventListener('pointerover',e=>{const g=e.target.closest('[data-reg]');$('hov').textContent=g?'› '+REGN[g.dataset.reg]+(tool?' · '+ERTOOLS.find(t=>t[0]===tool)[1]:''):''})}
  drawPatient();
  $('belt').innerHTML=ERTOOLS.map(t=>`<button class="btn tb ${gl&&hint.tool===t[0]&&tool!==t[0]?'glow':''}" data-ert="${t[0]}" aria-pressed="${tool===t[0]}">${iconImg(t[0])}${t[1]}</button>`).join('');
+ {const cel=gl&&tool&&tool===hint.tool?RCEL[tool]||[]:[];$('psvg').querySelectorAll('.rg').forEach(g=>g.classList.toggle('cel',cel.includes(g.dataset.reg)))}
  $('say').className='say '+(s.say?.bad?'bad':'');$('say').textContent=s.say?s.say.t:c.intro;
  $('side').innerHTML=mentorCard()+`<div class="panel"><div class="ttl"><span>ZLECENIA</span></div><div class="pb">${undoBtn()}${Object.entries(rows).map(([g,os])=>`<p class="mut" style="margin:4px 0 3px">${g}</p><div class="grid2">${os.map(o=>`<button class="btn ${s.ord[o.id]?'done':''} ${gl&&hint.ord===o.id?'pri':''}" data-ord="${o.id}" ${s.ord[o.id]&&!o.img?'disabled':''}>${o.img&&s.ord[o.id]?'Pokaż: '+c.img[o.img].t:o.l}<small>${o.img&&s.ord[o.id]?'klisze':o.t+' min'}</small></button>`).join('')}</div>`).join('')}</div></div>
  <div class="panel chart"><div class="ttl"><span>KARTA PACJENTA</span></div><div class="pb">${fl.length?`<dl style="margin:0">${fl.map(f=>`<dt>${f[0]}</dt><dd>${f[1]}</dd>`).join('')}</dl>`:'<p class="mut">Brak wpisów. Zbadaj pacjenta i zleć badania.</p>'}
@@ -1913,7 +1923,7 @@ const SC=LW/W,BX=16,BY=38;   /* or_skin przesunięte tak, żeby ucho wypadło w 
 /* wypełnia ścieżkę (zbudowaną w układzie gry) teksturą w natywnych pikselach */
 
 function spr(c,n,x,y,oy=0){if(!ok(n))return;const im=IMG[n];c.drawImage(im,Math.round(x*SC-im.width/2),Math.round(y*SC-im.height/2+oy))}
-function drawField(){const cv=$('field');if(!cv)return;if(s.or.pos&&SEQ[MODE()]){MODE()==='lar'?drawLar(cv):drawOp(cv);return}if(klHD()){drawKl(cv);return}if(cv.width!==LW){cv.width=LW;cv.height=LH}const c=cv.getContext('2d'),o=s.or,now=performance.now()/1000;
+function drawField(cv=$('field')){if(!cv)return;if(s.or.pos&&SEQ[MODE()]){MODE()==='lar'?drawLar(cv):drawOp(cv);return}if(klHD()){drawKl(cv);return}if(cv.width!==LW){cv.width=LW;cv.height=LH}const c=cv.getContext('2d'),o=s.or,now=performance.now()/1000;
  c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#174f62';c.fillRect(0,0,LW,LH);
  const L=(t,x,y,col)=>{c.fillStyle='#000';c.fillText(t,x+1,y+1);c.fillStyle=col||'#f2f2e4';c.fillText(t,x,y)};
  if(!o.pos){if(ok('scene_or'))c.drawImage(IMG.scene_or,0,6);c.fillStyle='#000';c.globalAlpha=.6;c.fillRect(0,0,LW,LH);c.globalAlpha=1;c.font='16px VT323';L('PACJENT NIE JEST UŁOŻONY',168,160,'#ffd800');L('Panel ZESPÓŁ po prawej',186,180);return}
@@ -1932,6 +1942,11 @@ function drawField(){const cv=$('field');if(!cv)return;if(s.or.pos&&SEQ[MODE()])
   o.bleed.forEach(b=>{if(b.on){I();const x=b.x*SC,y=b.y*SC,z=Math.abs(Math.sin(now*5+b.x));pell(c,'#661014',x,y+1,3+z*2,3+z*2);pell(c,'#d4141a',x,y,2+z*2,2+z*2);pell(c,'#ff9a8a',x-1,y-1,1,0);pell(c,'#9a1a1e',x,y+4+(now*9+b.x)%7,1,2);G()}else if(b.clip&&!o.closed){I();spr(c,'or_raney',b.x,b.y);G()}})}
  I();snap(c,LW,LH);
  c.font='16px VT323';const fx=o.pos==='L';{L(fx?'← PRZÓD':'PRZÓD →',fx?12:440,46);L('ucho',fx?104:386,324);L(o.pos==='R'?'Strona PRAWA':'Strona LEWA',8,18,'#40e0ff')}
+ if(!o.mark&&D().auto&&!opEf){/* Nauka: gdzie krwiak z tomografii leży pod skórą i jaka linia powstanie po kliknięciu */
+  c.fillStyle=larPat(c,'#d4141a',.3);c.beginPath();c.ellipse(T.x*SC,T.y*SC,T.rx*SC,T.ry*SC,0,0,7);c.fill();buildPath(T).forEach((q,i)=>{if(i%2===0){pr(c,'#000',Math.round(q.x*SC)-2,Math.round(q.y*SC)-2,5,5);pr(c,'#b070e0',Math.round(q.x*SC)-1,Math.round(q.y*SC)-1,3,3)}});
+  larTxt(c,'krwiak na tomografii',Math.round(T.x*SC)-62,Math.round((T.y+T.ry)*SC)+(MODE()?0:14),'#ff9a8a');larTxt(c,'kliknij tu',Math.round(T.x*SC)+18,Math.round(T.y*SC)+5,'#ffd800')}
+ if(o.pos===sideCode())opCel().forEach(([q,r])=>{if(q)larRing(c,{x:q.x*SC,y:q.y*SC},now,r)});
+ if(D().auto&&!opEf&&o.mark&&!o.cutDone&&!o.cut.some(x=>x)){const q=o.path[0];larTxt(c,'zacznij tu',Math.round(q.x*SC)+14,Math.round(q.y*SC)+4,'#ffd800')}
  if(last&&tool)larIcon(c,tool,last.x*SC,last.y*SC)}
 function openHole(i){const o=s.or;o.hd=o.hd||o.holes.map(()=>0);if(o.hd[i]){s.mentor='Opona w tym otworze już otwarta.';return}
  if(!rightSide()){wrongSide();return}o.hd[i]=1;advance(2);SND.play('scalpel');
@@ -1990,7 +2005,8 @@ function orTick2(dt){const o=s.or,v=s.v,gm=dt/6;if(v.temp==null){v.temp=36.6;v.e
 function vEx(){if(!s||s.scene!=='or'||!s.or)return'';const v=s.v,o=s.or,op=o.anes,a=c=>c?' al':'';
  return `<div class="et${a(op&&(v.etco2<29||v.etco2>46))}"><span>EtCO₂</span><b>${op?Math.round(v.etco2||0):'--'}</b></div><div class="tp"><span>Temp °C</span><b>${(v.temp||36.6).toFixed(1)}</b></div>`+(o.drain&&isV()&&o.icp!=null?`<div class="ic${a(o.icp>22)}"><span>ICP mmHg</span><b>${Math.round(o.icp)}</b></div>`:'')}
 /* z gabinetu Kruka na salę i z powrotem */
-function kToOR(O){$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${K.P.pacjent.n}</span></div><div class="pb"><p>${O.kroki[0]}</p><p class="mut">Operujesz sam: sala nr 7, dr Zaręba asystuje. Po zabiegu wrócisz do gabinetu Kruka.</p><div class="row"><button class="btn pri" id="kOR">Na salę operacyjną</button></div></div>`;openM();
+function kToOR(O){$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${K.P.pacjent.n}</span></div><div class="pb"><p>${O.kroki[0]}</p><p class="mut">Operujesz sam: sala nr 7, dr Zaręba asystuje. Po zabiegu wrócisz do gabinetu Kruka.</p><div class="row"><button class="btn" id="kOW">Wykład o tej operacji</button><button class="btn pri" id="kOR">Na salę operacyjną</button></div></div>`;openM();
+ {const kl=Object.keys(OPS).find(k=>OPS[k][0]===O.sala);if(kl)$('kOW').onclick=()=>{opWr=()=>kToOR(O);lecture('op_'+kl,0,false)};else $('kOW').hidden=true}
  $('kOR').onclick=()=>{closeM();diff=K.diff;newGame(O.sala);s.kret=K.cid}}
 function kOpDone(){if(!s.kret||!K||K.cid!==s.kret||!K.done)return;const d=K.done;d.op={sc:s.res.sc,t:s.res.t,dead:s.dead};
  if(s.dead||s.res.sc<40){if(d.medal){d.pts-=MEDAL[d.medal].p;d.medal=0}d.dobry=false;d.epi=K.P.epilog.zly}if(d.ok){d.pts=Math.max(0,d.pts+Math.round((s.res.sc-60)/2));save.kd=save.kd||{};save.kd[K.cid]=Math.max(save.kd[K.cid]||0,d.pts);persist()}}
@@ -2107,14 +2123,14 @@ const TOOLHOW={marker:['kliknij','Zaznacza linię cięcia nad celem. Linię moż
  endo:['przytrzymaj i prowadź','Endoskop: prowadź powoli środkiem przewodu nosowego, a po usunięciu guza obejrzyj cały brzeg okna.'],teflon:['kliknij','Łatka: kliknij w szczelinę między uniesioną tętnicą a nerwem.'],graft:['kliknij','Przeszczep: płytka kości z przegrody nosa, zamyka dno siodła.'],klej:['przytrzymaj i prowadź','Klej: uszczelnia brzeg przeszczepu albo szew opony.'],
  kleszcz:['chwyć i wyjmij','Kleszczyki: chwyć i wyjmij, powoli i w całości. Przy kręgosłupie: kremowe fragmenty krążka.'],zszyw:['przytrzymaj i prowadź','Zszywacz: przytrzymaj i przeciągnij wzdłuż całej linii cięcia.']};
 const TSTEPS={'':['marker','skalpel','raney','haki','perf','krani','elew','ssak','bip','nici','plyt','zszyw'],burr:['marker','skalpel','raney','haki','perf','skalpel','irr','dren','zszyw'],evd:['marker','skalpel','haki','perf','skalpel','dren','nici','zszyw'],
- shunt:['marker','skalpel','haki','perf','skalpel','dren','zastaw','tunel','zastaw','dren','nici','zszyw'],mvd:['marker','skalpel','haki','perf','skalpel','skalpel','elew','teflon','irr','nici','klej','plyt','zszyw'],spine:['marker','skalpel','haki','perf','skalpel','elew','kleszcz','elew','irr','zszyw'],tss:['endo','perf','perf','skalpel','ssak','kleszcz','endo','kleszcz','graft','klej'],lar:['marker','skalpel','raney','haki','perf','krani','elew','skalpel','bip','skalpel','ssak','kleszcz','skalpel','irr','nici','plyt','zszyw']};
-function toolLec(){const md=MODE(),cost=D().lp,key='tl'+Math.floor(s.t);if(cost&&!s.lecUsed[key]){s.lecUsed[key]=1;s.lectures++;log('Instrukcja narzędzi (−'+cost+' pkt)')}
- const h=nextHint(),cur=h.tool,st=TSTEPS[md]||TSTEPS[''];
+ shunt:['marker','skalpel','haki','perf','skalpel','dren','zastaw','tunel','zastaw','dren','nici','zszyw'],mvd:['marker','skalpel','haki','perf','skalpel','skalpel','elew','teflon','irr','nici','klej','plyt','zszyw'],spine:['marker','skalpel','haki','perf','skalpel','elew','kleszcz','elew','irr','zszyw'],tss:['endo','perf','perf','skalpel','ssak','kleszcz','endo','kleszcz','graft','klej'],lar:['marker','skalpel','raney','haki','perf','krani','elew','skalpel','bip','skalpel','ssak','kleszcz','skalpel','irr','nici','plyt','zszyw'],cranis:['marker','skalpel','raney','haki','perf','krani','elew','skalpel','ssak','bip','nici','plyt','zszyw']};
+function toolLec(){const cost=D().lp,key='tl'+Math.floor(s.t);if(cost&&!s.lecUsed[key]){s.lecUsed[key]=1;s.lectures++;log('Instrukcja narzędzi (−'+cost+' pkt)')}
+ const h=nextHint(),cur=h.tool,st=TSTEPS[opKlucz()]||TSTEPS[''];
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>INSTRUKCJA NARZĘDZI · ${((C().proc||{}).what||C().n||'zabieg').toUpperCase()}</span><span>${cost?'−'+cost+' pkt':'bez kary'}</span></div><div class="pb">
  <p class="ksay"><b>dr Zaręba:</b> „Najpierw panel ZESPÓŁ: ułożenie, znieczulenie, dezynfekcja, antybiotyk, mycie rąk, rękawice i time-out. Potem narzędzia w tej kolejności:”</p>
  <div class="tsteps">${st.map((k,i)=>`<div class="tstep${k===cur?' cur':''}">${iconImg(k)}<b>${i+1}. ${TN[k]||k}</b><span class="mut">${(TOOLHOW[k]||[''])[0]}</span></div>`).join('<span class="tarr">→</span>')}</div>
  <h4>Jak używać</h4><ul>${[...new Set(st)].map(k=>`<li${k===cur?' class="lok"':''}><b>${TN[k]||k}</b> (${(TOOLHOW[k]||['',''])[0]}): ${(TOOLHOW[k]||['',''])[1]}</li>`).join('')}</ul>
- ${h.t?`<p class="ok"><b>Teraz:</b> ${h.t}</p>`:''}<div class="row"><button class="btn" id="tlL">Wykład: cały zabieg w pigułce</button><button class="btn pri" id="tlX">Do pracy</button></div></div>`;openM();$('tlX').onclick=()=>{closeM();render()};$('tlL').onclick=()=>lecture(opKey(),0,true)}
+ ${h.t?`<p class="ok"><b>Teraz:</b> ${h.t}</p>`:''}<div class="row"><button class="btn" id="tlL">Wykład: cały zabieg w pigułce</button><button class="btn pri" id="tlX">Do pracy</button></div></div>`;openM();$('tlX').onclick=()=>{closeM();render()};$('tlL').onclick=opTeraz}
 /* ======================= NOWE PROCEDURY: PRZYSADKA, MIKRODEKOMPRESJA, KRĘGOSŁUP ======================= */
 /* przezklinowo (tss): własny schemat w przekroju strzałkowym; mvd i spine korzystają z silnika otworów (MODE) */
 const POSN={evd:'Ułóż: na plecach, głowa w lewo',shunt:'Ułóż: na plecach, głowa w lewo',lar:'Ułóż: na plecach, głowa w lewo',tss:'Ułóż: na plecach, głowa prosto',spine:'Ułóż: na brzuchu',mvd:'Ułóż: głowa w lewo, prawa strona u góry'};
@@ -2147,7 +2163,7 @@ const LAS=[
 const larS=()=>s.or.lar||(s.or.lar={st:0,cov:[],pts:[],n:0,foam:1,len:0,ten:0,grab:0,slip:0,foto:0,flap:0,hx:0,hy:0,iris:performance.now()});
 const larV=()=>LSQ()[larS().st][1],larQ=p=>({x:p.x*.64,y:p.y*332/520});
 /* kwestie na sali z nagraniem: tools/glosy.py zbiera je po nazwie larMow */
-const larMow=(kto,t)=>setTimeout(()=>{if(kto==='kruk')VOICE.say(t,'kruk');else if(K&&K.P&&K.P.osoby[kto])VOICE.say(t,...kGlos(kto,K.P.osoby[kto]))},700);
+const larMow=(kto,t)=>opPk?0:setTimeout(()=>{if(kto==='kruk')VOICE.say(t,'kruk');else if(K&&K.P&&K.P.osoby[kto])VOICE.say(t,...kGlos(kto,K.P.osoby[kto]))},700);
 function larGo(st,m){const L=larS(),v=larV();L.st=st;L.cov=[];L.pts=[];L.n=0;if(larV()!==v)L.iris=performance.now();s.mentor=m;render()}
 /* prowadzenie narzędzia po linii: zaznacza bliskie punkty, zwraca true, gdy linia gotowa */
 function larTrace(q,P,r,snd){const L=larS();let nw=0;P.forEach((k,i)=>{if(!L.cov[i]&&dist(q,k)<r){L.cov[i]=1;nw=1}});if(nw){s.t+=.12;SND.play(snd,0,90)}return P.every((k,i)=>L.cov[i])}
@@ -2212,9 +2228,10 @@ function larWorm(c,P,sh){const D=[];for(let i=0;i<P.length-1;i++){const a=P[i],b
  D.forEach(([x,y],i)=>{const r=w(i);c.fillStyle=i%9<2?'#9a1a1e':'#d4141a';c.fillRect(x-r,y-r,2*r+1,2*r+1)});
  c.fillStyle='#ff7a6a';D.forEach(([x,y],i)=>{if(i%9>2)c.fillRect(x-1,y-1,1,1)});c.fillStyle='#f2d4bc';D.forEach(([x,y],i)=>{if(i%27===5)c.fillRect(x-1,y-1,1,1)})}
 function larCoil(f,t){const P=[];for(let i=0;i<=70*f;i++){const u=i/70;P.push({x:LAO.x+LAO.rx*.66*Math.sin(u*10.5+t*.35+Math.sin(t*.9+u*5)*.18)*(.55+.45*Math.sin(u*4+1)),y:LAO.y+LAO.ry*.62*Math.cos(u*8+t*.28+Math.sin(t*1.1+u*6)*.2)})}return P}
-function larLine(c,P,col,dash){const L=larS();P.forEach((k,i)=>{if(!L.cov[i]&&(!dash||i%2===0)){c.fillStyle='#000';c.fillRect(Math.round(k.x)-2,Math.round(k.y)-2,5,5);c.fillStyle=col;c.fillRect(Math.round(k.x)-1,Math.round(k.y)-1,3,3)}})}
+function larLine(c,P,col,dash){const L=larS();if(opEf&&col!=='#b070e0')return;P.forEach((k,i)=>{if(!L.cov[i]&&(!dash||i%2===0)){c.fillStyle='#000';c.fillRect(Math.round(k.x)-2,Math.round(k.y)-2,5,5);c.fillStyle=col;c.fillRect(Math.round(k.x)-1,Math.round(k.y)-1,3,3)}});
+ if(D().auto&&!opPk&&!down){const i=P.findIndex((k,j)=>!L.cov[j]);if(i>=0){larRing(c,P[i],performance.now()/1000,8);if(!L.cov.some(x=>x))larTxt(c,'zacznij tu',Math.min(430,Math.round(P[i].x)+14),Math.round(P[i].y)+4,'#ffd800')}}}
 function larCut(c,P,cov,col,w){for(let i=0;i<P.length-1;i++)if(cov===1||(cov[i]&&cov[i+1]))ln2(c,col,P[i].x,P[i].y,P[i+1].x,P[i+1].y,w)}
-function larRing(c,k,now,r=9){const R=r+Math.round(Math.sin(now*5)*2);c.lineWidth=3;c.strokeStyle='#000';c.beginPath();c.arc(k.x,k.y,R,0,7);c.stroke();c.lineWidth=1.5;c.strokeStyle='#ffd800';c.stroke()}
+function larRing(c,k,now,r=9){if(opEf)return;const R=r+Math.round(Math.sin(now*5)*2);c.lineWidth=3;c.strokeStyle='#000';c.beginPath();c.arc(k.x,k.y,R,0,7);c.stroke();c.lineWidth=1.5;c.strokeStyle='#ffd800';c.stroke()}
 function larTxt(c,t,x,y,col='#f2f2e4'){c.font='16px VT323';c.fillStyle='#000';[[1,1],[-1,0],[1,0],[0,-1],[0,1]].forEach(([a,b])=>c.fillText(t,x+a,y+b));c.fillStyle=col;c.fillText(t,x,y)}
 const larEl=(c,e,d=0)=>{c.beginPath();c.ellipse(e.x,e.y,e.rx+d,e.ry+d,0,0,7)};
 function drawLar(cv){const o=s.or,L=larS(),st=L.st,v=larV(),W0=512,H0=332,now=performance.now()/1000;if(cv.width!==W0){cv.width=W0;cv.height=H0}
@@ -2222,6 +2239,7 @@ function drawLar(cv){const o=s.or,L=larS(),st=L.st,v=larV(),W0=512,H0=332,now=pe
  if(v==='skora'){pic(o.prep?'or_skin':'or_skin_hair');
   if(o.closed||st===17){larCut(c,LAP,1,'#3b0709',3);LAP.forEach((k,i)=>{if((o.closed||L.cov[i])&&i%2===0&&ok('or_staple'))c.drawImage(IMG.or_staple,Math.round(k.x-IMG.or_staple.width/2),Math.round(k.y-IMG.or_staple.height/2))});if(!o.closed)larLine(c,LAP,'#ffd800',1)}
   else if(st>=1){if(st===1){larLine(c,LAP,'#b070e0',1);larCut(c,LAP,L.cov,'#661014',3)}else{larCut(c,LAP,1,'#3b0709',4);larCut(c,LAP,1,'#9a1a1e',2);o.bleed.forEach(b=>{const x=b.x*.64,y=b.y*332/520;if(b.on){const r=3+Math.abs(Math.sin(now*5+b.x))*2;pell(c,'#3b0709',x,y,r+1,r+1);pell(c,'#d4141a',x,y,r,r);pell(c,'#ff7a6a',x-1,y-1,1,1)}else spr(c,'or_raney',b.x,b.y)});if(st===3)larRing(c,LAT,now)}}
+  if(st===0&&D().auto)larRing(c,LAT,now,14);
   if(st===0&&ok('scan_mr_czolo')){/* wycinek rezonansu 1:1, ognisko (96,68) wypada w (66,238) */c.fillStyle='#000';c.fillRect(3,175,156,154);c.drawImage(IMG.scan_mr_czolo,34,6,154,152,4,176,154,152);c.strokeStyle='#40e0ff';c.lineWidth=1;c.strokeRect(3.5,175.5,155,153);larTxt(c,'NAWIGACJA',8,190,'#40e0ff');
    if(q){const x=Math.max(8,Math.min(152,66+(LAT.y-q.y)*.56)),y=Math.max(182,Math.min(322,238-(q.x-LAT.x)*.75)),d=dist(q,LAT),g=d<=21;[['#000',1],[g?'#5cff6a':'#ffd800',0]].forEach(([k,o1])=>{c.fillStyle=k;[[-12,-1,8,2],[5,-1,8,2],[-1,-12,2,8],[-1,5,2,8]].forEach(([a,b,w,h])=>c.fillRect(Math.round(x)+a-o1,Math.round(y)+b-o1,w+2*o1,h+2*o1))});larTxt(c,g?'NA CELU':'szukaj ogniska',8,324,g?'#5cff6a':'#ffd800')}}
   larTxt(c,'Strona PRAWA',410,18,'#40e0ff')}
@@ -2376,7 +2394,7 @@ function drawOp(cv){const o=s.or,L=larS(),st=L.st,v=larV(),sk=v==='skora',W0=512
  else if(sk){pic(o.prep?'or_skin':'or_skin_hair');if(o.closed||S.end){larCut(c,MVP,1,'#3b0709',3);MVP.forEach((k,i)=>{if((o.closed||L.cov[i])&&i%2===0)spc('or_staple',k.x,k.y)});if(!o.closed)larLine(c,MVP,'#ffd800',1)}
   else if(st===0)larRing(c,MVT,now,8);else if(st===1){larLine(c,MVP,'#b070e0',1);larCut(c,MVP,L.cov,'#661014',3)}else{larCut(c,MVP,1,'#3b0709',5);larCut(c,MVP,1,'#9a1a1e',3);larRing(c,MVT,now,8)}larTxt(c,'Strona PRAWA',410,18,'#40e0ff')}
  else if(v==='nos'){const i=st===0?L.cov.filter(Boolean).length/NOP.length:1;L.zm=(L.zm||0)+(i-(L.zm||0))*.08;const z=1+L.zm*.9;if(ok('tss_nos')){const w=512/z,h=332/z;c.drawImage(IMG.tss_nos,NOO.x-w*NOO.x/512,NOO.y-h*NOO.y/332+Math.sin(now*2)*.8,w,h,0,0,512,332)}
-  if(st===0){const n=L.cov.filter(Boolean).length;NOP.forEach((k,j)=>{if(j>=n){c.fillStyle='#000';c.fillRect(k.x-3,k.y-3,7,7);c.fillStyle=j===n?'#ffd800':'#c8a030';c.fillRect(k.x-2,k.y-2,5,5)}});if(NOP[n])larRing(c,NOP[n],now,9)}else larRing(c,NOO,now,18);opEye(c,236,200)}
+  if(st===0){const n=L.cov.filter(Boolean).length;if(!opEf)NOP.forEach((k,j)=>{if(j>=n){c.fillStyle='#000';c.fillRect(k.x-3,k.y-3,7,7);c.fillStyle=j===n?'#ffd800':'#c8a030';c.fillRect(k.x-2,k.y-2,5,5)}});if(NOP[n])larRing(c,NOP[n],now,9)}else larRing(c,NOO,now,18);opEye(c,236,200)}
  else if(v==='zatoka'){pic('tss_zatoka');if(st===2){larLine(c,ZAK,'#ffd800',1);larCut(c,ZAK,L.cov,'#3b2a1f',4)}
   if(o.sfen){c.save();larEl(c,ZAS);c.clip();if(ok('lar_opona'))c.drawImage(IMG.lar_opona,ZAS.x-128,Math.round(ZAS.y-100+Math.sin(now*6)));c.fillStyle=larPat(c,'#5a2050',.42);c.fillRect(0,0,512,332);c.strokeStyle='#000';c.globalAlpha=.45;c.lineWidth=9;larEl(c,{...ZAS,x:ZAS.x-2,y:ZAS.y-2},3);c.stroke();c.globalAlpha=1;c.restore();c.lineWidth=3;c.strokeStyle='#8e7a58';larEl(c,ZAS,1);c.stroke();if(st===3){larLine(c,ZAD,'#ffd800',1);larCut(c,ZAD,L.cov,'#3b0709',4)}}
   larTxt(c,'t. szyjna',ZAL.x-24,108,'#ff7a6a');larTxt(c,'t. szyjna',ZAR.x-24,108,'#ff7a6a');opEye(c,236,200)}
@@ -2412,11 +2430,11 @@ let KLT=0,KLK='';const KLS={n:0,t:0},KLR=[{x:160,y:66},{x:130,y:126}],KLW=()=>{c
 function klPoly(c,P){const n=P.length,g=i=>P[(i+n)%n];c.beginPath();c.moveTo(P[0].x,P[0].y);for(let i=0;i<n;i++){const z=g(i-1),a=g(i),b=g(i+1),d=g(i+2);c.bezierCurveTo(a.x+(b.x-z.x)/6,a.y+(b.y-z.y)/6,b.x-(d.x-a.x)/6,b.y-(d.y-a.y)/6,b.x,b.y)}c.closePath()}
 /* najbliższy punkt krawędzi okna: szwy i płytki leżą dokładnie na niej */
 function klBrzeg(P,q){const n=P.length,H=[];for(let i=0;i<n;i++)H.push(...larSpl([0,1,2,3].map(d=>P[(i+d)%n])).slice(20,40));return H.reduce((a,b)=>dist(b,q)<dist(a,q)?b:a)}
-function drawKl(cv){const o=s.or,now=performance.now()/1000,w=win(),lu=o.pos==='L',P=poly().map(KLP),M=k=>KLP(k);if(cv.width!==512){cv.width=512;cv.height=332}const k0=s.cid+(o.boneOff&&!o.boneBack?'o':'k')+(o.dura&&!o.evac?'d':'');if(k0!==KLK){KLK=k0;KLT=performance.now()}
+function drawKl(cv){const o=s.or,now=performance.now()/1000,w=win(),lu=o.pos==='L',P=poly().map(KLP),M=k=>KLP(k);if(cv.width!==512){cv.width=512;cv.height=332}const k0=s.cid+(o.boneOff&&!o.boneBack?'o':'k')+(o.dura&&!o.evac?'d':'');if(!opPk&&k0!==KLK){KLK=k0;KLT=performance.now()}
  const c=cv.getContext('2d');c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#0a1c24';c.fillRect(0,0,512,332);
  const pic=(n,x=0,y=0)=>{if(!ok(n))return;if(lu){c.save();c.translate(512,0);c.scale(-1,1);c.drawImage(IMG[n],x,y);c.restore()}else c.drawImage(IMG[n],x,y)};
  /* płukanie przewlekłego krwiaka: przekrój, na którym ciemny płyn jaśnieje z każdym płukaniem */
- if(KLW()){pic('kl_przekroj');const n=o.wash||0,u=Math.min(1,(now-(KLS.n===n?KLS.t:now))/.8);if(KLS.n!==n){KLS.n=n;KLS.t=now}c.globalAlpha=Math.max(0,1-(n-1+(n?u:1))/4);pic('kl_krwiak');c.globalAlpha=1;
+ if(KLW()){const KS=opPk||KLS;pic('kl_przekroj');const n=o.wash||0,u=Math.min(1,(now-(KS.n===n?KS.t:now))/.8);if(KS.n!==n){KS.n=n;KS.t=now}c.globalAlpha=Math.max(0,1-(n-1+(n?u:1))/4);pic('kl_krwiak');c.globalAlpha=1;
   if(n&&u<1)for(let i=0;i<14;i++)pell(c,i%2?'#661014':'#9cd4e0',KLR[i%2].x-u*(16+i*4),KLR[i%2].y+(i%5-3)*9*u+u*u*46,3-u,3-u);
   KLR.forEach(q=>{pell(c,'#000',q.x,q.y,9,9);pell(c,n>2?'#9cd4e0':'#661014',q.x,q.y,6,6)});larTxt(c,'PRAWA',8,18,'#40e0ff');larTxt(c,'LEWA',472,18,'#40e0ff');larTxt(c,'płukanie '+n+' z 4',216,322,'#ffd800');if(last&&tool){const q=M(last);larIcon(c,tool,q.x,q.y)}return}
  pic('kl_kosc');const pu=Math.max(0,Math.sin(now*6))**3;
@@ -2449,11 +2467,12 @@ function drawKl(cv){const o=s.or,now=performance.now()/1000,w=win(),lu=o.pos==='
  if(MODE()==='burr'&&o.holes.length>=PR().holes)o.holes.forEach((h,i)=>{if(!(o.hd&&o.hd[i])||o.clean)larRing(c,M(h),now,20)});if(o.mma&&o.blood>.3)larRing(c,M(o.mma),now,18);
  o.bleed.forEach(b=>{if(b.on){const a=Math.atan2(b.y-w.y,b.x-w.x),q={x:KLO.x+Math.cos(a)*(KLO.rx+10),y:KLO.y+Math.sin(a)*(KLO.ry+8)};pell(c,'#d4141a',q.x,q.y,4+pu*3,4+pu*3)}});
  larTxt(c,(o.pos==='R'?'Strona PRAWA':'Strona LEWA'),8,18,'#40e0ff');larTxt(c,lu?'← przód':'przód →',lu?8:452,322,'#40e0ff');larTxt(c,'krew w polu '+Math.round(o.blood*100)+'%',392,18,o.blood>.6?'#ff5a4e':'#f2f2e4');
+ opCel().forEach(([q,r])=>{if(q)larRing(c,M(q),now,r)});
  if(last&&tool){const q=M(last);larIcon(c,tool,q.x,q.y)}
- const ir=(performance.now()-KLT)/650;if(ir<1){c.fillStyle='#000';c.beginPath();c.rect(0,0,512,332);c.arc(256,166,Math.max(1,ir*ir*318),0,7);c.fill('evenodd')}}
+ const ir=opPk?1:(performance.now()-KLT)/650;if(ir<1){c.fillStyle='#000';c.beginPath();c.rect(0,0,512,332);c.arc(256,166,Math.max(1,ir*ir*318),0,7);c.fill('evenodd')}}
 /* zastawka i kręgosłup */
 function opRura(c,P){for(const [w,k] of [[6,'#3a2830'],[4,'#c8c8d4'],[2,'#f2f2e4']])for(let i=0;i<P.length-1;i++)ln2(c,k,P[i].x,P[i].y,P[i+1].x,P[i+1].y,w)}
-function opTor(c,P,L,now){const n=L.cov.filter(Boolean).length;P.forEach((k,j)=>{if(j>=n){pr(c,'#000',Math.round(k.x)-3,Math.round(k.y)-3,7,7);pr(c,j===n?'#ffd800':'#c8a030',Math.round(k.x)-2,Math.round(k.y)-2,5,5)}});if(P[n])larRing(c,P[n],now,9);return P.slice(0,n)}
+function opTor(c,P,L,now){const n=L.cov.filter(Boolean).length;if(opEf)return P.slice(0,n);P.forEach((k,j)=>{if(j>=n){pr(c,'#000',Math.round(k.x)-3,Math.round(k.y)-3,7,7);pr(c,j===n?'#ffd800':'#c8a030',Math.round(k.x)-2,Math.round(k.y)-2,5,5)}});if(P[n])larRing(c,P[n],now,9);return P.slice(0,n)}
 function opPasek(c,L,t){larTxt(c,t,196,322);pr(c,'#000',270,311,96,12);pr(c,'#2e2e4e',271,312,94,10);const w=Math.round(94*L.len/30);pr(c,L.ten<.5?'#3fae5c':L.ten<.8?'#ffd800':'#d4141a',271,312,w,10);pr(c,'#f2f2e4',271,312,w,2)}
 /* worek z korzeniami: środek przesuwa się cały, korzenie rozciągają się między workiem a otworem w kości */
 function opWorek(c,d){if(!ok('spi_worek'))return;const f=x=>x<134||x>378?0:x<190?d*(x-134)/56:x>330?d*(378-x)/48:d;for(let x=130;x<382;x++){const a=Math.round(x-f(x)),b=Math.round(x+1-f(x+1));if(b>a)c.drawImage(IMG.spi_worek,x,0,1,332,a,0,b-a,332)}}
@@ -2470,7 +2489,7 @@ function drawOp3(c,{L,o,st,v,S,now,q,pic,spc}){const skin=(P,T)=>{if(o.closed||S
   larTxt(c,'Strona PRAWA',8,322,'#40e0ff')}
  else if(v==='brzuch'){pic('shu_brzuch');if(o.perit)opRura(c,larSpl([{x:120,y:70},{x:180,y:92},{x:224,y:126},{x:250,y:164}]));else if(q&&tool==='dren')opRura(c,larSpl([{x:120,y:70},{x:180,y:92},{x:(q.x+200)/2,y:(q.y+100)/2},q]));
   if(st===9)larRing(c,BRO,now,26);else BRS.forEach((k,i)=>{if(L.pts[i]){const a=Math.atan2(k.y-BRO.y,k.x-BRO.x),X=Math.cos(a)*11,Y=Math.sin(a)*11;ln2(c,'#000',k.x-X,k.y-Y,k.x+X,k.y+Y,4);ln2(c,'#40a0ff',k.x-X,k.y-Y,k.x+X,k.y+Y,2)}else larRing(c,k,now,8)});larTxt(c,'otrzewna',300,206,'#ffd800')}
- else if(v==='rtg'){pic('spi_rtg');RTD.forEach(([x,y])=>{[x-64,x+82].forEach(a=>{pr(c,'#000',a-1,y-2,16,4);pr(c,'#40e0ff',a,y-1,14,2)})});if(q){pr(c,'#ffd800',q.x-14,q.y,28,1);pr(c,'#ffd800',q.x,q.y-14,1,28)}larTxt(c,'RTG BOCZNE',8,18,'#40e0ff');larTxt(c,'kość krzyżowa',356,308,'#ffd800');larTxt(c,'brzuch',100,180);larTxt(c,'plecy',350,180)}
+ else if(v==='rtg'){pic('spi_rtg');RTD.forEach(([x,y])=>{[x-64,x+82].forEach(a=>{pr(c,'#000',a-1,y-2,16,4);pr(c,'#40e0ff',a,y-1,14,2)})});if(q){pr(c,'#ffd800',q.x-14,q.y,28,1);pr(c,'#ffd800',q.x,q.y-14,1,28)}if(D().auto)larRing(c,S.at,now,15);larTxt(c,'RTG BOCZNE',8,18,'#40e0ff');larTxt(c,'kość krzyżowa',356,308,'#ffd800');larTxt(c,'brzuch',100,180);larTxt(c,'plecy',350,180)}
  else if(v==='luk'){pic('spi_luk');if(st===3){larLine(c,LUE,'#ffd800',1);larCut(c,LUE,L.cov,'#3b2a1f',5)}else{larCut(c,LUE,1,'#3b2a1f',6);larCut(c,LUE,1,'#c8b890',2);larLine(c,LUW,'#ffd800',1);larCut(c,LUW,L.cov,'#3b0709',5)}larTxt(c,'łuk L4',160,22,'#ffd800');larTxt(c,'łuk L5',160,318,'#ffd800');larTxt(c,'↑ GŁOWA',8,18,'#40e0ff');opEye(c,262,196)}
  else{pic('spi_tlo');const d=o.odsun?34:L.len*34/30,pu=Math.max(0,Math.sin(now*6))**3,F=i=>KRF[i],wis=st<6||S.r==='wyjmij'?KRF.map((k,i)=>i).filter(i=>st<6||!L.pts[i]):[];
   wis.forEach(i=>{if(!(L.grab&&st===6&&L.gi===i))spc('spi_dysk',F(i)[0],F(i)[1],i%3,3)});opWorek(c,d+pu*(o.evac?1.6:.5));
@@ -2704,20 +2723,116 @@ function popupTemp(lv,txt){let on=0,done=0;const F='bad_twarz_'+kogo(),cv=docume
   const v=st.x>-50;wr(c,'bad_dlon2',Math.round((v?st.x:92)-22),Math.round((v?st.y:78)-16),64,40);
   if(on>1.4&&!done){done=1;$('anT').textContent=txt}},()=>{},2);return true}
 /* ======================= ETAP 19: INSTRUKCJE ZABIEGÓW JAKO KRÓTKIE WYKŁADY ======================= */
-const OPN={crani:['Kraniotomia i usunięcie krwiaka','prof','Nóż jednobiegunowy na oponie to błąd: przy oponie tylko bipolar. Przy krwiaku nadtwardówkowym opony nie otwieramy, przy podtwardówkowym trzeba. Przed założeniem płata 4 szwy podwieszające albo szczelny szew opony, potem 3 płytki.'],
- burr:['Otwory trepanacyjne i dren podtwardówkowy','prof','Bez kraniotomii: przewlekły krwiak jest płynny. Dwa otwory na obu końcach cięcia, płukanie aż płyn będzie czysty, dren.'],
- evd:['Drenaż komorowy','vas','Punkt Kochera: przed szwem wieńcowym, w linii źrenicy, zwykle po prawej. Jeden otwór, otwarcie opony, cewnik do rogu czołowego.'],
- shunt:['Zastawka komorowo-otrzewnowa','vas','Cewnik wchodzi do komory jednym prostym ruchem. Tunel idzie cały czas tuż pod skórą. Zanim schowasz koniec drenu w brzuchu, sprawdź, czy z niego kapie.'],
- tss:['Odbarczenie przezklinowe przysadki','rad','Pracujemy w linii środkowej: po bokach siodła biegną tętnice szyjne wewnętrzne, nad nim leży skrzyżowanie wzrokowe. Guz wychodzi w kawałkach, a na końcu ogląda się brzegi i szczelnie zamyka dno.'],
- mvd:['Mikrodekompresja naczyniowa','vas','Dostęp za uchem po stronie bólu. W mikroskopie nie opieraj narzędzi o nerw; najpierw uwalnia się i powoli unosi tętnicę, potem gąbka teflonowa trafia dokładnie w szczelinę.'],
- lar:['Otwarta biopsja z nawigacją','vas','Dużych naczyń kory nie ruszamy. To, co leży w ognisku, wyjmuje się powoli i w całości. Potem kontrola dookoła, czy nie zostało nic więcej.'],
- spine:['Odbarczenie kanału kręgowego','prof','Najpierw RTG i liczenie kręgów od kości krzyżowej. Worek oponowy odsuwa się powoli i nie otwiera go. Wyjmuje się tylko to, co wypadło.']};
-const opKey=()=>'op_'+(MODE()||'crani');
-Object.entries(OPN).forEach(([m,[n,who,pul]])=>{const st=TSTEPS[m==='crani'?'':m],ch=[];for(let i=0;i<st.length;i+=3)ch.push([i,st.slice(i,i+3)]);
- LEC.push({id:'op_'+m,who,t:'Instrukcja zabiegu: '+n,fig:'op_'+m,op:1,enc:[],sl:[
-  ['Zanim weźmiesz narzędzie','Panel ZESPÓŁ: ułożenie, znieczulenie, golenie i dezynfekcja, antybiotyk, mycie rąk, fartuch i rękawice, a na końcu time-out ze sprawdzeniem strony. Na tablicy cały zabieg w pigułce.'],
-  ...ch.map(([i,g])=>[`Kroki ${i+1}–${i+g.length}`,g.map((k,j)=>`${i+j+1}. ${TN[k]||k} (${TOOLHOW[k][0]}): ${TOOLHOW[k][1]}`).join(' ')]),
-  ['Pułapki',pul]]})});
+/* klucz operacji -> przypadek, na którego danych i obrazach idzie pokaz, oraz wykładowca. Teksty: data/operacje.js */
+const OPS={crani:['edh','prof'],cranis:['asdh','prof'],burr:['csdh','prof'],evd:['sah','vas'],shunt:['nph_op','vas'],tss:['pit_op','rad'],mvd:['tn_op','vas'],spine:['ces_op','prof'],lar:['oph_op','vas']},OPD=window.OPERACJE||{};
+const opKlucz=()=>MODE()||(SUB()?'cranis':'crani'),opKey=()=>'op_'+opKlucz();
+Object.entries(OPS).forEach(([k,[,who]])=>LEC.push({id:'op_'+k,who,t:OPD[k].t,fig:'op_'+k,op:k,enc:[],sl:[...Array(OPD[k].kroki.length+3)].map(()=>['','']),zrodla:OPD[k].zrodla}));
+/* pokaz biopsji zdradza rozwiązanie przypadku, więc czeka, aż gracz go skończy */
+const opWolno=k=>k!=='lar'||(save.kd||{}).oph!=null||!!(s&&screen==='game'&&s.cid==='oph_op')||!!(K&&K.cid==='oph'&&K.done);
+/* bieżący krok operacji: numer w OPD[klucz].kroki albo zadanie z panelu ZESPÓŁ */
+function opEtap(h=nextHint()){const o=s.or;if(h.team)return{p:h.team};if(SEQ[MODE()])return{i:larS().st};
+ let i=!o.mark?0:!o.cutDone?1:!o.ret?(o.bleed.some(b=>b.on)?2:3):-1;
+ if(i<0&&MODE()){const hd=o.hd||[];i=o.holes.length<PR().holes?4:o.holes.some((x,j)=>!hd[j])?5:!o.clean?6:!o.drain?7:8}
+ else if(i<0){const b=SUB()?1:0;i=o.free||o.locked||o.holes.length>=4?(!o.free?5:!o.boneOff?6:b&&!o.dura?7:o.clots.length?7+b:o.mma?8+b:o.tacks.length<4&&!o.boneBack?9+b:o.plates.length<3?10+b:11+b):4}
+ return(TSTEPS[opKlucz()]||TSTEPS[''])[i]===h.tool?{i}:{}}
+/* karta kroku na poziomie Nauka: co to za krok, po co i na co uważać */
+function opKrok(h){const e=opEtap(h),K1=OPD[opKlucz()].kroki;if(e.p){const x=PRZYGOTOWANIE[e.p.slice(0,3)==='pos'?'pos':e.p];return x?['Przygotowanie: '+x[0],x[1],'']:null}if(e.i==null||!K1[e.i])return null;const k=K1[e.i];return[`Krok ${e.i+1} z ${K1.length}. ${k[0]}`,k[1],k[2]]}
+
+/* ======================= POKAZ OPERACJI: prawdziwe rysunki z sali na osobnym, próbnym stanie gry ======================= */
+/* opPk: trwa rysowanie pokazu (bez przesłon i głosów), opEf: pokazujemy efekt kroku (bez celowników) */
+/* opWr: dokąd wrócić po zamknięciu wykładu otwartego tuż przed operacją u Kruka */
+let opWr=null,opPk=null,opEf=0,opW=null,opT=0;
+function opZ(S,f){const z=[s,last,tool,down,T,opPk,opEf];try{s=S;opPk=S.pk;last=null;tool=null;down=false;T=PR().T;return f()}finally{[s,last,tool,down,T,opPk,opEf]=z}}
+/* krawędź wzorcowych otworów, szwów i płytek; te same punkty pokazuje celownik na poziomie Nauka */
+const opOtw=()=>{const e=win();return MODE()==='burr'?[-1,1].map(d=>({x:e.x,y:e.y+d*(e.ry-34)})):[[0,-1],[1,0],[0,1],[-1,0]].map(([a,b])=>({x:e.x+a*(e.rx-14),y:e.y+b*(e.ry-14)}))};
+const opSr=()=>{const P=poly();return{x:P.reduce((a,q)=>a+q.x,0)/P.length,y:P.reduce((a,q)=>a+q.y,0)/P.length}},
+ opBrz=()=>{const P=poly();return P.map((q,i)=>({x:(q.x+P[(i+1)%P.length].x)/2,y:(q.y+P[(i+1)%P.length].y)/2}))},
+ opSzw=()=>{if(!SUB())return opBrz();const [a,b]=duraLine();return[0,1,2,3].map(i=>({x:a.x+(b.x-a.x)*i/3,y:a.y+(b.y-a.y)*i/3}))};
+const OPK={crani:'mark cut raney haki perf krani elew ssak bip nici plyt close',cranis:'mark cut raney haki perf krani elew dura ssak bip nici plyt close',burr:'mark cut raney haki perf odura wash dren close'};
+/* wynik ukończonego kroku klasycznej operacji */
+const OPO={mark(o){o.mark={x:T.x,y:T.y};o.path=buildPath(o.mark);o.cut=o.path.map(()=>0);o.close=o.path.map(()=>0)},
+ cut(o){o.cut=o.path.map(()=>1);o.cutDone=1;o.bleed=o.path.filter((q,i)=>i%5===2).map(q=>({x:q.x,y:q.y,on:1,clip:0}))},
+ raney(o){o.bleed.forEach(b=>{b.on=0;b.clip=1})},haki(o){o.ret=1},perf(o){o.holes=opOtw().map(q=>({...q,b:rightSide()&&inEll(q,T)?1:0}))},
+ krani(o){const O=orderedHoles(),n=O.length;o.edges=O.map((a,i)=>[a,O[(i+1)%n]].sort((x,y)=>x-y).join('-'));o.locked=o.free=1},
+ elew(o){o.boneOff=1;const C1=[],P=poly();for(let x=T.x-T.rx,i=0;x<=T.x+T.rx;x+=22)for(let y=T.y-T.ry;y<=T.y+T.ry;y+=22,i++){const q={x:x+(i*37%9)-4,y:y+(i*53%9)-4,r:17+i*29%7};if(inEll(q,T,6)&&inPoly(q,P))C1.push(q)}o[SUB()?'pend':'clots']=C1},
+ dura(o){o.dura=1;o.clots=o.pend||[]},ssak(o){o.clots=[];o.evac=1;const q=opSr();o.mma={x:q.x+24,y:q.y-14}},bip(o){o.mma=null},nici(o){o.tacks=opSzw()},plyt(o){o.boneBack=1;o.plates=opBrz().slice(0,3)},
+ close(o){o.closed=1},odura(o){o.hd=o.holes.map(()=>1)},wash(o){o.wash=4;o.clean=1},dren(o){o.drain=o.holes[0]}};
+/* biopsja (LAS) nie ma opisu ruchu w tabeli kroków, więc jest tutaj */
+const LASR=()=>[{r:'nav',at:LAT},{r:'slad',P:LAP},{r:'raney'},{r:'klik',at:LAT},{r:'klik',at:LAK[0]},{r:'slad',P:LAK},{r:'klik',at:LAB},{r:'slad',P:LAD},{r:'punkty',P:LAV},{r:'klik',at:LAC},{r:'plyn',e:LAO},{r:'larwa'},{r:'klik',at:LAS_},{r:'slad',P:LAR_},{r:'razy',n:3,at:LAO},{r:'punkty',P:LAN},{r:'punkty',P:LAF,pre:LAB},{r:'slad',P:LAP}];
+const opG=q=>({x:q.x/.64,y:q.y*520/332});
+/* stan gry na początku kroku i */
+function opStan(kl,i){const cid=OPS[kl][0],c=CASES[cid],S={cid,diff:'nauka',scene:'or',t:0,v:{...c.v},gcsF:c.gcs,minGcs:c.gcs,harm:0,mistakes:0,undos:0,f:{},flags:{},log:[],lessons:[],lecUsed:{},mentor:'',or:newOR(),pk:{n:0,t:-9}};
+ opZ(S,()=>{const o=s.or;Object.assign(o,{anes:1,abx:1,to:1,prep:1,scrub:1,gloves:1,checked:1,pos:sideCode()});
+  if(OPK[kl]){OPK[kl].split(' ').slice(0,i).forEach(k=>OPO[k](o));return}
+  const L=larS(),n=SEQ[kl].length;L.iris=-1e9;
+  if(kl==='lar'){if(i>0)o.mark=opG(LAT);if(i>1){o.cutDone=1;o.bleed=[8,21,35].map(j=>({...opG(LAP[j]),on:i===2?1:0,clip:i>2?1:0}))}o.ret=i>3?1:0;o.boneOff=i>6?1:0;o.dura=i>7?1:0;o.boneBack=i>16?1:0;L.flap=-1e9;L.foam=i>10?0:1}
+  else for(let j=0;j<Math.min(i,n);j++){const q=SEQ[kl][j][3];L.st=j;if(q.done)q.done();if(q.pre)o.boneBack=1;if(q.r==='plyn')L.foam=0}
+  if(i>=n){L.st=n-1;o.closed=1;L.done=1}else L.st=i;L.cov=[];L.pts=[];L.n=0;L.len=0;L.grab=0});return S}
+/* ruch narzędzia w kroku i dla u z przedziału 0–1; zwraca, czy narzędzie właśnie działa */
+function opRuch(kl,i,u){const o=s.or,a=Math.max(0,Math.min(1,(u-.22)/.72)),doj=q=>{const w=Math.min(1,u/.2),e=(1-w)**2;return{x:q.x+e*110,y:q.y+e*90}},g=a>0&&a<1;
+ if(OPK[kl]){const k=OPK[kl].split(' ')[i];tool=TSTEPS[kl==='crani'?'':kl][i];const kol=(P,f)=>{const n=P.length,m=Math.min(n,Math.floor(a*(n+.4)));f(m);last=doj(P[Math.min(m,n-1)]);return g},kl1=q=>{last=doj(q);return g};
+  if(k==='mark')return kl1(T);if(k==='haki')return kl1(o.mark);if(k==='elew'||k==='dura')return kl1(opSr());if(k==='bip')return kl1(o.mma);if(k==='dren')return kl1(o.holes[0]);
+  if(k==='cut'||k==='close'){const n=o.path.length,m=Math.floor(a*n);o[k]=o.path.map((q,j)=>j<m?1:0);last=doj(o.path[Math.min(m,n-1)]);down=true;return g}
+  if(k==='raney')return kol(o.bleed,m=>o.bleed.forEach((b,j)=>{b.on=j<m?0:1;b.clip=j<m?1:0}));
+  if(k==='perf'){const H=opOtw();return kol(H,m=>{o.holes=H.slice(0,m).map(q=>({...q,b:rightSide()&&inEll(q,T)?1:0}))})}
+  if(k==='krani'){const O=orderedHoles(),n=O.length,m=Math.min(n,Math.floor(a*n)),h=j=>o.holes[O[j%n]],w=m<n?a*n-m:0;o.edges=O.slice(0,m).map((x,j)=>[x,O[(j+1)%n]].sort((p,q)=>p-q).join('-'));o.sel=m<n?O[m]:-1;last=a?larSpl([h(m+n-1),h(m),h(m+1),h(m+2)])[20+Math.min(19,Math.floor(w*20))]:doj(h(0));return g}
+  if(k==='ssak'){S0Clots(o);const n=o.c0.length,m=Math.min(n,Math.floor(a*(n+1)));o.clots=o.c0.slice(m);last=doj(o.c0[Math.min(m,n-1)]);return g}
+  if(k==='nici'){const P=opSzw();return kol(P,m=>{o.tacks=P.slice(0,m)})}
+  if(k==='plyt'){const P=[opSr(),...opBrz().slice(0,3)];return kol(P,m=>{o.boneBack=m>0?1:0;o.plates=P.slice(1,Math.max(1,m))})}
+  if(k==='odura')return kol(o.holes,m=>{o.hd=o.holes.map((h,j)=>j<m?1:0)});
+  if(k==='wash'){o.wash=Math.min(3,Math.floor(a*4));last=doj(o.mark);return g}return false}
+ const L=larS(),[t1,v]=SEQ[kl][i],S=kl==='lar'?LASR()[i]:SEQ[kl][i][3],na=q=>{last=opG(doj(q))};tool=t1||null;L.grab=0;L.ten=0;
+ if(S.r==='klik')na(S.at);
+ else if(S.r==='nav'){const w=Math.min(1,u/.6),k=1-w;last=opG({x:LAT.x+k*110*Math.cos(w*5),y:LAT.y+k*70*Math.sin(w*5)+k*40});return u>.65}
+ else if(S.r==='slad'){const n=S.P.length,m=Math.floor(a*n);L.cov=S.P.map((q,j)=>j<m?1:0);if(!m)L.cov=[];na(S.P[Math.min(m,n-1)])}
+ else if(S.r==='raney'){const m=Math.min(3,Math.floor(a*3.4));o.bleed.forEach((b,j)=>{b.on=j<m?0:1;b.clip=j<m?1:0});last=doj(o.bleed[Math.min(m,2)])}
+ else if(S.r==='punkty'){const P=S.pre?[S.pre,...S.P]:S.P,n=P.length,m=Math.min(n,Math.floor(a*(n+.4))),k=S.pre?m-1:m;if(S.pre)o.boneBack=m>0?1:0;L.pts=S.P.map((q,j)=>j<k?1:0);L.n=Math.max(0,k);na(P[Math.min(m,n-1)])}
+ else if(S.r==='razy'){L.n=Math.min(S.n-1,Math.floor(a*S.n));na(S.at||{x:256,y:190})}
+ else if(S.r==='plyn'){L.foam=1-a;const w=a*22;na({x:S.e.x+S.e.rx*.7*Math.sin(w),y:S.e.y+S.e.ry*.6*Math.cos(w*1.3)})}
+ else if(S.r==='unies'){L.grab=g?1:0;L.len=30*a;L.ten=g?.35:0;na({x:S.U.x+S.U.dx*L.len,y:S.U.y+S.U.dy*L.len})}
+ else if(S.r==='larwa'){L.grab=1;L.len=80*a;L.ten=.3;L.hx=LAO.x+20+L.len*2;L.hy=LAO.y+10*Math.sin(a*5);last=opG({x:L.hx,y:L.hy})}
+ else if(S.r==='wyjmij'){const n=S.P.length,m=Math.min(n-1,Math.floor(a*n)),w=Math.max(0,Math.min(1,(a*n-m)*1.25-.2)),[x,y]=S.P[m];L.pts=S.P.map((q,j)=>j<m?1:0);L.n=m;let dx=1,dy=0,d=130;if(!S.out){const h=Math.hypot(x-SIO.x,y-SIO.y)||1;dx=(x-SIO.x)/h;dy=(y-SIO.y)/h;d=120}
+  const q={x:x+dx*d*w,y:y+dy*d*w};if(w>0){L.grab=1;L.gi=m;L.hx=q.x;L.hy=q.y}last=opG(a?q:doj(q))}
+ return g}
+function S0Clots(o){if(!o.c0)o.c0=[...o.clots].sort((a,b)=>Math.round(a.y/24)-Math.round(b.y/24)||(Math.round(a.y/24)%2?b.x-a.x:a.x-b.x))}
+/* jedna klatka pokazu na płótnie 1024×664 (piksel obrazu = 2×2) */
+const OPB=document.createElement('canvas');OPB.width=512;OPB.height=332;
+function opKlatka(cv,kl,i,u,st){if(!cv)return;const ef=u>.74,S=st[ef?1:0];let dz=null;
+ opZ(S,()=>{if(ef)opEf=1;else{const g=opRuch(kl,i,u/.74);if(last)dz={g,q:!SEQ[MODE()]&&klHD()?KLP(last):{x:last.x*.64,y:last.y*332/520}}}drawField(OPB)});
+ const b=OPB.getContext('2d');b.setTransform(1,0,0,1,0,0);
+ if(dz&&dz.g){const w=(performance.now()/500)%1;b.globalAlpha=1-w;b.lineWidth=2;b.strokeStyle='#ffffff';b.beginPath();b.arc(Math.round(dz.q.x),Math.round(dz.q.y),4+w*16,0,7);b.stroke();b.globalAlpha=1}
+ if(ef){b.fillStyle='#000';b.fillRect(216,4,80,20);larTxt(b,'EFEKT',238,19,'#5cff6a')}
+ if(cv.width!==1024){cv.width=1024;cv.height=664}const c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.drawImage(OPB,0,0,1024,664)}
+function opGraj(ts){const w=opW,cv=$('opC');if(!w||!cv)return;const dl=w.dl;ts=Math.max(ts,w.t0);opKlatka(cv,w.kl,w.i,((ts-w.t0)/dl)%1,w.st);
+ const m=$('opM'),P=LECT[OPS[w.kl][1]];if(m&&ok(P.im)){const k=P.ruch[Math.floor((ts-w.t0)/166)%P.ruch.length],c=m.getContext('2d');c.clearRect(0,0,128,160);c.drawImage(IMG[P.im],k%8*128,Math.floor(k/8)*160,128,160,0,0,128,160)}}
+/* wykład o operacji: cel, przygotowanie, każdy krok z pokazem, zakończenie. ii: numer slajdu */
+function opWyklad(L,ii,inG){const kl=L.op;if(!opWolno(kl)){lecList();return}const O=OPD[kl],n=O.kroki.length,N=n+3,i=Math.max(0,Math.min(N-1,ii)),kr=i-2,krok=kr>=0&&kr<n,P=LECT[L.who],D1=OPS[kl][0],SQ=SEQ[kl],na=screen==='menu',nar=krok?(SQ?SQ[kr][0]:TSTEPS[kl==='crani'?'':kl][kr]):null;hallLec=L.id;
+ const k=krok?O.kroki[kr]:null,jak=krok?(SQ?SQ[kr][2]:k[3]):'',nr=inG&&s.scene==='or'&&opKlucz()===kl&&D().auto?opEtap().i:null,
+  nav=`<div class="opi" role="toolbar" aria-label="Kroki operacji"><button class="btn ${i===0?'pri':''}" data-opi="0">Cel</button><button class="btn ${i===1?'pri':''}" data-opi="1">Start</button>${O.kroki.map((x,j)=>{const t1=SQ?SQ[j][0]:TSTEPS[kl==='crani'?'':kl][j];return `<button class="btn ${j===kr?'pri':nr===j?'glow':''}" data-opi="${j+2}" title="${x[0]}" aria-label="${j+1}. ${x[0]}">${t1?iconImg(t1):''}${j+1}</button>`}).join('')}<button class="btn ${i===N-1?'pri':''}" data-opi="${N-1}">Koniec</button></div>`,
+  tx=krok?`<div class="opm"><canvas id="opM" width="128" height="160"></canvas><div><p class="mut" style="margin:0">Krok ${kr+1} z ${n}${nr===kr?' · <b class="ok">tu teraz jesteś</b>':''}</p><h3>${k[0]}</h3></div></div>
+   <p class="pc"><b>Po co:</b> ${k[1]}</p><p><b>Jak:</b> ${jak}${nar&&TOOLHOW[nar]?` <span class="mut">(ruch: ${TOOLHOW[nar][0]})</span>`:''}</p>${k[2]?`<p class="pc uw"><b>Uważaj:</b> ${k[2]}</p>`:''}`
+  :i===0?`<h3>Po co ta operacja</h3><p>${O.cel}</p><p class="mut">Na tablicy kolejność narzędzi. Dalej każdy krok zobaczysz na prawdziwym obrazie z sali.</p>`
+  :i===1?`<h3>Zanim padnie pierwsze cięcie</h3><p>To robisz w panelu ZESPÓŁ, przed wzięciem narzędzia do ręki.</p><ul>${Object.entries(PRZYGOTOWANIE).map(([a,x])=>`<li><b>${x[0]}.</b> ${x[1]}</li>`).join('')}</ul>`
+  :`<h3>Po operacji</h3><p>${O.koniec}</p>${O.zrodla?`<details class="mut"><summary>Źródła (${O.zrodla.length})</summary><ul>${O.zrodla.map(z=>`<li><a href="${z.url}" target="_blank" rel="noopener">${z.tytul}</a>, ${z.wydawca}</li>`).join('')}</ul></details>`:''}`;
+ $('mbox').className='mbox panel lec';$('mbox').innerHTML=`<div class="ttl"><span>OPERACJA OD A DO Z · ${P.n}</span><span>${i+1}/${N}</span></div><div class="pb"><p class="mut" style="margin:0">${O.t}</p>${nav}<div class="opw"><canvas id="${krok?'opC':'hall'}" aria-label="${krok?'Pokaz kroku operacji':'Sala wykładowa'}"></canvas><div>${tx}</div></div>
+ <div class="row" style="flex-wrap:wrap"><button class="btn" id="lPrev" ${i===0?'disabled':''}>◄ Wstecz</button>${i<N-1?'<button class="btn pri" id="lNext">Dalej ►</button>':''}${na?`<button class="btn ${i===N-1?'pri':''}" id="opT">Przećwicz tę operację</button>`:''}<button class="btn" id="lAll">Wszystkie wykłady</button><button class="btn ${i===N-1&&!na||nr!=null?'pri':''}" id="lX">${screen==='kruk'?(opWr?'Wracam do decyzji':'Wracam do tablicy'):s&&screen==='game'?(s.scene==='or'?'Wracam do operacji':'Wracam do pacjenta'):'Zamknij'}</button></div></div>`;openM();
+ hallFig=null;opW=null;if(krok){opW={kl,i:kr,st:[opStan(kl,kr),opStan(kl,kr+1)],t0:performance.now(),dl:5600};opGraj(performance.now())}else drawHall($('hall'),i===1?'check':'op_'+kl+(i===0?'#0':'#99'));
+ $('mbox').querySelectorAll('[data-opi]').forEach(b=>b.onclick=()=>opWyklad(L,+b.dataset.opi,inG));$('lPrev').onclick=()=>opWyklad(L,i-1,inG);if($('lNext'))$('lNext').onclick=()=>opWyklad(L,i+1,inG);$('lAll').onclick=lecList;if($('opT'))$('opT').onclick=()=>opCwicz(D1);
+ $('lX').onclick=()=>{closeM();opW=null;if(opWr&&screen==='kruk'){const f=opWr;opWr=null;f();return}if(s&&screen==='game')render()}}
+/* wykład o bieżącej operacji: zawsze dostępny i bez kary (życzenie Jana); na poziomie Nauka otwiera się na bieżącym kroku, wyżej od początku */
+function opTeraz(){const e=D().auto?opEtap():{};opWyklad(LEC.find(x=>x.id===opKey()),e.p?1:e.i!=null?e.i+2:0,true)}
+/* sama operacja na poziomie Nauka, bez badania i bez zapisu wyniku */
+function opCwicz(cid){const d=diff;diff='nauka';closeM();newGame(cid);diff=d;s.cw=1;s.flags.coag=0;if(s.scene!=='or')goOR();s.mentor='Ćwiczenie samej operacji, bez punktów do rekordu. Zaczynamy od panelu ZESPÓŁ.';render()}
+/* lista operacji: wykład i ćwiczenie */
+function opLista(){return Object.keys(OPS).map(k=>opWolno(k)?`<div class="opl"><span><b>${OPD[k].t}</b><span class="mut">${LECT[OPS[k][1]].n} · kroków: ${OPD[k].kroki.length}</span></span><button class="btn" data-lec="op_${k}">Wykład</button>${screen==='menu'?`<button class="btn" data-opc="${OPS[k][0]}">Ćwicz</button>`:'<span></span>'}</div>`:`<div class="opl"><span><b>${OPD[k].t}</b><span class="mut">otworzy się po ukończeniu przypadku „${(window.PRZYPADKI_D.oph||{}).tytul}”</span></span></div>`).join('')}
+/* celowniki na poziomie Nauka w klasycznych operacjach (punkty w układzie gry) */
+function opCel(){const o=s.or;if(o.closed||!D().auto||opEf)return[];const wol=(P,Q,d)=>P.find(p=>!Q.some(q=>dist(p,q)<d));
+ if(!o.mark)return[[T,14]];if(!o.cutDone){const q=o.path[o.cut.findIndex(x=>!x)];return down&&!opPk?[]:[[q,10]]}if(!o.ret)return o.bleed.some(b=>b.on)?[]:[[o.mark,16]];
+ if(MODE())return o.holes.length<PR().holes?[[wol(opOtw(),o.holes,70),20]]:o.hd&&o.hd.every(x=>x)&&!o.clean?[[o.mark,20]]:[];
+ if(!o.free){const q=!o.locked&&o.holes.length<4&&wol(opOtw(),o.holes,60);return q?[[q,18]]:[]}if(!o.boneOff||SUB()&&!o.dura)return[[opSr(),22]];
+ if(o.evac&&!o.mma&&!o.boneBack)return o.tacks.length<4?[[wol(opSzw(),o.tacks,SUB()?22:40),12]]:[[opSr(),22]];
+ if(o.boneBack&&o.plates.length<3)return[[wol(opBrz(),o.plates,50),14]];if(o.plates.length>=3){const q=o.path[o.close.findIndex(x=>!x)];return down&&!opPk?[]:[[q,10]]}return[]}
+
 /* plan operacji na tablicy: ikona i pełna nazwa narzędzia, podświetlone bieżące kroki */
 function opSiatka(k){const m=k.split('#')[0].slice(3),st=TSTEPS[m==='crani'?'':m]||[],n=st.length,K=n>12?5:n>8?4:Math.max(3,Math.ceil(n/2));return{st,K,W:50,H:42,w:K*50-4,h:Math.ceil(n/K)*42+12}}
 function drawOpFig(c,k,fg){const {st,K,W,H,h}=opSiatka(k),i=+(k.split('#')[1]||0),lo=i>=1&&i<=Math.ceil(st.length/3)?(i-1)*3:-1;
@@ -2751,7 +2866,7 @@ function outcome(){const c=C(),sev=s.harm+Math.max(0,Math.min(13,c.gcs)-s.minGcs
  return{t:'Stan wegetatywny',g:'GOS 2',c:'var(--rd)',d:'Ciężkie, trwałe uszkodzenie mózgu.'}}
 const PAR=()=>C().par||170;
 function finish(){setTimeout(()=>SND.play(s.dead?'lose':'win'),s.dead?2700:300);const o=outcome(),pen=s.lectures*D().lp,sc=s.dead?0:Math.round(Math.max(0,100-s.mistakes*4-s.harm*5-pen-Math.max(0,s.t-PAR())*.2));
- s.res={...o,sc,st:s.dead?0:sc>=85?3:sc>=60?2:1};kOpDone();s.scene='end';if(!s.dead){if(typeof save.best!=='object'||!save.best)save.best={edh:save.best};save.best[s.cid]=Math.max(save.best[s.cid]||0,sc);persist()}log(s.dead?'Zgon pacjenta':'Koniec przypadku',s.dead?'bad':'ok');tool=null;$('main').innerHTML='';render();scrollTo(0,0)}
+ s.res={...o,sc,st:s.dead?0:sc>=85?3:sc>=60?2:1};kOpDone();s.scene='end';if(!s.dead&&!s.cw){if(typeof save.best!=='object'||!save.best)save.best={edh:save.best};save.best[s.cid]=Math.max(save.best[s.cid]||0,sc);persist()}log(s.dead?'Zgon pacjenta':'Koniec przypadku',s.dead?'bad':'ok');tool=null;$('main').innerHTML='';render();scrollTo(0,0)}
 function renderEnd(){const r=s.res,canU=s.dead&&s.snap&&s.undos>0;
  $('main').innerHTML=`<div class="panel"><div class="ttl"><span>WYNIK LECZENIA</span><span>poziom ${D().n}</span></div><div class="pb"><p class="mut">${C().n} · ${C().pat.name}, ${C().pat.age} ${lat(C().pat.age)}</p><h2 class="outc" style="color:${r.c}">${r.t}</h2><p>${r.d} <span class="mut">(${r.g} w Glasgowskiej Skali Wyników)</span></p>
  ${s.dead?'':`<div class="stars m${s.mistakes?s.mistakes<3?2:1:3}" aria-label="${r.st} z 3 gwiazdek">${'★'.repeat(r.st)}${'☆'.repeat(3-r.st)}</div><p class="mut">Kolor gwiazdek: ${s.mistakes?s.mistakes<3?'srebrne (najwyżej 2 błędy)':'brązowe (3 błędy i więcej)':'złote (bez błędu)'}.</p>`}
@@ -2773,7 +2888,7 @@ function nextHint(){if(!s)return{};
   if(!o.gloves)return{t:'ZESPÓŁ → Ty: „Fartuch i rękawice”.',team:'gloves'};
   if(!o.to)return{t:'ZESPÓŁ → Pielęgniarka: „Time-out”.',team:'to'};
   if(SEQ[MODE()]){const q=LSQ()[larS().st];return{t:q[2],tool:q[0]}}
-  if(!o.mark)return{t:MODE()==='burr'?'Weź MARKER i kliknij nad krwiakiem, w okolicy ciemieniowej: krótkie cięcie.':'Weź MARKER i kliknij nad uchem, trochę w górę i do przodu: tam leży krwiak.',tool:'marker'};
+  if(!o.mark)return{t:D().auto?OPD[opKlucz()].kroki[0][3]:MODE()==='burr'?'Weź MARKER i kliknij nad krwiakiem, w okolicy ciemieniowej: krótkie cięcie.':'Weź MARKER i kliknij nad uchem, trochę w górę i do przodu: tam leży krwiak.',tool:'marker'};
   if(!o.cutDone){const n=o.cut.filter(x=>!x).length;return{t:o.cut.some(x=>x)?`Skalpel: przeciągnij jeszcze po żółtych kwadratach (${n} brakujących punktów).`:'Weź SKALPEL, przytrzymaj przycisk i prowadź wzdłuż fioletowej przerywanej linii od jednego końca do drugiego.',tool:'skalpel'}}
   if(s.v.sbp<85&&o.fluidT<=0)return{t:'Ciśnienie spada! LEKI I PŁYNY: '+(s.flags.noblood?'0,9% NaCl (krwi jeszcze nie ma)':'krew')+'.',med:s.flags.noblood?'nacl':'krew'};
   if(o.bleed.some(b=>b.on)&&!o.ret)return{t:`Weź KLIPSY i klikaj w czerwone, migające punkty na brzegach cięcia (${o.bleed.filter(b=>b.on).length} zostało).`,tool:'raney'};
@@ -2799,25 +2914,26 @@ function nextHint(){if(!s)return{};
  if(s.scene==='icu'){const q=C().icu.q.find(x=>!s.icu[x.k]);return q?{t:'Wybierz: '+q.o.find(a=>a[2])[1]+'.'}:{}}return{}}
 
 /* ======================= SALA WYKŁADOWA ======================= */
-function lecture(id,i=0,inGame=!!s&&screen==='game'&&s.scene!=='end'){const L=LEC.find(x=>x.id===id);if(!L){lecList();return}
- const last=i===L.sl.length-1,h=inGame&&(id===lecFor()||(s.scene==='or'&&id===opKey()))?nextHint().t:null;
+function lecture(id,i=0,inGame=!!s&&screen==='game'&&s.scene!=='end'){const L=LEC.find(x=>x.id===id);opW=null;if(!L){lecList();return}if(L.op){opWyklad(L,i,inGame);return}
+ const last=i===L.sl.length-1,h=inGame&&id===lecFor()?nextHint().t:null;
  if(last&&h&&!s.lecUsed[id+s.t.toFixed(0)]){s.lecUsed[id+s.t.toFixed(0)]=1;s.lectures++;if(D().lp)log('Podpowiedź z wykładu (−'+D().lp+' pkt)')}
  hallLec=id;const P=LECT[L.who||'prof'];$('mbox').className='mbox panel lec';$('mbox').innerHTML=`<div class="ttl"><span>WYKŁAD · ${P.n}, ${P.r}</span><span>${i+1}/${L.sl.length}</span></div><div class="pb"><canvas id="hall"></canvas>
  <div class="slide"><p class="mut" style="margin:0">${L.t}</p><h3>${L.sl[i][0]}</h3><p>„${L.sl[i][1]}”</p>
  ${last&&h?`<div class="hintbox"><b>JASNA PODPOWIEDŹ: CO ZROBIĆ TERAZ</b><p style="margin:4px 0 0">${h}</p>${D().lp?`<p class="mut" style="margin:4px 0 0;font-size:18px">Na tym poziomie każda podpowiedź z wykładu kosztuje ${D().lp} pkt.</p>`:''}</div>`:''}
  ${last?`<p class="mut" style="margin-top:8px">W encyklopedii: ${L.enc.map(e=>`<button class="btn" style="min-height:34px;padding:2px 8px;margin:2px" data-encn="${e}">${e}</button>`).join('')}</p>${L.zrodla?`<details class="mut"><summary>Źródła (${L.zrodla.length})</summary><ul>${L.zrodla.map(z=>`<li><a href="${z.url}" target="_blank" rel="noopener">${z.tytul}</a>, ${z.wydawca}</li>`).join('')}</ul></details>`:''}`:''}</div>
  <div class="row"><button class="btn" id="lPrev" ${i===0?'disabled':''}>◄ Wstecz</button>${last?'':`<button class="btn pri" id="lNext">Dalej ►</button>`}<button class="btn" id="lAll">Wszystkie wykłady</button><button class="btn ${last?'pri':''}" id="lX">${screen==='kruk'?'Wracam do tablicy':s&&screen==='game'?'Wracam do pacjenta':'Zamknij'}</button></div></div>`;openM();
- drawHall($('hall'),L.op?L.fig+'#'+i:L.fig);$('lPrev').onclick=()=>lecture(id,i-1,inGame);if($('lNext'))$('lNext').onclick=()=>lecture(id,i+1,inGame);$('lAll').onclick=lecList;$('lX').onclick=()=>{closeM();if(s&&screen==='game')render()}}
+ drawHall($('hall'),L.fig);$('lPrev').onclick=()=>lecture(id,i-1,inGame);if($('lNext'))$('lNext').onclick=()=>lecture(id,i+1,inGame);$('lAll').onclick=lecList;$('lX').onclick=()=>{closeM();if(s&&screen==='game')render()}}
 function lecList(){const cur=s&&screen==='game'?lecFor():null;$('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>SALA WYKŁADOWA</span><span>trzech wykładowców</span></div><div class="pb"><p>Wybierz wykład. ★ to wykłady o całych grupach chorób: jak je odróżnić i gdzie są pułapki. ${cur?'Wykład do bieżącego etapu jest podświetlony i kończy się jasną podpowiedzią.':''}</p>
- ${Object.entries(LECT).map(([k,P])=>`<h4 style="color:var(--ye);margin:10px 0 4px">${P.n} · ${P.r}</h4><div class="lecl">${LEC.filter(l=>(l.who||'prof')===k).sort((a,b)=>!a.grupa-!b.grupa).map(l=>`<button class="btn ${l.id===cur?'pri':''} ${s&&screen==='game'&&l.enc.some(e=>C().enc.includes(e))?'done':''}" data-lec="${l.id}">${l.grupa?'★ ':''}${l.t}</button>`).join('')}</div>`).join('')}<div class="row"><button class="btn" id="lX">Zamknij</button></div></div>`;openM();$('lX').onclick=()=>{closeM();if(s&&screen==='game')render()}}
+ <h4 style="color:var(--ye);margin:10px 0 4px">OPERACJE OD A DO Z: każdy krok pokazany na obrazie z sali</h4>${opLista()}
+ ${Object.entries(LECT).map(([k,P])=>`<h4 style="color:var(--ye);margin:10px 0 4px">${P.n} · ${P.r}</h4><div class="lecl">${LEC.filter(l=>!l.op&&(l.who||'prof')===k).sort((a,b)=>!a.grupa-!b.grupa).map(l=>`<button class="btn ${l.id===cur?'pri':''} ${s&&screen==='game'&&l.enc.some(e=>C().enc.includes(e))?'done':''}" data-lec="${l.id}">${l.grupa?'★ ':''}${l.t}</button>`).join('')}</div>`).join('')}<div class="row"><button class="btn" id="lX">Zamknij</button></div></div>`;openM();$('lX').onclick=()=>{closeM();if(s&&screen==='game')render()}}
 
 /* ======================= WIDOKI WSPÓLNE ======================= */
 let mentorSaid='',staffSaid='',talkT=0,hallT=0,teamT=0;
 function drawMentor(cv,f=0){if(!cv)return;if(!ok('char_mentor')){sprite(cv,'zar');return}if(cv.width!==128){cv.width=128;cv.height=128}const c=cv.getContext('2d');c.clearRect(0,0,128,128);frame(c,'char_mentor',128,128,f,0,0)}
-function mentorCard(){const inf=x=>x>=99?'∞':x,auto=D().auto;const ht=nextHint().t;const t=auto&&ht?ht:s.mentor;
+function mentorCard(){const inf=x=>x>=99?'∞':x,auto=D().auto;const ht=nextHint().t;const t=auto&&ht?ht:s.mentor,kr=auto&&s.scene==='or'&&!s.or.closed?opKrok():null;
  setTimeout(()=>{drawMentor($('mspr'));if(t!==mentorSaid){mentorSaid=t;talkT=performance.now()+1800}if(s.mentor!==staffSaid){staffSaid=s.mentor;const m=/^(Anestezjolog|Pielęgniarka): „([^”]+)”/.exec(s.mentor||'');if(m)VOICE.say(m[2],m[1]==='Anestezjolog'?'anest':'nurse')}},0);
- const html=`<div class="panel"><div class="pb"><div class="mentor"><canvas id="mspr"></canvas><div><b>dr Halina Zaręba</b> <span class="mut">· ${D().n} · błędy ${s.mistakes} · powikłania ${Math.round(s.harm)} · wykłady ${s.lectures}</span><p>${t}</p>${auto&&s.mentor&&s.mentor!==t?`<p class="mut" style="margin-top:4px">${s.mentor}</p>`:''}</div></div>
- <div class="side-btns">${s.scene!=='end'?`<button class="btn lecbtn" id="bRecall">Przypomnij wykład${D().lp?` (−${D().lp} pkt)`:''}</button>`:''}${s.scene==='or'?`<button class="btn lecbtn" id="bTools">Instrukcja narzędzi${D().lp?` (−${D().lp} pkt)`:''}</button>`:''}<button class="btn" id="bUndo" ${undoOk()?`title="Cofnij: ${s.snapL||'ostatni błąd'}"`:'disabled'}>↶ Cofnij (${inf(s.undos)})</button><button class="btn" id="bEnc2">Encyklopedia</button></div></div></div>`;
+ const html=`<div class="panel"><div class="pb"><div class="mentor"><canvas id="mspr"></canvas><div><b>dr Halina Zaręba</b> <span class="mut">· ${D().n} · błędy ${s.mistakes} · powikłania ${Math.round(s.harm)} · wykłady ${s.lectures}</span>${kr?`<p class="krok">${kr[0]}</p>`:''}<p>${t}</p>${kr?`<details class="pcd" ${innerWidth>700?'open':''}><summary>Po co i na co uważać</summary><p class="pc"><b>Po co:</b> ${kr[1]}</p>${kr[2]?`<p class="pc uw"><b>Uważaj:</b> ${kr[2]}</p>`:''}</details>`:''}${auto&&s.mentor&&s.mentor!==t?`<p class="mut" style="margin-top:4px">${s.mentor}</p>`:''}</div></div>
+ <div class="side-btns">${s.scene!=='end'?`<button class="btn lecbtn" id="bRecall">${s.scene==='or'?(D().auto?'Pokaż ten krok':'Wykład o operacji'):'Przypomnij wykład'}${D().lp&&s.scene!=='or'?` (−${D().lp} pkt)`:''}</button>`:''}${s.scene==='or'?`<button class="btn lecbtn" id="bTools">Instrukcja narzędzi${D().lp?` (−${D().lp} pkt)`:''}</button>`:''}<button class="btn" id="bUndo" ${undoOk()?`title="Cofnij: ${s.snapL||'ostatni błąd'}"`:'disabled'}>↶ Cofnij (${inf(s.undos)})</button><button class="btn" id="bEnc2">Encyklopedia</button></div></div></div>`;
  if($('mbar').innerHTML!==html)$('mbar').innerHTML=html;return ''}
 /* szuflada: etykieta zależna od sceny, świeci, gdy podpowiedź wskazuje coś w środku */
 let sideOpen=localStorage.getItem('neurosalaSide')==='1';
@@ -3286,6 +3402,7 @@ const plV=p=>{const q=(p+.75)%1;return q<.15?q/.15:Math.max(0,1-(q-.15)*1.25)};
 function loop(ts){requestAnimationFrame(loop);const dt=Math.min(.1,(ts-lt)/1000||0);lt=ts;
  if(talkT>ts){const c=$('mspr');if(c&&Math.floor(ts/110)!==Math.floor((ts-dt*1000)/110))drawMentor(c,1+Math.floor(ts/110)%4)}else if(talkT){talkT=0;drawMentor($('mspr'),0)}
  if(hallFig&&$('hall')&&!$('modal').hidden&&ts-hallT>166){hallT=ts;hallF++;drawHall($('hall'),hallFig)}
+ if(opW&&!$('modal').hidden&&ts-opT>45){opT=ts;opGraj(ts)}
  const tc=$('teamc');if(tc&&(ts-teamT>250||!tc.dataset.d)){teamT=ts;tc.dataset.d=1;const c=tc.getContext('2d'),k=Math.floor(ts/250);c.imageSmoothingEnabled=false;c.setTransform(1,0,0,1,0,0);if(ok('scene_team'))c.drawImage(IMG.scene_team,0,0);else pr(c,'#10204a',0,0,320,192);c.setTransform(2,0,0,2,0,0);cien(c,52,92,16);cien(c,110,92,16);/* pielęgniarka patrzy na nas, a co kilka sekund zerka na tackę */c.setTransform(1,0,0,1,0,0);frame(c,'char_anesthetist',128,192,7-Math.abs(k%14-7),40,4);frame(c,'char_nurse',128,192,Math.max(0,7-Math.abs(k%30-20)),156,4)}if(screen!=='game'||!s)return;
  if(s.scene==='or'&&!paused&&!s.dead){orTick(dt);acc+=dt;if(acc>.05){acc=0;drawField()}if(Math.floor(ts/400)!==Math.floor((ts-dt*1000)/400))vitals();if(s.scene!=='or')return}
  const cv=$('ecg'),Wc=Math.floor(cv.clientWidth/3),Hc=24;if(!Wc)return;if(cv.width!==Wc){cv.width=Wc;cv.height=Hc;x0=0}
@@ -3307,13 +3424,15 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,[data-reg
  if(d.enc){if(encQ){encI=+d.enc;enc()}else encShow(+d.enc);return}
  if(d.encn){encShow(ENC.findIndex(x=>x[1]===d.encn));return}
  if(d.lec){lecture(d.lec,0);return}
+ if(d.opc){opCwicz(d.opc);return}
+ if(b.id==='bOpe'){lecList();return}
  if(b.id==='bEnc'||b.id==='bEnc2'){enc();return}
  if(b.id==='bLec'){lecList();return}
  if(b.id==='bMenu'){goMenu();return}
  if(b.id==='bKruk'){gAsk('cw',()=>kruNew());return}
  if(d.kcase){gAsk('d:'+d.kcase,()=>kruStart(d.kcase));return}
  if(!s)return;
- if(b.id==='bRecall'){lecture(lecFor()||'gcs',0,true);return}if(b.id==='bTools'){toolLec();return}
+ if(b.id==='bRecall'){if(s.scene==='or'){opTeraz();return}lecture(lecFor()||'gcs',0,true);return}if(b.id==='bTools'){toolLec();return}
  if(d.reg){erAct(d.reg);return}
  if(d.ert){tool=tool===d.ert?null:d.ert;render();return}
  if(d.ord){order(d.ord);return}
@@ -3323,7 +3442,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,[data-reg
  if(d.icu){const [k,v]=d.icu.split(':');icuAns(k,v);return}
  if(b.id==='bUndo'||d.x==='undo'){undo();return}if(d.x==='fin'){finish();return}
  if(d.x==='kret'){VOICE.stop();screen='kruk';BCTX=null;kKoniec();return}
- if(d.x==='retry'){diff=s.diff;$('main').innerHTML='';newGame(s.cid);return}
+ if(d.x==='retry'){if(s.cw){opCwicz(s.cid);return}diff=s.diff;$('main').innerHTML='';newGame(s.cid);return}
  if(d.x==='menu')goMenu()});
 $('modal').addEventListener('click',e=>{if(e.target.id==='modal'&&!modalLock){VOICE.stop();closeM();if((s&&screen==='game')||screen==='kruk')render()}});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('modal').hidden&&!modalLock){VOICE.stop();closeM();if((s&&screen==='game')||screen==='kruk')render()}});

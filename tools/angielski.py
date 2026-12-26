@@ -97,6 +97,7 @@ LATY = [x for x in LATY if x] + [
     ("'kliknij'", "'click'"), ('<span class="dzl">ZA<', '<span class="dzl">FOR<'), ("larTxt(c,'otrzewna'", "larTxt(c,'peritoneum'"), ("larTxt(c,'brzuch'", "larTxt(c,'belly'"), ("larTxt(c,'plecy'", "larTxt(c,'back'"),
     ("['wziernik','Oftalmoskop'", "['wziernik','Fundoscope'") if "['wziernik','Oftalmoskop'" in ZR else None,
     ("oczy:'oczy'", "oczy:'eyes'"),     ("['oczy','oczy']", "['oczy','eyes']"), ("['twarz','twarz']", "['twarz','face']"), ("['szyja','szyja']", "['szyja','neck']"), ("'podbrzusze']", "'lower abdomen']"), ("'plecy']", "'back']"),
+    ("${e.i+1} z ${K1.length}", "${e.i+1} of ${K1.length}"), ("${kr+1} z ${n}", "${kr+1} of ${n}"), ("tytul}”</span>", "tytul}”</span>"),
     ("Rozmowa: ", "Talk: "), ("Wizyta: ", "Visit: "), (" w przypadkach: ", " in cases: "), ("', akt. '", "', updated '"), ("'0 pkt'", "'0 pts'"), ("'0,9% NaCl'", "'0.9% NaCl'"),
 ]
 # krótkie słowa, które są też identyfikatorami, więc nie ma ich w słowniku: tłumaczone w całym index.html poza porównaniami
@@ -185,7 +186,7 @@ def dane():
         if isinstance(o, dict): return {k: w(v, f'{p}.{k}', ds) for k, v in o.items()}
         return o
     (EN / 'data').mkdir(parents=True, exist_ok=True)
-    for f in ('choroby', 'przypadki_d', 'wiedza'):
+    for f in ('choroby', 'przypadki_d', 'wiedza', 'operacje'):
         O = A.js('ang_dane.js', R / f'data/{f}.js'); wy = ['/* tworzy tools/angielski.py, nie zmieniaj ręcznie */']
         for g, v in O.items():
             if g == 'PRZYPADKI_D':
@@ -212,7 +213,7 @@ def dane():
 def main():
     EN.mkdir(exist_ok=True)
     b1 = dane(); h, b2 = zbuduj_index(); h = re.sub(r'\b(?:Mr|Mrs|Ms) (' + '|'.join(sorted(set(IMIONA.values()))) + r')\b', r'\1', imiona(h))
-    b2 += [('nazwisko', w) for w in sorted(set(re.findall(r'\b[A-Z]\w*[' + A.PL + r']\w*', '\n'.join((EN / f'data/{f}.js').read_text(encoding='utf-8').split('window.PLX')[0] for f in ('przypadki_d', 'choroby', 'wiedza')))))]
+    b2 += [('nazwisko', w) for w in sorted(set(re.findall(r'\b[A-Z]\w*[' + A.PL + r']\w*', '\n'.join((EN / f'data/{f}.js').read_text(encoding='utf-8').split('window.PLX')[0] for f in ('przypadki_d', 'choroby', 'wiedza', 'operacje')))))]
     h = re.sub(r'<script src="data/(\w+)\.js(?:\?v=\w*)?">', lambda m: f'<script src="en/data/{m[1]}.js?v={hashlib.md5((EN / f"data/{m[1]}.js").read_bytes()).hexdigest()[:8]}">', h)
     (EN / 'index.html').write_text(h, encoding='utf-8', newline='\n')
     for x in b1 + b2: print('BRAK', *x)
