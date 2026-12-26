@@ -2,13 +2,20 @@
 Obsada: tools/glosy_obsada.json. Klucz ze zmiennej ELEVENLABS_API_KEY albo z pliku .env (poza repo, tworzy go `elevenlabs onboard`). Wymaga ffmpeg i deno.
   python tools/glosy.py            ile kwestii brakuje i ile to znaków, nic nie wysyła
   python tools/glosy.py --generuj  nagrywa brakujące, składa assets/glosy/ i data/glosy.js
+  --en                             to samo dla angielskiej gry (najpierw tools/angielski.py): obsada glosy_obsada_en.json, wynik en/glosy/ i en/data/glosy.js
+  --tylko=kruk,co                  tylko wybrane postacie lub przypadki (gdy kończą się znaki)
 Oryginały zostają w art/raw/glosy/ (poza repo). Zmieniony tekst albo głos nagrywa się od nowa,
 a nagrania, których gra już nie używa, znikają z assets/glosy/."""
 import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RAW, GRA = ROOT / 'art/raw/glosy', ROOT / 'assets/glosy'
+ANG = '--en' in sys.argv
+RAW, GRA = (ROOT / 'art/raw/glosy_en', ROOT / 'en/glosy') if ANG else (ROOT / 'art/raw/glosy', ROOT / 'assets/glosy')
+DANE, STRONA = ROOT / ('en/data' if ANG else 'data'), ROOT / ('en/index.html' if ANG else 'index.html')
+OBSADA = ROOT / ('tools/glosy_obsada_en.json' if ANG else 'tools/glosy_obsada.json')
+AN, PI = ('Anaesthetist', 'Nurse') if ANG else ('Anestezjolog', 'Pielęgniarka')
+CU = '“' if ANG else '„'
 MODEL = 'eleven_v3'
 if not os.environ.get('ELEVENLABS_API_KEY') and (ROOT / '.env').exists():
     for w in (ROOT / '.env').read_text(encoding='utf-8').splitlines():
@@ -18,9 +25,18 @@ if not os.environ.get('ELEVENLABS_API_KEY') and (ROOT / '.env').exists():
 # wskazówki aktorskie dla Kruka zależnie od sceny (znaczniki modelu v3, nie są czytane)
 KRUK = {'start': '[dry, sarcastic]', 'dobry': '[dry, sarcastic]', 'zly': '[quiet, serious]',
         'smierc': '[quiet, grave]', 'przeblysk': '[sarcastic, confident]'}
+if ANG:
+    KRUK = {k: '[strong Polish accent] ' + v for k, v in KRUK.items()}
 
 # zapis tylko do mowy, tekst w grze bez zmian
 MOWA = {'około 31': 'około trzydziestu jeden', 'EtCO₂': 'ce o dwa w wydechu', 'Hiperwentyluję': 'Hiper-wentyluję', 'hiperwentyluję': 'hiper-wentyluję'}
+if ANG:
+    MOWA = {'EtCO₂': 'end-tidal C O two', 'mmHg': 'millimetres of mercury', ' h ': ' hours '}
+NAPIS = r"'((?:[^'\\\n]|\\.)*)'"  # napis w kodzie JS w pojedynczych cudzysłowach
+
+
+def czysty(t):
+    return re.sub(r'\\(.)', r'\1', t)
 
 
 def gid(t):
@@ -32,8 +48,8 @@ def gid(t):
 
 
 def przypadki():
-    js = ("globalThis.window=globalThis;(0,eval)(Deno.readTextFileSync('data/przypadki_d.js'));"
-          "console.log(JSON.stringify(PRZYPADKI_D))")
+    js = ("globalThis.window=globalThis;(0,eval)(Deno.readTextFileSync('%s/przypadki_d.js'));"
+          "console.log(JSON.stringify(PRZYPADKI_D))") % DANE.relative_to(ROOT).as_posix()
     r = subprocess.run(['deno', 'run', '--allow-read', '-'], input=js.encode(), capture_output=True, cwd=ROOT, check=True)
     return json.loads(r.stdout)
 
@@ -42,7 +58,7 @@ def kwestie(obs):
     """[(gdzie, kto, tekst dokładnie jak w grze, scena)]"""
     o = []
     for c, p in przypadki().items():
-        m = re.search(r'Kruk: „([^”]+)”', p.get('kruk') or '')
+        m = re.search(rf'Kruk: {CU}([^”]+)”', p.get('kruk') or '')
         if m:
             o.append((c, 'kruk', m[1], 'start'))
         o += [(c, 'kruk', x['m'], 'przeblysk') for x in p.get('przeblyski', [])]
@@ -54,25 +70,29 @@ def kwestie(obs):
             o += [(c, k, t, sc) for k, t in s.get('d', []) if k != 'tekst']
         for x in p.get('leczenie', []):
             o += [(c, k, t, 'zly') for k, t in x.get('brak', {}).get('d', []) + x.get('skutek', {}).get('d', []) if k != 'tekst']
-    src = (ROOT / 'index.html').read_text(encoding='utf-8')
-    o += [('zespol', 'kruk', t, 'przeblysk') for t in re.findall(r"rest\?'(Za mało wiem[^']+)':'(Wszystko już[^']+)'", src)[0]]
-    # personel na sali: kwestie stałe; te składane w locie czyta przeglądarka
-    for kto, t in re.findall(r"s\.mentor=[^;]*?'(Anestezjolog|Pielęgniarka): „([^”'$]+)”", src):
-        o.append(('zespol', 'anest' if kto == 'Anestezjolog' else 'nurse', t, ''))
+    src = STRONA.read_text(encoding='utf-8')
+    o += [('zespol', 'kruk', czysty(t), 'przeblysk') for t in re.findall(rf"rest\?{NAPIS}:{NAPIS}", src)[-1]]
+    # personel na sali: kwestie stałe w całości w jednym napisie
+    for t in re.findall(NAPIS, src):
+        m = re.fullmatch(rf'({AN}|{PI}): {CU}([^”$]+)”.*', czysty(t))
+        if m:
+            o.append(('zespol', 'anest' if m[1] == AN else 'nurse', m[2], ''))
     # ANS(...) bywa wyborem między dwiema kwestiami: bierzemy każdą, a składanych w locie nie wolno dodawać
-    for arg in re.findall(r"ANS\((.*?)\)[;}]", src):
-        if '`' in arg or re.search(r"[+]\s*'|'\s*[+]", arg):
+    for arg in re.findall(r"ANS\(((?:'(?:[^'\\\n]|\\.)*'|[^')])*?)\)[;}]", src):
+        if '`' in arg or re.search(r"[+]\s*'|'\s*[+]", re.sub(NAPIS, "''", arg)):
             raise SystemExit(f'Kwestia anestezjologa składana w locie, nie da się jej nagrać: {arg[:80]}')
-        o += [('zespol', 'anest', t, '') for t in re.findall(r"'([^']+)'", arg)]
-    o += [('zespol', 'anest' if k == 'Anestezjolog' else 'nurse', t, '') for k, t in re.findall(r"'(Anestezjolog|Pielęgniarka): „([^”'$+]+)”'", src)]
-    o += [('zespol', 'nurse', f'Stop! Planowana strona jest {a}, a pole przygotowane po {b}.', '')
-          for a, b in (('lewa', 'prawej'), ('prawa', 'lewej'))]
-    o += [('zespol' if k == 'kruk' else 'oph', k, t, 'przeblysk' if k == 'kruk' else '') for k, t in re.findall(r"larMow\('(\w+)','([^']+)'\)", src)]
+        o += [('zespol', 'anest', czysty(t), '') for t in re.findall(NAPIS, arg)]
+    if ANG:
+        o += [('zespol', 'nurse', f'Stop! The planned side is {a}, but the field is prepared on the {b}.', '') for a, b in (('left', 'right'), ('right', 'left'))]
+    else:
+        o += [('zespol', 'nurse', f'Stop! Planowana strona jest {a}, a pole przygotowane po {b}.', '')
+              for a, b in (('lewa', 'prawej'), ('prawa', 'lewej'))]
+    o += [('zespol' if k == 'kruk' else 'oph', k, czysty(t), 'przeblysk' if k == 'kruk' else '') for k, t in re.findall(rf"larMow\('(\w+)',{NAPIS}\)", src)]
     slowa = re.findall(r"^\s*words:\{([^}]*)\}", src, re.M)
     if len(slowa) != len(obs['klasyczne']):
         raise SystemExit('Liczba przypadków klasycznych nie zgadza się z obsadą')
     for c, w in zip(obs['klasyczne'], slowa):
-        o += [('klasyczne', c, t, '') for t in re.findall(r"'([^']+)'", w)]
+        o += [('klasyczne', c, czysty(t), '') for t in re.findall(NAPIS, w) if t]
     return list({(g, k, t): (g, k, t, s) for g, k, t, s in o}.values())
 
 
@@ -93,6 +113,9 @@ def mow(vid, tekst):
 def wersje():
     """?v= przy plikach danych: przeglądarka po aktualizacji nie łączy nowej gry ze starym spisem nagrań"""
     import hashlib
+    if ANG:  # en/index.html składa angielski.py
+        subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'tools/angielski.py')], check=True)
+        return
     p = ROOT / 'index.html'
     s = p.read_bytes().decode('utf-8')
     n = re.sub(r'(<script src=")(data/\w+\.js)(?:\?v=\w*)?(">)', lambda m: m[1] + m[2] + '?v=' + hashlib.md5((ROOT / m[2]).read_bytes().replace(b'\r', b'')).hexdigest()[:8] + m[3], s)
@@ -101,8 +124,8 @@ def wersje():
 
 
 def main():
-    obs = json.loads((ROOT / 'tools/glosy_obsada.json').read_text(encoding='utf-8'))
-    zad, kto, bledy = [], {}, []
+    obs = json.loads(OBSADA.read_text(encoding='utf-8'))
+    zad, kto, bledy, rola = [], {}, [], {}
     for g, k, t, sc in kwestie(obs):
         glos = obs[g].get(k) or obs['zespol'].get(k)
         if not glos:
@@ -115,11 +138,16 @@ def main():
         mowa = re.sub(r'\([^)]*\)\s*', '', t).strip()
         for z, na in MOWA.items():
             mowa = mowa.replace(z, na)
+        rola.setdefault(i, set()).update((g, k))
         if mowa:
             zad.append((i, f'{KRUK[sc]} {mowa}' if k == 'kruk' else mowa, RAW / f'{i}_{glos[1][:8]}.mp3', glos[1]))
     zad = list({z[0]: z for z in zad}.values())
     brak = [z for z in zad if not z[2].exists()]
     print(f'{len(zad)} kwestii, do nagrania {len(brak)}, {sum(len(z[1]) for z in brak)} znaków')
+    if tylko := next((a[8:].split(',') for a in sys.argv if a.startswith('--tylko=')), None):
+        brak = [z for z in brak if set(tylko) & rola[z[0]]]
+        zad = [z for z in zad if z[2].exists() or z in brak]
+        print(f'wybrane: {len(brak)}, {sum(len(z[1]) for z in brak)} znaków')
     if '--generuj' not in sys.argv:
         wersje()
         return
@@ -143,7 +171,7 @@ def main():
         if f.stem not in kto:
             f.unlink()
     spis = sorted(f.stem for f in GRA.glob('*.mp3'))
-    (ROOT / 'data/glosy.js').write_text('/* spis nagrań z assets/glosy/, tworzy tools/glosy.py */\nwindow.GLOSY={'
+    (DANE / 'glosy.js').write_text('/* spis nagrań, tworzy tools/glosy.py */\nwindow.GLOSY={'
         + ','.join(f'"{x}":1' for x in spis) + '};\n', encoding='utf-8')
     wersje()
     print(len(spis), 'nagrań w grze,', sum(f.stat().st_size for f in GRA.glob('*.mp3')) // 1024, 'KB')

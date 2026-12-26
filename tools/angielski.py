@@ -151,7 +151,7 @@ def zbuduj_index():
     h = h.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="../">', 1).replace('„', '“').replace("'pl-PL'", "'en-GB'")
     glowa = h[:h.index('<script src="data/')]
     glowa = re.sub(r'/\*.*?\*/|<!--.*?-->', '', glowa, flags=re.S)
-    brak += [('html', 0, m) for m in re.findall(r'.{0,50}[' + A.PL + r'].{0,50}', glowa) if 'Zaręba' not in m]
+    brak += [('html', 0, m) for m in re.findall(r'.{0,50}[' + A.PL + r'].{0,50}', glowa) if 'Zaręba' not in m and 'LANGUAGE' not in m]
     return h, brak
 
 

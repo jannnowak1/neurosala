@@ -50,12 +50,12 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .wyl{display:flex;flex-wrap:wrap;gap:6px}.wyl span{display:inline-flex}.wyl .btn{min-height:32px;padding:2px 8px}.wyl .wys{font-size:12px;opacity:.75}
 @media(max-width:600px){.gls{grid-template-columns:1fr auto}.gls label{grid-column:1/-1}}
 .brand small{font:20px var(--vt);color:var(--mut)}
-.top nav{display:flex;gap:6px;flex-wrap:wrap}.top nav a.btn{text-decoration:none;display:flex;align-items:center}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}.jez{display:grid;grid-template-columns:1fr 1fr;gap:6px}.jez .btn{text-decoration:none;color:#000;text-align:center;display:grid;place-items:center}.jez .btn[aria-current]{background:var(--ye);border-color:var(--blo) var(--bhi) var(--bhi) var(--blo)}
 @media(max-width:600px){.brand small{display:none}.top .btn{padding:4px 8px;font-size:14px}}
 </style>
 <header class="top">
   <div class="brand"><canvas id="logo" width="16" height="16" style="width:32px;height:32px"></canvas><span>NEUROSALA <small>neurosurgery simulator</small></span></div>
-  <nav><button class="btn" id="bSnd" aria-pressed="true">Sound: on</button><button class="btn" id="bLec">Lecture hall</button><button class="btn" id="bEnc">Encyclopedia</button><button class="btn" id="bMenu">Menu</button><a class="btn" href="index.html" lang="pl" hreflang="pl">Polski</a></nav>
+  <nav><button class="btn" id="bSnd" aria-pressed="true">Sound: on</button><button class="btn" id="bLec">Lecture hall</button><button class="btn" id="bEnc">Encyclopedia</button><button class="btn" id="bMenu">Menu</button></nav>
 </header>
 
 <style>
@@ -85,6 +85,8 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
       <p>The University Hospital in Nowa Wola, night shift in neurosurgery. Examine the patient, read the films, decide and operate. You pick the instruments from the tray, you cut and you drill, while the patient on the table lives in real time.</p>
       <p class="mut">Stuck? At any moment you can recall Professor Krajewski's lecture or look in the encyclopedia.</p>
       <div id="gCont"></div>
+      <div class="lbl">LANGUAGE / JĘZYK</div>
+      <div class="jez"><a class="btn" href="index.html" lang="pl" hreflang="pl">Polski</a><a class="btn" href="en/index.html" lang="en" hreflang="en" aria-current="true">English</a></div>
       <div class="lbl">DIFFICULTY</div>
       <div class="diffs" id="diffs"></div>
       <div class="lbl">CASES</div>
@@ -287,9 +289,9 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 <div class="modal" id="modal" hidden><div class="mbox panel" id="mbox"></div></div>
 
 <script src="en/data/choroby.js?v=93089404"></script>
-<script src="en/data/przypadki_d.js?v=a226981f"></script>
+<script src="en/data/przypadki_d.js?v=3c3613e9"></script>
 <script src="en/data/wiedza.js?v=beaac90e"></script>
-<script src="en/data/glosy.js?v=0ba61497"></script>
+<script src="en/data/glosy.js?v=94a20677"></script>
 <script src="assets/scene_home_bath.hit.js"></script>
 <script src="assets/scene_kitchen.hit.js"></script>
 <script src="assets/scene_garage.hit.js"></script>

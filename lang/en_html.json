@@ -5,7 +5,6 @@
 "Dźwięk: wł.</button>": "Sound: on</button>",
 "id=\"bLec\">Sala wykładowa</button>": "id=\"bLec\">Lecture hall</button>",
 "id=\"bEnc\">Encyklopedia</button>": "id=\"bEnc\">Encyclopedia</button>",
-"<a class=\"btn\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\">English</a>": "<a class=\"btn\" href=\"index.html\" lang=\"pl\" hreflang=\"pl\">Polski</a>",
 "<span>SZPITAL UNIWERSYTECKI</span><span>NOCNY DYŻUR</span>": "<span>UNIVERSITY HOSPITAL</span><span>NIGHT SHIFT</span>",
 "aria-label=\"Szpital Uniwersytecki nocą, w deszczu\"": "aria-label=\"The University Hospital at night, in the rain\"",
 "<h1>Ty trzymasz skalpel</h1>": "<h1>You hold the scalpel</h1>",
@@ -19,5 +18,7 @@
 "Gra edukacyjna. Pacjent jest fikcyjny, a procedura uproszczona; gra nie służy do podejmowania decyzji medycznych.": "An educational game. The patients are fictional and the procedures simplified; it is not for making medical decisions.",
 "aria-label=\"Gabinet doc. Kruka: tablica różnicowa\"": "aria-label=\"Dr Kruk's office: the differential board\"",
 "aria-label=\"Zapis EKG i pletyzmografii\"": "aria-label=\"ECG and pleth trace\"",
-"aria-label=\"Panel: zlecenia, karta, zespół, dziennik\"": "aria-label=\"Panel: orders, chart, team, log\""
+"aria-label=\"Panel: zlecenia, karta, zespół, dziennik\"": "aria-label=\"Panel: orders, chart, team, log\"",
+"<div class=\"lbl\">JĘZYK / LANGUAGE</div>": "<div class=\"lbl\">LANGUAGE / JĘZYK</div>",
+"<div class=\"jez\"><a class=\"btn\" href=\"index.html\" lang=\"pl\" hreflang=\"pl\" aria-current=\"true\">Polski</a><a class=\"btn\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\">English</a></div>": "<div class=\"jez\"><a class=\"btn\" href=\"index.html\" lang=\"pl\" hreflang=\"pl\">Polski</a><a class=\"btn\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\" aria-current=\"true\">English</a></div>"
 }

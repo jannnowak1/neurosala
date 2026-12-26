@@ -49,12 +49,12 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 .wyl{display:flex;flex-wrap:wrap;gap:6px}.wyl span{display:inline-flex}.wyl .btn{min-height:32px;padding:2px 8px}.wyl .wys{font-size:12px;opacity:.75}
 @media(max-width:600px){.gls{grid-template-columns:1fr auto}.gls label{grid-column:1/-1}}
 .brand small{font:20px var(--vt);color:var(--mut)}
-.top nav{display:flex;gap:6px;flex-wrap:wrap}.top nav a.btn{text-decoration:none;display:flex;align-items:center}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}.jez{display:grid;grid-template-columns:1fr 1fr;gap:6px}.jez .btn{text-decoration:none;color:#000;text-align:center;display:grid;place-items:center}.jez .btn[aria-current]{background:var(--ye);border-color:var(--blo) var(--bhi) var(--bhi) var(--blo)}
 @media(max-width:600px){.brand small{display:none}.top .btn{padding:4px 8px;font-size:14px}}
 </style>
 <header class="top">
   <div class="brand"><canvas id="logo" width="16" height="16" style="width:32px;height:32px"></canvas><span>NEUROSALA <small>symulator neurochirurgii</small></span></div>
-  <nav><button class="btn" id="bSnd" aria-pressed="true">Dźwięk: wł.</button><button class="btn" id="bLec">Sala wykładowa</button><button class="btn" id="bEnc">Encyklopedia</button><button class="btn" id="bMenu">Menu</button><a class="btn" href="en/index.html" lang="en" hreflang="en">English</a></nav>
+  <nav><button class="btn" id="bSnd" aria-pressed="true">Dźwięk: wł.</button><button class="btn" id="bLec">Sala wykładowa</button><button class="btn" id="bEnc">Encyklopedia</button><button class="btn" id="bMenu">Menu</button></nav>
 </header>
 
 <style>
@@ -84,6 +84,8 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
       <p>Szpital Uniwersytecki w Nowej Woli, nocny dyżur na neurochirurgii. Zbadaj pacjenta, obejrzyj klisze, zdecyduj i operuj. Sam wybierasz narzędzia z tacki, sam tniesz i wiercisz, a pacjent na stole żyje w czasie rzeczywistym.</p>
       <p class="mut">Utknąłeś? W każdej chwili możesz przypomnieć sobie wykład profesora Krajewskiego albo zajrzeć do encyklopedii.</p>
       <div id="gCont"></div>
+      <div class="lbl">JĘZYK / LANGUAGE</div>
+      <div class="jez"><a class="btn" href="index.html" lang="pl" hreflang="pl" aria-current="true">Polski</a><a class="btn" href="en/index.html" lang="en" hreflang="en">English</a></div>
       <div class="lbl">POZIOM TRUDNOŚCI</div>
       <div class="diffs" id="diffs"></div>
       <div class="lbl">PRZYPADKI</div>

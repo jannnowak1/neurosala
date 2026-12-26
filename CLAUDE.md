@@ -247,6 +247,12 @@ Kruk jest sarkastyczny i mocny (życzenie Jana). Drwi z papierów, pośpiechu, r
 ### Sceny na całe okno (od 2026-12-26)
 Epilog i przyjęcie: klasa `scena`, płótno w skali 3,2 (dwa razy gęściej niż grafika) i wygładzanie przy zmniejszaniu, więc piksele są równe przy każdej szerokości okna; wysokość dobrana tak, żeby nie przewijać. Portret w epilogu 128 px. Każda scena epilogu musi mieć 512×320 i być w `HDART`. Podgląd: `review/test/epirozdz.py <przyrostek>`.
 
+### Wersja angielska (od 2026-12-26)
+1. Polska gra jest źródłem, angielską buduje skrypt: `python -X utf8 tools/angielski.py` składa `en/index.html` i `en/data/*.js` ze słowników `lang/en/*.json` (tekst polski → angielski), `lang/en_html.json` (statyczny HTML) i łatek w samym skrypcie (`LATY`, `SLOWA`, `BEDMAP`). Plików w `en/` nie zmieniaj ręcznie.
+2. **Po każdej zmianie polskiego tekstu** uruchom skrypt: kończy się błędem i listą, gdy brakuje tłumaczenia albo łatka nie ma już swojego miejsca. Krótkich polskich słów bez znaków diakrytycznych może nie zauważyć, dlatego potem `review/test/runen.py` (przejścia, wypisuje polskie resztki jako `PL`) i `enk.py` (klasyczne, wykłady, encyklopedia), zrzuty `enz.py`.
+3. Nagrania: `python tools/glosy.py --en`, potem `--en --generuj`; obsada w `tools/glosy_obsada_en.json`. Kruk ma mocny polski akcent (znacznik w `glosy.py`), reszta mówi rodzimą brytyjską, szkocką lub irlandzką angielszczyzną, żeby się od niego odróżniała. Do szukania głosów: `tools/glosy_szukaj.py`.
+4. Styl: pisownia brytyjska, bez dawek, Kruk mówi pełnymi formami i krótkimi zdaniami (`docs/KRUK.md`). Zapis gry w toku jest osobny (`neurosalaGryEn`), rekordy wspólne.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
