@@ -14,6 +14,21 @@ CALE = {}
 for n in sorted(D, key=lambda n: (n == 'index', n == 'wiedza', n == 'choroby')):  # przypadki przed bazą i interfejsem
     for k, v in D[n].items(): CALE.setdefault(k, v)
 
+# imiona, nazwiska i miejsca: lang/en_imiona.txt, nakładane na gotowy tekst (całe słowa)
+IMIONA = dict(l.split('=') for l in (R / 'lang/en_imiona.txt').read_text(encoding='utf-8').splitlines() if l and l[0] != '#')
+IM_RE = re.compile(r'\b(' + '|'.join(sorted(IMIONA, key=len, reverse=True)) + r')\b')
+imiona = lambda t: IM_RE.sub(lambda m: IMIONA[m[1]], t)
+ZDROB = {'Reenie': 'Irene', 'Lyddie': 'Lydia'}
+
+
+def zwroty(p):
+    """„pani Ireno” to po angielsku „Mrs Orchard”, nie „Mrs Irene”: nazwisko z listy osób przypadku"""
+    t = imiona(json.dumps(p, ensure_ascii=False)); q = json.loads(t)
+    N = {n.split()[0]: n.split()[-1] for n in [q['pacjent']['n']] + [o['n'] for o in q['osoby'].values()] if len(n.split()) == 2}
+    return json.loads(re.sub(r'\b(Mr|Mrs|Ms|Miss) ([A-Z]\w+)', lambda m: f'{m[1]} {N[ZDROB.get(m[2], m[2])]}' if ZDROB.get(m[2], m[2]) in N else m[0], t))
+
+
+
 # podciągi wyników badań w bedmap (silnik sprawdza, czy wynik je zawiera)
 BEDMAP = {'siodłowe': 'saddle', 'prawidłowe': 'normal', 'prawidłowy': 'normal', 'nie odwodzi': 'does not abduct', 'męczliwość': 'fatigability',
           'dodatnia': 'positive', 'dodatni': 'positive', 'ujemna': 'negative', 'kaszel': 'cough', 'magnetyczny': 'magnetic', 'Po upuście': 'After the tap',
@@ -184,19 +199,20 @@ def dane():
                             if not ke: brak.append(('bedmap', k)); ke = k
                             if m: ke += ' ' + {'P': 'R', 'L': 'L'}[m[2]]
                             q['bedmap'][ke] = x if isinstance(x, str) else {BEDMAP[a]: b for a, b in x.items()}
-                    n[c] = q
+                    n[c] = zwroty(q)
                 v = n
             else: v = w(v, '.' + g, [D[f]])
             wy.append(f'window.{g}={json.dumps(v, ensure_ascii=False, separators=(",", ":"))};')
         if f == 'przypadki_d': wy.append(f'window.PLX={json.dumps(PLX, ensure_ascii=False, separators=(",", ":"))};')
-        (EN / f'data/{f}.js').write_text('\n'.join(wy) + '\n', encoding='utf-8', newline='\n')
+        (EN / f'data/{f}.js').write_text(imiona('\n'.join(wy)) + '\n', encoding='utf-8', newline='\n')
     if not (EN / 'data/glosy.js').exists(): (EN / 'data/glosy.js').write_text('window.GLOSY={};\n', encoding='utf-8')
     return brak
 
 
 def main():
     EN.mkdir(exist_ok=True)
-    b1 = dane(); h, b2 = zbuduj_index()
+    b1 = dane(); h, b2 = zbuduj_index(); h = re.sub(r'\b(?:Mr|Mrs|Ms) (' + '|'.join(sorted(set(IMIONA.values()))) + r')\b', r'\1', imiona(h))
+    b2 += [('nazwisko', w) for w in sorted(set(re.findall(r'\b[A-Z]\w*[' + A.PL + r']\w*', '\n'.join((EN / f'data/{f}.js').read_text(encoding='utf-8').split('window.PLX')[0] for f in ('przypadki_d', 'choroby', 'wiedza')))))]
     h = re.sub(r'<script src="data/(\w+)\.js(?:\?v=\w*)?">', lambda m: f'<script src="en/data/{m[1]}.js?v={hashlib.md5((EN / f"data/{m[1]}.js").read_bytes()).hexdigest()[:8]}">', h)
     (EN / 'index.html').write_text(h, encoding='utf-8', newline='\n')
     for x in b1 + b2: print('BRAK', *x)

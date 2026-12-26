@@ -82,8 +82,8 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
     <div class="panel"><div class="ttl"><span>UNIVERSITY HOSPITAL</span><span>NIGHT SHIFT</span></div><canvas id="heroArt" width="320" height="200" aria-label="The University Hospital at night, in the rain"></canvas></div>
     <div>
       <h1>You hold the scalpel</h1>
-      <p>The University Hospital in Nowa Wola, night shift in neurosurgery. Examine the patient, read the films, decide and operate. You pick the instruments from the tray, you cut and you drill, while the patient on the table lives in real time.</p>
-      <p class="mut">Stuck? At any moment you can recall Professor Krajewski's lecture or look in the encyclopedia.</p>
+      <p>The University Hospital in Newbridge, night shift in neurosurgery. Examine the patient, read the films, decide and operate. You pick the instruments from the tray, you cut and you drill, while the patient on the table lives in real time.</p>
+      <p class="mut">Stuck? At any moment you can recall Professor Crawford's lecture or look in the encyclopedia.</p>
       <div id="gCont"></div>
       <div class="lbl">LANGUAGE / JĘZYK</div>
       <div class="jez"><a class="btn" href="index.html" lang="pl" hreflang="pl">Polski</a><a class="btn" href="en/index.html" lang="en" hreflang="en" aria-current="true">English</a></div>
@@ -289,9 +289,9 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 <div class="modal" id="modal" hidden><div class="mbox panel" id="mbox"></div></div>
 
 <script src="en/data/choroby.js?v=93089404"></script>
-<script src="en/data/przypadki_d.js?v=3c3613e9"></script>
+<script src="en/data/przypadki_d.js?v=a321a916"></script>
 <script src="en/data/wiedza.js?v=beaac90e"></script>
-<script src="en/data/glosy.js?v=01c099c8"></script>
+<script src="en/data/glosy.js?v=01a48efb"></script>
 <script src="assets/scene_home_bath.hit.js"></script>
 <script src="assets/scene_kitchen.hit.js"></script>
 <script src="assets/scene_garage.hit.js"></script>
@@ -421,7 +421,7 @@ const SND=(()=>{let ac=null,master=null,nb=null,on=(()=>{try{return localStorage
   else if(!v&&bedN){const n=bedN;bedN=null;n.g.gain.cancelScheduledValues(T());n.g.gain.setValueAtTime(n.g.gain.value,T());n.g.gain.linearRampToValueAtTime(0,T()+.1);n.s.stop(T()+.12);tone(900,.025,'square',.04,600)}}
  return{bed,play(k,a,ms){if(!on||!init())return;if(ac.state==='suspended')ac.resume();if(ms&&!lim(k,ms))return;P[k]&&P[k](a)},
   get on(){return on},toggle(){on=!on;try{localStorage.setItem('neurosalaSnd',on?'1':'0')}catch(e){}if(on)init();return on}}})();
-/* głosy: synteza mowy przeglądarki po polsku. Najlepsze są neuronowe głosy Edge (Marek, Zofia), potem Google polski,
+/* głosy: synteza mowy przeglądarki po polsku. Najlepsze są neuronowe głosy Edge (Mark, Sophia), potem Google polski,
    na końcu Windows (Adam, Paulina). Mówimy zdanie po zdaniu, z lekką zmiennością tempa i tonu, a pod spodem cichy,
    8-bitowy szum jak z próbkowanego dźwięku z lat 90. Dużych przesunięć tonu unikamy: to one brzmią najbardziej robotycznie. */
 const VOICE=(()=>{const ss=window.speechSynthesis;let vs=[],q=[],cur=null,onEnd=null;const load=()=>{vs=ss?ss.getVoices().filter(v=>/^pl/i.test(v.lang)):[]};if(ss){load();ss.addEventListener?.('voiceschanged',load)}
@@ -474,12 +474,12 @@ const VOICE=(()=>{const ss=window.speechSynthesis;let vs=[],q=[],cur=null,onEnd=
  function stop(){if(au){const a=au;au=null;a.pause()}q=[];cur=null;onEnd=null;ss&&ss.cancel();SND.bed(0)}
  return{say,stop,pron}})();
 /* ======================= TEST WYMOWY (index.html#wymowa) ======================= */
-const GLROLE=[['patient','Pacjent','Panie doktorze, od rana widzę podwójnie. Trochę zmarzłem.'],['patientF','Pacjentka','Pani doktor, ręce mi drętwieją i boli mnie głowa.'],['kruk','Doc. Kruk','Szukaj tego, co nie pasuje. Reszta sama się ułoży.'],['rezF','Rezydentki: Nowicka i Lis','Proszę zlecić MR głowy i EMG, zanim cokolwiek wykluczymy.'],['rezM','Rezydent: Zieliński','Ja bym już dzwonił na salę. TK mamy, czego jeszcze chcemy?'],['anest','Anestezjolog','Ciśnienie spada, 90/50. Proszę się pospieszyć.'],['nurse','Pielęgniarka','GCS 13, źrenice równe. Podać coś jeszcze, doktorze?'],['f','Rodzina i świadkowie: kobieta','On nigdy nie narzeka. Jak przyjechał, to znaczy, że jest źle.'],['m','Rodzina i świadkowie: mężczyzna','Ja tam się nie znam, ale od tygodnia był jakiś inny.']];
+const GLROLE=[['patient','Pacjent','Panie doktorze, od rana widzę podwójnie. Trochę zmarzłem.'],['patientF','Pacjentka','Pani doktor, ręce mi drętwieją i boli mnie głowa.'],['kruk','Doc. Kruk','Szukaj tego, co nie pasuje. Reszta sama się ułoży.'],['rezF','Rezydentki: Newell i Fox','Proszę zlecić MR głowy i EMG, zanim cokolwiek wykluczymy.'],['rezM','Rezydent: Greene','Ja bym już dzwonił na salę. TK mamy, czego jeszcze chcemy?'],['anest','Anestezjolog','Ciśnienie spada, 90/50. Proszę się pospieszyć.'],['nurse','Pielęgniarka','GCS 13, źrenice równe. Podać coś jeszcze, doktorze?'],['f','Rodzina i świadkowie: kobieta','On nigdy nie narzeka. Jak przyjechał, to znaczy, że jest źle.'],['m','Rodzina i świadkowie: mężczyzna','Ja tam się nie znam, ale od tygodnia był jakiś inny.']];
 const hE=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function backM(){VOICE.stop();closeM();if((s&&screen==='game')||screen==='kruk')render()}
 /* test wymowy: trudne słowa z gry, każde ze słownikiem PRON i bez niego. Otwiera się też adresem index.html#wymowa */
 const TRUDNE={'“rz” jako r + z':['zmarznięty','marzną mi ręce','zamarzło','zmarzł na kość','to mnie mierzi','erzac kawy'],
- 'Skróty':['TK głowy','MR przysadki','EMG','EEG','GCS 15','USG pęcherza','RTG','CRP','PCR płynu','TSH','ACTH','OIOM','na OIOM-ie','TIA','CO-oksymetr','EtCO₂','anty-NMDAR','anty-AChR','L4/L5','90/50','2–3 Hz','dr Nowicka i doc. Kruk'],
+ 'Skróty':['TK głowy','MR przysadki','EMG','EEG','GCS 15','USG pęcherza','RTG','CRP','PCR płynu','TSH','ACTH','OIOM','na OIOM-ie','TIA','CO-oksymetr','EtCO₂','anty-NMDAR','anty-AChR','L4/L5','90/50','2–3 Hz','dr Newell i doc. Kruk'],
  'Nazwy chorób':['zespół Guillaina-Barrégo','choroba Alzheimera','choroba Creutzfeldta-Jakoba','zespół Lamberta-Eatona','encefalopatia Wernickego','choroba Wilsona','choroba Huntingtona','malformacja Chiariego','krwotok podpajęczynówkowy','krwiak podtwardówkowy','krwiak nadtwardówkowy','neuralgia nerwu trójdzielnego','wodogłowie normotensyjne','neuroborelioza','neurocysticerkoza','Taenia crassiceps','botulizm','miastenia','apopleksja przysadki','karboksyhemoglobina'],
  'Leki':['deksametazon','pirydostygmina','karbamazepina','nimodypina','lewetyracetam','mannitol','albendazol z prazykwantelem','rytuksymab','acyklowir','hydrokortyzon'],
  'Zbitki':['nadzór','niedożywiony','nadżerka','wstrząśnienie mózgu','ciśnienie śródczaszkowe','przeciwobrzękowy','źdźbło','zmierzch','pojemność życiowa','objaw Lhermitte’a']};
@@ -732,9 +732,9 @@ const CG=(a,b)=>Array.from({length:Math.abs(b-a)+1},(_,i)=>a+(b>a?i:-i)),TK=[...
  RUCH=[...TK,...CG(9,17),...CG(16,13),...CG(14,17),17,17,...CG(17,9),...TK,...CG(18,26),...CG(25,22),...CG(23,26),26,26,...CG(26,18)],RUCH2=[...TK,...CG(9,17),...CG(18,26),...CG(19,26),...CG(17,9)];
 /* trzech wykładowców: stary profesor z lampą, neuroradiolożka przy ekranie, młody neurochirurg naczyniowy w pracowni */
 const LECT={
- prof:{n:'Prof. Wiesław Krajewski',r:'neurosurgeon, old school',bg:'scene_lecture',im:'lek_prof',st:60,at:[110,176],tab:[246,54,334,168],ruch:RUCH,fg:'#e8f0d8'},
- rad:{n:'Dr Marta Sowińska',r:'neuroradiologist',bg:'scene_lec_rad',im:'lek_rad',st:72,at:[412,192],tab:[58,34,330,230],ruch:RUCH,fg:'#d8f0ff'},
- vas:{n:'Dr Kacper Brzeziński',r:'vascular neurosurgeon',bg:'scene_lec_sim',im:'lek_vas',st:59,at:[88,190],tab:[232,30,278,210],ruch:RUCH2,fg:'#c8ffd8'}};
+ prof:{n:'Prof. Wilfred Crawford',r:'neurosurgeon, old school',bg:'scene_lecture',im:'lek_prof',st:60,at:[110,176],tab:[246,54,334,168],ruch:RUCH,fg:'#e8f0d8'},
+ rad:{n:'Dr Martha Owens',r:'neuroradiologist',bg:'scene_lec_rad',im:'lek_rad',st:72,at:[412,192],tab:[58,34,330,230],ruch:RUCH,fg:'#d8f0ff'},
+ vas:{n:'Dr Jasper Birch',r:'vascular neurosurgeon',bg:'scene_lec_sim',im:'lek_vas',st:59,at:[88,190],tab:[232,30,278,210],ruch:RUCH2,fg:'#c8ffd8'}};
 const lectOf=fig=>LECT[(LEC.find(l=>l.fig===fig&&l.id===hallLec)||LEC.find(l=>l.id===hallLec)||{}).who||'prof'];
 let hallLec='';
 /* rzeczywisty obrys rysunku: skalujemy go tak, żeby cały zmieścił się na tablicy */
@@ -1235,8 +1235,8 @@ const ORD_LOWBP=O('lowbp','Treatment','Lower the pressure to 90',2,{h:3,v:{sbp:-
 const CASES={
 /* ---------- 1. Krwiak nadtwardówkowy: klasyka, operacja bez otwierania opony ---------- */
 edh:{n:'Epidural haematoma',sub:'Head injury · urgent · easy',par:170,
- pat:{name:'Marek K.',age:24,sex:'m',call:'Mr Marek',scene:'scene_er'},
- intro:'Marek K., 24. Head injury after a fall from a scooter. Drowsy, has vomited. Choose an instrument and click the patient.',
+ pat:{name:'Mark K.',age:24,sex:'m',call:'Mark',scene:'scene_er'},
+ intro:'Mark K., 24. Head injury after a fall from a scooter. Drowsy, has vomited. Choose an instrument and click the patient.',
  mentor0:'A lucid interval, then drowsiness. A classic you must not miss. Choose an instrument from the strip and click the patient.',
  v:{hr:78,sbp:138,dbp:82,spo2:97},gcs:13,det:1,
  words:{4:'what… where am I?',3:'scooter… home…',2:'mmmh…'},
@@ -1291,16 +1291,16 @@ edh:{n:'Epidural haematoma',sub:'Head injury · urgent · easy',par:170,
   return{t:'The haematoma is 45 cm³: click “Emergency craniotomy: to theatre”.',dec:'op'}},
  lec:()=>{if(!s.ord.abc||!(s.f.E&&s.f.M)||!s.f.pup)return'gcs';if(!s.ord.ct)return'edh';if(s.dx!=='edh')return'ct';return'dec'},
  proc:{side:'P',T:{x:430,y:238,rx:86,ry:64},layer:'epi',what:'right temporoparietal craniotomy'},
- icu:{title:'INTENSIVE CARE · BED 4',text:g=>`Marek K. after craniotomy and evacuation of an epidural haematoma. Awake, GCS ${g}. Dressing on the right temple dry.`,
+ icu:{title:'INTENSIVE CARE · BED 4',text:g=>`Mark K. after craniotomy and evacuation of an epidural haematoma. Awake, GCS ${g}. Dressing on the right temple dry.`,
   q:[{k:'where',q:'Where will the patient spend the first 24 hours?',o:[['icu','Intensive care, GCS and pupils every hour',1],['ward','General ward, check on the morning round',0,'A recurrent haematoma can develop within a few hours. Without frequent checks you will notice it too late.']]},
    {k:'ct',q:'After 6 hours the patient wakes up. What next?',o:[['ct','Follow-up CT within 24 hours, immediately if worse',1],['home','Discharge tomorrow without a follow-up scan',0,'After a craniotomy for a haematoma a follow-up CT is done.']]}]},
- out:['Marek returns to work after a few weeks.','Independent, but his left hand needs rehabilitation.','He survived but needs help in daily life.'],
+ out:['Mark returns to work after a few weeks.','Independent, but his left hand needs rehabilitation.','He survived but needs help in daily life.'],
  enc:['Lucid interval','Middle meningeal artery','Pterion and temporal bone','Glasgow Coma Scale (GCS)','Pupils','Epidural versus subdural haematoma','Haematoma volume: the ABC/2 formula','Indications for surgery','Protecting the brain before theatre','Corticosteroids in trauma','Tack-up sutures']},
 
 /* ---------- 2. Mały krwiak nadtwardówkowy po alkoholu: nie operujesz ---------- */
 edhs:{n:'A fall after a party',sub:'Head injury · alcohol · tricky',par:120,
- pat:{name:'Aleksandra N.',age:19,sex:'k',call:'Ms Aleksandra',scene:'er_young_f'},
- intro:'Aleksandra N., 19. Brought in from a party: she fell down the stairs. She smells of alcohol, is drowsy and slurring. Choose an instrument and click the patient.',
+ pat:{name:'Alexandra N.',age:19,sex:'k',call:'Alexandra',scene:'er_young_f'},
+ intro:'Alexandra N., 19. Brought in from a party: she fell down the stairs. She smells of alcohol, is drowsy and slurring. Choose an instrument and click the patient.',
  mentor0:'Alcohol is the best camouflage for a head injury. Do not assume the drowsiness is only the drink. But not every haematoma needs surgery either.',
  v:{hr:96,sbp:118,dbp:70,spo2:96},gcs:13,det:0,
  tick:m=>{if(s.gcsF<15&&!s.flags.worse){s.gcsF=Math.min(15,s.gcsF+m*.012)}},
@@ -1352,17 +1352,17 @@ edhs:{n:'A fall after a party',sub:'Head injury · alcohol · tricky',par:120,
   if(s.dx!=='edhL')return{t:'In the PATIENT CHART choose: LEFT-SIDED epidural haematoma. The lens is on the right of the image, which is the patient\'s left side.'};
   return{t:'The haematoma is 12 cm³, 9 mm, no shift, GCS above 8, no weakness. That means conservative management: click “Neurosurgical observation”.',dec:'obs'}},
  lec:()=>{if(!s.ord.abc||!(s.f.E&&s.f.M)||!s.f.pup)return'alk';if(!s.ord.ct)return'alk';if(s.dx!=='edhL')return'ct';return'obs'},
- icu:{title:'NEUROSURGERY · MONITORED BAY',img:'scene_icu',text:g=>`Aleksandra N. in the neurosurgical monitored bay. A small epidural haematoma on the left, managed conservatively. GCS now ${g}.`,
+ icu:{title:'NEUROSURGERY · MONITORED BAY',img:'scene_icu',text:g=>`Alexandra N. in the neurosurgical monitored bay. A small epidural haematoma on the left, managed conservatively. GCS now ${g}.`,
   q:[{k:'where',q:'How will you watch the patient in the first hours?',o:[['nadzor','Monitored bay: GCS, pupils and strength every hour',1],['sor','In the emergency department corridor until she is sober',0,'A small epidural haematoma can grow in the first hours. It needs regular neurological checks in a neurosurgical centre.']]},
    {k:'ct',q:'After 4 hours GCS is 15 and she talks sense. What about the follow-up CT?',o:[['ct6','Follow-up CT about 6 hours after the injury, immediately if worse',1],['none','She is improving, so no follow-up is needed',0,'Improvement after sobering up does not rule out a growing haematoma. With conservative management a follow-up CT is mandatory.']]},
    {k:'next',q:'Follow-up CT: haematoma unchanged, 12 cm³. What next?',o:[['cont','Continue observation, discharge when stable, clinic follow-up',1],['op','Surgery just in case',0,'A stable, small haematoma without symptoms does not need surgery. It usually resorbs within a few weeks.']]}]},
- out:['Ola is back at university after a week. The haematoma resorbed on its own.','She recovers, but with headaches after an unnecessary operation.','She survived, but with lasting effects.'],
+ out:['Alex is back at university after a week. The haematoma resorbed on its own.','She recovers, but with headaches after an unnecessary operation.','She survived, but with lasting effects.'],
  enc:['Alcohol and assessing consciousness','Conservative management of epidural haematoma','Indications for surgery','Epidural versus subdural haematoma','Reading CT: sides and windows','Glasgow Coma Scale (GCS)','Lucid interval']},
 
 /* ---------- 3. Ostry krwiak podtwardówkowy na warfarynie: najpierw krzepnięcie, potem otwierasz oponę ---------- */
 asdh:{n:'A fall in the bathroom',sub:'Trauma · anticoagulants · hard',par:200,
- pat:{name:'Krystyna W.',age:74,sex:'k',call:'Mrs Krystyna',scene:'er_old_f'},
- intro:'Krystyna W., 74. Her husband found her in the bathroom. She talks but makes no sense, and she is getting drowsier. Choose an instrument and click the patient.',
+ pat:{name:'Christine W.',age:74,sex:'k',call:'Christine',scene:'er_old_f'},
+ intro:'Christine W., 74. Her husband found her in the bathroom. She talks but makes no sense, and she is getting drowsier. Choose an instrument and click the patient.',
  mentor0:'An older person, a fall, talking but making no sense. Before you think of a stroke, ask what drugs she takes.',
  v:{hr:104,sbp:172,dbp:96,spo2:95},gcs:11,det:1.1,flags:{af:1},
  gcsp:g=>({15:[4,5,6],14:[4,4,6],13:[3,4,6],12:[3,3,6],11:[3,2,6],10:[3,2,5],9:[2,2,5],8:[2,2,4],7:[2,1,4],6:[1,1,4],5:[1,1,3],4:[1,1,2],3:[1,1,1]})[g],
@@ -1424,20 +1424,20 @@ asdh:{n:'A fall in the bathroom',sub:'Trauma · anticoagulants · hard',par:200,
   return{t:'Haematoma 14 mm, shift 10 mm: click “Emergency craniotomy”.',dec:'op'}},
  lec:()=>{if(!s.ord.hx||!(s.f.E&&s.f.M))return'sdh';if(!s.ord.ct)return'sdh';if(!s.flags.rev)return'coag';if(s.dx!=='sdhL')return'ct';return'sdh'},
  proc:{side:'L',T:{x:370,y:238,rx:96,ry:70},layer:'sub',what:'left temporoparietal craniotomy'},
- icu:{title:'INTENSIVE CARE · BED 2',text:g=>`Krystyna W. after craniotomy and evacuation of an acute subdural haematoma. GCS ${g}, speech slowly returning. Atrial fibrillation, pulse 90.`,
+ icu:{title:'INTENSIVE CARE · BED 2',text:g=>`Christine W. after craniotomy and evacuation of an acute subdural haematoma. GCS ${g}, speech slowly returning. Atrial fibrillation, pulse 90.`,
   q:[{k:'where',q:'Where will the patient spend the first 24 hours?',o:[['icu','Intensive care, GCS, pupils and blood pressure every hour',1],['ward','General ward',0,'After evacuation of an acute subdural haematoma close monitoring is needed: rebleeding and brain swelling happen in the first hours.']]},
    {k:'ac',q:'The cardiologist asks: when do we restart the anticoagulant?',o:[['now','From tomorrow, because atrial fibrillation risks a stroke',0,'Restarting anticoagulation too early risks rebleeding. The decision is made after a follow-up CT, usually after several weeks.'],['later','After a follow-up CT, usually after several weeks, together with the cardiologist',1]]},
    {k:'ct',q:'The next day?',o:[['ct','Follow-up CT within 24 hours',1],['none','No tests if she is stable',0,'After haematoma surgery a follow-up CT is done.']]}]},
- out:['Mrs Krystyna goes home after speech therapy.','She talks and walks, but with right-sided weakness.','She survived with severe aphasia and weakness.'],
+ out:['Christine goes home after speech therapy.','She talks and walks, but with right-sided weakness.','She survived with severe aphasia and weakness.'],
  enc:['Acute subdural haematoma','Anticoagulants and their reversal','Aphasia','Epidural versus subdural haematoma','Opening the dura','Bridging veins','Reading CT: sides and windows','Indications for surgery']},
 
 /* ---------- 4. Przewlekły krwiak podtwardówkowy: otwory i płukanie, nie kraniotomia ---------- */
 csdh:{n:'Grandpa has changed',sub:'Chronic haematoma · sneaky · medium',par:150,
- pat:{name:'Stanisław P.',age:81,sex:'m',call:'Mr Stanisław',scene:'er_old_m'},
- intro:'Stanisław P., 81. His daughter says that for three weeks he has “not been himself”: he mixes up the days, stumbles, has headaches. Choose an instrument and click the patient.',
+ pat:{name:'Stanley P.',age:81,sex:'m',call:'Stanley',scene:'er_old_m'},
+ intro:'Stanley P., 81. His daughter says that for three weeks he has “not been himself”: he mixes up the days, stumbles, has headaches. Choose an instrument and click the patient.',
  mentor0:'Slow decline in an older person is not always dementia. Ask about falls and medication.',
  v:{hr:76,sbp:148,dbp:84,spo2:96},gcs:14,det:.35,
- words:{4:'It\'s… Tuesday? No, maybe… Where is Basia?',5:'I feel fine, it\'s my daughter who panics.'},
+ words:{4:'It\'s… Tuesday? No, maybe… Where is Babs?',5:'I feel fine, it\'s my daughter who panics.'},
  hx:'fall a month ago, aspirin, increasing confusion and headaches',abc:'stable',
  bed:{mozdzek:{chod:'niemozliwy'},lp:{masa:true}},
  exam:{
@@ -1489,17 +1489,17 @@ csdh:{n:'Grandpa has changed',sub:'Chronic haematoma · sneaky · medium',par:15
   return{t:'The haematoma is liquid: “Burr holes, irrigation, drain”.',dec:'burr'}},
  lec:()=>{if(!s.ord.hx||!(s.f.E&&s.f.M))return'csdh';if(!s.ord.ct)return'csdh';if(s.dx!=='csdh')return'ct';return'csdh'},
  proc:{side:'P',T:{x:420,y:205,rx:120,ry:86},layer:'epi',mode:'burr',holes:2,what:'burr hole evacuation of a chronic haematoma on the right',lec:'burr'},
- icu:{title:'NEUROSURGERY · MONITORED BAY',text:g=>`Stanisław P. after evacuation of a chronic haematoma through two burr holes. The subdural drain is running with pale fluid. GCS ${g}, left arm stronger.`,
+ icu:{title:'NEUROSURGERY · MONITORED BAY',text:g=>`Stanley P. after evacuation of a chronic haematoma through two burr holes. The subdural drain is running with pale fluid. GCS ${g}, left arm stronger.`,
   q:[{k:'pos',q:'How should a patient with a drain be positioned?',o:[['flat','Flat in bed, drain below head level, mobilised gradually',1],['sit','Straight into an armchair',0,'For the first day with a drain the patient lies flat: the brain has time to expand and the drain works by gravity.']]},
    {k:'drain',q:'When should the drain come out?',o:[['48','After about 24–48 hours',1],['week','After a week, “just in case”',0,'The drain is usually removed after 1–2 days. Keeping it longer increases the risk of infection.']]},
    {k:'asa',q:'The cardiologist asks about aspirin.',o:[['later','Restart after a follow-up scan, usually after several weeks, decided together with the cardiologist',1],['now','From tomorrow, because he had a heart attack',0,'Restarting an antiplatelet too early increases the risk of recurrence. The timing is agreed individually with the cardiologist.']]}]},
- out:['Mr Stanisław is back in his garden. His daughter says she “has her dad back”.','He goes home but needs a walking stick and help.','He survived but needs constant care.'],
+ out:['Stanley is back in his garden. His daughter says she “has her dad back”.','He goes home but needs a walking stick and help.','He survived but needs constant care.'],
  enc:['Chronic subdural haematoma','Burr holes and drain','Corticosteroids in chronic subdural haematoma','Antiplatelet drugs','Bridging veins','Epidural versus subdural haematoma','Reading CT: sides and windows']},
 
 /* ---------- 5. Pęknięty tętniak: tu OBNIŻASZ ciśnienie, a ratuje cię dren, nie skalpel ---------- */
 sah:{n:'The worst headache',sub:'Subarachnoid haemorrhage · aneurysm · hard',par:200,
- pat:{name:'Ewa M.',age:52,sex:'k',call:'Mrs Ewa',scene:'er_mid_f'},
- intro:'Ewa M., 52. Two hours ago at the gym, a sudden thunderclap headache, “the worst of my life”. She has vomited. Choose an instrument and click the patient.',
+ pat:{name:'Eva M.',age:52,sex:'k',call:'Eva',scene:'er_mid_f'},
+ intro:'Eva M., 52. Two hours ago at the gym, a sudden thunderclap headache, “the worst of my life”. She has vomited. Choose an instrument and click the patient.',
  mentor0:'A thunderclap headache is a haemorrhage until you prove otherwise. And careful: there was no trauma here, so the rules about blood pressure change.',
  v:{hr:92,sbp:188,dbp:104,spo2:96},gcs:13,det:.8,
  tick:m=>{if(!s.flags.bpc&&!s.flags.evac&&s.t>45&&!s.flags.rebleed){s.flags.rebleed=1;s.gcsF=Math.max(3,s.gcsF-4);s.harm+=2;const w='Rebleeding from the unsecured aneurysm! Until an aneurysm is secured, systolic pressure is kept below 160 mmHg.';s.lessons.push(w);s.mistakes++;log('Aneurysm rebleeding','bad');s.mentor=w;s.v.sbp=210;s.v.hr=58}},
@@ -1559,64 +1559,64 @@ sah:{n:'The worst headache',sub:'Subarachnoid haemorrhage · aneurysm · hard',p
   return{t:'Hydrocephalus and drowsiness: “External ventricular drain (EVD)”.',dec:'evd'}},
  lec:()=>{if(!s.ord.ct)return'sah';if(!s.flags.bpc||!s.flags.nimo)return'sah';if(s.dx!=='sah')return'ct';return'evd'},
  proc:{side:'P',T:{x:470,y:176,rx:40,ry:34},layer:'epi',mode:'evd',holes:1,what:'external ventricular drain from Kocher\'s point on the right',lec:'evd'},
- icu:{title:'NEUROSURGICAL ICU · BED 1',text:g=>`Ewa M. with a ventricular drain. Fluid is draining, intracranial pressure 12 mmHg. GCS ${g}. The aneurysm is not yet secured.`,
+ icu:{title:'NEUROSURGICAL ICU · BED 1',text:g=>`Eva M. with a ventricular drain. Fluid is draining, intracranial pressure 12 mmHg. GCS ${g}. The aneurysm is not yet secured.`,
   q:[{k:'an',q:'When and how should the aneurysm be secured?',o:[['coil','As soon as possible, within 24 hours; the neurovascular team chooses the method (here: coiling)',1],['wait','In two weeks, when the patient is stable',0,'The risk of rebleeding is highest in the first days. The aneurysm is secured as early as possible.']]},
    {k:'nimo',q:'Nimodipine?',o:[['21','Oral, 60 mg every 4 hours for 21 days',1],['stop','Stop it, because it lowers blood pressure',0,'Nimodipine improves outcome. If it lowers blood pressure, the dose is split, but it is not stopped without a reason.']]},
    {k:'vaso',q:'What should you watch for on days 3–14?',o:[['vaso','Vasospasm: a new deficit or falling consciousness; maintain normovolaemia, monitor sodium',1],['dry','Dehydrate her and lower the pressure so she does not bleed',0,'Hypovolaemia and low blood pressure worsen ischaemia from vasospasm. Once the aneurysm is secured, make sure the patient is well hydrated.']]}]},
- out:['Mrs Ewa returns to work after six months. She has quit smoking.','Independent, but with memory and concentration problems.','She survived with a severe deficit after vasospasm.'],
+ out:['Eva returns to work after six months. She has quit smoking.','Independent, but with memory and concentration problems.','She survived with a severe deficit after vasospasm.'],
  enc:['Subarachnoid haemorrhage','Brain aneurysm','Acute hydrocephalus','External ventricular drain (EVD)','Nimodipine and vasospasm','Blood pressure: trauma versus aneurysm','Coiling or clipping','WFNS and Hunt-Hess scales']},
 
 /* ---------- 6. Guz płata czołowego: tu chcesz rezonansu i steroidów, a operacja nie jest dziś ---------- */
 nph_op:{hidden:1,startOR:1,n:'Ventriculoperitoneal shunt',sub:'Normal pressure hydrocephalus · elective procedure',par:110,
- pat:{name:'Stanisław W.',age:76,sex:'m',call:'Mr Stanisław',scene:'er_old_m'},intro:'',mentor0:'',
+ pat:{name:'Stanley W.',age:76,sex:'m',call:'Stanley',scene:'er_old_m'},intro:'',mentor0:'',
  v:{hr:72,sbp:142,dbp:80,spo2:97},gcs:14,det:0,enc:[],
  proc:{side:'P',T:{x:470,y:176,rx:40,ry:34},layer:'epi',mode:'shunt',holes:1,what:'ventriculoperitoneal shunt from the right Kocher\'s point',lec:'evd'},
- icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Stanisław W. the day after insertion of a ventriculoperitoneal shunt. Conscious, GCS ${g}. Wounds on the head and abdomen dry.`,
+ icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Stanley W. the day after insertion of a ventriculoperitoneal shunt. Conscious, GCS ${g}. Wounds on the head and abdomen dry.`,
   q:[{k:'ocz',q:'What can be expected after a shunt?',o:[['chod','Better walking, bladder control and daily functioning; memory improves less often',1],['pam','Full return of memory within a week',0,'After a shunt for normal pressure hydrocephalus, gait, bladder control and daily functioning improve most often. Memory improves less often.'],['nic','Nothing: the shunt only halts the disease',0,'A shunt can clearly improve walking and bladder control. That is why it is worth putting in.']]},
    {k:'awar',q:'A month later: headache, vomiting and drowsiness. What do you do?',o:[['img','Urgent head imaging and X-rays of the whole tubing: possible shunt blockage',1],['dom','Painkillers and watch at home',0,'Headache, vomiting and drowsiness in a patient with a shunt mean blockage until proven otherwise. It is assessed with head imaging and X-rays of the tubing.'],['pomp','Press the shunt reservoir: if it gives way, the shunt works',0,'Being able to press the reservoir is not reliable proof that the shunt works.']]},
    {k:'zak',q:'Fever and reddened skin along the tubing. What do you suspect?',o:[['inf','Shunt infection: antibiotic, usually removal and replacement of the system',1],['plaster','An allergy to the plaster',0,'Fever and redness along the tubing are signs of shunt infection. It is treated with an antibiotic and usually by replacing the system.']]}]},
- out:['Mr Stanisław walks out on his own two feet. His gait and bladder control improve week by week.','His gait is better, but he needs a stick and rehabilitation.','Complications after the procedure: a long rehabilitation.'],
+ out:['Stanley walks out on his own two feet. His gait and bladder control improve week by week.','His gait is better, but he needs a stick and rehabilitation.','Complications after the procedure: a long rehabilitation.'],
  zrodla:['https://medlineplus.gov/ency/article/003019.htm','https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus','https://www.msdmanuals.com/professional/pediatrics/congenital-neurologic-anomalies/hydrocephalus','https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi']},
 pit_op:{hidden:1,startOR:1,n:'Transsphenoidal decompression',sub:'Pituitary apoplexy · urgent procedure',par:110,
- pat:{name:'Jerzy B.',age:58,sex:'m',call:'Mr Jerzy',scene:'er_mid_m'},intro:'',mentor0:'',
+ pat:{name:'George B.',age:58,sex:'m',call:'George',scene:'er_mid_m'},intro:'',mentor0:'',
  v:{hr:96,sbp:98,dbp:60,spo2:97},gcs:14,det:0,enc:[],
  proc:{side:'P',T:{x:410,y:220,rx:40,ry:30},layer:'epi',mode:'tss',holes:0,what:'transsphenoidal decompression of a haemorrhagic pituitary tumour',lec:'tumor'},
- icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Jerzy B. the day after transsphenoidal decompression. GCS ${g}. He says he can see fingers at the side.`,
-  q:[{k:'nos',q:'On the second day clear, watery fluid with a metallic taste drips from Mr Jerzy\'s nose. What could it be?',o:[['plyn','A cerebrospinal fluid leak: I call the neurosurgeon at once, no straining or exertion',1],['katar','A runny nose after the anaesthetic, it will pass',0,'Watery, clear nasal fluid with a metallic taste after surgery through the nose may be a cerebrospinal fluid leak. It needs urgent assessment.']]},
+ icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`George B. the day after transsphenoidal decompression. GCS ${g}. He says he can see fingers at the side.`,
+  q:[{k:'nos',q:'On the second day clear, watery fluid with a metallic taste drips from George\'s nose. What could it be?',o:[['plyn','A cerebrospinal fluid leak: I call the neurosurgeon at once, no straining or exertion',1],['katar','A runny nose after the anaesthetic, it will pass',0,'Watery, clear nasal fluid with a metallic taste after surgery through the nose may be a cerebrospinal fluid leak. It needs urgent assessment.']]},
    {k:'ster',q:'Should the glucocorticoid be stopped after surgery?',o:[['nie','No: continue it and assess the pituitary hormones; cortisol deficiency can be permanent',1],['tak','Yes: the tumour is gone, the hormones will come back',0,'Hypopituitarism after apoplexy often persists. Replacement continues until the hormones have been assessed.']]},
-   {k:'kontr',q:'How should Mr Jerzy be followed up?',o:[['endo','Pituitary hormones and vision checked over the coming months',1],['raz','One follow-up visit and that is it',0,'Hormone deficiencies can grow or return: pituitary checks are repeated over the coming months.']]}]},
- out:['Mr Jerzy goes back to tuning pianos. His visual field is almost full, his hormones under control.','He sees better, but gaps remain at the sides.','Complications after the procedure: long hormone treatment and visual rehabilitation.'],
+   {k:'kontr',q:'How should George be followed up?',o:[['endo','Pituitary hormones and vision checked over the coming months',1],['raz','One follow-up visit and that is it',0,'Hormone deficiencies can grow or return: pituitary checks are repeated over the coming months.']]}]},
+ out:['George goes back to tuning pianos. His visual field is almost full, his hormones under control.','He sees better, but gaps remain at the sides.','Complications after the procedure: long hormone treatment and visual rehabilitation.'],
  zrodla:[{"tytul": "Generalized Hypopituitarism (J.D. Carmichael)", "wydawca": "MSD Manual Professional Edition", "aktualizacja": "2025-12", "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/pituitary-disorders/generalized-hypopituitarism", "dostep": "2026-12-23"},{"tytul":"Endoscopic pituitary surgery (transsphenoidal)","wydawca":"Mayfield Brain & Spine","aktualizacja":"2021-01","url":"https://mayfieldclinic.com/pe-endopitsurg.htm","dostep":"2026-12-25"}]},
 tn_op:{hidden:1,startOR:1,n:'Microvascular decompression',sub:'Trigeminal neuralgia · elective procedure',par:110,
- pat:{name:'Alicja W.',age:63,sex:'f',call:'Mrs Alicja',scene:'er_old_f'},intro:'',mentor0:'',
+ pat:{name:'Alice W.',age:63,sex:'f',call:'Alice',scene:'er_old_f'},intro:'',mentor0:'',
  v:{hr:78,sbp:136,dbp:80,spo2:98},gcs:15,det:0,enc:[],
  proc:{side:'P',T:{x:150,y:165,rx:34,ry:34},layer:'epi',mode:'mvd',holes:1,what:'microvascular decompression of the right trigeminal nerve through an approach behind the ear',lec:'tumor'},
- icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Alicja W. the day after microvascular decompression. GCS ${g}. She touches her right cheek and smiles.`,
+ icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Alice W. the day after microvascular decompression. GCS ${g}. She touches her right cheek and smiles.`,
   q:[{k:'sluch',q:'What is worth checking after surgery in the cerebellopontine angle?',o:[['sl','Hearing and facial sensation on the operated side',1],['nic','Nothing special, it is a small procedure',0,'Complications of microvascular decompression include hearing loss and facial numbness on the operated side. They are checked after surgery.']]},
-   {k:'alt',q:'If Mrs Alicja could not have surgery, what else would be possible?',o:[['rad','Radiosurgery or procedures on the nerve ganglion, more often with facial numbness',1],['zab','Pulling out more teeth',0,'Her teeth were healthy. When open surgery is not an option, radiosurgery or procedures on the nerve ganglion are considered.']]}]},
- out:['Mrs Alicja eats, brushes her teeth and kisses her granddaughter. No attacks.','Attacks are rare and weaker, but her right cheek is a little numb.','Complications after the procedure: a long recovery.'],
+   {k:'alt',q:'If Alice could not have surgery, what else would be possible?',o:[['rad','Radiosurgery or procedures on the nerve ganglion, more often with facial numbness',1],['zab','Pulling out more teeth',0,'Her teeth were healthy. When open surgery is not an option, radiosurgery or procedures on the nerve ganglion are considered.']]}]},
+ out:['Alice eats, brushes her teeth and kisses her granddaughter. No attacks.','Attacks are rare and weaker, but her right cheek is a little numb.','Complications after the procedure: a long recovery.'],
  zrodla:[{"tytul": "Trigeminal neuralgia (C. Tidy)", "wydawca": "Patient.info Professional", "aktualizacja": "2024-11", "url": "https://patient.info/doctor/trigeminal-neuralgia-pro", "dostep": "2026-12-23"}]},
 oph_op:{hidden:1,startOR:1,n:'Open biopsy of the frontal lobe',sub:'Lesion in the right frontal lobe · urgent procedure',par:120,
- pat:{name:'Helena M.',age:62,sex:'f',call:'Mrs Helena',scene:'er_oph'},intro:'',mentor0:'',
+ pat:{name:'Helen M.',age:62,sex:'f',call:'Helen',scene:'er_oph'},intro:'',mentor0:'',
  v:{hr:80,sbp:132,dbp:78,spo2:98},gcs:15,det:0,enc:[],
  proc:{side:'P',T:{x:412,y:125,rx:40,ry:40},layer:'epi',mode:'lar',holes:1,what:'open biopsy of a lesion in the right frontal lobe',lec:'tumor'},
- icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Mrs Helena the day after surgery. GCS ${g}. She asks whether anyone kept an eye on the pierogi.`,
+ icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Helen the day after surgery. GCS ${g}. She asks whether anyone kept an eye on the pierogi.`,
   q:[{k:'leki',q:'The larva is out in one piece. What next?',o:[['lek','Antiparasitic drugs and a tapering steroid',1],['nic','Nothing: the parasite is in the dish',0,'In the published case antiparasitic drugs were given after the larva was removed and the steroid was reduced gradually. Earlier there had been lesions in the lungs and liver too.']]},
-   {k:'ster',q:'Mrs Helena has been taking a steroid for a long time. Can it be stopped overnight?',o:[['nie','No: the dose is reduced gradually',1],['tak','Yes: after all, it was what weakened her immunity',0,'After long steroid treatment the adrenal glands cannot keep up. Stopping suddenly risks an adrenal crisis: a fall in blood pressure and collapse.']]}]},
- out:['Mrs Helena is back to her recipes. Her memory and mood are better, though not everything has returned.','Better, but the note on the fridge stays for good.','Complications after the procedure: a long rehabilitation.'],
+   {k:'ster',q:'Helen has been taking a steroid for a long time. Can it be stopped overnight?',o:[['nie','No: the dose is reduced gradually',1],['tak','Yes: after all, it was what weakened her immunity',0,'After long steroid treatment the adrenal glands cannot keep up. Stopping suddenly risks an adrenal crisis: a fall in blood pressure and collapse.']]}]},
+ out:['Helen is back to her recipes. Her memory and mood are better, though not everything has returned.','Better, but the note on the fridge stays for good.','Complications after the procedure: a long rehabilitation.'],
  zrodla:[{"tytul": "Human Neural Larva Migrans Caused by Ophidascaris robertsi Ascarid (M.E. Hossain et al.)", "wydawca": "CDC, Emerging Infectious Diseases 2023;29(9)", "aktualizacja": "2023-09", "url": "https://wwwnc.cdc.gov/eid/article/29/9/23-0351_article", "dostep": "2026-12-25"}, {"tytul": "Primary Adrenal Insufficiency (Addison Disease)", "wydawca": "MSD Manual Professional Edition", "aktualizacja": "2026-10", "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/primary-adrenal-insufficiency-addison-disease", "dostep": "2026-12-24"},{"tytul":"Microvascular decompression (MVD)","wydawca":"Mayfield Brain & Spine","aktualizacja":"2021-01","url":"https://mayfieldclinic.com/pe-mvd.htm","dostep":"2026-12-25"}]},
 ces_op:{hidden:1,startOR:1,n:'Spinal canal decompression',sub:'Cauda equina syndrome · urgent procedure',par:110,
- pat:{name:'Tomasz M.',age:44,sex:'m',call:'Mr Tomasz',scene:'er_mid_m'},intro:'',mentor0:'',
+ pat:{name:'Thomas M.',age:44,sex:'m',call:'Thomas',scene:'er_mid_m'},intro:'',mentor0:'',
  v:{hr:84,sbp:138,dbp:84,spo2:98},gcs:15,det:0,enc:[],
  proc:{side:'P',T:{x:402,y:280,rx:30,ry:30},layer:'epi',mode:'spine',holes:1,what:'spinal canal decompression and removal of a herniated L4/L5 disc',lec:'tumor'},
- icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Tomasz M. the day after decompression. GCS ${g}. Less leg pain, catheter in the bladder.`,
+ icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Thomas M. the day after decompression. GCS ${g}. Less leg pain, catheter in the bladder.`,
   q:[{k:'pech',q:'When will bladder control return?',o:[['mies','It may take weeks or months, or may not return fully; it must be monitored',1],['od','Right after surgery, for sure',0,'Bladder problems after cauda equina syndrome can last a long time, especially after late decompression. They need further follow-up.']]},
    {k:'naw',q:'After discharge the saddle area goes numb again and passing urine is difficult. What do you do?',o:[['pil','Straight to hospital: urgent MRI',1],['czek','Wait for the follow-up visit',0,'New saddle numbness or urinary retention is a red flag: it needs urgent assessment and MRI.']]}]},
- out:['After a few weeks Mr Tomasz passes urine by himself and returns to work.','His legs work well, but the bladder is slow to recover.','Complications after the procedure: a long rehabilitation.'],
+ out:['After a few weeks Thomas passes urine by himself and returns to work.','His legs work well, but the bladder is slow to recover.','Complications after the procedure: a long rehabilitation.'],
  zrodla:[{"tytul": "Lumbar discectomy", "wydawca": "Mayfield Brain & Spine", "aktualizacja": "2021-01", "url": "https://mayfieldclinic.com/pe-lumdiscectomy.htm", "dostep": "2026-12-25"}, {"tytul": "Lumbar discectomy (M. Ockendon)", "wydawca": "Robert Jones and Agnes Hunt Orthopaedic Hospital NHS", "aktualizacja": "2024-05", "url": "https://www.rjah.nhs.uk/media/d1cpxg3n/lumbar-discectomy-print-friendly.pdf", "dostep": "2026-12-25"}, {"tytul": "Cauda equina syndrome (C. Tidy)", "wydawca": "Patient.info Professional", "aktualizacja": "2025-01", "url": "https://patient.info/doctor/history-examination/cauda-equina-syndrome-pro", "dostep": "2026-12-23"}, {"tytul": "Lumbosacral Radiculopathy (Sciatica) (P.J. Moley)", "wydawca": "MSD Manual Professional Edition", "aktualizacja": "2026-10", "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbosacral-radiculopathy", "dostep": "2026-12-23"}]},
 tumor:{n:'First seizure',sub:'Brain tumour · elective · medium',par:140,
- pat:{name:'Tomasz B.',age:45,sex:'m',call:'Mr Tomasz',scene:'er_mid_m'},
- intro:'Tomasz B., 45. His wife saw the first seizure of his life. Now he is drowsy but waking up. Choose an instrument and click the patient.',
+ pat:{name:'Thomas B.',age:45,sex:'m',call:'Thomas',scene:'er_mid_m'},
+ intro:'Thomas B., 45. His wife saw the first seizure of his life. Now he is drowsy but waking up. Choose an instrument and click the patient.',
  mentor0:'A first seizure in an adult is a symptom, not a diagnosis. We look for the cause. Nobody\'s life is in danger today, so do not rush for the knife.',
  v:{hr:88,sbp:142,dbp:86,spo2:97},gcs:14,det:0,
  tick:m=>{if(s.gcsF<15)s.gcsF=Math.min(15,s.gcsF+m*.03);if(!s.flags.aed&&s.t>35&&!s.flags.sz2){s.flags.sz2=1;s.harm+=1;s.mistakes++;const w='A second seizure in the emergency department. A patient with a tumour gets an antiseizure drug after a seizure, e.g. levetiracetam.';s.lessons.push(w);log('Another seizure','bad');s.mentor=w;s.gcsF=11}},
@@ -1677,11 +1677,11 @@ tumor:{n:'First seizure',sub:'Brain tumour · elective · medium',par:140,
   if(s.dx!=='tumor')return{t:'In the CHART choose: right frontal lobe tumour.'};
   return{t:'The patient is stable: “Neuro-oncology meeting, planned resection”.',dec:'plan'}},
  lec:()=>{if(!s.ord.ct||!s.ord.mri)return'mri';if(!s.flags.dex||!s.flags.aed)return'tumor';if(s.dx!=='tumor')return'mri';return'tumor'},
- icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Tomasz B. on the ward. After dexamethasone the headache is milder, GCS ${g}. MRI for navigation done.`,
+ icu:{title:'NEUROSURGERY · WARD 3',img:'scene_icu',text:g=>`Thomas B. on the ward. After dexamethasone the headache is milder, GCS ${g}. MRI for navigation done.`,
   q:[{k:'drive',q:'The patient asks if he can drive to work tomorrow.',o:[['no','No: after a seizure and with a brain tumour he does not drive until a doctor decides under the regulations',1],['yes','Yes, since he takes an antiseizure drug',0,'After an epileptic seizure there is a legally defined period without driving. Medication does not lift the ban.']]},
    {k:'dex',q:'How should dexamethasone be managed?',o:[['taper','The lowest effective dose, with gastric protection and glucose monitoring; tapered after surgery',1],['long','A high dose until further notice',0,'Steroids have many side effects: diabetes, myopathy, infections. Give the lowest effective dose for the shortest time.']]},
    {k:'team',q:'Who decides on further treatment after surgery?',o:[['mdt','The neuro-oncology team, based on histology and molecular tests',1],['surg','The neurosurgeon alone, right after surgery',0,'The plan for further treatment, i.e. radiotherapy and chemotherapy, is made by a multidisciplinary team once histology is available.']]}]},
- out:['After surgery Mr Tomasz goes home without weakness. An oncologist continues his treatment.','Independent after treatment, but with seizures and fatigue.','A severe deficit after complications.'],
+ out:['After surgery Thomas goes home without weakness. An oncologist continues his treatment.','Independent after treatment, but with seizures and fatigue.','A severe deficit after complications.'],
  enc:['Brain tumours: gliomas','Brain metastases','Dexamethasone for tumours','First seizure','MRI with contrast','Corticosteroids in trauma','Papilloedema']}
 
 };
@@ -1798,7 +1798,7 @@ function checkSterile(force){const o=s.or;if(o.checked)return true;
  if(miss.length&&D().warn&&!force){warn('Before you cut the skin, this is missing: '+miss.map(m=>m[0]).join(', ')+'. Do it in the TEAM panel.',()=>{checkSterile(true)},'Cut anyway');return false}
  o.checked=1;miss.forEach(m=>mistake(m[2],m[1],'Missing: '+m[0]));if(!o.anes){s.v.hr+=40;s.v.sbp+=30;o.anes=1}return true}
 function wrongSide(){const o=s.or;mistake('There is no haematoma under the bone: you are operating on the wrong side! A time-out would have caught it.',4,'Craniotomy on the wrong side');
- const n=newOR();Object.assign(n,{anes:1,abx:1,scrub:1,gloves:1,checked:1,loss:o.loss});s.or=n;advance(60);s.mentor='Dr Zaręba: “We close. We turn the head and start on the '+(PR().side==='L'?'left':'right')+'.” We lost an hour. Position the patient, prepare the field and do a time-out.'}
+ const n=newOR();Object.assign(n,{anes:1,abx:1,scrub:1,gloves:1,checked:1,loss:o.loss});s.or=n;advance(60);s.mentor='Dr Harper: “We close. We turn the head and start on the '+(PR().side==='L'?'left':'right')+'.” We lost an hour. Position the patient, prepare the field and do a time-out.'}
 let down=false,last=null;
 /* klasyczne operacje: po założeniu haków pole jest w malowanym widoku z bliska (512×332). Logika dalej liczy w układzie 800×520,
    KLP przelicza punkt gry na obraz, fieldPt robi to samo w drugą stronę. KLO = owal kości na obrazie kl_kosc. */
@@ -1990,7 +1990,7 @@ function orTick2(dt){const o=s.or,v=s.v,gm=dt/6;if(v.temp==null){v.temp=36.6;v.e
 function vEx(){if(!s||s.scene!=='or'||!s.or)return'';const v=s.v,o=s.or,op=o.anes,a=c=>c?' al':'';
  return `<div class="et${a(op&&(v.etco2<29||v.etco2>46))}"><span>EtCO₂</span><b>${op?Math.round(v.etco2||0):'--'}</b></div><div class="tp"><span>Temp °C</span><b>${(v.temp||36.6).toFixed(1)}</b></div>`+(o.drain&&isV()&&o.icp!=null?`<div class="ic${a(o.icp>22)}"><span>ICP mmHg</span><b>${Math.round(o.icp)}</b></div>`:'')}
 /* z gabinetu Kruka na salę i z powrotem */
-function kToOR(O){$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${K.P.pacjent.n}</span></div><div class="pb"><p>${O.kroki[0]}</p><p class="mut">You operate yourself: theatre 7, Dr Zaręba assists. Afterwards you return to Kruk's office.</p><div class="row"><button class="btn pri" id="kOR">To theatre</button></div></div>`;openM();
+function kToOR(O){$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl"><span>${O.n.toUpperCase()}</span><span>${K.P.pacjent.n}</span></div><div class="pb"><p>${O.kroki[0]}</p><p class="mut">You operate yourself: theatre 7, Dr Harper assists. Afterwards you return to Kruk's office.</p><div class="row"><button class="btn pri" id="kOR">To theatre</button></div></div>`;openM();
  $('kOR').onclick=()=>{closeM();diff=K.diff;newGame(O.sala);s.kret=K.cid}}
 function kOpDone(){if(!s.kret||!K||K.cid!==s.kret||!K.done)return;const d=K.done;d.op={sc:s.res.sc,t:s.res.t,dead:s.dead};
  if(s.dead||s.res.sc<40){if(d.medal){d.pts-=MEDAL[d.medal].p;d.medal=0}d.dobry=false;d.epi=K.P.epilog.zly}if(d.ok){d.pts=Math.max(0,d.pts+Math.round((s.res.sc-60)/2));save.kd=save.kd||{};save.kd[K.cid]=Math.max(save.kd[K.cid]||0,d.pts);persist()}}
@@ -2111,7 +2111,7 @@ const TSTEPS={'':['marker','skalpel','raney','haki','perf','krani','elew','ssak'
 function toolLec(){const md=MODE(),cost=D().lp,key='tl'+Math.floor(s.t);if(cost&&!s.lecUsed[key]){s.lecUsed[key]=1;s.lectures++;log('Instrument guide (−'+cost+' pts)')}
  const h=nextHint(),cur=h.tool,st=TSTEPS[md]||TSTEPS[''];
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>INSTRUMENT GUIDE · ${((C().proc||{}).what||C().n||'operation').toUpperCase()}</span><span>${cost?'−'+cost+' pts':'no penalty'}</span></div><div class="pb">
- <p class="ksay"><b>Dr Zaręba:</b> “The TEAM panel first: positioning, anaesthesia, disinfection, antibiotic, hand scrub, gloves and time-out. Then the instruments in this order:”</p>
+ <p class="ksay"><b>Dr Harper:</b> “The TEAM panel first: positioning, anaesthesia, disinfection, antibiotic, hand scrub, gloves and time-out. Then the instruments in this order:”</p>
  <div class="tsteps">${st.map((k,i)=>`<div class="tstep${k===cur?' cur':''}">${iconImg(k)}<b>${i+1}. ${TN[k]||k}</b><span class="mut">${(TOOLHOW[k]||[''])[0]}</span></div>`).join('<span class="tarr">→</span>')}</div>
  <h4>How to use them</h4><ul>${[...new Set(st)].map(k=>`<li${k===cur?' class="lok"':''}><b>${TN[k]||k}</b> (${(TOOLHOW[k]||['',''])[0]}): ${(TOOLHOW[k]||['',''])[1]}</li>`).join('')}</ul>
  ${h.t?`<p class="ok"><b>Now:</b> ${h.t}</p>`:''}<div class="row"><button class="btn" id="tlL">Lecture: the whole procedure in a nutshell</button><button class="btn pri" id="tlX">To work</button></div></div>`;openM();$('tlX').onclick=()=>{closeM();render()};$('tlL').onclick=()=>lecture(opKey(),0,true)}
@@ -2196,7 +2196,7 @@ function larTick(dt){const L=s.or.lar;if(!L||L.st!==11)return;
  if(!L.grab){L.len=Math.max(0,L.len-3*dt);L.ten=Math.max(0,L.ten-dt*2);return}
  const want=Math.max(0,Math.min(82,(Math.hypot(L.hx-LAO.x,L.hy-LAO.y)-20)/2)),d=want-L.len;L.len+=Math.max(-20*dt,Math.min(16*dt,d));L.ten=Math.max(0,Math.min(1,(want-L.len)/30));
  if(L.ten>=1){L.grab=0;down=false;L.len=Math.max(0,L.len-18);SND.play('clip');if(!L.slip){L.slip=1;mistake('Too fast: the larva slipped out of the forceps and drew back into the depth. If it tore, part of it would stay in the brain. Slowly, with an even movement.',1,'Larva jerked')}else s.mentor='It slipped away again. Slower: the tension bar must stay green.';render();return}
- if(L.len>=80){L.grab=0;down=false;s.flags.evac=1;advance(3);SND.play('pick');log('Larva removed whole','ok');larGo(12,'It came out whole, as long as a finger. And it is moving. The theatre goes very quiet. Dr Zaręba: “In the dish. Alive.” Click the dish, we take a photo.')}}
+ if(L.len>=80){L.grab=0;down=false;s.flags.evac=1;advance(3);SND.play('pick');log('Larva removed whole','ok');larGo(12,'It came out whole, as long as a finger. And it is moving. The theatre goes very quiet. Dr Harper: “In the dish. Alive.” Click the dish, we take a photo.')}}
 /* ---------- rysowanie ---------- */
 const LPT={};
 function larPat(c,col,a){const lv=Math.max(0,Math.min(16,Math.round(a*16))),k=col+lv;if(!LPT[k]){const p=document.createElement('canvas');p.width=p.height=4;const g=p.getContext('2d');g.fillStyle=col;[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5].forEach((b,i)=>{if(b<lv)g.fillRect(i&3,i>>2,1,1)});LPT[k]=p}return c.createPattern(LPT[k],'repeat')}
@@ -2756,7 +2756,7 @@ function renderEnd(){const r=s.res,canU=s.dead&&s.snap&&s.undos>0;
  $('main').innerHTML=`<div class="panel"><div class="ttl"><span>OUTCOME</span><span>level: ${D().n}</span></div><div class="pb"><p class="mut">${C().n} · ${C().pat.name}, ${C().pat.age} ${lat(C().pat.age)}</p><h2 class="outc" style="color:${r.c}">${r.t}</h2><p>${r.d} <span class="mut">(${r.g} on the Glasgow Outcome Scale)</span></p>
  ${s.dead?'':`<div class="stars m${s.mistakes?s.mistakes<3?2:1:3}" aria-label="${r.st} z 3 gwiazdek">${'★'.repeat(r.st)}${'☆'.repeat(3-r.st)}</div><p class="mut">Star colour: ${s.mistakes?s.mistakes<3?'silver (2 mistakes at most)':'bronze (3 mistakes or more)':'gold (no mistakes)'}.</p>`}
  <div class="big"><div><b>${r.sc}</b><span>points</span></div><div><b>${fmt(s.t)}</b><span>time (target ${fmt(PAR())})</span></div><div><b>${s.mistakes}</b><span>mistakes</span></div><div><b>${s.lectures}</b><span>lecture hints</span></div><div><b>${Math.round(s.minGcs)}</b><span>lowest GCS</span></div></div>
- ${s.lessons.length?`<h3 style="color:var(--ye)">Points to remember</h3><ul>${s.lessons.map(l=>`<li>${l}</li>`).join('')}</ul>`:'<p>Not a single mistake. Dr Zaręba nods with approval.</p>'}
+ ${s.lessons.length?`<h3 style="color:var(--ye)">Points to remember</h3><ul>${s.lessons.map(l=>`<li>${l}</li>`).join('')}</ul>`:'<p>Not a single mistake. Dr Harper nods with approval.</p>'}
  <div class="row">${s.kret?'<button class="btn pri" data-x="kret">Back to Kruk: epilogue</button>':''}${canU?'<button class="btn pri" data-x="undo">↶ Undo the last step</button>':''}<button class="btn ${canU?'':'pri'}" data-x="retry">Play again</button><button class="btn" data-x="menu">Menu</button></div></div></div>`;
  $('side').innerHTML=logCard()}
 
@@ -2816,7 +2816,7 @@ let mentorSaid='',staffSaid='',talkT=0,hallT=0,teamT=0;
 function drawMentor(cv,f=0){if(!cv)return;if(!ok('char_mentor')){sprite(cv,'zar');return}if(cv.width!==128){cv.width=128;cv.height=128}const c=cv.getContext('2d');c.clearRect(0,0,128,128);frame(c,'char_mentor',128,128,f,0,0)}
 function mentorCard(){const inf=x=>x>=99?'∞':x,auto=D().auto;const ht=nextHint().t;const t=auto&&ht?ht:s.mentor;
  setTimeout(()=>{drawMentor($('mspr'));if(t!==mentorSaid){mentorSaid=t;talkT=performance.now()+1800}if(s.mentor!==staffSaid){staffSaid=s.mentor;const m=/^(Anaesthetist|Nurse): “([^”]+)”/.exec(s.mentor||'');if(m)VOICE.say(m[2],m[1]==='Anaesthetist'?'anest':'nurse')}},0);
- const html=`<div class="panel"><div class="pb"><div class="mentor"><canvas id="mspr"></canvas><div><b>Dr Halina Zaręba</b> <span class="mut">· ${D().n} · mistakes: ${s.mistakes} · complications: ${Math.round(s.harm)} · lectures: ${s.lectures}</span><p>${t}</p>${auto&&s.mentor&&s.mentor!==t?`<p class="mut" style="margin-top:4px">${s.mentor}</p>`:''}</div></div>
+ const html=`<div class="panel"><div class="pb"><div class="mentor"><canvas id="mspr"></canvas><div><b>Dr Hilary Harper</b> <span class="mut">· ${D().n} · mistakes: ${s.mistakes} · complications: ${Math.round(s.harm)} · lectures: ${s.lectures}</span><p>${t}</p>${auto&&s.mentor&&s.mentor!==t?`<p class="mut" style="margin-top:4px">${s.mentor}</p>`:''}</div></div>
  <div class="side-btns">${s.scene!=='end'?`<button class="btn lecbtn" id="bRecall">Recall the lecture${D().lp?` (−${D().lp} pts)`:''}</button>`:''}${s.scene==='or'?`<button class="btn lecbtn" id="bTools">Instrument guide${D().lp?` (−${D().lp} pts)`:''}</button>`:''}<button class="btn" id="bUndo" ${undoOk()?`title="Undo: ${s.snapL||'last mistake'}"`:'disabled'}>↶ Undo (${inf(s.undos)})</button><button class="btn" id="bEnc2">Encyclopedia</button></div></div></div>`;
  if($('mbar').innerHTML!==html)$('mbar').innerHTML=html;return ''}
 /* szuflada: etykieta zależna od sceny, świeci, gdy podpowiedź wskazuje coś w środku */
@@ -2846,9 +2846,9 @@ function renderMenu(){const GA=gList(),inG=k=>GA.some(x=>x[0]===k);$('gCont').in
 const CHB=Object.fromEntries((window.CHOROBY||[]).map(r=>[r.id,r])),OBJ=window.OBJAWY||{},INNE=window.CHOROBY_INNE||{};
 const hypName=id=>CHB[id]?CHB[id].nazwa:INNE[id]||id;
 const REZ={
- nowicka:{n:'Dr Barbara Nowicka',r:'neurology',spr:'char_nowicka',col:'#40e0ff'},
- zielinski:{n:'Dr Tomasz Zieliński',r:'neurosurgery',spr:'char_zielinski',col:'#3cff5a'},
- lis:{n:'Dr Zuzanna Lis',r:'infectious diseases',spr:'char_lis',col:'#ffd800'}};
+ nowicka:{n:'Dr Barbara Newell',r:'neurology',spr:'char_nowicka',col:'#40e0ff'},
+ zielinski:{n:'Dr Thomas Greene',r:'neurosurgery',spr:'char_zielinski',col:'#3cff5a'},
+ lis:{n:'Dr Susanna Fox',r:'infectious diseases',spr:'char_lis',col:'#ffd800'}};
 const KRUK_LINES=['Look for what does not fit. The rest will pat itself on the back.','The symptom you cannot explain is the most important one on the board. That is why everybody writes it in the smallest letters.','Haste is not the same as speed. Ask anyone in the mortuary.','If everything fits, check again. Things fit that well only when somebody has trimmed them.','The patient tells the truth about what they feel. The nonsense begins only in our conclusions.','A hypothesis is easy to add and painful to cross out. Like relatives. Cross it out.'];
 const W8={zawsze:3,czesto:2,czasem:1,rzadko:.5};
 const BADN={karboksyhemoglobina:'a carboxyhaemoglobin level',pulsoksymetr:'pulse oximetry',gazometria:'a blood gas',serologia:'serology',plyn:'a cerebrospinal fluid test',posiewy:'cultures',przeciwciala:'antibody tests',pcr:'a PCR test',obrazowanie_miednicy:'pelvic imaging',mr_plyn:'MRI and a CSF test',krew:'blood tests',mr:'an MRI of the head',plyn_eeg:'a CSF test and EEG',lampa_szczelinowa:'a slit lamp examination',ceruloplazmina:'a caeruloplasmin level',miedz_w_moczu:'copper in a 24-hour urine collection',tk_mr:'CT or MRI of the head',d_dimer:'D-dimer',naczynia:'imaging of the neck vessels',zrenice:'a careful examination of the pupils',krople_do_oczu:'an eye drop test',proba_z_lodem:'an ice test',proba_odpoczynku:'a rest test',toksyna:'a toxin test',emg:'EMG',spirometria:'spirometry',hiv:'an HIV test',punkcja:'a lumbar puncture',test_upustowy:'a CSF tap test'};
@@ -2933,7 +2933,7 @@ function kBrief(){if(K.done)return;K.zopen=true;K.chess++;
  if(kNews()){const W=kWait(),et=kEtap(),mx=Math.max(1,...Object.values(K.zesp));W.forEach(x=>K.zesp[x.h]=mx+1);K.wait=0;K.etapZ=et;const b4=K.hyps.map(h=>h.id);kWyc();kAuto();const zd=b4.filter(h=>!K.hyps.some(y=>y.id===h)),poza=W.filter(x=>!K.hyps.some(h=>h.id===x.h)),odp=poza.filter(x=>kRefuted().includes(x.h)&&kOut({h:x.h,pr:[1]})),cz=poza.filter(x=>!odp.includes(x));if(W[0]&&K.pins[W[0].h])K.act=W[0].h;
   K.say=(W.length?`The team adds: ${W.map(x=>hypName(x.h)).join(', ')}.`:'The team has changed its mind.')+(zd.length?` Comes off the board: ${zd.map(hypName).join(', ')}.`:'')+(odp.length?` Ruled out at once: ${odp.map(x=>hypName(x.h)).join(', ')}, because we already have evidence against it.`:'')+(cz.length?` No room on the board: ${cz.map(x=>hypName(x.h)).join(', ')}. Cross something out and put it up from the reasoning.`:'');SND.play('pick');render();return}
  K.briefs++;kWyc();const d0=K.day;kHours(1);const b=kBad()[0];
- if(K.day===d0)K.say=b?`Nowicka is right: “${K.ev[b[0]].t}” ${b[2]==='za'?'does not support the hypothesis':'does not argue against the hypothesis'} “${hypName(b[1])}”.${K.ev[b[0]].pul?' '+K.ev[b[0]].pul:''}`:K.hyps.length<2?'The board is almost empty. Put up 3–5 hypotheses, otherwise there is nothing to compare.':'The team reviewed the board: the evidence is pinned well. '+KRUK_LINES[K.briefs%KRUK_LINES.length];
+ if(K.day===d0)K.say=b?`Newell is right: “${K.ev[b[0]].t}” ${b[2]==='za'?'does not support the hypothesis':'does not argue against the hypothesis'} “${hypName(b[1])}”.${K.ev[b[0]].pul?' '+K.ev[b[0]].pul:''}`:K.hyps.length<2?'The board is almost empty. Put up 3–5 hypotheses, otherwise there is nothing to compare.':'The team reviewed the board: the evidence is pinned well. '+KRUK_LINES[K.briefs%KRUK_LINES.length];
  render()}
 function kHours(n){K.h-=n;K.zo=Math.round(n*60);kUbT=performance.now();K.min=(K.min||0)+n*60;if(K.h<=0){K.day++;K.h=K.P?KD().h:8;if(K.P){const Dn=(K.P.dni||{})[K.day];if(Dn){K.say=Dn.t;(Dn.daje||[]).forEach(e=>kGive(e))}else K.say='A new day. The patient is much the same, but time is running.';kZwloka();return}const nx=K.later.shift();if(nx){const id='e'+(Object.keys(K.ev).length+1);K.ev[id]={...nx,nowy:true};K.box.push(id);K.say=`A new day. A new symptom appeared overnight: ${(t=>/^[A-Z]([A-Z]|[a-z]?\b(?!'))|^(Kruk|Mr|Mrs|Horner|Babinski|Kernig)/.test(t)?t:t[0].toLowerCase()+t.slice(1))(nx.t)}.`}else K.say='A new day. The patient is much the same, but time is running.'}}
 function kFinal(id){if(K.done)return;const ok_=id===K.dz,bad=kBad();let pts=0;
@@ -3251,7 +3251,7 @@ function kInit(){const el=$('kruk');
 let modalLock=false;
 function openM(){paused=true;$('modal').hidden=false;const z=$('mbox').querySelector('.pb');if(z&&!modalLock&&!z.querySelector('.kbcz'))z.insertAdjacentHTML('afterbegin',kBedCz())}
 function closeM(){$('modal').hidden=true;paused=false}
-function warn(t,go,lab){$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl" style="background:var(--ye)"><span>CAUTION</span></div><div class="pb"><div class="mentor"><canvas id="wspr"></canvas><div><b>Dr Halina Zaręba</b><p>${t}</p></div></div><div class="row"><button class="btn pri" id="wBack">I'll change my decision</button><button class="btn" id="wGo">${lab}</button></div></div>`;openM();drawMentor($('wspr'));$('wBack').focus();
+function warn(t,go,lab){$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl" style="background:var(--ye)"><span>CAUTION</span></div><div class="pb"><div class="mentor"><canvas id="wspr"></canvas><div><b>Dr Hilary Harper</b><p>${t}</p></div></div><div class="row"><button class="btn pri" id="wBack">I'll change my decision</button><button class="btn" id="wGo">${lab}</button></div></div>`;openM();drawMentor($('wspr'));$('wBack').focus();
  $('wBack').onclick=()=>{closeM();render()};$('wGo').onclick=()=>{closeM();go();render()}}
 let encTab='case',encDz='choroby';
 /* encyklopedia: zakładka “Ten przypadek”, wszystkie hasła wg kategorii, szukanie, “zobacz też” i wykłady */

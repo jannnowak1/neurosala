@@ -253,6 +253,11 @@ Epilog i przyjęcie: klasa `scena`, płótno w skali 3,2 (dwa razy gęściej ni�
 3. Nagrania: `python tools/glosy.py --en`, potem `--en --generuj`; obsada w `tools/glosy_obsada_en.json`. Kruk ma mocny polski akcent (znacznik w `glosy.py`), reszta mówi rodzimą brytyjską, szkocką lub irlandzką angielszczyzną, żeby się od niego odróżniała. Do szukania głosów: `tools/glosy_szukaj.py`.
 4. Styl: pisownia brytyjska, bez dawek, Kruk mówi pełnymi formami i krótkimi zdaniami (`docs/KRUK.md`). Zapis gry w toku jest osobny (`neurosalaGryEn`), rekordy wspólne.
 
+5. Imiona, nazwiska i miejsca są po angielsku: tabela `lang/en_imiona.txt` (polskie=angielskie), nakładana na gotowy tekst. Każda nowa postać potrzebuje tam wpisu. „Pani Ireno” zamienia się samo na „Mrs Orchard” (`zwroty`). Kruk zostaje Krukiem.
+
+### Gęstość pikseli (od 2026-12-26)
+Plik 512×320 może mieć w środku dwa razy grubszy piksel (tak było z `er_met`). Po wygenerowaniu sceny porównaj ją z inną w tej samej skali (`review/test/lozko.py`). Sceny z pacjentem rysują się na płótnie 1024×640 z wygładzaniem (`hdS(n)*2`), więc piksele są równe przy każdej szerokości okna.
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady
