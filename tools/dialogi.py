@@ -5,7 +5,7 @@ W [nawiasach] znaczniki aktorskie modelu v3; do gry idzie tekst bez nich, a cał
 "=" zamiast tekstu polskiego: bez zmian. "=[znacznik]": tekst bez zmian, tylko z grą aktorską."""
 import json, pathlib, re, subprocess, sys
 R = pathlib.Path(__file__).resolve().parent.parent
-bez = lambda t: re.sub(r'\s*\[[^\]]*\]\s*', ' ', t).strip()
+bez = lambda t: re.sub(r'(\s*\[[^\]]*\]\s*)+', ' ', t).strip()
 q = lambda t: json.dumps(t, ensure_ascii=False)
 P, G = R / 'data/przypadki_d.js', R / 'lang/gra.json'
 ids = [a for a in sys.argv[1:]] or sorted(p.stem for p in (R / 'tools/dialogi').glob('*.txt'))
