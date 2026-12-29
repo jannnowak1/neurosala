@@ -26,7 +26,7 @@ PB1 | [sarcastic] Psa z kleszczy oglądają co wieczór. [dry] Pies ma lepszą o
 dobry.1.pacjent | [cheerful, whispering] Panie docencie, uwaga! To nie kurka, to lisówka. | [cheerful, whispering] Careful, Doctor! That's not a chanterelle, that's a false one.
 dobry.2.kruk | [dry] Po czym pan to poznaje? | [dry] How can you tell?
 dobry.3.pacjent | [chuckles] Prawdziwa ma uśmiech krzywy z jednej strony. Jak ja w listopadzie. | [chuckles] The real one's got a smile that's crooked on one side. Like me in November.
-dobry.4.zona | [bossy, loving] Kalosze ma, skarpety ma. A wieczorem z lampką go oglądam, od stóp do głów. | [bossy, loving] He's got his boots, he's got his socks. And every night I go over him with a lamp, head to toe.
+dobry.4.zona | [bossy, loving] Kalosze ma, skarpety ma. A co wieczór z latarką go oglądam, od stóp do głów. | [bossy, loving] He's got his boots, he's got his socks. And every night I go over him with a flashlight, head to toe.
 dobry.5.lesniczy | [teasing] Kleszcz listonosza nie ruszy, co? | [teasing] A tick won't bother a mailman, huh?
 dobry.6.pacjent | [laughs] Ruszy, ruszy. Ale musi najpierw przejść przez Jankę. | [laughs] Oh, it will. But it's gotta get past Janka first.
 dobry.7.kruk | [dry] Niech pan to opowie Zielińskiemu. On chorych ogląda głównie na zdjęciach. | [dry] Tell that to Zieliński. He mostly looks at patients on a screen.

@@ -3,7 +3,7 @@ pacjent.s | [polite, lost] Dzień dobry. Czy my się już znamy? [apologetic] Bo
 pacjent.reka | Skacze. Raz szarpnie i znowu spokój. [wistful] W zegarku wiedziałbym, gdzie szukać. | It jumps. One jerk, and then it's quiet again. [wistful] In a watch, I'd know where to look.
 pacjent.ile | [confident, then lost] Liczę. Mam to w notesie. (sięga do kieszeni) Miałem notes. [confused] Czy ja miałem notes? | [confident, then lost] I keep count. It's in my notebook. (reaches into his pocket) I had a notebook. [confused] Did I have a notebook?
 pacjent.co | (długo patrzy na żonę) [searching] Coś… okrągłego. | (looks at his wife for a long time) [searching] Something… round.
-pacjent.zegar | [proud] Kukułka z Ustronia. Skończyłem wczoraj. (żona kręci głową) [small voice] To było trzeci raz? | [proud] A cuckoo clock from Ustroń. I finished it yesterday. (his wife shakes her head) [small voice] Was that the third time?
+pacjent.zegar | [proud] Kukułka z Ustronia. Skończyłem wczoraj. (żona kręci głową) [small voice] To był trzeci raz? | [proud] A cuckoo clock from Ustroń. I finished it yesterday. (his wife shakes her head) [small voice] Was that the third time?
 pacjent!kreski | [curious] Mój notes. Czterdzieści siedem. [puzzled] To był dobry dzień czy zły? | [curious] My notebook. Forty-seven. [puzzled] Was that a good day or a bad one?
 pacjent!lgi1 | [mild surprise] Moje własne ciało mnie atakuje? [wry] Po tylu latach współpracy? | [mild surprise] My own body's attacking me? [wry] After all these years working together?
 pacjent!mr | [professional interest] O, tu jest usterka. Widać ją. [hopeful] Jak widać, to już połowa naprawy. | [professional interest] Ah, there's the fault. You can see it. [hopeful] If you can see it, that's half the repair.

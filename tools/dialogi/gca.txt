@@ -40,7 +40,7 @@ b1.1.pacjentka | [reasonable, elderly] Głowa nie bolała, to odstawiłam tablet
 b1.2.kruk | [contrite] Nikt pani nie powiedział, że tego leku nie wolno odstawić nagle. [firm] To nasza wina, nie pani. | [contrite] Nobody told you that you can't just stop that drug. [firm] That's our fault, not yours.
 b1.3.lis | [helpful] Mam plan leczenia na dwa lata. Rozpisany. Dużymi literami. | [helpful] I've got a treatment plan for the next two years. All written out. In big letters.
 b2.1.pacjentka | [resigned] Okulista za pół roku. Pani w okienku mówi, że to szybko. | [resigned] Eye doctor in six months. The girl at the window says that's fast.
-b2.2.kruk | [sharp] Za pół roku może nie mieć czego badać. [firm] Pani doktor Nowicka, bierze pani panią Irenę pod rękę i wchodzicie do okulisty. Bez pukania. | [sharp] In six months he might have nothing left to examine. [firm] Nowicka, take her by the arm and walk into the eye clinic. Don't knock.
+b2.2.kruk | [sharp] Za pół roku może nie mieć czego badać. [firm] Pani doktor Nowicka, proszę wziąć chorą pod rękę i wejść z nią do okulisty. Bez pukania. | [sharp] In six months he might have nothing left to examine. [firm] Nowicka, take her by the arm and walk into the eye clinic. Don't knock.
 b2.3.nowicka | [hesitant] A jak zapyta, kto pozwolił? | [hesitant] And if he asks who said we could?
 b2.4.kruk | [dry] Niech pani poda moje nazwisko. I odsunie się od drzwi. | [dry] Give him my name. Then step away from the door.
 s5.1.pacjentka | [reproachful] Zęby mi wyrwali, a szczęka bolała dalej. Przeszło dopiero po steroidzie. | [reproachful] They pulled my teeth, and my jaw still hurt. It didn't stop till the steroids.

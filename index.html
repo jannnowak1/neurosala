@@ -377,7 +377,7 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 <div class="modal" id="modal" hidden><div class="mbox panel" id="mbox"></div></div>
 
 <script src="data/choroby.js?v=64f19045"></script>
-<script src="data/przypadki_d.js?v=8166b227"></script>
+<script src="data/przypadki_d.js?v=ccf160ba"></script>
 <script src="data/wiedza.js?v=606e7e56"></script>
 <script src="data/operacje.js?v=d10d7b03"></script>
 <script src="data/glosy.js?v=c25cc63d"></script>
@@ -474,7 +474,7 @@ const POZA={
 /* canvas o logicznym rozmiarze w x h, rysowany w skali s (1 albo 1,6) */
 function scCv(cv,w,h,s){cv.width=Math.round(w*s);cv.height=Math.round(h*s);const c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.setTransform(s,0,0,s,0,0);return c}
 /* tło sceny: zawsze na całe płótno, w pełnej rozdzielczości grafiki */
-const bgi=(c,n)=>{if(!ok(n))return;const t=c.getTransform();c.setTransform(1,0,0,1,0,0);c.drawImage(IMG[n],0,0,c.canvas.width,c.canvas.height);c.setTransform(t)};
+const bgi=(c,n)=>{AMBC.set(c.canvas,n);if(!ok(n))return;const t=c.getTransform();c.setTransform(1,0,0,1,0,0);c.drawImage(IMG[n],0,0,c.canvas.width,c.canvas.height);c.setTransform(t)};
 /* klatka atlasu (sheet.py: 8 kolumn) */
 function frame(c,n,fw,fh,i,x,y,dw=fw,dh=fh){if(!ok(n))return;c.drawImage(IMG[n],(i%8)*fw,Math.floor(i/8)*fh,fw,fh,Math.round(x),Math.round(y),dw,dh)}
 function sceneCv(id,n){const cv=$(id);if(!cv)return;const c=scCv(cv,320,200,hdS(n)*2);c.fillStyle='#14142a';c.fillRect(0,0,320,200);bgi(c,n);return c}
@@ -525,8 +525,36 @@ const SND=(()=>{let ac=null,master=null,nb=null,on=(()=>{try{return localStorage
  function bed(v){if(!on||!init())return;if(v&&!bedN){const sr=8000,b=ac.createBuffer(1,sr*2,sr),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.round((Math.random()*2-1)*3)/3*(.7+.3*Math.sin(i/700));
    const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;s.loop=true;f.type='lowpass';f.frequency.value=3000;g.gain.setValueAtTime(0,T());g.gain.linearRampToValueAtTime(.016,T()+.08);s.connect(f).connect(g).connect(master);s.start();bedN={s,g};noise(.05,1800,.1,'bandpass',2);tone(1250,.02,'square',.04)}
   else if(!v&&bedN){const n=bedN;bedN=null;n.g.gain.cancelScheduledValues(T());n.g.gain.setValueAtTime(n.g.gain.value,T());n.g.gain.linearRampToValueAtTime(0,T()+.1);n.s.stop(T()+.12);tone(900,.025,'square',.04,600)}}
- return{bed,play(k,a,ms){if(!on||!init())return;if(ac.state==='suspended')ac.resume();if(ms&&!lim(k,ms))return;P[k]&&P[k](a)},
-  get on(){return on},toggle(){on=!on;try{localStorage.setItem('neurosalaSnd',on?'1':'0')}catch(e){}if(on)init();return on}}})();
+ /* nagrane efekty i tła (tools/dzwieki.py): plik wczytuje się po pierwszym dźwięku; zanim dojdzie albo gdy go brak, gra synteza */
+ let tlo=(()=>{try{return localStorage.getItem('neurosalaTlo')!=='0'}catch(e){return true}})(),pob=0,cisz=0,tl=null,tlN='';const B={},GL={suck:.35,krani:.45,drill:.5,telefon:.4,karetka:.5,drzwi:.6,scalpel:.4,scratch:.45};
+ function dek(k){const z=(window.DZWIEKI||{})[k];if(!z||B[k]!==undefined)return;B[k]=null;const b=atob(z),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);const g=x=>{B[k]=x};const r=ac.decodeAudioData(u.buffer,g,()=>{});r&&r.catch&&r.catch(()=>{})}
+ function pobierz(){if(pob)return;pob=1;const e=document.createElement('script');e.src='data/dzwieki.js?v=0';e.onload=()=>Object.keys(window.DZWIEKI||{}).forEach(k=>k.startsWith('amb_')||dek(k));document.head.append(e)}
+ /* ssak trzyma się, dopóki kolejne wywołania przychodzą; reszta to pojedyncze strzały, nowy ucina poprzedni taki sam */
+ const gr={};
+ function smp(k,ms){const b=B[k];if(!b)return false;const t=T(),st=gr[k];if(ms&&k!=='suck'&&st&&st.do>t+.12)return true;
+  if(k==='suck'&&st&&st.do>t){st.do=t+.3;st.g.gain.cancelScheduledValues(t);st.g.gain.setValueAtTime(GL.suck,t);st.g.gain.setValueAtTime(GL.suck,t+.2);st.g.gain.linearRampToValueAtTime(0,t+.3);st.s.stop(t+.32);return true}
+  if(st&&st.do>t){st.g.gain.cancelScheduledValues(t);st.g.gain.setTargetAtTime(0,t,.015)}
+  const x=ac.createBufferSource(),g=ac.createGain(),v=GL[k]||.7;x.buffer=b;g.gain.value=v;x.connect(g).connect(master);
+  if(k==='suck'){x.loop=true;g.gain.setValueAtTime(v,t+.2);g.gain.linearRampToValueAtTime(0,t+.3);x.start(t,Math.random()*b.duration*.5);x.stop(t+.32);gr[k]={s:x,g,do:t+.3}}
+  else{x.playbackRate.value=.96+Math.random()*.08;x.start(t);gr[k]={s:x,g,do:t+b.duration}}return true}
+ /* tło sceny: przenikanie, ciszej pod głosem */
+ const TLV=()=>cisz?.09:.24;
+ function amb(n){if(n===undefined)n=tlN;if(!on||!tlo)n='';if(!ac)return;if(n)dek('amb_'+n);if(n===tlN&&(tl||!n))return;const b=n?B['amb_'+n]:null;if(n&&!b){if((window.DZWIEKI||{})['amb_'+n]||!window.DZWIEKI)return;n=''}
+  if(tl){const o=tl;tl=null;o.g.gain.cancelScheduledValues(T());o.g.gain.setTargetAtTime(0,T(),.35);o.s.stop(T()+2)}tlN=n;if(!n)return;
+  const x=ac.createBufferSource(),g=ac.createGain();x.buffer=b;x.loop=true;g.gain.setValueAtTime(0,T());g.gain.setTargetAtTime(TLV(),T(),.6);x.connect(g).connect(master);x.start();tl={s:x,g}}
+ const cicho=v=>{v=v?1:0;if(v===cisz)return;cisz=v;if(tl){tl.g.gain.cancelScheduledValues(T());tl.g.gain.setTargetAtTime(TLV(),T(),v?.12:.5)}};
+ addEventListener('pointerdown',()=>{if(on&&init()){pobierz();if(ac.state==='suspended')ac.resume()}},{passive:true});
+ document.addEventListener('visibilitychange',()=>{if(ac&&ac.state!=='closed')document.hidden?ac.suspend():on&&ac.resume()});
+ return{bed,amb,cicho,get tloN(){return tlN},get tryb(){return on?tlo?2:1:0},play(k,a,ms){if(!on||!init())return;pobierz();if(ac.state==='suspended'&&!document.hidden)ac.resume();if(ms&&!lim(k,ms))return;if(smp(k,ms))return;k={mlot:'tock',kartka:'tock',telefon:'pick',drzwi:'tock',karetka:'pick'}[k]||k;P[k]&&P[k](a)},
+  get on(){return on},toggle(){/* wszystko → bez tła → cisza */if(on&&tlo)tlo=false;else if(on)on=false;else on=tlo=true;try{localStorage.setItem('neurosalaSnd',on?'1':'0');localStorage.setItem('neurosalaTlo',tlo?'1':'0')}catch(e){}if(on)init();amb(tlN);return on}}})();
+const sndT=()=>['Dźwięk: wył.','Dźwięk: bez tła','Dźwięk: wł.'][SND.tryb];
+/* tło dobiera się samo: patrzymy, jaka grafika sceny jest teraz na ekranie (bgi zapisuje ją w AMBC). Nowa scena spoza wzorców dostaje „dom” */
+const AMBC=new Map(),AMBN=[[/^(er_|scene_er|scene_hall|scene_eeg|scene_emg|scene_lightbox)/,'izba'],[/^scene_(or|team)$/,'sala'],[/^(scene_icu|epi_oiom)/,'oiom'],[/^(scene_coffee|epi_korytarz)/,'korytarz'],
+ [/^(scene_office|scene_lecture|scene_lec_|epi_noc|epi_cjd|scene_cjd|scene_chl|scene_myo)/,'gabinet'],[/^(scene_lgi|epi_lgi|epi_wil|scene_garage)/,'zegary'],[/^(epi_(chi|wer)|scene_chi)/,'kuchnia'],[/^(epi_(kil|rop|pit|chl)$|scene_rop)/,'orkiestra'],
+ [/^(epi_(bor|kzm|tc|oph|n2o)|scene_(garden|kzm|oph|bor))/,'natura'],[/^epi_(fnd|ins|myo|zyl|mg|ces)/,'miasto'],[/^(epi_(okno|puste|klatka|rop_smierc)|scene_title)/,'noc'],[/^scene_mri/,'rezonans'],[/^(epi_schody)/,''],[/^(scene_|epi_)/,'dom']];
+function ambTeraz(){const m=!$('modal').hidden,X=$('mbox');let r;for(const [c,n] of AMBC){if(!c.isConnected){AMBC.delete(c);continue}if(m!==X.contains(c)||!c.getClientRects().length)continue;const a=AMBN.find(z=>z[0].test(n));if(a)r=a[1]}
+ return r!==undefined||m?r:screen==='kruk'?'gabinet':screen==='game'&&s?{er:'izba',or:'sala',icu:'oiom'}[s.scene]||'':'noc'}
+setInterval(()=>{if(!document.hidden)SND.amb(ambTeraz())},500);
 /* głosy: synteza mowy przeglądarki po polsku. Najlepsze są neuronowe głosy Edge (Marek, Zofia), potem Google polski,
    na końcu Windows (Adam, Paulina). Mówimy zdanie po zdaniu, z lekką zmiennością tempa i tonu, a pod spodem cichy,
    8-bitowy szum jak z próbkowanego dźwięku z lat 90. Dużych przesunięć tonu unikamy: to one brzmią najbardziej robotycznie. */
@@ -573,13 +601,13 @@ const VOICE=(()=>{const ss=window.speechSynthesis;let vs=[],q=[],cur=null,onEnd=
  const gid=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),0x01000193)>>>0;return h.toString(16).padStart(8,'0')};
  /* w grze słychać tylko nagrania: przy potknięciu sieci druga próba, potem cisza (tekst jest na ekranie). Syntezator działa wyłącznie w teście wymowy */
  function say(t,who='doctor',k,raw,kto){if(!t||!SND.on)return;if(raw!=null&&raw!==false)return synt(t,who,k,raw===1);
-  stop();const G=window.GLOSY||{},wl=gid(t+'|'+kto),id=G[wl]?wl:gid(String(t)),mow=n=>{const u='assets/glosy/'+id+'.mp3'+(n?'?r='+n:''),a=au=au0||new Audio(u),nr=++auN,zle=()=>{if(au!==a||nr!==auN)return;au=null;if(!n&&G[id])setTimeout(()=>{if(!au)mow(1)},400)};a.onended=()=>{if(au===a&&nr===auN)au=null};a.onerror=zle;if(a===au0)a.src=u;const pl=a.play();pl&&pl.catch(zle)};
+  stop();const G=window.GLOSY||{},wl=gid(t+'|'+kto),id=G[wl]?wl:gid(String(t)),mow=n=>{const u='assets/glosy/'+id+'.mp3'+(n?'?r='+n:''),a=au=au0||new Audio(u),nr=++auN,zle=()=>{if(au!==a||nr!==auN)return;au=null;SND.cicho(0);if(!n&&G[id])setTimeout(()=>{if(!au)mow(1)},400)};a.onended=()=>{if(au===a&&nr===auN){au=null;SND.cicho(0)}};a.onerror=zle;SND.cicho(1);if(a===au0)a.src=u;const pl=a.play();pl&&pl.catch(zle)};
   if(!G[id])(VOICE.brak=VOICE.brak||[]).push(t);if(G[id]||!String(t).startsWith('('))mow(0)}
  function synt(t,who,k,raw){if(!raw)t=String(t).replace(/\([^)]*\)\s*/g,'');if(!ss)return;if(!t.trim())return stop();if(!vs.length)load();if(!vs.length)return;stop();const p=P[who]||P.doctor,v=choose(who,k),
    bp=p[1]*(p[0]&&!MALE.test(v.name)?.84:1),j=()=>1+(Math.random()-.5)*.07;
   q=(raw?[String(t)]:chunks(t)).map(c=>({t:c,v,p:Math.max(.5,Math.min(1.5,bp*(/\?/.test(c)?1.05:1)*j())),r:Math.max(.6,Math.min(1.4,p[2]*(/!/.test(c)?1.07:/…/.test(c)?.92:1)*j())),g:/[!?…]/.test(c)?170:90}));
   SND.bed(1);next()}
- function stop(){if(au){const a=au;au=null;a.pause()}q=[];cur=null;onEnd=null;ss&&ss.cancel();SND.bed(0)}
+ function stop(){if(au){const a=au;au=null;a.pause()}SND.cicho(0);q=[];cur=null;onEnd=null;ss&&ss.cancel();SND.bed(0)}
  return{say,stop,pron}})();
 /* ======================= TEST WYMOWY (index.html#wymowa) ======================= */
 const GLROLE=[['patient','Pacjent','Panie doktorze, od rana widzę podwójnie. Trochę zmarzłem.'],['patientF','Pacjentka','Pani doktor, ręce mi drętwieją i boli mnie głowa.'],['kruk','Doc. Kruk','Szukaj tego, co nie pasuje. Reszta sama się ułoży.'],['rezF','Rezydentki: Nowicka i Lis','Proszę zlecić MR głowy i EMG, zanim cokolwiek wykluczymy.'],['rezM','Rezydent: Zieliński','Ja bym już dzwonił na salę. TK mamy, czego jeszcze chcemy?'],['anest','Anestezjolog','Ciśnienie spada, 90/50. Proszę się pospieszyć.'],['nurse','Pielęgniarka','GCS 13, źrenice równe. Podać coś jeszcze, doktorze?'],['f','Rodzina i świadkowie: kobieta','On nigdy nie narzeka. Jak przyjechał, to znaczy, że jest źle.'],['m','Rodzina i świadkowie: mężczyzna','Ja tam się nie znam, ale od tygodnia był jakiś inny.']];
@@ -1044,7 +1072,7 @@ function popupKnee(sd,brisk,txt=''){let t=-1,done=0,hit=0;const Sd=sd==='L'?'Lew
  animBox('MŁOTECZEK: '+Sd.toUpperCase()+' ODRUCH KOLANOWY','Uderz i patrz, jak wysoko unosi się podudzie.',
   'Kliknij w obrazek: uderzenie młoteczkiem w więzadło rzepki.','Uderz młoteczkiem',96,96,'pointer',(c,dt)=>{let a=0,m=0,q=0;const odb=sd==='L';
   if(t>=0){t+=dt;m=t<.18?Math.round(6*(t/.18)**2):t<.23?6:Math.max(0,6-Math.floor((t-.23)/.035));
-   if(t>=.16&&!hit){hit=1;SND.play('tock')}const u=t-.24;
+   if(t>=.16&&!hit){hit=1;SND.play('mlot')}const u=t-.24;
    if(u>0){a=u<.2?A*Math.sin(u/.2*Math.PI/2):A*Math.exp(-(u-.2)*(brisk?2:3))*Math.cos((u-.2)*(brisk?5.2:6.5));if(a<0)a*=.35;/* łydka opiera się o leżankę */q=A?Math.max(0,1-Math.abs(u-.12)/.2)*(A>20?3:2):0;if(u<dt)SND.play('kick')}
    if(t>=1&&!done){done=1;poBad(txt||(brisk?Sd+' odruch kolanowy wyraźnie żywszy niż po drugiej stronie: wzmożone odruchy po stronie niedowładu.':Sd+' odruch kolanowy prawidłowy.'))}
    if(t>T){t=-1;a=0;m=0}}
@@ -2242,7 +2270,7 @@ function kFlash(){const P=K.P,i=kFlashAvail(),pb=i>=0?P.przeblyski[i]:null,rest=
  <div class="row"><button class="btn pri" id="pbX">Wróć do gabinetu</button></div></div>`;openM();
  const c=$('pbCv').getContext('2d');c.imageSmoothingEnabled=false;c.scale(1.6,1.6);let f=0;const kad=(n,i,w,h,x,y)=>{if(ok(n))c.drawImage(IMG[n],i%8*w,Math.floor(i/8)*h,w,h,x,y,w/1.6,h/1.6)};
  /* korytarz z automatem; Kruk popija z termosu, a przy przebłysku kadr zbliża się do jego twarzy */
- const dr=()=>{pr(c,'#14142a',0,0,320,120);img(c,'scene_coffee',0,0);const u=f%110,sip=pb?Math.min(8,Math.floor(f/3)):u<27?Math.floor(u/3):u<45?8:u<72?8-Math.floor((u-45)/3):0;
+ AMBC.set(c.canvas,'scene_coffee');const dr=()=>{pr(c,'#14142a',0,0,320,120);img(c,'scene_coffee',0,0);const u=f%110,sip=pb?Math.min(8,Math.floor(f/3)):u<27?Math.floor(u/3):u<45?8:u<72?8-Math.floor((u-45)/3):0;
   cien(c,96,112);kad('kruk_kawa',sip,112,160,57.5,20.625);
   if(pb&&f>=32){if(f<37&&f%2===0){pr(c,'#f2f2e4',0,0,320,120);return}pr(c,'#000000',14,0,164,120);pr(c,'#ffd800',15,0,162,120);pr(c,'#000000',16,0,160,120);kad('kruk_zbliz',Math.max(0,Math.min(8,Math.floor((f-46)/3))),256,192,16,0)}};
  const tick=()=>{if($('pbCv')!==c.canvas)return;f++;dr();setTimeout(tick,60)};tick();if(pb)SND.play('pick');
@@ -2790,7 +2818,7 @@ function popupReflex(kind,sd,txt){const o=BED('odr'),br=((o[kind]||{})[sd]),lv=b
   let i=0;if(t>=0){t+=dt;const D=lv===2?1.05:.75,u=t-.16,top=sko?(lv===2?4:3):lv===2?5:4,p=sko?2:3;i=t<.07?(sko?0:1):t<.16?p-1:t>=D?0:lv===0?(u<.12?p-1:sko?0:1):u<.05?p:u<D-.32?Math.min(top,p+1+(u>.12?1:0)):u<D-.24?p:sko?0:1;if(t>.16&&!dh){dh=1;if(lv)SND.play('kick');exOut(txt,R,Nm+' '+sd,W)}if(t>D)t=-1}
   klat(c,n,256,256,i,96,96,sko?sd==='L':sd==='P')},
   ev=>{if(ev==='klon'){m='klon';hold=0;$('anT').textContent='Szybko zegnij stopę ku górze i trzymaj: przytrzymaj przycisk myszy na obrazku.';return}if(ev==='pod'){popupSole(sd,/dodatni/.test(String(((s||{}).chart||{})['Babiński']||''))&&!BCTX);return}
-   if(ev==='btn'&&m==='klon'){m='hit';return}if((ev==='down'||ev==='btn')&&m==='hit'&&t<0){t=0;dh=0;SND.play('tock')}},8/3);return true}
+   if(ev==='btn'&&m==='klon'){m='hit';return}if((ev==='down'||ev==='btn')&&m==='hit'&&t<0){t=0;dh=0;SND.play('mlot')}},8/3);return true}
 /* OŁÓWEK: spirala i zegar. Parametry (BED rys):
    sp {drz 0..1 drżenie, os: drżenie w jednej osi, atak 0..1 niezborność, mala 0..1 zmniejszanie, slab 0..1 kreska słabnie, seed}
    zg {uklad: dobry|prawa|sciesk|polowa|poza|powtorz, wsk: dobre|zle|brak, drz, kolo 0..1 krzywe koło}, op: opis wyniku */
@@ -3230,7 +3258,7 @@ function kW(eid,h){const e=K.ev[eid];if(e.za||e.pr||(!e.obj&&!e.only))return (e.
 const kAllEv=()=>[...K.box,...Object.values(K.pins).flatMap(p=>[...p.za,...p.pr])];
 function kWhere(eid){for(const [h,p] of Object.entries(K.pins)){if(p.za.includes(eid))return [h,'za'];if(p.pr.includes(eid))return [h,'pr']}return null}
 function kUnpin(eid){const w=kWhere(eid);if(w){const a=K.pins[w[0]][w[1]];a.splice(a.indexOf(eid),1)}else{const i=K.box.indexOf(eid);if(i>=0)K.box.splice(i,1)}}
-function kPin(eid,h,side){if(!K.pins[h])return;kUnpin(eid);K.pins[h][side].push(eid);K.act=h;K.sel=null;SND.play('tock');
+function kPin(eid,h,side){if(!K.pins[h])return;kUnpin(eid);K.pins[h][side].push(eid);K.act=h;K.sel=null;SND.play('kartka');
  if(K.P&&KD().hint){const b=kBad().find(x=>x[0]===eid);if(b){const e=K.ev[eid];K.say=`Hm. „${e.t}” ${b[2]==='za'?'za hipotezą':'przeciw hipotezie'} „${hypName(h)}”? ${e.pul||'Zastanów się, czy ten dowód naprawdę tak działa.'}`}}kCheckOlsn()}
 function kToBox(eid){kUnpin(eid);K.box.push(eid);K.sel=null}
 const kLive=()=>K.hyps.filter(h=>!h.x).length;
@@ -3393,13 +3421,13 @@ function kTalkView(pid,N,extra){const O=K.P.osoby[pid],known=kAllEv(),I=kPersonI
   kTalkView(pid,{t:r?r.t:O.domysl},`Pokazujesz: „${K.ev[e].t}”. ${got}`)};K.shown[k]?go():kStop(.25,go)});
  $('kTX').onclick=()=>{VOICE.stop();closeM();render()}}
 /* powitanie pada tylko raz w przypadku; przy następnych rozmowach od razu pytania */
-function kTalk(pid,node,py){const O=K.P.osoby[pid],n=node||O.start,H=K.hello=K.hello||{},byl=H[pid]||Object.keys(K.asked).some(a=>a.startsWith(pid+':')),N=n===O.start&&byl?{}:{...O.w[n],py};H[pid]=1;let got='';if(N.daje&&kGive(N.daje))got=`<b class="ok">Nowy dowód w skrzynce: „${K.ev[N.daje].t}”.</b> Znajdziesz go w SKRZYNCE DOWODÓW w gabinecie.`;if(N.flag)K.flags[N.flag]=1;kTalkView(pid,N,got)}
+function kTalk(pid,node,py){const O=K.P.osoby[pid],n=node||O.start,H=K.hello=K.hello||{},byl=H[pid]||Object.keys(K.asked).some(a=>a.startsWith(pid+':')),N=n===O.start&&byl?{}:{...O.w[n],py};H[pid]=1;if(!byl&&/telefon|phone|wideo|video/i.test(O.rola))SND.play('telefon');let got='';if(N.daje&&kGive(N.daje))got=`<b class="ok">Nowy dowód w skrzynce: „${K.ev[N.daje].t}”.</b> Znajdziesz go w SKRZYNCE DOWODÓW w gabinecie.`;if(N.flag)K.flags[N.flag]=1;kTalkView(pid,N,got)}
 /* maska stref z tools/hitmask.py (assets/<id>.hit.js, serie w wierszach): działa też z file:// */
 const HITD={};
 function hitAt(id,x,y){const H=(window.HIT||{})[id];if(!H)return null;if(!HITD[id]){const a=new Uint8Array(H.w*H.h);H.r.forEach((row,yy)=>{let xx=0;row.split(' ').forEach(s=>{const [k,n]=s.split('.').map(Number);a.fill(k,yy*H.w+xx,yy*H.w+xx+n);xx+=n})});HITD[id]=a}
  x=Math.floor(x);y=Math.floor(y);if(x<0||y<0||x>=H.w||y>=H.h)return null;return H.z[HITD[id][y*H.w+x]]||null}
 const kPlaces=()=>[K.P.wizyta,...(K.P.wizyty||[])].filter(Boolean);
-function kVisit(n){BCTX=null;/* wizyta to nie badanie: zegar bez licznika badań i bez powrotu do łóżka */const V=kPlaces()[n];if(!V)return;if(K.vis[n]!==K.day){const d=K.day;K.vis[n]=d;kHours(V.h)}const seen={};
+function kVisit(n){BCTX=null;/* wizyta to nie badanie: zegar bez licznika badań i bez powrotu do łóżka */const V=kPlaces()[n];if(!V)return;if(K.vis[n]!==K.day){const d=K.day;K.vis[n]=d;kHours(V.h)}SND.play('drzwi');const seen={};
  animBox(V.n.toUpperCase(),V.t,'Najedź kursorem na przedmiot i kliknij, żeby go obejrzeć.',[],320,200,'pointer',(c,dt,st)=>{
   pr(c,BK.bg,0,0,320,200);bgi(c,V.img);
   const z=st.x>-50?hitAt(V.hit,st.x,st.y):null,S=z&&V.strefy[z];cv_cursor(S);
@@ -3594,7 +3622,7 @@ function kAdmission(){const P=K.P;$('mbox').className='mbox panel';$('mbox').inn
  <canvas id="adCv" class="scena" width="320" height="200" aria-label="Pacjent w izbie przyjęć"></canvas><p>${P.intro}</p><p class="ksay"><b>Kruk:</b> ${P.kruk}</p>
  <p class="mut">Poziom: ${DIFF[K.diff].n}. Dyżur ma ${KD().h} godzin dziennie. ${KD().risk?'<b class="warn">'+KD().d+'</b>':KD().d}${KD().hint?' Kruk podpowie, gdy przypniesz dowód w złe miejsce, a panel CO TERAZ? pokaże następny krok.':' Panel CO TERAZ? podpowie za punkty.'}</p><p class="ksay lvlt"><b>Poziom ${kLv()}: ${LVT[kLv()][0]}</b><br>${LVT[kLv()][1]}${P.pilne?` <b class="warn">Przypadek pilny: decyzja o leczeniu najpóźniej ${P.pilne}. dnia.</b>`:''}</p><div class="row"><button class="btn pri" id="adGo">Do gabinetu</button></div></div>`;openM();
  const c=scCv($('adCv'),320,200,3.2);pr(c,BK.bg,0,0,320,200);bgi(c,P.pacjent.img);
- VOICE.say(kQ(P.kruk),'kruk');$('adGo').onclick=()=>{VOICE.stop();closeM();render();if(!save.tut){save.tut=1;persist();kTut()}}}
+ SND.play('karetka');VOICE.say(kQ(P.kruk),'kruk');$('adGo').onclick=()=>{VOICE.stop();closeM();render();if(!save.tut){save.tut=1;persist();kTut()}}}
 /* zdarzenia gabinetu: kliknięcia, przeciąganie wskaźnikiem (mysz, dotyk) i klawiatura */
 function kDropAt(eid,target){if(!target)return false;const z=target.closest('[data-dz]');if(!z)return false;const v=z.dataset.dz;if(v==='box')kToBox(eid);else{const [h,side]=v.split(':');kPin(eid,h,side)}return true}
 function kInit(){const el=$('kruk');
@@ -3711,7 +3739,7 @@ requestAnimationFrame(loop);
 /* ======================= ZDARZENIA ======================= */
 document.addEventListener('click',e=>{const b=e.target.closest('button,[data-reg]');if(!b)return;const d=b.dataset;
  if(b.id==='bSide'){sideOpen=!sideOpen;if(tel()){sideUI();$('side').scrollTop=0;return}try{localStorage.setItem('neurosalaSide',sideOpen?'1':'0')}catch(e){}sideUI();return}
- if(b.id==='bSnd'){const v=SND.toggle();b.textContent='Dźwięk: '+(v?'wł.':'wył.');b.setAttribute('aria-pressed',v);if(v)SND.play('pick');else VOICE.stop();return}
+ if(b.id==='bSnd'){const v=SND.toggle();b.textContent=sndT();b.setAttribute('aria-pressed',v);if(v)SND.play('pick');else VOICE.stop();return}
  if(d.tool||d.ert)SND.play('pick');else if(b.tagName==='BUTTON')SND.play('click');
  if(d.diff){diff=d.diff;renderMenu();return}
  if(d.gres){gResume(d.gres);return}
@@ -3746,7 +3774,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('modal').hidden&&!modalLo
 addEventListener('pointerup',fUp);
 
 function start(d){if(d&&d.s){s=d.s;screen=d.screen||'menu';diff=d.diff||diff}
- telUst();sprite($('logo'),'zar');kInit();loadArt();{const b=$('bSnd');b.textContent='Dźwięk: '+(SND.on?'wł.':'wył.');b.setAttribute('aria-pressed',SND.on)}render();if(location.hash==='#wymowa')wymowa();
+ telUst();sprite($('logo'),'zar');kInit();loadArt();{const b=$('bSnd');b.textContent=sndT();b.setAttribute('aria-pressed',SND.on)}render();if(location.hash==='#wymowa')wymowa();
  document.fonts&&document.fonts.ready.then(()=>{if(s&&screen==='game')render()})}
 function artReady(){sceneCv('heroArt',ok('scene_title')?'scene_title':'scene_hall');const p=$('pcv');if(p)delete p.dataset.ok;if((s&&screen==='game')||screen==='kruk')render();if($('hall')&&hallFig)drawHall($('hall'),hallFig)}
 window.claude?.hot?.snapshot?.(()=>({s,screen,diff}));

@@ -37,7 +37,7 @@ zly.2.kruk | [quiet, serious] Napisali panu, że wynik w normie. | [quiet, serio
 zly.3.pacjent | [bitter] Dwa razy. | [bitter] Twice.
 zly.4.kruk | [quiet, serious] A trzeba było porozmawiać z panem w cztery oczy. Bez dziewczyny za drzwiami. | [quiet, serious] And somebody needed to talk to you alone. Without your girlfriend behind the door.
 smierc.1.hania | [numb] Lampę chciałam z nich zrobić. | [numb] I was going to make a lamp out of them.
-smierc.2.kruk | =[gently] | [gently] Sit down.
+smierc.2.kruk | =[gently] | [gently] Please, sit down.
 smierc.3.hania | [voice breaking] Czy on coś mówił? Komukolwiek? | [voice breaking] Did he say anything? To anybody?
 smierc.4.kruk | [quiet, grave] Powiedział, że bierze magnez. Wiedzieliśmy, że kłamie, i nikt nie wrócił zapytać drugi raz. [pause] Ja też nie. | [quiet, grave] He said he was taking magnesium. We knew he was lying, and nobody went back to ask again. [pause] I didn't, either.
 b2.1.hania | [frightened, on the phone] Żarówka znowu padła. Leży na półpiętrze i mówi, że jest okej! | [frightened, on the phone] The bulb went out again. He's lying on the landing, telling me he's okay!

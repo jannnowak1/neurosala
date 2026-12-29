@@ -1,5 +1,5 @@
 K | [sarcastic] »Przewiało go«. Gdyby od wiatru opadały usta, na Helu nikt by się nie uśmiechał. [serious] Czoło pan marszczy normalnie, tylko usta nie chcą. To nie jest nerw twarzowy. To jest mózg. | [sarcastic] ‘He sat in a draft.’ If wind did this to people, nobody in Chicago could smile. [serious] Your forehead moves fine, it's only your mouth. This isn't the facial nerve. This is the brain.
-pacjent.s | [embarrassed, slightly slurred] Panie doktorze, pogrzeb był. „Cisza”, dwanaście taktów. [ashamed] A ja im zagrałem jak czajnik. | [embarrassed, slightly slurred] Doc, it was a funeral. The farewell call, twelve bars. [ashamed] And I sounded like a teakettle.
+pacjent.s | [embarrassed, slightly slurred] Panie doktorze, pogrzeb był. „Cisza”, dwanaście taktów. [ashamed] A ja im zagrałem jak czajnik. | [embarrassed, slightly slurred] Doc, it was a funeral. “Taps.” Twenty-four notes. [ashamed] And I sounded like a teakettle.
 pacjent.w0 | [evasive] Dzisiaj. No… może trochę wcześniej. Ustnik mi nie leżał. Mówiłem, że to ustnik. | [evasive] Today. Well… maybe a little before that. The mouthpiece didn't sit right. I said it was the mouthpiece.
 pacjent.w1 | [too quickly] Nie. Nic. Zdrowy jestem. (Odwraca prawy policzek od światła.) | [too quickly] No. Nothing. I'm healthy. (Turns his right cheek away from the light.)
 pacjent.w2 | [hurt] Ustnik upuściłem. Posrebrzany, po ojcu. Trzydzieści lat go nie upuściłem. | [hurt] I dropped my mouthpiece. Silver-plated, it was my dad's. Thirty years, I never dropped it.
@@ -7,13 +7,13 @@ pacjent!kieszen | [sheepish] No dobrze. Ząb. Dwa miesiące. Goździk kładę, t
 pacjent!mr | [stunned] To ja mam dziurę w głowie? Od grania? | [stunned] I've got a hole in my head? From playing?
 pacjent!stoma | [relieved] Ale wyrywać nie będziecie? Można leczyć? [grumbling] To trzeba było tak od razu! | [relieved] But you're not gonna pull it? You can fix it? [grumbling] Well, why didn't you say so!
 pacjent~ | [wistful] Że to starość. Piłkarzom siadają kolana, trębaczom usta. | [wistful] Old age. With ballplayers it's the knees, with trumpet players it's the lips.
-kapelmistrz.s | [strict, brisk] Zenek nie fałszuje. Do Zenka stroję całą resztę. Proszę to naprawić przed niedzielą. | [strict, brisk] Zenek doesn't play wrong notes. I tune everyone else to Zenek. Fix it before Sunday, please.
+kapelmistrz.s | [strict, brisk] Zenek nie fałszuje. Do Zenka stroję całą resztę. Proszę to naprawić przed niedzielą. | [strict, brisk] Zenek doesn't play out of tune. I tune everyone else to Zenek. Fix it before Sunday, please.
 kapelmistrz.w0 | [precise] Trzy tygodnie temu, w środę. Potem co próba gorzej. Zaznaczam ołówkiem w nutach. [sighs] Tydzień temu skończył mi się ołówek. | [precise] Three weeks ago, a Wednesday. Then worse every rehearsal. I mark it in the score, in pencil. [sighs] A week ago I ran out of pencil.
 kapelmistrz.w1 | [indignant] Na tubę nakrzyczał. Na Staszka z tuby! Zenek muchy nie skrzywdzi, a tu taka awantura. | [indignant] He yelled at the tuba. At Stan, on tuba! Zenek wouldn't hurt a fly, and he made this big scene.
 kapelmistrz!kieszen | [realizing] Goździki! A ja myślałam, że nową wodę po goleniu kupił. Cała sekcja pachniała piernikiem. | [realizing] Cloves! I thought he'd bought a new aftershave. The whole brass section smelled like gingerbread.
 kapelmistrz!kosz | [guilty] To wszystko jego? Przez dwa miesiące? [quietly] A ja mu kazałam grać głośniej. | [guilty] All of that was his? For two months? [quietly] And I told him to play louder.
 kapelmistrz~ | [dry] Że się zakochał. Zakochani też wchodzą za wcześnie. | [dry] That he's in love. People in love come in early, too.
-corka.s | [quick, worried] Tata mówi, że wszystko gra. [wry] Tata od miesiąca nic nie gra. To znaczy: nie tak. | [quick, worried] Dad says everything's fine. [wry] Nothing's been fine for a month. Trust me, I'm a drummer, I hear it.
+corka.s | [quick, worried] Tata mówi, że wszystko gra. [wry] A od miesiąca nic nie gra. Dosłownie. | [quick, worried] Dad says everything's fine. [wry] Nothing's been fine for a month. Trust me, I'm a drummer, I hear it.
 corka.w0 | Wybucha o byle co, a potem siedzi i gapi się w ścianę. W niedzielę zapomniał własnej solówki. [upset] On ją gra, odkąd się urodziłam! | He blows up over nothing, and then he sits there and stares at the wall. On Sunday he forgot his own solo. [upset] He's been playing it since I was born!
 corka.w1 | Nie mierzył. W nocy cały mokry, ale mówi, że to kołdra. [dry] U nas w domu wszystko jest winą kołdry. | He never checked. He wakes up soaked, but he says it's the blanket. [dry] In our house everything's the blanket's fault.
 corka.w2 | [snorts] Tata? Tata wchodzi do płonących domów. Do dentysty nie wejdzie. | [snorts] Dad? Dad walks into burning buildings. He won't walk into a dentist's office.
@@ -31,7 +31,7 @@ dobry.6.kruk | [dry] U Zielińskiego to by mnie zmartwiło. U pana cieszy. | [dr
 zly.1.pacjent | [quiet, bitter] Mówią, że mogę klaskać. Do rytmu. | [quiet, bitter] They say I can clap. Keep the beat.
 zly.2.corka | [sad] Trąbkę trzyma w szafie. Co niedzielę ją poleruje. | [sad] He keeps the trumpet in the closet. Every Sunday he polishes it.
 zly.3.kruk | [quiet, serious] Od pierwszej minuty wiedzieliśmy, że to mózg. I nie szukaliśmy dość szybko. | [quiet, serious] We knew from the first minute it was the brain. And we didn't look fast enough.
-smierc.1.kapelmistrz | [broken] Od niego stroiłam wszystkich. Teraz nie wiem, od kogo. | [broken] I tuned everyone to him. Now I don't know who to tune to.
+smierc.1.kapelmistrz | [broken] Do niego stroiłam wszystkich. Teraz nie wiem, do kogo. | [broken] I tuned everyone to him. Now I don't know who to tune to.
 smierc.2.lis | [quiet] Dwa miesiące bał się powiedzieć o zębie. | [quiet] For two months he was afraid to tell anyone about that tooth.
 smierc.3.kruk | [quiet, grave] A my widzieliśmy usta, rękę i goździki w kieszeni. [pause] Byliśmy za wolni. | [quiet, grave] And we saw the mouth, the hand, and the cloves in his pocket. [pause] We were too slow.
 b2.1.corka | [suspicious] Tata znowu je zupę. I pachnie goździkami. | [suspicious] Dad's eating soup again. And he smells like cloves.

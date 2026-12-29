@@ -31,7 +31,7 @@ dobry.4.maz | Panie docencie, żona wróciła do pracy. [mock grave] I wczoraj p
 dobry.5.kruk | [alert] I? | [alert] And?
 dobry.6.maz | [laughs] Żartowała. Tym razem sprawdziłem. | [laughs] She was joking. This time I checked.
 dobry.7.pacjentka | [cheerful] Całą klasę namówiłam na szczepienie. Rozdział siódmy omawiam teraz z autopsji. | [cheerful] I talked my whole class into the vaccine. Chapter seven, I teach from personal experience now.
-zly.1.pacjentka | [quiet, wry] Łacińskie nazwy pająków pamiętam. Wszystkie. A czy zakręciłam gaz, nie pamiętam. | [quiet, wry] I remember the Latin names of spiders. All of them. Whether I turned off the gas, I don't.
+zly.1.pacjentka | [quiet, wry] Łacińskie nazwy pająków pamiętam. Wszystkie. A czy zakręciłam gaz, nie pamiętam. | [quiet, wry] I remember the Latin names of spiders. All of them. But whether I turned off the gas? No idea.
 zly.2.maz | [gently] Zakręciłaś. Ja teraz sprawdzam. | [gently] You did. I check now.
 zly.3.kruk | [quiet, serious] Na tego wirusa nie ma leku. Zostaje pilnować chorego. A myśmy nie dopilnowali. | [quiet, serious] There's no drug for this virus. All you can do is watch the patient closely. And we didn't.
 zly.4.pacjentka | [wistful] W klasie jest za głośno, nie wytrzymuję. A ja za tym hałasem tak tęsknię, panie docencie. | [wistful] The classroom's too loud, I can't take it. And I miss that noise so much, Doctor.

@@ -29,6 +29,6 @@ Pięć kartek z „Szuflady Kruka”, odblokowywanych liczbą złotych medali: 3
 - „It's Kruk. Say it like *crook*. I steal comfortable diagnoses.”
 - **Docent** zostaje i jest żartem: po angielsku docent to przewodnik po muzeum. „In America a docent shows visitors around a museum. It is the same job. I show people old things they walked past.”
 - Zasada: **„Look for what doesn't fit.”**
-- Mówi poprawnie i trochę zbyt starannie: pełne formy („it is”, „do not”), krótkie zdania, pauza przed puentą. Bez łamanej angielszczyzny, opuszczanych przedimków i żartów z akcentu. Śmieszny jest dowcip, nie on.
-- Pozostali mówią neutralnie; akcent jest znakiem Kruka.
-- **Głos:** ten sam co po polsku (`HFMifpE6tNs6tYurMtbN`), znacznik `[strong Polish accent]`. Próbki: `review/kruk_en/`.
+- Od 2026-12-29 (życzenie Jana) mówi zwykłą amerykańską angielszczyzną, ze skrótami („it’s”, „don’t”). Krótkie zdania, pauza przed puentą, dowcip wprost.
+- Wszyscy mówią po amerykańsku; wyróżnia go charakter, nie akcent.
+- **Głos:** osobny, amerykański (`tools/glosy_obsada_en.json`, `zespol/kruk`).

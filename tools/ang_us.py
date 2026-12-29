@@ -33,6 +33,10 @@ ZWROTY = [(r'\bthe waste bin\b', 'the trash can'), (r'\bwaste bin\b', 'trash can
           (r'\bat the weekend\b', 'on the weekend'), (r'\bI shall\b', "I'll"), (r'\bwe shall\b', "we'll"), (r'\bAn adhesive plaster\b', 'A Band-Aid'), (r'\bto the plaster\b', 'to the adhesive tape'), (r'\bA plaster tells\b', 'A Band-Aid tells'),
           (r"\b(?<!the )([A-Z]\w+(?:'s?|’s?)|A third-floor|An empty|an empty|a sealed|poisoned|same heated|the|The|A|a|to the) flat\b(?= full|\.|,|$|:| and| before| where| above| until| after| recently| with|\?| have|’|')", r'\1 apartment'),
           (r'\bvisit: flat\b', 'visit: apartment'), (r'\brest of the flat\b', 'rest of the apartment'), (r'\ba apartment\b', 'an apartment'), (r'\ba anesth', 'an anesth'),
+          (r'\bcorridor(s?)\b', r'hallway\1'), (r'\bCorridor(s?)\b', r'Hallway\1'), (r'\bduty room\b', 'on-call room'), (r'\bDuty room\b', 'On-call room'), (r'\bstaff room\b', 'break room'),
+          (r'\b[Ff]lask\b', lambda m: 'Thermos' if m[0][0] == 'F' else 'thermos'), (r'\bcheck-up', 'checkup'), (r'\b(bedside (?:table|cabinet))\b', 'nightstand'), (r'\bward maid\b', 'nurse\'s aide'), (r'\bward rounds?\b', 'rounds'), (r'\bordinary ward\b', 'regular floor'),
+          (r'\blegal highs\b', 'designer drugs'), (r'\bantenatal\b', 'prenatal'), (r'\btummy\b', 'stomach'), (r'\bmedicines\b', 'medications'), (r'\bstudent residence\b', 'dorm'), (r'\bstraight afterwards\b', 'right after'),
+          (r'\bkerb\b', 'curb'), (r'\bcupboard\b', 'cabinet'), (r'\brucksack\b', 'backpack'), (r'\bwashing-up\b', 'dish soap'), (r'\b([Tt])elephone call\b', lambda m: 'Phone call' if m[1] == 'T' else 'phone call'), (r'\(telephone\)', '(on the phone)'), (r'\ba tin with\b', 'a can with'),
           (r'\bmaths\b', 'math'), (r'\bDr (?=[A-Z])', 'Dr. '), (r'\b(Mrs?) (?=[A-Z])', r'\1. ')]
 
 

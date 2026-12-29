@@ -30,7 +30,7 @@ dobry.4.maz | [happy] Wiecie, co jest najdziwniejsze? Lodówka. Warzywa się w n
 dobry.5.kruk | Rok temu powiedziała pani lekarzowi, że sok pomaga. | A year ago you told a doctor that juice helps.
 dobry.6.pacjentka | [wry] I usłyszałam, że to sugestia. | [wry] And he said it was all in my head.
 dobry.7.kruk | [dry] Panie Zieliński, wsiadać. Pani motornicza opowie panu o sugestii. Trasa ma czternaście przystanków. | [dry] Zieliński, get on. She's going to tell you all about what was in her head. The line has fourteen stops.
-zly.1.pacjentka | [quiet, lost] Rozkład znam na pamięć. Tylko nie wiem, w którą stronę jest rondo. | [quiet, lost] I know the timetable by heart. I just don't know which way the circle is.
+zly.1.pacjentka | [quiet, lost] Rozkład znam na pamięć. Tylko nie wiem, w którą stronę jest rondo. | [quiet, lost] I know the timetable by heart. I just don't know which way the traffic circle is.
 zly.2.maz | [gently] W lewo. Zawsze ci powiem, że w lewo. | [gently] Left. I'll always tell you, it's left.
 zly.3.kruk | [quiet, serious] Zmierzenie cukru trwa pięć sekund. Nam zajęło rok. | [quiet, serious] Checking your sugar takes five seconds. It took us a year.
 zly.4.pacjentka | [wry, sad] Opóźnienia się zdarzają. Tylko trzeba je ogłosić. | [wry, sad] Delays happen. You just have to announce them.
@@ -41,5 +41,5 @@ b1.2.kruk | [firm] Glukoza, teraz. [annoyed] Zaplanowaliśmy operację, a o jedz
 b2.1.dyspozytor | [matter-of-fact, on the phone] Grafik jest, tramwaj jest. Lekarz niczego nie zabronił. | [matter-of-fact, on the phone] She's on the schedule, the car's ready. The doctor didn't say she couldn't.
 b2.2.kruk | [firm] Zabrania teraz. Do operacji żadnego tramwaju. [contrite] Powinienem był to napisać. | [firm] He's saying it now. No driving until after surgery. [contrite] I should have put that in writing.
 b2.3.pacjentka | [sighs] Panie Henryku, niech mnie pan zdejmie z grafiku. | [sighs] Henryk, take me off the schedule.
-s5.1.maz | [annoyed] Terapeuta ją o dzieciństwo pytał, a jej ręce latały. Cukierka zjadła i przeszło. | [annoyed] The therapist's asking about her childhood, and her hands are shaking. She ate a piece of candy and it stopped.
+s5.1.maz | [annoyed] Terapeuta ją o dzieciństwo pytał, a jej ręce latały. Cukierka zjadła i przeszło. | [annoyed] The therapist was asking about her childhood, and her hands were shaking. She ate a piece of candy and it stopped.
 s5.2.kruk | [dry] Czyli cukierek był lepszym lekarzem od nas. Sesje odwołujemy. | [dry] So a piece of candy was a better doctor than we were. The sessions are canceled.

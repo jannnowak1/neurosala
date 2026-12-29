@@ -175,7 +175,7 @@ def main():
                                 '-ar', '44100', '-ac', '1', '-b:a', '64k', str(dst)], check=True)
         except Exception as e:
             bledy.append(f'{mowa[:60]} | {e}')
-    with ThreadPoolExecutor(5) as ex:
+    with ThreadPoolExecutor(next((int(a[8:]) for a in sys.argv if a.startswith('--watki=')), 5)) as ex:
         list(ex.map(zrob, zad))
     print('koszt w kredytach:', sum(KOSZT))
     for f in GRA.glob('*.mp3'):

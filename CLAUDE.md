@@ -268,8 +268,8 @@ Epilog i przyjęcie: klasa `scena`, płótno w skali 3,2 (dwa razy gęściej ni�
 ### Wersja angielska (od 2026-12-26)
 1. Polska gra jest źródłem, angielską buduje skrypt: `python -X utf8 tools/angielski.py` składa `en/index.html` i `en/data/*.js` ze słowników `lang/en/*.json` (tekst polski → angielski), `lang/en_html.json` (statyczny HTML) i łatek w samym skrypcie (`LATY`, `SLOWA`, `BEDMAP`). Plików w `en/` nie zmieniaj ręcznie.
 2. **Po każdej zmianie polskiego tekstu** uruchom skrypt: kończy się błędem i listą, gdy brakuje tłumaczenia albo łatka nie ma już swojego miejsca. Krótkich polskich słów bez znaków diakrytycznych może nie zauważyć, dlatego potem `review/test/runen.py` (przejścia, wypisuje polskie resztki jako `PL`) i `enk.py` (klasyczne, wykłady, encyklopedia), zrzuty `enz.py`.
-3. Nagrania: `python tools/glosy.py --en`, potem `--en --generuj`; obsada w `tools/glosy_obsada_en.json`. Kruk ma mocny polski akcent (znacznik w `glosy.py`), reszta mówi rodzimą brytyjską, szkocką lub irlandzką angielszczyzną, żeby się od niego odróżniała. Do szukania głosów: `tools/glosy_szukaj.py`.
-4. Styl: pisownia brytyjska, bez dawek, Kruk mówi pełnymi formami i krótkimi zdaniami (`docs/KRUK.md`). Zapis gry w toku jest osobny (`neurosalaGryEn`), rekordy wspólne.
+3. Nagrania: `python tools/glosy.py --en`, potem `--en --generuj`; obsada w `tools/glosy_obsada_en.json`. Od 2026-12-29 (życzenie Jana) wszyscy mówią po amerykańsku, Kruk też: żadnego polskiego akcentu. Postacie mają się różnić głosem, wiekiem i temperamentem. Do szukania głosów: `tools/glosy_szukaj.py`.
+4. Styl: amerykańska pisownia i słownictwo; po dopisaniu tłumaczeń uruchom `python -X utf8 tools/ang_us.py`, potem `angielski.py`. Bez dawek. Zapis gry w toku jest osobny (`neurosalaGryEn`), rekordy wspólne.
 
 5. Imiona, nazwiska i miejsca są po angielsku: tabela `lang/en_imiona.txt` (polskie=angielskie), nakładana na gotowy tekst. Każda nowa postać potrzebuje tam wpisu. „Pani Ireno” zamienia się samo na „Mrs Orchard” (`zwroty`). Kruk zostaje Krukiem.
 
@@ -290,6 +290,18 @@ Plik 512×320 może mieć w środku dwa razy grubszy piksel (tak było z `er_met
 1. `tools/grafiki_e29.py` (surowe w `art/raw/e29/`): nowe `lar_kosc`, `lar_kora`, `lar_ognisko`, `mvd_kosc`, `shu_brzuch`, `shu_mozg`; `mvd_kat` i `spi_worek` to stare kadry zagęszczone kodem. Uruchamiaj go po `grafiki_lar.py` i `grafiki_op2.py`–`op4.py`. Paleta jest dzielona na tkanki, obłożenia, stal i płyn (`pal`), dzięki temu naczynia są czerwone, a nie pomarańczowe.
 2. `tools/zageszcz.py`: obraz z pikselem 2×2 dostaje krawędzie w pełnej gęstości bez zmiany kadru i współrzędnych, za darmo. Używaj go, zanim zapłacisz za nową grafikę tylko z powodu grubego piksela. `grubosc()` mierzy: ok. 0,5 pełna gęstość, powyżej 0,65 gruby piksel.
 3. Opis, który w RD Pro zwykle dawał pełną gęstość: „Surgical atlas view from directly above, full-bleed to all edges: … Highly detailed, fine one-pixel linework, delicate shading, realistic medical illustration, no text”. Kadry symetryczne i głębokie (kąt, worek) i tak wychodziły grube.
+
+### Dialogi (od 2026-12-29)
+1. Kwestie przypadków pisze się w `tools/dialogi/<przypadek>.txt` (`id | PL | EN`, w nawiasach kwadratowych gra aktorska dla modelu v3), a pozostałe w `tools/dialogi_sala.txt`. Kolejność: `dialogi.py [przypadek]`, `ang_us.py`, `angielski.py`, `glosy.py`. Tekst ze znacznikami leży w `lang/gra.json`.
+2. Ludzie mówią jak ludzie: majster inaczej niż profesor, chory inaczej niż rodzina. Kruk mówi wprost, przenośnia tylko wtedy, gdy jest dowcipem zrozumiałym od razu.
+3. W wierszu `K` nie używaj cudzysłowów „ ” ani “ ”, bo ucinają kwestię: po polsku » «, po angielsku ‘ ’.
+4. Przed nagraniem przeczytaj **każdą** kwestię w obu językach: gramatyka, płeć, wiek i region mówiącego, sens w tym przypadku. Po angielsku uważaj na dosłowne tłumaczenia („putting her down” znaczy usypianie zwierzęcia), litry i kilogramy, polskie imiona zwierząt.
+5. `glosy.py --watki=N`: ile nagrań naraz (dwa języki jednocześnie: 3 i 2).
+
+### Dźwięki i tło (od 2026-12-29)
+1. `tools/dzwieki.py` nagrywa w ElevenLabs efekty i tła (40 kredytów za sekundę) i składa `data/dzwieki.js` (base64, bo gra działa też z dysku). Wspólne dla obu języków.
+2. `SND.play('klucz')` gra nagranie, a gdy go brak, starą syntezę. Tło wybiera się samo po grafice sceny na ekranie: tabela `AMBN`. Nowa scena spoza wzorców dostaje „dom”. Pod głosem tło cichnie.
+3. Przycisk dźwięku ma trzy stany: wszystko, bez tła, cisza. Test: `review/test/dzwiek.py [--en]`.
 
 ### Telefon (od 2026-12-29)
 1. Układ telefonu to klasa `.tel` na `<html>` (`.poz` poziomo, `.dotyk` ekran dotykowy, `.okno` otwarte okienko), blok CSS „TELEFON” i blok JS „TELEFON” w `index.html`. Komputer zostaje bez zmian.

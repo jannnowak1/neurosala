@@ -168,3 +168,5 @@ Wolny=Freeman
 Edyta=Edith
 Grot=Sharp
 Ustroń=Vermont
+Kropka=Dot
+Burek=Rusty
