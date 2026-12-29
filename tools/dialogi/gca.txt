@@ -1,0 +1,47 @@
+K | [observant] Czterdzieści lat pilnowała pani, żeby ludziom nic nie odstawało. A dziś przyszła pani nieuczesana. [gently] Pani się nie zaniedbała. Panią boli, kiedy grzebień dotyka skóry. | [observant] Forty years you made sure nobody had a thread out of place. And today you came in with your hair uncombed. [gently] You haven't let yourself go. It hurts when the comb touches your scalp.
+pacjentka.s | [dignified, elderly, offended] Proszę mi na włosy nie patrzeć. Rodzinny też patrzył i zapisał mi coś na nerwy. | [dignified, elderly, offended] Don't look at my hair, please. My family doctor looked, too, and he gave me something for my nerves.
+pacjentka.wlosy | [pained] Bo boli. Jakby mi kto szpilki pod skórę powtykał. Kapelusza nie włożę. Nawet poduszka kłuje. | [pained] Because it hurts. Like somebody stuck pins under my skin. I can't wear a hat. Even the pillow pricks.
+pacjentka.je | Zupę. Od trzech tygodni zupa i zupa. Chleba ugryzę cztery razy i szczęka mi omdlewa. Odpocznę i znowu cztery. | Soup. Three weeks now, soup and more soup. I take four bites of bread and my jaw gives out. I rest, and then I get four more.
+pacjentka.oko | [quietly shaken] Jakby ktoś roletę spuścił, z góry na dół. Sprawdziłam jeszcze, czy to nie żarówka. A potem roleta poszła do góry. | [quietly shaken] Like somebody pulled down a shade, top to bottom. I even checked if it was the bulb. And then the shade went back up.
+pacjentka.komu | [dry] Lekarzowi. Kazał odpocząć. W moim wieku każą człowiekowi odpoczywać, zanim skończy zdanie. | [dry] The doctor. He told me to rest. At my age they tell you to rest before you finish the sentence.
+pacjentka!skron | [sharp gasp] O, tam! Tam pan trafił. [through her teeth] I niech pan zabierze rękę, zanim zapomnę, że jestem dobrze wychowana. | [sharp gasp] There! That's the spot. [through her teeth] And take your hand away before I forget I was raised right.
+pacjentka!szew | [ashamed] Widział pan ten szew. (cicho) [quietly] Trzy razy prułam. Nie widziałam, że krzywy. | [ashamed] You saw that seam. (quietly) [quietly] I ripped it out three times. I couldn't see it was crooked.
+pacjentka!ob | [vindicated] Czyli nie zmyślam? To proszę napisać. Dużymi literami. | [vindicated] So I'm not making it up? Then write that down. In big letters.
+pacjentka~ | [resigned] Starość. Wszyscy mi mówią, że starość, to pewnie starość. | [resigned] Old age. Everybody tells me it's old age, so I suppose it's old age.
+corka.s | [rushed, businesslike] Mam pół godziny. Mama ma napięciowe bóle głowy, tak stoi w papierach. Magnez i trochę towarzystwa. | [rushed, businesslike] I've got half an hour. Mom has tension headaches, it's right there in her chart. She needs magnesium and some company.
+corka.rano | Rano rąk nie podniesie, zapinam ją, jak przyjadę. A w południe firanki wiesza! [guilty] Myślałam, że to na pokaz. | In the morning she can't lift her arms, I do up her buttons when I come by. And by noon she's hanging curtains! [guilty] I thought it was for attention.
+corka.waga | Spódnice sobie zwęża. I codziennie wieczorem ma trzydzieści siedem i pół. Mówi, że to od żelazka. | She keeps taking in her skirts. And every evening she's running a little fever, ninety-nine and a half. She says it's from the iron.
+corka.czemu | (patrzy na telefon, potem go odkłada) [ashamed] W święta. | (looks at her phone, then puts it down) [ashamed] Christmas.
+corka!zasl | [shocked] Oślepła na jedno oko i mówi mi, że „nic takiego”?! | [shocked] She went blind in one eye, and she tells me it's “nothing”?!
+corka!zucie | [guilty] Myślałam, że proteza źle leży. Dentystę jej umówiłam. Na przyszły miesiąc. | [guilty] I thought her dentures didn't fit. I got her a dentist. For next month.
+corka!dno | [frightened] Drugie oko też może stracić? [resolute] Dzwonię do pracy, że dziś nie wracam. | [frightened] She could lose the other eye, too? [resolute] I'm calling work. I'm not going back today.
+corka~ | [uneasy] Że mama jest samotna. [pause] Od tego się nie ślepnie, prawda? | [uneasy] That Mom's lonely. [pause] You don't go blind from that, right?
+piekarz.s | [warm, gravelly] Pani Irenka? Trzydzieści lat chleb ze skórką, mocno wypieczony. A teraz bułeczki mleczne. Ja ludzi po pieczywie poznaję. | [warm, gravelly] Irena? Thirty years, crusty bread, baked dark. And now it's soft rolls. I know people by their bread.
+piekarz.kiedy | Trzy tygodnie. I skórkę każe okrawać! Mówię: pani Irenko, albo zęby, albo miłość. [worried] Nawet się nie uśmiechnęła. | Three weeks. And she has me cut the crusts off! I say: Irena, it's either your teeth or you're in love. [worried] She didn't even smile.
+piekarz.widzi | [worried] Wczoraj mi guzik podała zamiast monety. Przeprosiła i podała drugi guzik. | [worried] Yesterday she handed me a button instead of a quarter. She apologized, and handed me another button.
+piekarz!zucie | [thoughtful] Cztery kęsy i odpoczynek? Mój ojciec tak miał z łydką. Szedł i stawał, szedł i stawał. To była tętnica. | [thoughtful] Four bites and a rest? My father had that with his calf. He'd walk and stop, walk and stop. It was an artery.
+piekarz!szew | [alarmed] Krzywo uszyła? Pani Irenka?! To niech się pan pośpieszy, panie doktorze. | [alarmed] She sewed it crooked? Irena?! Then you better hurry, Doctor.
+piekarz~ | Zęby, myślę. Ale ja jestem od chleba. | Her teeth, I'd say. But I just do bread.
+PB0 | [confident] Szczęka boli dopiero po czterech kęsach, a po odpoczynku przechodzi. To nie zęby. [slower] Tak boli mięsień, do którego nie dopływa krew. | [confident] Her jaw only hurts after four bites, and it stops when she rests. That's not teeth. [slower] That's a muscle that isn't getting blood.
+PB1 | [urgent] Skóra głowy, szczęka i oko. Wszystkie zasila ta sama rodzina tętnic. [slower] Dotknijcie jej skroni. I pośpieszcie się, bo ona ma jeszcze drugie oko. | [urgent] Scalp, jaw, and eye. They're all fed by the same family of arteries. [slower] Feel her temple. And hurry up, because she's still got another eye to lose.
+dobry.1.piekarz | [warm] Dla pani Irenki. Ze skórką. Najtwardszy, jaki miałem! | [warm] For Irena. With crust. The hardest one I had!
+dobry.2.pacjentka | [critical] Panie docencie, proszę bliżej okna. Ten płaszcz szył panu wróg? | [critical] Doctor, step closer to the window. Who made that coat, an enemy?
+dobry.3.kruk | [dry] Kolega. | [dry] A friend.
+dobry.4.pacjentka | [matter-of-fact] Prawy rękaw dłuższy o centymetr. | [matter-of-fact] The right sleeve's half an inch too long.
+dobry.5.kruk | [impressed] Dwanaście lat w nim chodzę. Trzydziestu lekarzy widzi mnie codziennie i żaden nie zauważył. | [impressed] I've been wearing it for twelve years. Thirty doctors see me every day, and not one of them noticed.
+dobry.6.pacjentka | [bossy] Bo patrzą w papiery. Zdejmuje pan, czy mam prosić? | [bossy] Because they're looking at paperwork. Are you taking it off, or do I have to ask?
+dobry.7.kruk | [amused] Panie Zieliński, niech pan patrzy i notuje. Tak się ogląda człowieka. | [amused] Zieliński, watch and take notes. That's how you look at a person.
+zly.1.corka | [gently, near tears] Słońce świeci, mamo. | [gently, near tears] The sun's out, Mom.
+zly.2.pacjentka | [calm] Wiem. Grzeje mnie w prawą rękę. | [calm] I know. It's warm on my right hand.
+zly.3.kruk | =[quiet, serious] | [quiet, serious] I came to apologize.
+zly.4.pacjentka | [kindly] Za co? Pan był miły. | [kindly] For what? You were nice.
+zly.5.kruk | =[quiet, serious] | [quiet, serious] I was nice. I should have been fast.
+b1.1.pacjentka | [reasonable, elderly] Głowa nie bolała, to odstawiłam tabletki. Z dnia na dzień. Po co się truć? | [reasonable, elderly] My head stopped hurting, so I quit the pills. Just like that. Why poison myself?
+b1.2.kruk | [contrite] Nikt pani nie powiedział, że tego leku nie wolno odstawić nagle. [firm] To nasza wina, nie pani. | [contrite] Nobody told you that you can't just stop that drug. [firm] That's our fault, not yours.
+b1.3.lis | [helpful] Mam plan leczenia na dwa lata. Rozpisany. Dużymi literami. | [helpful] I've got a treatment plan for the next two years. All written out. In big letters.
+b2.1.pacjentka | [resigned] Okulista za pół roku. Pani w okienku mówi, że to szybko. | [resigned] Eye doctor in six months. The girl at the window says that's fast.
+b2.2.kruk | [sharp] Za pół roku może nie mieć czego badać. [firm] Pani doktor Nowicka, bierze pani panią Irenę pod rękę i wchodzicie do okulisty. Bez pukania. | [sharp] In six months he might have nothing left to examine. [firm] Nowicka, take her by the arm and walk into the eye clinic. Don't knock.
+b2.3.nowicka | [hesitant] A jak zapyta, kto pozwolił? | [hesitant] And if he asks who said we could?
+b2.4.kruk | [dry] Niech pani poda moje nazwisko. I odsunie się od drzwi. | [dry] Give him my name. Then step away from the door.
+s5.1.pacjentka | [reproachful] Zęby mi wyrwali, a szczęka bolała dalej. Przeszło dopiero po steroidzie. | [reproachful] They pulled my teeth, and my jaw still hurt. It didn't stop till the steroids.
+s5.2.kruk | [contrite] Bo zęby były zdrowe. Chora była tętnica. [pause] Straciła pani dwa trzonowce przez nasz pośpiech. Przepraszam. | [contrite] Because your teeth were fine. It was the artery. [pause] You lost two molars because we rushed. I'm sorry.

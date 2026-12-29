@@ -1,0 +1,30 @@
+K | [dry] Zastrzyk w pośladek i do domu. [pause] Dobry plan, gdyby pan ten pośladek jeszcze czuł. [serious] Najpierw porozmawiajmy o tym, o czym nikt tu nie chce mówić głośno. | [dry] A shot in the butt and send him home. [pause] Good plan, if he could still feel his butt. [serious] First let's talk about the thing nobody in here wants to say out loud.
+pacjent.s | [in pain] Panie doktorze, no korzonki, zwykłe korzonki. [groans] Dajcie mi coś mocniejszego, ja jutro mam zmianę. | [in pain] Doc, it's sciatica, plain old sciatica. [groans] Give me something stronger, I got a shift tomorrow.
+pacjent.kiedy | W piątek. Paletę dźwigałem i coś mi w krzyżu strzeliło. [winces] Od tamtej pory obie nogi. | Friday. I'm lifting a pallet and something pops in my back. [winces] Since then it's both legs.
+pacjent.mocz | [too quickly] Normalnie. [pause] No normalnie, wszystko normalnie. | [too quickly] Fine. [pause] It's fine, everything's fine.
+pacjent.czucie | [irritated] Nie. Nogi bolą i tyle, co tu więcej gadać. | [irritated] No. My legs hurt, that's it, what else is there to say.
+pacjent!toaleta | [long sigh] …No dobra. [quietly, embarrassed] Od wczoraj wieczora nie mogę się wysikać. Stoję i nic. Nie boli, tylko nic. | [long sigh] …Okay, fine. [quietly, embarrassed] Since last night I can't pee. I stand there and nothing. Doesn't hurt, just nothing.
+pacjent!papier | Powiedziała panu? Cholera. [pause] [quietly, embarrassed] No tak. Papieru nie czuję. Pośladków też nie. Jakbym nie na swoim tyłku siedział. | She told you? Damn it. [pause] [quietly, embarrassed] Yeah. I can't feel the paper. Can't feel my cheeks either. It's like I'm sitting on somebody else's ass.
+pacjent~ | [irritated] Nie wiem, o co panu chodzi. Zastrzyk chcę i do domu. | [irritated] I don't know what you're getting at. I want a shot and I want to go home.
+brat.s | [worried] Tomek nigdy nie marudzi. Jak się dał przywieźć, to znaczy, że jest źle. | [worried] Tomek never complains. If he let me drive him here, it's bad.
+brat.co | [worried] Od wczoraj lata do kibla co chwilę i zaraz wraca. Mówi, że mu się odechciało. | [worried] Since yesterday he keeps running to the john and coming right back. Says he doesn't have to go anymore.
+brat.chod | Na schodach się wywalił. Mówił, że nogi ma jak z waty. | He fell on the stairs. Said his feet felt like cotton.
+brat~ | [sighs] Nie wiem, panie doktorze. No nie wiem. | [sighs] I don't know, Doc. I really don't.
+zona.s | [worried, on the phone] Halo? Ja na delegacji jestem, ale już wracam. Co z nim? | [worried, on the phone] Hello? I'm out of town for work, but I'm on my way back. How is he?
+zona.dziw | [on the phone] W sobotę mi powiedział, że papieru toaletowego nie czuje. On się śmiał. [quietly] A ja wcale. | [on the phone] On Saturday he told me he couldn't feel the toilet paper. He was laughing. [quietly] I wasn't.
+zona~ | [on the phone] No skąd mam wiedzieć, ja w Gdańsku siedzę. | [on the phone] How would I know, I'm in Gdańsk.
+PB0 | [confident] Dwie nogi i pęcherz siadły naraz. To nie są trzy choroby. [slower] To jedno miejsce, w którym coś uciska wszystkie te nerwy. Znajdźcie je. | [confident] Both legs and the bladder went at the same time. That's not three diseases. [slower] That's one spot where something's crushing all of those nerves. Find it.
+PB1 | [blunt] Nikt nie zbadał czucia w kroczu, bo było niezręcznie. [slower] Na wózku będzie mu jeszcze bardziej niezręcznie. Igła do ręki, punkt po punkcie. | [blunt] Nobody tested the feeling between his legs, because it was awkward. [slower] A wheelchair is a lot more awkward. Get the pin and go point by point.
+dobry.1.pacjent | [cheerful] Doktorze! Sikam sam, jak dorosły człowiek! [laughs] Nie sądziłem, że się kiedyś będę tym chwalił. | [cheerful] Doc! I'm peeing on my own, like a grown man! [laughs] Never thought I'd be bragging about that.
+dobry.2.kruk | [dry] Gratuluję. Większość ludzi chwali się samochodem. | [dry] Congratulations. Most people brag about their car.
+dobry.3.pacjent | [proud] Paletę panu przysłałem. Dębową! | [proud] I sent you a pallet. Solid oak!
+dobry.4.kruk | [dry] Widziałem. Stoi pod moimi drzwiami i nikt nie może do mnie wejść. [warmly] Najlepszy prezent od lat. | [dry] I saw it. It's blocking my door, so nobody can get in. [warmly] Best present I've had in years.
+dobry.5.pacjent | A brat mówił, żebym wziął zastrzyk i wracał do domu. | And my brother kept saying, take the shot and come home.
+dobry.6.kruk | [warmly] Ale to brat pana przywiózł. W niedzielę, w kapciach. Niech mu pan za to podziękuje. | [warmly] But he's the one who drove you here. On a Sunday, in his slippers. Go thank him for that.
+zly.1.pacjent | [quiet] Chodzę. [pause] Reszta… z resztą uczę się żyć. | [quiet] I can walk. [pause] The rest of it… I'm learning to live with.
+zly.2.kruk | [quiet, serious] Powinien był pan trafić na stół w niedzielę. Nie w poniedziałek. W niedzielę. | [quiet, serious] You should have been on that table on Sunday. Not Monday. Sunday.
+zly.3.pacjent | Ale to przecież nie pan mnie odesłał. | But you're not the one who sent me home.
+zly.4.kruk | [quiet, serious] Nie. Ale pracuję tam, gdzie pana odesłano. | [quiet, serious] No. But I work in the place that did.
+b1.1.zielinski | [annoyed] Nikt do mnie nie zadzwonił. Zobaczyłem nazwisko na planie sali i tyle. | [annoyed] Nobody called me. I saw the name on the OR schedule, that's it.
+b1.2.kruk | [sarcastic] Zaplanowaliśmy operację i nie powiadomiliśmy chirurga. Brawo. | [sarcastic] We scheduled an operation and didn't tell the surgeon. Bravo.
+b1.3.zielinski | [hurried] Dobra, już się myję. Zdążymy. | [hurried] All right, I'm scrubbing in. We'll make it.

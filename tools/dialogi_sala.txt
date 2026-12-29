@@ -1,0 +1,56 @@
+Za mało wiem. Porozmawiaj z ludźmi albo zbadaj chorego, wtedy wrócimy do kawy. | [dry] Za mało wiem. Porozmawiaj z ludźmi albo zbadaj chorego. Kawa poczeka, chory nie. | [dry] I don't know enough yet. Go talk to people or examine the patient. The coffee can wait. The patient can't.
+Wszystko już mamy. Reszta jest na tablicy. | [confident] Wszystko już mamy. Spójrz na tablicę i przestań szukać wymówek. | [confident] We've got everything. Look at the board and quit stalling.
+Już przetaczam, daj mi chwilę. | [busy] Już przetaczam, daj mi chwilę. | [busy] Blood's going in, give me a second.
+Krew dopiero się krzyżuje, daję na razie krystaloidy. | [tense] Krew dopiero się krzyżuje, na razie lecą krystaloidy. | [tense] Blood's still being cross-matched. I'm running crystalloids for now.
+Przetaczam krew, ciśnienie powinno wrócić. | [focused] Przetaczam krew, ciśnienie powinno wrócić. | [focused] Blood's going in, pressure should come back up.
+Najpierw ułóżmy pacjenta, wtedy przygotuję pole. | [brisk] Najpierw ułóżmy pacjenta, potem przygotuję pole. | [brisk] Let's position the patient first, then I'll prep the field.
+Time-out robimy, gdy pacjent jest ułożony. | [firm] Time-out robimy, jak pacjent jest ułożony. | [firm] We do the time-out once the patient's positioned.
+Śpi i jest zaintubowany. Trzymam ciśnienie powyżej 110. | [calm] Śpi i jest zaintubowany. Trzymam ciśnienie powyżej 110. | [calm] Asleep and intubated. I'm keeping the pressure above 110.
+Ciśnienie spada po znieczuleniu, to nie krwawienie. Sól fizjologiczna albo noradrenalina, twoja decyzja. | [alert] Ciśnienie siada po znieczuleniu, to nie krwawienie. Sól fizjologiczna albo noradrenalina, decyduj. | [alert] Pressure's dropping from the anesthetic, it's not a bleed. Saline or norepinephrine, your call.
+Mózg dostaje za mało krwi. Zdecyduj wreszcie: sól fizjologiczna albo noradrenalina! | [urgent] Mózg dostaje za mało krwi! Decyduj wreszcie: sól fizjologiczna albo noradrenalina! | [urgent] The brain's not getting enough blood! Pick one: saline or norepinephrine!
+Ciśnienie leci na łeb! Daj mi krew albo chociaż sól fizjologiczną. I zatamuj to krwawienie. | [shouting, urgent] Ciśnienie leci na łeb! Daj mi krew albo chociaż sól fizjologiczną! I zatamuj to krwawienie! | [shouting, urgent] Pressure's crashing! Give me blood, or at least saline! And stop that bleeding!
+Płyn izotoniczny leci, ciśnienie wraca. Możesz operować. | [relieved] Płyn izotoniczny leci, ciśnienie wraca. Możesz operować. | [relieved] Fluid's running, pressure's coming back. You can keep going.
+Krwi nie brakuje. Naczynia się rozszerzyły, krew tu nie pomoże. Daj sól fizjologiczną albo noradrenalinę. | [patient, tense] Krwi mu nie brakuje. Naczynia się rozszerzyły, krew tu nie pomoże. Daj sól fizjologiczną albo noradrenalinę. | [patient, tense] It's not blood loss. The vessels are dilated, so blood won't help. Give me saline or norepinephrine.
+Sól fizjologiczna leci szeroko. Kupi nam chwilę, ale krew dalej ucieka. | [tense] Sól fizjologiczna leci pełną parą. Da nam chwilę, ale krew dalej ucieka. | [tense] Saline's wide open. That buys us a minute, but we're still losing blood.
+Sól fizjologiczna, płyn izotoniczny. Podtrzymuję. | [calm] Sól fizjologiczna, płyn izotoniczny. Dobrze, podtrzymuję. | [calm] Saline, isotonic. Good. Keeping it running.
+Krew dopiero się krzyżuje, nikt jej nie zamówił na izbie. Na razie sól fizjologiczna. | [annoyed] Krew dopiero się krzyżuje, nikt jej na izbie nie zamówił! Na razie sól fizjologiczna. | [annoyed] Blood's still being cross-matched. Nobody ordered it in the ER! Saline for now.
+Przetaczam krew. Ciśnienie powinno wrócić. | [focused] Krew leci. Ciśnienie powinno wrócić. | [focused] Blood's running. Pressure should come up.
+Krew podłączona, choć ciśnienie było dobre. Oszczędzajmy ją. | [mildly reproachful] Podłączyłem krew, choć ciśnienie było dobre. Oszczędzajmy ją. | [mildly reproachful] Blood's up, but the pressure was fine. Let's not waste it.
+Podłączam, ale zapisuję w karcie, że to twoje zlecenie. | [skeptical, dry] Podłączam. Ale w karcie zapisuję, że to twoje zlecenie. | [skeptical, dry] I'll hang it. But I'm charting that it was your order.
+Podaję, ale ciśnienie w głowie nie jest teraz problemem. | [skeptical] Podaję, ale ciśnienie w głowie to teraz nie jest nasz problem. | [skeptical] I'll give it, but the pressure in the head isn't our problem right now.
+Poszło. To tylko pomost: mózg trzeba odbarczyć. | [serious] Poszło. Ale to tylko na chwilę, mózg trzeba odbarczyć. | [serious] It's in. But that only buys time. You have to decompress the brain.
+Mała pompa, wielka różnica. Ciśnienie wraca. | [relieved] Noradrenalina ruszyła. I proszę, ciśnienie wraca. | [relieved] Norepi's running. And there it is, pressure's coming back.
+Ciśnienie jest dobre, wazopresor niepotrzebny. | [calm] Ciśnienie jest dobre, wazopresor niepotrzebny. | [calm] Pressure's fine, we don't need a pressor.
+Włączam noradrenalinę, ale przy takim krwawieniu to tylko na chwilę. Potrzebuję krwi. | [tense] Włączam noradrenalinę, ale przy takim krwawieniu to na krótko. Potrzebuję krwi! | [tense] Starting norepinephrine, but with this much bleeding it won't hold. I need blood!
+Noradrenalina we wlewie, podciągnę ciśnienie. | [calm] Noradrenalina we wlewie, podciągam ciśnienie. | [calm] Norepinephrine drip's on, bringing the pressure up.
+Lek przeciwpadaczkowy już podany. | [calm] Lek przeciwpadaczkowy już dostał. | [calm] Seizure med's already in.
+Lek przeciwpadaczkowy podany. | [calm] Lek przeciwpadaczkowy podany. | [calm] Seizure med's in.
+Najpierw muszę go zaintubować. | [firm] Najpierw muszę zaintubować. | [firm] I need to intubate first.
+Już hiperwentyluję. | [busy] Już hiperwentyluję. | [busy] Already hyperventilating.
+Zwiększam wentylację, EtCO₂ spada. Nie trzymałbym tego długo. | [cautious] Zwiększam wentylację, EtCO₂ spada. Długo bym tego nie ciągnął. | [cautious] Bringing up the ventilation, EtCO₂ is falling. I wouldn't do this for long.
+Hiperwentyluję, EtCO₂ około 31. To pomost do odbarczenia: dłużej grozi niedokrwieniem. | [cautious] Hiperwentyluję, EtCO₂ około 31. Tylko do odbarczenia, dłużej grozi niedokrwieniem. | [cautious] Hyperventilating, EtCO₂ around 31. Just until you decompress. Any longer and we risk ischemia.
+Wracam do normowentylacji, EtCO₂ 38. | [calm] Wracam do normowentylacji, EtCO₂ 38. | [calm] Back to normal ventilation, EtCO₂ 38.
+Tętno przyspiesza, tracimy objętość. Daj mi krew. | [urgent] Tętno przyspiesza, tracimy objętość! Daj mi krew! | [urgent] Heart rate's climbing, we're losing volume! Get me blood!
+Ophidascaris. Gratuluję i współczuję. | [thrilled, whispering] Ophidascaris! Gratuluję. I współczuję. | [thrilled, whispering] Ophidascaris! Congratulations. And my condolences.
+Naczynia nie są czerwone w ten sposób. | [low, tense] To nie jest naczynie. Naczynia się nie ruszają. | [low, tense] That's not a blood vessel. Blood vessels don't move.
+Skrzyżowanie wzrokowe odzyskało oddech. Teraz niech pan domknie drzwi za sobą. | [satisfied] Nerwy wzrokowe są wolne. [dry] Teraz proszę to szczelnie zamknąć, zanim pacjentowi zacznie cieknąć z nosa. | [satisfied] The optic nerves are free. [dry] Now seal it up tight, before his nose starts to run.
+Tyle bólu, a winna była jedna niecierpliwa tętnica. | [quiet amazement] Tyle bólu. A wystarczyła jedna mała tętnica, która uciskała nerw. | [quiet amazement] All that pain. And it was one small artery pressing on a nerve.
+Kilka kropel. Czasem tyle dzieli człowieka od własnych nóg. | [quiet, impressed] Kilka kropel i już leci. Dzięki temu będzie chodził. | [quiet, impressed] A few drops, and it's flowing. That's what gets a man walking again.
+Proszę. Oto fałszywa nuta. Do probówki z nią. | [satisfied] Ropa. A w skierowaniu pisali, że go przewiało. [dry] Do probówki z nią. | [satisfied] Pus. And the referral said he sat in a draft. [dry] Into the tube with it.
+Cztery okruszki. Wystarczą, żeby nazwać rzecz po imieniu. | [satisfied] Cztery małe wycinki. Teraz przynajmniej wiemy, co leczymy, zamiast się cieszyć, że zniknęło. | [satisfied] Four tiny samples. Now we'll know what we're treating, instead of cheering because it vanished.
+Kawałek chrząstki, a odebrał człowiekowi pół życia. Niech pan mu je odda. | [dry] Kawałek dysku. Taki mały, a człowiek nie mógł przez niego chodzić ani się wysikać. | [dry] A piece of disc. That small, and because of it a man couldn't walk or pee.
+Trzy lata płyn stał w korku. Jeden otwór i rusza. Drogowcy mogliby się uczyć. | [satisfied] Trzy lata pouczeń na piśmie. [dry] A trzeba było zrobić płynowi trochę miejsca. | [satisfied] Three years of written warnings. [dry] And all it took was giving the fluid some room.
+co… gdzie ja jestem? | [groggy, slurred] co… gdzie ja jestem? | [groggy, slurred] what… where am I?
+hulajnoga… dom… | [barely conscious, mumbling] hulajnoga… dom… | [barely conscious, mumbling] scooter… home…
+mmmh… | [moaning in pain] mmmh… | [moaning in pain] mmmh…
+Nic mi nie jest… chcę do domu… | [drunk, whiny] Nic mi nie jest… chcę do domu… | [drunk, whiny] I'm fine… I wanna go home…
+Gdzie… gdzie są wszyscy? Co tu robię? | [drunk, confused] Gdzie… gdzie są wszyscy? Co ja tu robię? | [drunk, confused] Where… where'd everybody go? What am I doing here?
+schody… impreza… | [mumbling, drowsy] schody… impreza… | [mumbling, drowsy] stairs… party…
+kotek… no ten… dżdżownica… nie… | [elderly, struggling for words] kotek… no ten… dżdżownica… nie… | [elderly, struggling for words] kitty… no, the thing… earthworm… no…
+Jest… wtorek? Nie, chyba… Gdzie jest Basia? | [elderly, confused] Jest… wtorek? Nie, chyba… Gdzie jest Basia? | [elderly, confused] It's… Tuesday? No, wait… Where's Basia?
+Dobrze się czuję, to córka panikuje. | [elderly, grumpy] Dobrze się czuję, to córka panikuje. | [elderly, grumpy] I feel fine. It's my daughter who's making a fuss.
+Boli… strasznie boli głowa… zgaście światło… | [in agony, weak] Boli… strasznie boli głowa… zgaście światło… | [in agony, weak] It hurts… my head hurts so bad… turn off the light…
+głowa… głowa… | [moaning, weak] głowa… głowa… | [moaning, weak] my head… my head…
+Strasznie boli mnie głowa. Jakby ktoś mnie uderzył. | [in pain, frightened] Strasznie boli mnie głowa. Jakby mnie ktoś uderzył. | [in pain, frightened] My head hurts so bad. Like somebody hit me.
+Co się stało? Bolał mnie język… | [dazed] Co się stało? Boli mnie język… | [dazed] What happened? My tongue hurts…
+Głowa mnie boli od tygodni, rano najgorzej. | [tired] Głowa mnie boli od tygodni. Rano najgorzej. | [tired] I've had this headache for weeks. It's worst in the morning.

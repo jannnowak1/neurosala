@@ -25,7 +25,7 @@ def zwroty(p):
     """„pani Ireno” to po angielsku „Mrs Orchard”, nie „Mrs Irene”: nazwisko z listy osób przypadku"""
     t = imiona(json.dumps(p, ensure_ascii=False)); q = json.loads(t)
     N = {n.split()[0]: n.split()[-1] for n in [q['pacjent']['n']] + [o['n'] for o in q['osoby'].values()] if len(n.split()) == 2}
-    return json.loads(re.sub(r'\b(Mr|Mrs|Ms|Miss) ([A-Z]\w+)', lambda m: f'{m[1]} {N[ZDROB.get(m[2], m[2])]}' if ZDROB.get(m[2], m[2]) in N else m[0], t))
+    return json.loads(re.sub(r'\b(Mr\.|Mrs\.|Ms\.|Miss) ([A-Z]\w+)', lambda m: f'{m[1]} {N[ZDROB.get(m[2], m[2])]}' if ZDROB.get(m[2], m[2]) in N else m[0], t))
 
 
 
@@ -33,8 +33,8 @@ def zwroty(p):
 BEDMAP = {'': '', 'siodłowe': 'saddle', 'prawidłowe': 'normal', 'prawidłowy': 'normal', 'nie odwodzi': 'does not abduct', 'męczliwość': 'fatigability',
           'dodatnia': 'positive', 'dodatni': 'positive', 'ujemna': 'negative', 'kaszel': 'cough', 'magnetyczny': 'magnetic', 'Po upuście': 'After the tap',
           'ataktyczny': 'ataxic', 'bez sztywn': 'absent', 'pierścień': 'ring', 'Hornera': 'Horner', 'oczopląs poziomy': 'nystagmus: horizontal',
-          'szerokiej podstawie': 'broad-based', 'Obie połowy': 'Both halves', 'obecna': 'present', 'zastoinowa': 'papilloedema', 'zaburzone': 'impaired',
-          'przekrwiona': 'hyperaemic', 'blada': 'pale', 'równe': 'equal', 'Argyll': 'Argyll', 'peleryna': 'cape', 'oczopląs pionowy': 'nystagmus: vertical', 'skurcz': 'jerk', 'opóźnione': 'delayed', 'bez męczliwości': 'no fatigability', 'po podłodze': 'along the floor'}
+          'szerokiej podstawie': 'broad-based', 'Obie połowy': 'Both halves', 'obecna': 'present', 'zastoinowa': 'papilledema', 'zaburzone': 'impaired',
+          'przekrwiona': 'hyperemic', 'blada': 'pale', 'równe': 'equal', 'Argyll': 'Argyll', 'peleryna': 'cape', 'oczopląs pionowy': 'nystagmus: vertical', 'skurcz': 'jerk', 'opóźnione': 'delayed', 'bez męczliwości': 'no fatigability', 'po podłodze': 'along the floor'}
 BEZ = re.compile(r'\.bed\.(?!.*(\.op|lp\.cisnienie|lp\.plyn)$)|\.d\.\d+\.0$|\.osoby\.[^.]+\.(v|glos)$|\.(kategoria|grupa|czestosc|od|kiedy)$|(?<!wsk)\.(co|gdzie|pilne)$')
 
 # miejsca, w których słownik nie wystarcza: (polski kod, angielski kod); każdy musi wystąpić
@@ -76,7 +76,7 @@ LATY = [
     ("""function popupKnee(sd,brisk,txt=''){let t=-1""", """function popupKnee(sd,brisk,txt=''){const tpl=(window.PLX||{})[txt]||txt;let t=-1"""),
     ("""/kolanow\\S* zniesion/i.test(txt)""", """/kolanow\\S* zniesion/i.test(tpl)"""), ("""/kolanow\\S* osłabion/i.test(txt)""", """/kolanow\\S* osłabion/i.test(tpl)"""), ("""/kolanow\\S* żyw[ye]/i.test(txt)""", """/kolanow\\S* żyw[ye]/i.test(tpl)"""),
     ("""popupSole(sd,/dodatni/.test(""", """popupSole(sd,/positive/.test("""),
-    ("""/^(Anestezjolog|Pielęgniarka): „([^”]+)”/""", """/^(Anaesthetist|Nurse): “([^”]+)”/"""),
+    ("""/^(Anestezjolog|Pielęgniarka): „([^”]+)”/""", """/^(Anesthesiologist|Nurse): “([^”]+)”/"""),
     ("""/Kruk: „([^”]+)”/""", """/Kruk: “([^”]+)”/"""),
     ("""'neurosalaGry'""", """'neurosalaGryEn'"""), ("""'assets/glosy/'+id""", """'en/glosy/'+id"""),
     ("""if(location.hash==='#wymowa')wymowa()""", """"""),
@@ -103,14 +103,14 @@ LATY = [x for x in LATY if x] + [
 ]
 # krótkie słowa, które są też identyfikatorami, więc nie ma ich w słowniku: tłumaczone w całym index.html poza porównaniami
 SLOWA = {'lewej': 'left', 'prawej': 'right', 'lewe': 'left', 'prawe': 'right', 'lewo': 'left', 'prawo': 'right', 'lewy': 'left', 'prawy': 'right', 'lewa': 'left',
-         'prawa': 'right', 'drgania.': 'the vibration.', 'drganie.': 'vibration.', 'klisze': 'films', 'znieczulenia': 'anaesthesia', 'antybiotyku': 'an antibiotic', 'time-outu': 'the time-out',
+         'prawa': 'right', 'drgania.': 'the vibration.', 'drganie.': 'vibration.', 'klisze': 'films', 'znieczulenia': 'anesthesia', 'antybiotyku': 'an antibiotic', 'time-outu': 'the time-out',
          'nowy': 'new', 'posiewy': 'cultures', 'neurologia': 'neurology', 'neurochirurgia': 'neurosurgery', ' pkt': ' pts', ' pkt)': ' pts)', 'uniesienie': 'lift', 'zniesiony': 'absent',
-         'stabilny': 'stable', 'lokalizuje': 'localises', 'rysowania': 'drawing', 'rezonans': 'MRI', 'sekundy': 'seconds', 'minuty': 'minutes', 'udar': 'stroke', 'neuralgia': 'neuralgia',
+         'stabilny': 'stable', 'lokalizuje': 'localizes', 'rysowania': 'drawing', 'rezonans': 'MRI', 'sekundy': 'seconds', 'minuty': 'minutes', 'udar': 'stroke', 'neuralgia': 'neuralgia',
          'klasterowy': 'cluster', 'migrena': 'migraine', 'codziennie': 'daily', 'charakter': 'character', 'omamy': 'visions', 'aksony': 'axons', 'soczewka': 'lens', 'sierp': 'crescent',
-         'krwotok': 'bleed', 'dezynfekcja': 'disinfection', 'znieczulenie': 'anaesthesia', 'antybiotyk': 'antibiotic', 'dysmetria': 'dysmetria', 'klucz': 'key', 'zegarek': 'watch',
+         'krwotok': 'bleed', 'dezynfekcja': 'disinfection', 'znieczulenie': 'anesthesia', 'antybiotyk': 'antibiotic', 'dysmetria': 'dysmetria', 'klucz': 'key', 'zegarek': 'watch',
          'parasol': 'umbrella', 'kaktus': 'cactus', 'kotwica': 'anchor', 'okulary': 'glasses', 'banan': 'banana', 'gitara': 'guitar', 'drabina': 'ladder', 'but': 'shoe', 'czajnik': 'kettle',
          'rower': 'bicycle', 'mmmh…': 'mmmh…', 'pani': "ma'am", 'pan': 'sir'}
-T_ = {'ucho': 'ear', 'krwiak': 'haematoma', 'opona': 'dura', 'wzmocnienie': 'enhancement', 'opony': 'meninges', 'oponiak': 'meningioma', 'glejak': 'glioma', 'przerzuty': 'metastases', 'godziny': 'hours'}
+T_ = {'ucho': 'ear', 'krwiak': 'hematoma', 'opona': 'dura', 'wzmocnienie': 'enhancement', 'opony': 'meninges', 'oponiak': 'meningioma', 'glejak': 'glioma', 'przerzuty': 'metastases', 'godziny': 'hours'}
 LEWA_ID = re.compile(r"uklad===?$|uklad:$")
 POMIN = re.compile(r'<script')
 
@@ -164,8 +164,8 @@ def zbuduj_index():
     for a, b in json.loads((R / 'lang/en_html.json').read_text(encoding='utf-8')).items():
         if a not in h: raise SystemExit('Brak w HTML: ' + a[:100])
         h = h.replace(a, b)
-    h = re.sub(r'<meta name="claude:search" content="[^"]*">', '<meta name="description" content="Neurosala: a retro neurology and neurosurgery game in VGA-style pixel art. Examine patients, solve cases at Dr Kruk\'s board and operate.">', h, count=1)
-    h = h.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="../">', 1).replace('„', '“').replace("'pl-PL'", "'en-GB'")
+    h = re.sub(r'<meta name="claude:search" content="[^"]*">', '<meta name="description" content="Neurosala: a retro neurology and neurosurgery game in VGA-style pixel art. Examine patients, solve cases at Dr. Kruk\'s board and operate.">', h, count=1)
+    h = h.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="../">', 1).replace('„', '“').replace("'pl-PL'", "'en-US'")
     glowa = h[:h.index('<script src="data/')]
     glowa = re.sub(r'/\*.*?\*/|<!--.*?-->', '', glowa, flags=re.S)
     brak += [('html', 0, m) for m in re.findall(r'.{0,50}[' + A.PL + r'].{0,50}', glowa) if 'Zaręba' not in m and 'LANGUAGE' not in m]
@@ -213,7 +213,7 @@ def dane():
 
 def main():
     EN.mkdir(exist_ok=True)
-    b1 = dane(); h, b2 = zbuduj_index(); h = re.sub(r'\b(?:Mr|Mrs|Ms) (' + '|'.join(sorted(set(IMIONA.values()))) + r')\b', r'\1', imiona(h))
+    b1 = dane(); h, b2 = zbuduj_index(); h = re.sub(r'\b(?:Mr|Mrs|Ms)\.? (' + '|'.join(sorted(set(IMIONA.values()))) + r')\b', r'\1', imiona(h))
     b2 += [('nazwisko', w) for w in sorted(set(re.findall(r'\b[A-Z]\w*[' + A.PL + r']\w*', '\n'.join((EN / f'data/{f}.js').read_text(encoding='utf-8').split('window.PLX')[0] for f in ('przypadki_d', 'choroby', 'wiedza', 'operacje')))))]
     h = re.sub(r'<script src="data/(\w+)\.js(?:\?v=\w*)?">', lambda m: f'<script src="en/data/{m[1]}.js?v={hashlib.md5((EN / f"data/{m[1]}.js").read_bytes()).hexdigest()[:8]}">', h)
     (EN / 'index.html').write_text(h, encoding='utf-8', newline='\n')

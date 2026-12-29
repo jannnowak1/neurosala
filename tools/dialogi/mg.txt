@@ -1,0 +1,42 @@
+K | [observant] Odchyla pan głowę, żeby mnie zobaczyć spod powiek. [pause] A godzinę temu wiózł pan czterdzieści osób. Komu jeszcze zrobiło się słabo? | [observant] You're tipping your head back just to see me from under your eyelids. [pause] And an hour ago you were driving forty people. Anybody else feeling weak?
+pacjent.s | [weary, slightly nasal] Panie doktorze, zmęczony jestem i tyle. Dwadzieścia lat za kółkiem, oczy mają prawo się kleić. Od tygodnia tak mam. Nie dłużej. | [weary, slightly nasal] Doc, I'm tired, that's all. Twenty years behind the wheel, my eyes have a right to droop. It's been a week. No longer.
+pacjent.polyk | [weary] Rano normalnie. A przy kolacji to mi czasem w gardle staje i muszę popić. | [weary] Mornings are fine. But at dinner stuff gets stuck in my throat and I gotta wash it down.
+pacjent.grypa | [weary] Grypę miałem w grudniu. Leków nowych żadnych. [thinking] Ale po tej grypie to mi się pogorszyło, fakt. | [weary] Had the flu in December. No new meds. [thinking] But I got worse after that flu, that's a fact.
+pacjent.konserwy | [amused] Żona robi ogórki, grzybki. Od lat to jemy, wszyscy. I nikomu nic nie jest, tylko mnie. | [amused] My wife cans her own pickles, mushrooms. We've all been eating them for years. Nobody's sick but me.
+pacjent.bol | [weary] Nic mnie nie boli. Tylko te oczy. | [weary] Nothing hurts. It's just my eyes.
+pacjent!jedno_oko | [long sigh] …No dobra. Od jesieni. Jak zamknę jedno oko, to widzę normalnie. [ashamed] Nikomu nie mówiłem, bo by mnie z autobusu zdjęli. A do emerytury siedem lat. | [long sigh] …All right. Since the fall. If I close one eye, I see fine. [ashamed] I didn't tell anybody, they'd have pulled me off the bus. And I've got seven years till my pension.
+pacjent!zmiana | [evasive] No bo rano lepiej mi się jeździ. Wieczorem to już nie to samo. Każdy by poprosił. | [evasive] Well, I drive better in the morning. By evening it's just not the same. Anybody would've asked.
+pacjent!lod | [astonished] Lód na oko? I lepiej widzę? [laughs weakly] To co to w ogóle jest? | [astonished] Ice on my eye? And I can see better? [laughs weakly] What the heck is this?
+pacjent~ | [weary] Nie wiem, o co panu chodzi. Zmęczony jestem, no. | [weary] I don't know what you mean. I'm just tired, okay.
+zona.s | [worried] On nigdy nie stęknie. Jak się dał do szpitala przywieźć, to znaczy, że jest źle. | [worried] He never makes a peep. If he let them bring him to a hospital, it's bad.
+zona.dom | Wraca z pracy i oczy mu się kleją. A przy kolacji to już przez nos mówi. [puzzled] A rano jak nowy! | He gets home and his eyes are closing on him. By dinner he's talking through his nose. [puzzled] And in the morning he's good as new!
+zona.od | Od jesieni. Widziałam, jak w aucie jedno oko zamyka. „Tak mi wygodniej”, mówi. | Since the fall. I saw him in the car, driving with one eye shut. “It's more comfortable,” he says.
+zona.rece | [sad] Pranie wiesza i musi odpoczywać, tak mu ręce opadają. A kiedyś cały kosz na raz wieszał. | [sad] He hangs up the wash and has to stop and rest, his arms just drop. He used to do a whole basket in one go.
+zona!grasiczak | [alarmed] Guz? Jaki guz?! Przecież on tylko oczy… [voice trembling] Panie doktorze, to rak? | [alarmed] A tumor? What tumor?! It was only his eyes… [voice trembling] Doctor, is it cancer?
+zona~ | Nie wiem, panie doktorze. Ja się na tym nie znam. | I don't know, Doctor. I don't know about these things.
+kierownik.s | [gruff] Najlepszy kierowca, jakiego mam. Dwadzieścia lat, zero wypadków. A w piątek o mały włos by w krawężnik przywalił. | [gruff] Best driver I got. Twenty years, zero accidents. And Friday night he damn near hits the curb.
+kierownik.pora | [gruff] Po dwudziestej, ostatni kurs. Rano jeździ jak ta lala, sam na kamerach sprawdzałem. | [gruff] After eight, last run of the night. In the morning he drives like a dream, I checked the cameras myself.
+kierownik.zmiana | Od listopada tylko o ranki prosi. Myślałem, że wnuki. | Since November he only asks for mornings. I figured it was the grandkids.
+kierownik~ | [gruff] Panie, ja jestem od autobusów, nie od medycyny. | [gruff] Look, I do buses, not medicine.
+PB0 | [confident] Rano ma siłę, wieczorem nie, a po drzemce znowu ma. To nie lenistwo. [slower] Mięsień zdrowy, nerw zdrowy. Zawodzi połączenie między nimi. Sprawdźcie je. | [confident] He's strong in the morning, weak at night, and strong again after a nap. That's not laziness. [slower] The muscle's fine, the nerve's fine. It's the connection between them that's failing. Test it.
+PB1 | [confident] Te same grzybki jedli wszyscy, a choruje jeden. I źrenice reagują prawidłowo. [slower] To nie jest jad kiełbasiany. Skreślcie go. | [confident] They all ate the same mushrooms, and only one of them is sick. And his pupils react normally. [slower] It's not botulism. Cross it off.
+dobry.1.kierownik | [gruff, amused] Tak grafiki układa, że mi się ludzie sami na nocki pchają. Podejrzane. | [gruff, amused] He makes up the schedule so good, people are volunteering for nights. Suspicious.
+dobry.2.pacjent | [content] Bo wiem, kto kiedy ma siłę. Na sobie się nauczyłem. | [content] 'Cause I know who's strong when. Learned it on myself.
+dobry.3.kruk | [stern, dry] Jeździł pan od jesieni z jednym okiem zamkniętym i z czterdziestoma ludźmi za plecami. | [stern, dry] You'd been driving since the fall with one eye shut and forty people behind you.
+dobry.4.pacjent | [sheepish] Bałem się, że mnie za biurkiem posadzicie. | [sheepish] I was scared you'd stick me behind a desk.
+dobry.5.kruk | =[dry] | [dry] And?
+dobry.6.pacjent | [laughs] No i siedzę za biurkiem. [warmly] I jak stoi jeden autobus, to widzę jeden autobus. Dobre uczucie, doktorze. | [laughs] And I'm behind a desk. [warmly] And when there's one bus out there, I see one bus. It's a good feeling, Doc.
+zly.1.zona | [exhausted, quiet] Pan tu znowu? | [exhausted, quiet] You're here again?
+zly.2.kruk | [quiet] I tak nie śpię. | [quiet] I don't sleep anyway.
+zly.3.zona | [quiet] Mówił, że jest tylko zmęczony. | [quiet] He said he was just tired.
+zly.4.kruk | [quiet, serious] Wszyscy tak mówią. Moja praca polega na tym, żeby to sprawdzić. | [quiet, serious] Everybody says that. It's my job to check.
+smierc.1.zielinski | [quiet, shaken] Oddychał. Mówił do mnie. Myślałem, że jakby się dusił, to bym to zobaczył. | [quiet, shaken] He was breathing. He was talking to me. I thought if he was suffocating, I'd see it.
+smierc.2.kruk | [quiet, grave] W tej chorobie nie widać. Nie ma siły walczyć o oddech, więc wygląda spokojnie. | [quiet, grave] You don't see it with this disease. They're too weak to fight for air, so they look calm.
+smierc.3.zielinski | [quietly] Co mam teraz zrobić? | [quietly] What do I do now?
+smierc.4.kruk | [quiet, grave] Zapamiętać go. A u następnego mierzyć oddech codziennie. Także wtedy, gdy się uśmiecha. | [quiet, grave] Remember him. And with the next one, measure the breathing every day. Even when he's smiling.
+b0.1.zona | [upset] Powieki mu znowu opadły, zupy przełknąć nie może! Miał przecież coś dostać na te mięśnie. | [upset] His eyelids dropped again, he can't swallow his soup! He was supposed to get something for the muscles.
+b0.2.kruk | [serious] Leczymy przyczynę, a o tym, że on dziś nie zje kolacji, nikt nie pomyślał. Pirydostygmina. Teraz, nie po obchodzie. | [serious] We're treating the cause, and nobody thought about the fact that he can't eat dinner tonight. Pyridostigmine. Now, not after rounds.
+b2.1.nowicka | [concerned] W wypisie jest guz w śródpiersiu. I ani słowa o tym, kto ma go usunąć. | [concerned] The discharge note says there's a tumor in his chest. And not a word about who's taking it out.
+b2.2.kruk | [sarcastic] Znaleźliśmy guz i nikomu o tym nie powiedzieliśmy. Świetnie. [firm] Dzwonić do torakochirurga, zanim pacjent dojdzie do windy. | [sarcastic] We found a tumor and didn't tell anyone. Terrific. [firm] Call thoracic surgery before he gets to the elevator.
+s4.1.nowicka | [puzzled] Przyjechała antytoksyna. Na jad kiełbasiany, którego tu nie ma. | [puzzled] The antitoxin's here. For botulism. Which he doesn't have.
+s4.2.kruk | [serious] A ktoś inny może jej dziś naprawdę potrzebować. Nie podawać. Odesłać i przeprosić. | [serious] And somebody else might really need it today. Don't give it. Send it back, and apologize.

@@ -14,7 +14,7 @@ ANG = '--en' in sys.argv
 RAW, GRA = (ROOT / 'art/raw/glosy_en', ROOT / 'en/glosy') if ANG else (ROOT / 'art/raw/glosy', ROOT / 'assets/glosy')
 DANE, STRONA = ROOT / ('en/data' if ANG else 'data'), ROOT / ('en/index.html' if ANG else 'index.html')
 OBSADA = ROOT / ('tools/glosy_obsada_en.json' if ANG else 'tools/glosy_obsada.json')
-AN, PI = ('Anaesthetist', 'Nurse') if ANG else ('Anestezjolog', 'Pielęgniarka')
+AN, PI = ('Anesthesiologist', 'Nurse') if ANG else ('Anestezjolog', 'Pielęgniarka')
 CU = '“' if ANG else '„'
 MODEL = 'eleven_v3'
 if not os.environ.get('ELEVENLABS_API_KEY') and (ROOT / '.env').exists():
@@ -25,13 +25,18 @@ if not os.environ.get('ELEVENLABS_API_KEY') and (ROOT / '.env').exists():
 # wskazówki aktorskie dla Kruka zależnie od sceny (znaczniki modelu v3, nie są czytane)
 KRUK = {'start': '[dry, sarcastic]', 'dobry': '[dry, sarcastic]', 'zly': '[quiet, serious]',
         'smierc': '[quiet, grave]', 'przeblysk': '[sarcastic, confident]'}
-if ANG:
-    KRUK = {k: '[strong Polish accent] ' + v for k, v in KRUK.items()}
 
 # zapis tylko do mowy, tekst w grze bez zmian
 MOWA = {'około 31': 'około trzydziestu jeden', 'EtCO₂': 'ce o dwa w wydechu', 'Hiperwentyluję': 'Hiper-wentyluję', 'hiperwentyluję': 'hiper-wentyluję'}
 if ANG:
-    MOWA = {'EtCO₂': 'end-tidal C O two', 'mmHg': 'millimetres of mercury', ' h ': ' hours '}
+    MOWA = {'EtCO₂': 'end-tidal C O two', 'mmHg': 'millimeters of mercury', ' h ': ' hours '}
+# gra aktorska: tekst z gry -> ten sam tekst ze znacznikami v3 (tworzy tools/dialogi.py)
+GRA_AKT = {re.sub(r'[„“”]', '"', k): v for k, v in json.loads((ROOT / 'lang/gra.json').read_text(encoding='utf-8'))['en' if ANG else 'pl'].items()}
+if ANG:  # w angielskiej grze imiona są podmienione na gotowym tekście
+    for w in (ROOT / 'lang/en_imiona.txt').read_text(encoding='utf-8').splitlines():
+        a, _, b = w.partition('=')
+        if a and b and not a.startswith('#'):
+            GRA_AKT = {re.sub(rf'\b{re.escape(a)}\b', b, k): re.sub(rf'\b{re.escape(a)}\b', b, v) for k, v in GRA_AKT.items()}
 NAPIS = r"'((?:[^'\\\n]|\\.)*)'"  # napis w kodzie JS w pojedynczych cudzysłowach
 
 
@@ -96,13 +101,17 @@ def kwestie(obs):
     return list({(g, k, t): (g, k, t, s) for g, k, t, s in o}.values())
 
 
-def mow(vid, tekst):
+KOSZT = []
+
+
+def mow(vid, tekst, gra=False):
     req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128',
-        data=json.dumps({'text': tekst, 'model_id': MODEL}).encode(),
+        data=json.dumps({'text': tekst, 'model_id': MODEL, **({'voice_settings': {'stability': 0.0}} if gra else {})}).encode(),
         headers={'xi-api-key': os.environ['ELEVENLABS_API_KEY'], 'Content-Type': 'application/json'})
     for proba in range(5):
         try:
             with urllib.request.urlopen(req, timeout=120) as o:
+                KOSZT.append(int(o.headers.get('character-cost') or 0))
                 return o.read()
         except urllib.error.HTTPError as e:
             if e.code not in (409, 429, 500, 502, 503) or proba == 4:
@@ -135,12 +144,13 @@ def main():
             i = gid(f'{t}|{g}/{k}')
             kto[i] = glos[1]
         # didaskalia w nawiasach są na ekranie, ale nikt ich nie mówi
-        mowa = re.sub(r'\([^)]*\)\s*', '', t).strip()
+        akt = GRA_AKT.get(re.sub(r'[„“”]', '"', t))
+        mowa = re.sub(r'\([^)]*\)\s*', '', akt or t).strip()
         for z, na in MOWA.items():
             mowa = mowa.replace(z, na)
         rola.setdefault(i, set()).update((g, k))
         if mowa:
-            zad.append((i, f'{KRUK[sc]} {mowa}' if k == 'kruk' else mowa, RAW / f'{i}_{glos[1][:8]}.mp3', glos[1]))
+            zad.append((i, f'{KRUK[sc]} {mowa}' if k == 'kruk' and not akt else mowa, RAW / (f'{i}_{glos[1][:8]}_{gid(mowa)}.mp3' if akt else f'{i}_{glos[1][:8]}.mp3'), glos[1], bool(akt)))
     zad = list({z[0]: z for z in zad}.values())
     brak = [z for z in zad if not z[2].exists()]
     print(f'{len(zad)} kwestii, do nagrania {len(brak)}, {sum(len(z[1]) for z in brak)} znaków')
@@ -155,11 +165,11 @@ def main():
     GRA.mkdir(parents=True, exist_ok=True)
 
     def zrob(z):
-        i, mowa, src, vid = z
+        i, mowa, src, vid, akt = z
         dst = GRA / f'{i}.mp3'
         try:
             if not src.exists():
-                src.write_bytes(mow(vid, mowa))
+                src.write_bytes(mow(vid, mowa, akt))
             if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
                 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(src), '-af', 'loudnorm=I=-16:TP=-1.5',
                                 '-ar', '44100', '-ac', '1', '-b:a', '64k', str(dst)], check=True)
@@ -167,6 +177,7 @@ def main():
             bledy.append(f'{mowa[:60]} | {e}')
     with ThreadPoolExecutor(5) as ex:
         list(ex.map(zrob, zad))
+    print('koszt w kredytach:', sum(KOSZT))
     for f in GRA.glob('*.mp3'):
         if f.stem not in kto:
             f.unlink()

@@ -1,0 +1,47 @@
+K | [dry] Zgasiłem światło i linoskoczek leży. [serious] Nogi ma silne. Tylko nie czuje, gdzie one są, więc musi na nie patrzeć. [sharp] Kto wie, dlaczego? | [dry] I turned off the light, and the tightrope walker's on the floor. [serious] His legs are strong. He just can't feel where they are, so he has to look at them. [sharp] Who can tell me why?
+pacjent.s | [laid-back, too casual] Spoko, wszystko gra. Nogi mi tylko zdrętwiały. Od trzech tygodni takie są, leniwe. | [laid-back, too casual] It's cool, I'm good. My legs just fell asleep. They've been like that three weeks, kinda lazy.
+pacjent.nogi | Mrówki. I jakbym w grubych skarpetach chodził. [uneasy] Idę po taśmie i nagle nie wiem, czy ja na niej w ogóle stoję. | Pins and needles. And it's like I'm wearing thick socks. [uneasy] I'm on the slackline and suddenly I can't tell if I'm even standing on it.
+pacjent.je | [joking] Wszystko jem. Kebab, jajka, ser. Żadnych operacji. Hania mówi, że jestem śmietnik na nogach. | [joking] I eat everything. Burgers, eggs, cheese. No surgeries. Hania says I'm a garbage can with legs.
+pacjent.bierze | (za szybko) [too quickly] Nie. Nic. Magnez. | (too quickly) [too quickly] No. Nothing. Magnesium.
+pacjent.serio | [tense] Mówię, że nic. (patrzy na drzwi, za którymi stoi Hania) | [tense] I said nothing. (looks at the door, with Hania behind it)
+pacjent!naboje | [caught] Byłeś u nas… [sighs] No dobra. Balony. Z tych nabojów do śmietany. Najpierw na imprezach. A teraz codziennie, sam. [defensive] Ale to jest gaz od dentysty! Legalny! | [caught] You were at our place… [sighs] Okay, fine. Balloons. From those whipped cream chargers. First it was parties. Now it's every day, by myself. [defensive] But it's what dentists use! It's legal!
+pacjent!butla | [resigned] Bruno wygadał? No tak. Codziennie. [quietly] Po balonie przez minutę nic mnie nie boli i nikt nic ode mnie nie chce. | [resigned] Bruno told you? Yeah. Every day. [quietly] After a balloon, for one minute nothing hurts and nobody wants anything from me.
+pacjent!homo | [wry] Czyli ta witamina jest, ale nie działa? Jak ja na trzecim roku. | [wry] So the vitamin's there, it's just not doing anything? Like me, junior year.
+pacjent!mrszyja | [scared] To jest mój rdzeń? I to jasne to… dziura? (długo milczy) [very quietly] To się da cofnąć? | [scared] That's my spinal cord? And the bright part's… a hole? (long silence) [very quietly] Can you undo that?
+pacjent~ | [evasive] Że za dużo trenuję. [quietly] Tak bym wolał. | [evasive] That I train too much. [quietly] I'd like it to be that.
+hania.s | [exasperated, worried] On powie, że jest okej. On zawsze mówi, że jest okej! A w nocy go z podłogi zbierałam, bo żarówka się przepaliła. | [exasperated, worried] He'll say he's okay. He always says he's okay! And last night I'm peeling him off the floor because a light bulb went out.
+hania.kiedy | Pod koniec listopada. Najpierw palce, potem całe stopy, teraz już kolana. Po trochu, co tydzień wyżej. | End of November. First his toes, then his whole feet, now it's up to his knees. A little higher every week.
+hania.dom | Od wakacji co weekend impreza. Bruno robi bitą śmietanę. [puzzled] Tylko że ja tam nigdy nie widziałam ciasta. | There's been a party every weekend since summer. Bruno does whipped cream. [puzzled] Only I've never seen a cake over there.
+hania.zmiana | [sad] Drażliwy się zrobił. I siedzi sam w łazience. Śmieje się tam. A potem wychodzi smutny. | [sad] He's gotten touchy. And he sits in the bathroom by himself. I hear him laughing in there. And then he comes out sad.
+hania!balony | [stunned] Codziennie? (siada) [quietly] Ja myślałam, że to takie śmieszne głosy na imprezach. | [stunned] Every day? (sits down) [quietly] I thought it was just funny voices at parties.
+hania!naboje | [slowly realizing] Te srebrne? Ja je do słoika zbierałam. Lampę chciałam z nich zrobić. | [slowly realizing] Those silver things? I was collecting them in a jar. I was going to make a lamp.
+hania!babin | [upset] Palec idzie do góry i to źle? To niech mu pan powie, że źle! Bo mnie nie słucha. | [upset] His toe goes up, and that's bad? Then tell him it's bad! He doesn't listen to me.
+hania~ | [hurt] Że mnie okłamuje. Tylko nie wiem, w czym. | [hurt] That he's lying to me. I just don't know about what.
+bruno.s | [shifty] Ja nic nie wiem. A jak wiem, to to jest legalne. | [shifty] I don't know anything. And if I do, it's legal.
+bruno.impreza | [shifty] Truskawki. Ze śmietaną. Dużo śmietany. No co, lubimy nabiał. | [shifty] Strawberries. With whipped cream. A lot of whipped cream. What, we're into dairy.
+bruno.oskar | Chodzi jak bocian. Nogi podnosi i się na nie gapi. Nagrałem to nawet, bo śmieszne było. [uneasy] Teraz jakby mniej. | He walks like a stork. Lifts his feet way up and stares at them. I even filmed it, it was funny. [uneasy] It's kinda less funny now.
+bruno!naboje | [giving in] Dobra. Naboje idą jak chipsy, to kupiliśmy dużą butlę. Taniej wychodzi. [quietly] Oskar ją trzyma u siebie, za zasłoną. | [giving in] Okay. We go through chargers like chips, so we bought a big tank. It's cheaper. [quietly] Oskar keeps it in his room, behind the curtain.
+bruno!imprezy | [caught] Hania powiedziała o śmietanie? [sighs] No to… nie ma żadnej śmietany. Gaz jest. Naboje się nie opłacały, to wzięliśmy butlę. | [caught] Hania told you about the whipped cream? [sighs] So… there's no whipped cream. It's the gas. The little ones got expensive, so we got a tank.
+bruno!balony | [alarmed] On to codziennie? Ja tylko w soboty, raz. No, dwa. [worried] Panie doktorze… to ja też mam sprawdzić, czy trafię po ciemku do łazienki? | [alarmed] He does it every day? I just do Saturdays, once. Okay, twice. [worried] Doc… should I be checking if I can find the bathroom in the dark?
+bruno~ | [confident] To od tej taśmy. Zawsze mówiłem, że to niezdrowe. | [confident] It's the slackline. I always said that thing's bad for you.
+PB0 | [confident] Witamina B12 w normie, więc wszyscy poszli do domu. [slower] Ona jest, tylko nie działa. Coś ją wyłączyło. Zbadajcie, czy pracuje, a nie, ile jej jest. | [confident] B12's normal, so everybody went home. [slower] It's there, it's just not working. Something switched it off. Don't test how much there is. Test if it's doing its job.
+PB1 | [dry] Setki nabojów do śmietany i ani jednego ciasta. [slower] Ten gaz niszczy witaminę B12. Pokażcie mu te naboje. Kiedy będzie sam, nie przy dziewczynie. | [dry] Hundreds of whipped cream chargers and not one cake. [slower] That gas knocks out vitamin B12. Show him the chargers. When he's alone, not in front of his girlfriend.
+dobry.1.pacjent | [thrilled] Cztery kroki! Z zamkniętymi oczami, panie docencie! | [thrilled] Four steps! With my eyes closed, Doctor!
+dobry.2.kruk | [dry] Pół metra nad trawą. [pause] Dobrze. | [dry] A foot and a half off the grass. [pause] Good.
+dobry.3.hania | [whispering, amused] On to pochwalił? | [whispering, amused] Was that a compliment?
+dobry.4.pacjent | [laughs] Chyba tak. Trzeba się przyzwyczaić. | [laughs] I think so. You get used to it.
+dobry.5.hania | [happy] Bruno piecze ciasta. Prawdziwe! Śmietanę ręcznie ubija. | [happy] Bruno bakes now. Real cakes! He whips the cream by hand.
+dobry.6.kruk | [dry] Wiem, przyniósł mi tort. Zieliński zjadł trzy kawałki i na wszelki wypadek stanął z zamkniętymi oczami. | [dry] I know, he brought me one. Zieliński had three slices, and then stood there with his eyes shut, just to be sure.
+zly.1.pacjent | [quiet] W dzień prawie nie widać. W nocy liczę stopnie. | [quiet] In the daytime you can hardly tell. At night I count the stairs.
+zly.2.kruk | [quiet, serious] Napisali panu, że wynik w normie. | [quiet, serious] They told you your test was normal.
+zly.3.pacjent | [bitter] Dwa razy. | [bitter] Twice.
+zly.4.kruk | [quiet, serious] A trzeba było porozmawiać z panem w cztery oczy. Bez dziewczyny za drzwiami. | [quiet, serious] And somebody needed to talk to you alone. Without your girlfriend behind the door.
+smierc.1.hania | [numb] Lampę chciałam z nich zrobić. | [numb] I was going to make a lamp out of them.
+smierc.2.kruk | =[gently] | [gently] Sit down.
+smierc.3.hania | [voice breaking] Czy on coś mówił? Komukolwiek? | [voice breaking] Did he say anything? To anybody?
+smierc.4.kruk | [quiet, grave] Powiedział, że bierze magnez. Wiedzieliśmy, że kłamie, i nikt nie wrócił zapytać drugi raz. [pause] Ja też nie. | [quiet, grave] He said he was taking magnesium. We knew he was lying, and nobody went back to ask again. [pause] I didn't, either.
+b2.1.hania | [frightened, on the phone] Żarówka znowu padła. Leży na półpiętrze i mówi, że jest okej! | [frightened, on the phone] The bulb went out again. He's lying on the landing, telling me he's okay!
+b2.2.kruk | [serious] Bez światła on nie wie, gdzie ma nogi. A myśmy go wypisali i nikt nie powiedział o lampce na noc. | [serious] In the dark he doesn't know where his legs are. And we sent him home and nobody mentioned a night-light.
+b2.3.lis | [brisk] Jutro jedzie do niego fizjoterapeuta. Z poręczą. | [brisk] Physical therapy's going out there tomorrow. With a handrail.
+s5.1.lis | [puzzled] Immunoglobuliny przyszły. Na chorobę, której on nie ma. | [puzzled] The immunoglobulins are here. For a disease he doesn't have.
+s5.2.kruk | [dry] Drogi lek na nie to rozpoznanie. Zwrócić, zanim ktoś mu to podłączy. | [dry] An expensive drug for the wrong diagnosis. Send it back before somebody hangs it.

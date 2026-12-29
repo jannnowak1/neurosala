@@ -1,0 +1,49 @@
+K | [sharp] Trzy nowe dziurki w pasku, zrobione nożem. Schudł, i to szybko. [sarcastic] A państwo wąchają mu oddech. [serious] On nie jest pijany. Sprawdźcie, kiedy ostatnio coś jadł. | [sharp] Three new holes in his belt, cut with a knife. He's lost weight, and fast. [sarcastic] And you're all smelling his breath. [serious] He's not drunk. Find out when he last ate.
+pacjent.s | [confused, bossy] Czwórka czeka! Kto wziął moje noże? [sternly] Proszę pana, tu nie wolno wchodzić, tu jest kuchnia. | [confused, bossy] Table four's waiting! Who took my knives? [sternly] Sir, you can't be in here, this is a kitchen.
+pacjent.gdzie | [confused] Na zmianie. Wtorek jest, danie dnia. [pause] Nie. Przystanek. Ja na przystanek jechałem. | [confused] On shift. It's Tuesday, daily special. [pause] No. The bus stop. I was going to the bus stop.
+pacjent.jadl | [vague] Sosu próbowałem. Kucharz zawsze próbuje. A potem… [whispering] potem idę na zaplecze. Nikomu nie mówić. | [vague] I tasted the sauce. A chef always tastes. And then… [whispering] then I go out back. Don't tell anybody.
+pacjent.widzi | [matter-of-fact, confused] Pan jest dwa razy. Jak zamknę jedno oko, to raz. Raz jest lepiej. | [matter-of-fact, confused] There's two of you. If I shut one eye, there's one. One is better.
+pacjent!blizny | [evasive, confused] To? To z kuchni. W kuchni człowiek ma różne blizny. | [evasive, confused] These? They're from the kitchen. You get all kinds of scars in a kitchen.
+pacjent!pasek | [proud, dazed] Schudłem. Nareszcie schudłem. Wszyscy mówią, że świetnie wyglądam. | [proud, dazed] I lost weight. I finally lost weight. Everybody says I look great.
+pacjent~ | [mumbling] Dosolić trzeba. Zawsze trzeba dosolić. | [mumbling] Needs salt. It always needs salt.
+zona.s | [furious] Pijany? Kto to napisał?! Proszę to skreślić. Teraz, przy mnie. | [furious] Drunk? Who wrote that?! Cross it out. Now, right in front of me.
+zona.pije | [fierce] Jego ojciec pił. Robert od dwudziestu lat kropli nie wziął. Nawet wina do sosu nie próbuje, każe chłopakom. | [fierce] His father drank. Robert hasn't had a drop in twenty years. He won't even taste the wine for the sauce, he has the guys do it.
+zona.kiedy | [worried] Od wtorku. Najpierw mu się dwoiło, potem zaczął o framugi zahaczać. Z dnia na dzień gorzej. | [worried] Since Tuesday. First he was seeing double, then he started bumping into door frames. Worse every day.
+zona.operacja | [too quickly] Nie. To znaczy… w sanatorium był. Dwa tygodnie. [pleading] Niech pan nie pyta, obiecałam mu. | [too quickly] No. I mean… he was away at a health resort. Two weeks. [pleading] Don't ask me, I promised him.
+zona.je | Mało. Schudł, wszyscy go chwalą. [whispering] Ale ja słyszę, co się dzieje w łazience po każdym obiedzie. Od miesiąca. | Not much. He's lost weight, everybody compliments him. [whispering] But I can hear what goes on in the bathroom after every meal. For a month now.
+zona!blizny | [giving in] No dobrze. Nie było sanatorium. Żołądek mu zoperowali, siedem tygodni temu, prywatnie. [sad] Kucharz, który nie może jeść. Wstydził się. Kazał mi przysiąc, że nikomu nie powiem. | [giving in] All right. There was no resort. They operated on his stomach, seven weeks ago, a private clinic. [sad] A chef who can't eat. He was ashamed. He made me swear I'd never tell.
+zona!pasek | [tearful] On z tych dziurek taki dumny był… [quietly] Miał operację, panie doktorze. Zmniejszenie żołądka. Tylko nie mówcie w restauracji. | [tearful] He was so proud of those holes… [quietly] He had surgery, Doctor. To make his stomach smaller. Just don't tell them at the restaurant.
+zona!alko | [triumphant, bitter] Zero! W ramkę to oprawię i zaniosę na komendę. | [triumphant, bitter] Zero! I'm framing that and taking it down to the station.
+zona~ | [firm] Na pewno nie wódka. Wszystko, tylko nie wódka. | [firm] It's not booze. Anything, but not booze.
+chirurg.s | [sleepy, brisk, on the phone] Orłowska, słucham. Mazurek? Pamiętam, zabieg bez powikłań. Czemu pan dzwoni w środku nocy? | [sleepy, brisk, on the phone] Orłowska speaking. Mazurek? I remember him, no complications. Why are you calling me in the middle of the night?
+chirurg.kontrola | [annoyed] Nie przyszedł. Dzwoniliśmy dwa razy. Mówił, że czuje się świetnie i nie ma czasu. Witaminy miał brać codziennie. [sighs] Rozumiem, że nie bierze. | [annoyed] He never showed. We called twice. He said he felt great and didn't have time. He was supposed to take vitamins every day. [sighs] I take it he isn't.
+chirurg.boi | [focused] Zwężenia zespolenia. I niedoborów. Przy wymiotach pierwsza kończy się tiamina. A bez niej mózg nie spali cukru. | [focused] A narrowed connection. And deficiencies. When they keep vomiting, thiamine's the first to run out. And without it the brain can't burn sugar.
+chirurg!wymioty | [alarmed] Od miesiąca? I nikt do mnie nie zadzwonił?! [urgent] Tiamina, zanim odłożę słuchawkę. Nie po badaniach. Teraz! | [alarmed] For a month? And nobody called me?! [urgent] Thiamine, before I hang up this phone. Not after the labs. Now!
+chirurg!galki | [urgent] Oczy, chód i splątanie po operacji żołądka? Pan już wie, co to jest. Niech pan nie czeka na mnie. | [urgent] Eyes, gait, and confusion after stomach surgery? You already know what this is. Don't wait for me.
+chirurg!operacja | [heavily] Tak, to ja go operowałam. Na kontrolę nie przyszedł. A witaminy, jak widzę, leżą w szufladzie. | [heavily] Yes, he's my patient. He never came to follow-up. And I see the vitamins are still in the drawer.
+chirurg~ | [professional] Nie zbadałam go, nie będę zgadywać. Ale zapytajcie, czy wymiotuje. | [professional] I haven't examined him, I won't guess. But ask if he's vomiting.
+PB0 | [sarcastic, confident] Żona mówi, że je. Je. [slower] A potem wszystko zwraca, od miesiąca, po operacji, o której nikt nam nie powiedział. Czego mu już brakuje? | [sarcastic, confident] His wife says he eats. He does. [slower] And then he throws it all up, for a month, after an operation nobody told us about. What's he run out of by now?
+PB1 | [sharp] Splątany, słaby, więc każdy chce mu podać glukozę. [slower] A bez jednej witaminy ta glukoza zrobi mu krzywdę. Najpierw witamina. Która? | [sharp] He's confused, he's weak, so everybody wants to hang glucose. [slower] Without one vitamin, that glucose will hurt him. The vitamin goes first. Which one?
+dobry.1.pacjent | [content] Łyżeczka. Tyle teraz jem na raz. [warmly] Ale każdy smak czuję osobno. | [content] One teaspoon. That's all I eat at a time now. [warmly] But I taste every single thing.
+dobry.2.zona | [amused] Wszystkim powiedział o operacji. I wie pan co? Kelner miał taką samą! | [amused] He told everyone about the surgery. And you know what? The waiter had the same one!
+dobry.3.pacjent | [proud] Danie dnia dla pana docenta. Mała porcja. | [proud] Daily special for the doctor. Small portion.
+dobry.4.kruk | [dry] W naszej stołówce to jest duża. | [dry] In our cafeteria that's a large.
+dobry.5.zona | A ta karta, co na niej było „pijany”? | And that chart, the one that said “drunk”?
+dobry.6.kruk | [dry] Wisi w dyżurce. Zieliński czyta ją na głos, zanim kogokolwiek odeśle do domu. | [dry] It's hanging in the staff room. Zieliński reads it out loud before he sends anybody home.
+dobry.7.pacjent | [hopeful] I co? Brakuje czegoś? | [hopeful] So? Does it need anything?
+dobry.8.kruk | [warmly] Nie. [pause] [dry] Może soli. | [warmly] No. [pause] [dry] Maybe salt.
+zly.1.pacjent | [polite, vacant] Dzień dobry. My się znamy? | [polite, vacant] Hello. Do we know each other?
+zly.2.kruk | [gently] Trochę. Lubi pan dosolić. | [gently] A little. You like your salt.
+zly.3.zona | [weary] Codziennie rano mnie pyta, kim był ten pan w fartuchu. | [weary] Every morning he asks me who that man in the white coat was.
+zly.4.kruk | [quiet, serious] Oczy wróciły w jeden dzień. Pamięć już nie. Czekaliśmy na wyniki, na które nie wolno było czekać. | [quiet, serious] His eyes came back in a day. His memory didn't. We waited for tests we had no business waiting for.
+zly.5.zona | [quiet] Zapisać mu coś na kartce? | [quiet] Should I write something down for him?
+zly.6.kruk | [gently] Że od dwudziestu lat nie pije. To niech wie. | [gently] That he's been sober for twenty years. He should know that.
+smierc.1.zielinski | [quiet, shaken] To ja powiedziałem: niech się wyśpi. | [quiet, shaken] I'm the one who said it: let him sleep it off.
+smierc.2.kruk | [quiet, grave] Słyszałem. I nic nie powiedziałem. | [quiet, grave] I heard you. And I didn't say anything.
+smierc.3.zielinski | [voice breaking] Jedna ampułka. W szufladzie leżała. | [voice breaking] One vial. It was right there in the drawer.
+smierc.4.kruk | [quiet, grave] Niech pan weźmie gumkę i zetrze to słowo z karty. A potem powie żonie, że mąż był trzeźwy. Musi to usłyszeć od pana. | [quiet, grave] Take an eraser and rub that word off the chart. Then go tell his wife he was sober. She needs to hear it from you.
+b1.1.nowicka | [concerned] Tiamina leci. A magnezu i reszty witamin nikt nie zlecił. | [concerned] The thiamine's running. Nobody ordered magnesium or the other vitamins.
+b1.2.kruk | [serious] Bez magnezu tiamina nie zadziała. Podłączyć, teraz. | [serious] Without magnesium the thiamine won't work. Hang it, now.
+b2.1.zona | [uneasy] A kiedy mamy przyjść? I co z tymi wymiotami? Bo tu nic nie jest napisane. | [uneasy] When do we come back? And what about the vomiting? It doesn't say anything here.
+b2.2.kruk | [serious] Bo nikt o tym nie pomyślał. [firm] Proszę usiąść. Tiamina zostaje, a do chirurga dzwonię przy państwu. | [serious] Because nobody thought of it. [firm] Have a seat. The thiamine stays, and I'm calling the surgeon with you sitting here.
+b2.3.chirurg | [on the phone, decisive] Niech przyjdzie w tym tygodniu. Dopilnuję go. | [on the phone, decisive] Have him come in this week. I'll keep an eye on him.

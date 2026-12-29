@@ -19,7 +19,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_m"
   },
   "intro": "Niedziela rano. Tomasza Michalaka (44 lata), magazyniera, przywiózł brat. Od tygodni boli go krzyż, ma znaną przepuklinę krążka; lekarz rodzinny dał leki przeciwbólowe. Od piątku bolą i drętwieją obie nogi. Pan Tomasz chce tylko silniejszego zastrzyku i do domu.",
-  "kruk": "Kruk patrzy, jak pan Tomasz siada: bokiem, sztywno, jakby siedzenie było nie jego. Brat co pół godziny pyta o toaletę. Pan Tomasz ani razu. Kruk: „Zastrzyk w pośladek i do domu. Świetny plan, gdyby pośladek jeszcze coś czuł. Najpierw porozmawiajmy o tym, o czym wszyscy tu tak taktownie milczą.”",
+  "kruk": "Kruk patrzy, jak pan Tomasz siada: bokiem, sztywno, jakby siedzenie było nie jego. Brat co pół godziny pyta o toaletę. Pan Tomasz ani razu. Kruk: „Zastrzyk w pośladek i do domu. Dobry plan, gdyby pan ten pośladek jeszcze czuł. Najpierw porozmawiajmy o tym, o czym nikt tu nie chce mówić głośno.”",
   "dowody": {
    "krzyz": {
     "t": "Ból krzyża od tygodni",
@@ -167,7 +167,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Panie doktorze, to tylko korzonki. Dajcie mi coś mocniejszego, jutro mam zmianę.",
+      "t": "Panie doktorze, no korzonki, zwykłe korzonki. Dajcie mi coś mocniejszego, ja jutro mam zmianę.",
       "op": [
        {
         "t": "Kiedy się pogorszyło?",
@@ -184,7 +184,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kiedy": {
-      "t": "W piątek dźwigałem paletę, coś strzeliło. Od tamtej pory obie nogi.",
+      "t": "W piątek. Paletę dźwigałem i coś mi w krzyżu strzeliło. Od tamtej pory obie nogi.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -194,7 +194,7 @@ window.PRZYPADKI_D = {
       "daje": "paleta"
      },
      "mocz": {
-      "t": "Normalnie. Wszystko normalnie.",
+      "t": "Normalnie. No normalnie, wszystko normalnie.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -203,7 +203,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "czucie": {
-      "t": "Nie. Nogi bolą, i tyle.",
+      "t": "Nie. Nogi bolą i tyle, co tu więcej gadać.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -214,15 +214,15 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "toaleta": {
-      "t": "…No dobrze. Od wczoraj wieczór nie mogę zacząć. Stoję i nic. Nie boli, tylko nic.",
+      "t": "…No dobra. Od wczoraj wieczora nie mogę się wysikać. Stoję i nic. Nie boli, tylko nic.",
       "daje": "mocz"
      },
      "papier": {
-      "t": "Powiedziała panu? Cholera. Tak. Nie czuję papieru. Ani tam, ani pośladków. Jakbym siedział na cudzym ciele.",
+      "t": "Powiedziała panu? Cholera.  No tak. Papieru nie czuję. Pośladków też nie. Jakbym nie na swoim tyłku siedział.",
       "daje": "krocze"
      }
     },
-    "domysl": "Nie wiem, o co panu chodzi. Ja chcę tylko zastrzyk."
+    "domysl": "Nie wiem, o co panu chodzi. Zastrzyk chcę i do domu."
    },
    "brat": {
     "n": "Krzysztof Michalak",
@@ -230,7 +230,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Tomek nigdy nie narzeka. Jak dał się przywieźć, to jest źle.",
+      "t": "Tomek nigdy nie marudzi. Jak się dał przywieźć, to znaczy, że jest źle.",
       "op": [
        {
         "t": "Co pan zauważył?",
@@ -243,7 +243,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "co": {
-      "t": "Od wczoraj co chwilę idzie do łazienki i wraca po sekundzie. Mówi, że nie musi.",
+      "t": "Od wczoraj lata do kibla co chwilę i zaraz wraca. Mówi, że mu się odechciało.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -253,7 +253,7 @@ window.PRZYPADKI_D = {
       "daje": "toaleta"
      },
      "chod": {
-      "t": "Potknął się na schodach. Mówił, że stopy ma jak z waty.",
+      "t": "Na schodach się wywalił. Mówił, że nogi ma jak z waty.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -264,7 +264,7 @@ window.PRZYPADKI_D = {
      }
     },
     "przedstaw": {},
-    "domysl": "Nie wiem, panie doktorze."
+    "domysl": "Nie wiem, panie doktorze. No nie wiem."
    },
    "zona": {
     "n": "Beata Michalak",
@@ -272,7 +272,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Jestem na delegacji, ale wracam. Co z nim?",
+      "t": "Halo? Ja na delegacji jestem, ale już wracam. Co z nim?",
       "op": [
        {
         "t": "Czy mówił coś dziwnego?",
@@ -281,7 +281,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "dziw": {
-      "t": "W sobotę powiedział, że nie czuje papieru toaletowego. Śmiał się. Ja się nie śmiałam.",
+      "t": "W sobotę mi powiedział, że papieru toaletowego nie czuje. On się śmiał. A ja wcale.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -292,7 +292,7 @@ window.PRZYPADKI_D = {
      }
     },
     "przedstaw": {},
-    "domysl": "Nie wiem, ja jestem w Gdańsku."
+    "domysl": "No skąd mam wiedzieć, ja w Gdańsku siedzę."
    }
   },
   "bed": {
@@ -428,15 +428,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "zielinski",
-       "Nikt do mnie nie zadzwonił. Zobaczyłem nazwisko na planie sali."
+       "Nikt do mnie nie zadzwonił. Zobaczyłem nazwisko na planie sali i tyle."
       ],
       [
        "kruk",
-       "Operacja bez chirurga. Oszczędnie. Następnym razem zrezygnujmy jeszcze ze stołu."
+       "Zaplanowaliśmy operację i nie powiadomiliśmy chirurga. Brawo."
       ],
       [
        "zielinski",
-       "Już się myję. Zdążymy."
+       "Dobra, już się myję. Zdążymy."
       ]
      ]
     },
@@ -581,14 +581,14 @@ window.PRZYPADKI_D = {
      "toaleta"
     ],
     "t": "Na korytarzu ktoś zostawił wózek w wąskim przejściu do wind. Stają naraz trzy windy, salowe z obiadami i transport.",
-    "m": "Dwie nogi i pęcherz naraz. Wy widzicie trzy choroby, bo macie trzy długopisy. Ja widzę jedno wąskie przejście, w którym coś utknęło. Znajdźcie je."
+    "m": "Dwie nogi i pęcherz siadły naraz. To nie są trzy choroby. To jedno miejsce, w którym coś uciska wszystkie te nerwy. Znajdźcie je."
    },
    {
     "wym": [
      "papier"
     ],
     "t": "Salowa siada na wysokim stołku z siodełkiem i narzeka, że po dyżurze go nie czuje.",
-    "m": "Którą częścią ciała siedzi się w siodle? Tak, tą. Nikt jej nie zbadał, bo było niezręcznie. Wózek inwalidzki też jest niezręczny. Igła, punkt po punkcie."
+    "m": "Nikt nie zbadał czucia w kroczu, bo było niezręcznie. Na wózku będzie mu jeszcze bardziej niezręcznie. Igła do ręki, punkt po punkcie."
    }
   ],
   "niesmiertelny": true,
@@ -644,7 +644,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Doktorze! Mocz oddaję sam, jak dorosły człowiek. Nie sądziłem, że kiedyś powiem to z dumą."
+      "Doktorze! Sikam sam, jak dorosły człowiek! Nie sądziłem, że się kiedyś będę tym chwalił."
      ],
      [
       "kruk",
@@ -652,19 +652,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Przysłałem panu paletę. Dębową."
+      "Paletę panu przysłałem. Dębową!"
      ],
      [
       "kruk",
-      "Widziałem. Stoi pod moimi drzwiami i nikt nie może wejść. Najlepszy prezent od lat."
+      "Widziałem. Stoi pod moimi drzwiami i nikt nie może do mnie wejść. Najlepszy prezent od lat."
      ],
      [
       "pacjent",
-      "Brat mówił, żebym wziął zastrzyk i wracał do domu."
+      "A brat mówił, żebym wziął zastrzyk i wracał do domu."
      ],
      [
       "kruk",
-      "Ale to brat pana przywiózł. W niedzielę, w kapciach. Proszę mu to kiedyś wypomnieć, przy kolacji."
+      "Ale to brat pana przywiózł. W niedzielę, w kapciach. Niech mu pan za to podziękuje."
      ]
     ]
    },
@@ -678,19 +678,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Chodzę. Reszta… z resztą się uczę żyć."
+      "Chodzę. Reszta… z resztą uczę się żyć."
      ],
      [
       "kruk",
-      "Powinien był pan leżeć na stole w niedzielę. Nie w poniedziałek. W niedzielę."
+      "Powinien był pan trafić na stół w niedzielę. Nie w poniedziałek. W niedzielę."
      ],
      [
       "pacjent",
-      "To przecież nie pan mnie odesłał."
+      "Ale to przecież nie pan mnie odesłał."
      ],
      [
       "kruk",
-      "Nie. Ja tylko pracuję w miejscu, w którym na to pozwolono."
+      "Nie. Ale pracuję tam, gdzie pana odesłano."
      ],
      [
       "tekst",
@@ -711,7 +711,7 @@ window.PRZYPADKI_D = {
    "img": "er_old_f"
   },
   "intro": "Wtorek rano. Alicję Wróbel (63 lata), emerytowaną nauczycielkę fizyki, przywiozła córka: od czterech dni prawie nie je i nie pije. Prawa strona twarzy „strzela prądem”. Dentysta usunął już dwa zęby po prawej, bez skutku.",
-  "kruk": "Kruk przygląda się pani Alicji. Lewy policzek umalowany, prawy nie; szal owinięty na twarzy, choć w gabinecie jest ciepło. Kruk: „Szminka tylko po lewej, szal w ciepłym gabinecie. Dentysta policzył zęby. Nikt nie policzył, ile razy boi się pani przeciągu.”",
+  "kruk": "Kruk przygląda się pani Alicji. Lewy policzek umalowany, prawy nie; szal owinięty na twarzy, choć w gabinecie jest ciepło. Kruk: „Szminka tylko po lewej, a w ciepłym gabinecie szal na twarzy. Pani się boi dotknąć prawego policzka. Dentysta o to nie zapytał?”",
   "dowody": {
    "prad": {
     "t": "Napady bólu jak porażenie prądem w prawym policzku i żuchwie",
@@ -837,7 +837,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Proszę mnie nie dotykać. I proszę mówić cicho, każde słowo… nie, przepraszam, to nie od słów.",
+      "t": "Proszę mnie nie dotykać. I ciszej, błagam, każde słowo… Nie, przepraszam. To nie przez pana.",
       "op": [
        {
         "t": "Jak długo trwa jeden napad?",
@@ -858,7 +858,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "ile": {
-      "t": "Kilka sekund. Czasem dwie minuty. Potem nic, aż do następnego.",
+      "t": "Parę sekund. Czasem ze dwie minuty. I cisza. A ja siedzę i czekam na następny.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -868,7 +868,7 @@ window.PRZYPADKI_D = {
       "daje": "sekundy"
      },
      "co": {
-      "t": "Mycie zębów. Jedzenie. Zimny wiatr. Wnuczka pocałowała mnie w policzek i krzyczałam.",
+      "t": "Mycie zębów. Jedzenie. Zimny wiatr. Wnuczka mnie w policzek pocałowała i wrzasnęłam na nią.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -878,7 +878,7 @@ window.PRZYPADKI_D = {
       "daje": "wyzwalacze"
      },
      "dent": {
-      "t": "Usunął mi dwa zęby po prawej. Nie pomogło ani trochę.",
+      "t": "Dwa zęby mi usunął, po prawej. Nie pomogło nic a nic.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -900,11 +900,11 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "tabletki": {
-      "t": "…Neurolog dał mi to rok temu. Pomagało. Ale chodziłam po tym jak pijana, przewróciłam się na schodach i złamałam nadgarstek. Odstawiłam i nikomu nie powiedziałam.",
+      "t": "…Neurolog mi to dał, rok temu. Pomagało. Ale chodziłam po tym jak pijana. Spadłam ze schodów, złamałam nadgarstek. No i odstawiłam. Nikomu nie mówiłam.",
       "daje": "karba"
      }
     },
-    "domysl": "Nie wiem. Proszę mówić ciszej."
+    "domysl": "Nie wiem. Ciszej, proszę."
    },
    "corka": {
     "n": "Marta Wróbel",
@@ -912,7 +912,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Mama nie je, chudnie w oczach. Fizyczka, wszystko umie wytłumaczyć, a tego nie umie.",
+      "t": "Mama nic nie je, w oczach mi znika. Fizyki uczyła, wszystko potrafi wytłumaczyć. A tego nie.",
       "op": [
        {
         "t": "Od kiedy to trwa?",
@@ -925,7 +925,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "od": {
-      "t": "Pierwszy raz trzy lata temu. Potem miała kilka miesięcy spokoju, myśleliśmy, że przeszło. Teraz wróciło.",
+      "t": "Trzy lata temu był pierwszy raz. Potem parę miesięcy spokoju, myśleliśmy, że już po wszystkim. No i wróciło.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -935,7 +935,7 @@ window.PRZYPADKI_D = {
       "daje": "remisje"
      },
      "ukr": {
-      "t": "Znalazłam w szufladzie pełne opakowanie tabletek od neurologa. Nie wiem, czemu ich nie bierze.",
+      "t": "W szufladzie znalazłam całe opakowanie tabletek od neurologa. Nieruszone prawie. Nie wiem, czemu ona ich nie bierze.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -947,10 +947,10 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "karba": {
-      "t": "Złamany nadgarstek? Mówiła, że poślizgnęła się na lodzie!"
+      "t": "Nadgarstek od tego złamała? Mówiła mi, że się na lodzie poślizgnęła!"
      }
     },
-    "domysl": "Nie wiem, panie doktorze."
+    "domysl": "Nie wiem, panie doktorze. Naprawdę nie wiem."
    },
    "dentysta": {
     "n": "Piotr Grabowski",
@@ -958,7 +958,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Pani Wróbel? Pamiętam. Trudna pacjentka, bardzo cierpiała.",
+      "t": "Pani Wróbel? A pamiętam, pamiętam. Ciężki przypadek, strasznie cierpiała.",
       "op": [
        {
         "t": "Dlaczego usunął pan zęby?",
@@ -967,7 +967,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "czemu": {
-      "t": "Nalegała. Zdjęcia były czyste, zęby zdrowe, ale ból był w szczęce i nie chciała słyszeć o niczym innym.",
+      "t": "Bo się uparła. Zdjęcia czyste, zęby zdrowe, a ją boli i boli. No to usunąłem.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -1060,11 +1060,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Od czterech dni prawie nie je i nie pije, a w zleceniach nie ma o tym ani słowa."
+       "Ona od czterech dni prawie nie je i nie pije. A w zleceniach nie ma o tym ani słowa."
       ],
       [
        "kruk",
-       "Zajęliśmy się nerwem i zapomnieliśmy, że reszta pacjentki też tu leży. Kroplówka, teraz."
+       "Zajęliśmy się nerwem i zapomnieliśmy o pacjentce. Kroplówka. Teraz."
       ]
      ]
     },
@@ -1089,11 +1089,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "corka",
-       "Mama jest senna i skołowana. A napady ma dalej."
+       "Mama śpi na siedząco i gada od rzeczy. A boli ją tak samo."
       ],
       [
        "kruk",
-       "Opioid uśpił wszystko oprócz bólu. Odstawiamy i czekamy na operację."
+       "Bo opioid na taki ból nie działa. Tylko ją otumanił. Odstawiamy i czekamy na operację."
       ]
      ]
     },
@@ -1113,11 +1113,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "dentysta",
-       "Usunąłem, skoro szpital kazał. Był zdrowy, tak jak poprzednie."
+       "No usunąłem, szpital kazał, to usunąłem. Zdrowy był. Tak jak poprzednie."
       ],
       [
        "kruk",
-       "Operację zleciliśmy właściwą, a ząb poszedł na dokładkę. Nie odrośnie. Nasz podpis pod nim też nie zniknie."
+       "Operację zleciliśmy dobrą. A zdrowy ząb straciła przez nas. Z naszym podpisem."
       ]
      ]
     },
@@ -1221,14 +1221,14 @@ window.PRZYPADKI_D = {
      "sekundy"
     ],
     "t": "W pokoju lekarskim ktoś trąca luźny kabel lampy. Za każdym dotknięciem lampa iskrzy i na sekundę gaśnie.",
-    "m": "Dwa zęby wyrwane, ból został. Można rwać dalej, zostało jeszcze trochę. Albo pomyśleć: krótkie spięcie, zawsze od tego samego dotyku. To przewód. Co się o niego ociera?"
+    "m": "Dwa zdrowe zęby wyrwane, a ból został. Czyli to nie zęby. Krótki prąd, zawsze od tego samego dotyku. Tak boli podrażniony nerw. Co go drażni?"
    },
    {
     "wym": [
      "tabletki"
     ],
     "t": "Rezydentka chowa przed oddziałową otwartą paczkę ciastek do szuflady.",
-    "m": "Tabletki leżą w szufladzie, a wy szukacie ich w wypisie. Ludzie chowają to, co im pomagało, kiedy ktoś ich zawstydził. Pokażcie jej je i zamknijcie usta na minutę."
+    "m": "W szufladzie leżą tabletki, które jej pomagały, a ona się wstydzi przyznać, że przestała je brać. Pokażcie jej to opakowanie. I dajcie jej chwilę."
    }
   ],
   "niesmiertelny": true,
@@ -1281,27 +1281,27 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Jem, doktorze. Zupę. Gorącą! I myję zęby, wszystkie, które mi zostawiono."
+      "Jem, doktorze! Zupę. Gorącą! I myję zęby. Te, co mi zostały."
      ],
      [
       "kruk",
-      "Dwa straciła pani niewinnie. Dentysta przysłał przeprosiny czy tylko fakturę?"
+      "Dwa straciła pani niepotrzebnie. Dentysta przeprosił?"
      ],
      [
       "pacjentka",
-      "Kwiaty. A wnuczka pyta, czy pan naprawdę odsunął tętnicę od nerwu."
+      "Kwiaty przysłał. A wnuczka pyta, czy pan naprawdę odsunął tętnicę od nerwu."
      ],
      [
       "kruk",
-      "Chirurg odsunął. Ja tylko powiedziałem, że to nie ząb. W tym mieście to najwyraźniej wiedza tajemna."
+      "Chirurg odsunął. Ja tylko powiedziałem, że to nie ząb."
      ],
      [
       "pacjentka",
-      "Zeszyt dla rezydentów doszedł?"
+      "A mój zeszyt z zadaniami dla rezydentów doszedł?"
      ],
      [
       "kruk",
-      "Doszedł. Zieliński utknął na równi pochyłej. Pierwszy raz widzę go skromnego."
+      "Doszedł. Zieliński siedzi nad równią pochyłą od wtorku. Pierwszy raz widzę go skromnego."
      ]
     ]
    },
@@ -1315,7 +1315,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "corka",
-      "Mama schudła. Je przez słomkę, jak w ogóle je."
+      "Mama schudła. Przez słomkę je, jak w ogóle coś zje."
      ],
      [
       "kruk",
@@ -1323,11 +1323,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "corka",
-      "Prosiła go o trzeci ząb. Odmówił."
+      "O trzeci ząb go prosiła. Odmówił."
      ],
      [
       "kruk",
-      "Zatem przynajmniej jeden z nas czegoś się nauczył. Proszę wejść. Zaczniemy od początku i tym razem porządnie."
+      "Czyli on się czegoś nauczył. My jeszcze nie. Proszę wejść. Zaczniemy od początku, tym razem porządnie."
      ]
     ]
    }
@@ -1343,7 +1343,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_f"
   },
   "intro": "Styczeń, wieczór. Teresę Malinowską (52 lata) przywiózł mąż. Od kilku dni boli ją głowa, dziś wymiotowała i nie wiedziała, jaki jest dzień. Lekarz rodzinny mówił o grypie. Pulsoksymetr pokazuje 99%.",
-  "kruk": "Kruk nie patrzy na pacjentkę, tylko na jej męża. Ten co chwilę trze skronie i jest blady jak ściana. Kruk: „Żona ma grypę, mąż ma grypę, a grypa ma ich adres. Wszyscy patrzą na nią. Proszę spojrzeć na niego, póki jeszcze stoi.”",
+  "kruk": "Kruk nie patrzy na pacjentkę, tylko na jej męża. Ten co chwilę trze skronie i jest blady jak ściana. Kruk: „Żona ma grypę, mąż ma grypę, córkę też boli głowa. A nikt nie ma gorączki. Wszyscy patrzą na nią. Spójrzcie na niego, póki jeszcze stoi.”",
   "dowody": {
    "bol": {
     "t": "Ból głowy od kilku dni",
@@ -1558,7 +1558,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Panie doktorze, to grypa. Cała rodzina to ma, ja też mam łeb jak bania. Niech żonie dadzą coś na gorączkę i wracamy do domu.",
+      "t": "Panie doktorze, no grypa. Wszyscy to mamy, mnie też łeb pęka. Dajcie żonie coś na gorączkę i jedziemy do domu.",
       "op": [
        {
         "t": "Od kiedy się źle czujecie?",
@@ -1579,7 +1579,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "od": {
-      "t": "Od paru tygodni, odkąd przyszły mrozy. Raz lepiej, raz gorzej. Gorączki to właściwie nie było.",
+      "t": "Będzie parę tygodni, jak te mrozy przyszły. Raz lepiej, raz gorzej. A gorączki… no gorączki to w sumie nie było.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -1588,7 +1588,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "piec": {
-      "t": "Kaloryfery z sieci. W łazience terma na gaz, do ciepłej wody. Działa, nie narzekam.",
+      "t": "Kaloryfery z sieci. W łazience junkers na gaz, do ciepłej wody. Działa, nie narzekam.",
       "op": [
        {
         "t": "Kiedy był przegląd termy?",
@@ -1601,7 +1601,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "przeglad": {
-      "t": "Przegląd? A bo ja wiem… Administracja przysyła jakieś kartki. Działa, to po co ruszać.",
+      "t": "Przegląd? A bo ja wiem… Administracja jakieś kartki wrzuca. Działa, to po co ruszać?",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -1610,7 +1610,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "pies": {
-      "t": "Psa, Kropkę. Też coś osowiała, ale ona już stara.",
+      "t": "A mamy, Kropkę. Też jakaś taka ospała. No ale to stara psina.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -1620,7 +1620,7 @@ window.PRZYPADKI_D = {
       "daje": "pies"
      },
      "zmiany": {
-      "t": "Nic takiego. Okna uszczelniłem na zimę, jak co roku. Nic więcej, słowo.",
+      "t": "Nic takiego. Okna uszczelniłem na zimę, jak co roku. I tyle, słowo daję.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -1632,30 +1632,30 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kratka": {
-      "t": "No dobrze… Zakleiłem tę kratkę w łazience w listopadzie. Ciągnęło od niej zimnem, żona marzła. Myślałem, że to tylko dziura w ścianie. To przez to?",
+      "t": "No dobra… Zakleiłem tę kratkę w łazience. W listopadzie. Wiało z niej, żona marzła. Myślałem, że to zwykła dziura w ścianie. To… to przez to?",
       "daje": "wyznanie"
      },
      "majster": {
-      "t": "Córka gada. Uszczelniałem okna, mówiłem przecież. No, i coś tam w łazience też.",
+      "t": "Córka za dużo gada. Okna uszczelniałem, mówiłem przecież. No i w łazience coś tam też.",
       "daje": null
      },
      "czujnik": {
-      "t": "Czujnik? Córka kupiła w promocji. Nie zdążyłem powiesić. Przecież nic nie śmierdzi."
+      "t": "Czujnik? A, córka kupiła, na promocji. Nie zdążyłem powiesić. Zresztą nic nie śmierdzi."
      },
      "terma": {
-      "t": "Działa przecież. No, przeglądu dawno nie było. Kominiarz nas nie zastał."
+      "t": "No przecież działa! Przeglądu dawno nie było, fakt. Kominiarz nas nie zastał."
      },
      "kominiarz": {
-      "t": "Nie zastał nas, to nie moja wina. Pracuję na zmiany."
+      "t": "No nie zastał nas, i co ja poradzę? Na zmiany robię."
      },
      "pulsoks": {
-      "t": "No właśnie! Dziewięćdziesiąt dziewięć. Sami mówicie, że dobrze."
+      "t": "No właśnie! Dziewięćdziesiąt dziewięć! Sami mówicie, że dobrze."
      },
      "palniki": {
-      "t": "Kaloryfer kosztuje, a gaz mamy w ryczałcie. No co się pan tak patrzy? Wszyscy tak robią."
+      "t": "Kaloryfer kosztuje, a gaz mamy w ryczałcie. No co się pan tak patrzy? Wszyscy tak grzeją."
      }
     },
-    "domysl": "Nie wiem, co mi pan tu pokazuje. Mówię przecież, że to grypa."
+    "domysl": "Nie wiem, co mi pan tu pokazuje. Grypa to jest, mówię przecież."
    },
    "corka": {
     "n": "Ola Malinowska",
@@ -1663,7 +1663,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Mama nigdy tak nie miała. Ona nawet nie wiedziała, jaki jest dzień. Czy to coś poważnego?",
+      "t": "Mama nigdy tak nie miała. Pytam, jaki dziś dzień, a ona nie wie! To coś poważnego?",
       "op": [
        {
         "t": "A ty jak się czujesz?",
@@ -1684,7 +1684,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "ja": {
-      "t": "Boli mnie głowa prawie codziennie, czasem mnie mdli. Myślałam, że to przez szkołę i klasówki.",
+      "t": "No głowa mnie boli prawie codziennie i czasem mi niedobrze. Myślałam, że to od szkoły, przez te sprawdziany.",
       "op": [
        {
         "t": "Rozumiem. Coś jeszcze?",
@@ -1694,7 +1694,7 @@ window.PRZYPADKI_D = {
       "daje": "corka_bol"
      },
      "pies": {
-      "t": "Kropka ciągle śpi na dywaniku w łazience, bo tam najcieplej. Nawet na spacer nie chce wychodzić.",
+      "t": "Kropka cały czas śpi na dywaniku w łazience, bo tam najcieplej. Nawet na spacer nie chce iść.",
       "op": [
        {
         "t": "Rozumiem. Coś jeszcze?",
@@ -1704,7 +1704,7 @@ window.PRZYPADKI_D = {
       "daje": "pies"
      },
      "zmiany": {
-      "t": "Tata coś majstrował w łazience w listopadzie. Mówił, że uszczelnia, żeby nie wiało. Mama się cieszyła, że cieplej.",
+      "t": "Tata coś kombinował w łazience, w listopadzie. Mówił, że uszczelnia, żeby nie wiało. Mama się cieszyła, że w końcu ciepło.",
       "op": [
        {
         "t": "Rozumiem. Coś jeszcze?",
@@ -1714,7 +1714,7 @@ window.PRZYPADKI_D = {
       "daje": "majster"
      },
      "czujnik": {
-      "t": "Kupiłam przed świętami w promocji! Tata miał go powiesić. Chyba dalej leży w pudełku.",
+      "t": "Kupiłam przed świętami, na promocji! Tata miał powiesić. Pewnie dalej w pudełku leży.",
       "op": [
        {
         "t": "Rozumiem. Coś jeszcze?",
@@ -1726,17 +1726,17 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kratka": {
-      "t": "To ta kratka nad pralką? Pamiętam, tata ją zaklejał. Mówił, że ciągnie stamtąd zimnem."
+      "t": "A, to ta kratka nad pralką? Tata ją zakleił. Mówił, że zimnem stamtąd ciągnie."
      },
      "pulsoks": {
-      "t": "Czyli z mamą jest dobrze? To czemu ona taka dziwna?"
+      "t": "Czyli z mamą wszystko okej? To czemu ona jest taka dziwna?"
      },
      "palniki": {
-      "t": "To mama. Wstaje pierwsza i zapala wszystkie, żebym miała ciepło przy śniadaniu. Tylko proszę jej nie mówić, że to przez to… Ona to robiła dla mnie.",
+      "t": "To mama. Wstaje pierwsza i odpala wszystkie, żebym miała ciepło przy śniadaniu. Tylko niech jej pan nie mówi, że to przez to… Ona to dla mnie robiła.",
       "daje": "mama_pali"
      }
     },
-    "domysl": "Nie wiem, przepraszam. Ja tylko chcę, żeby mama była zdrowa."
+    "domysl": "Nie wiem, sorry. Ja tylko chcę, żeby mamie nic nie było."
    },
    "sasiad": {
     "n": "Zdzisław Kołodziej",
@@ -1744,7 +1744,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Ja tam w cudze sprawy się nie wtrącam. Mówię tylko, że ich pies wył kiedyś po nocach, a teraz cicho jak makiem zasiał.",
+      "t": "Ja się tam w cudze sprawy nie wtrącam. Mówię tylko, że ten ich pies po nocach wył. A teraz cisza. Jak makiem zasiał.",
       "op": [
        {
         "t": "Choruje ktoś jeszcze w bloku?",
@@ -1757,7 +1757,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "grypa": {
-      "t": "Grypa? U mnie wszyscy zdrowi, na klatce też nikt nie kaszle. Tylko u Malinowskich ciągle ktoś leży.",
+      "t": "Jaka grypa? U mnie zdrowi, na klatce nikt nawet nie kaszle. Tylko u Malinowskich ciągle ktoś leży.",
       "op": [
        {
         "t": "Dziękuję. Jeszcze jedno…",
@@ -1767,7 +1767,7 @@ window.PRZYPADKI_D = {
       "daje": "sasiad"
      },
      "kominiarz": {
-      "t": "Był w październiku, chodził po wszystkich mieszkaniach. U nich nikt nie otworzył, kartkę zostawił na drzwiach.",
+      "t": "A był, w październiku, po wszystkich mieszkaniach łaził. U nich nikt nie otworzył. Kartkę im w drzwi wetknął.",
       "op": [
        {
         "t": "Dziękuję. Jeszcze jedno…",
@@ -1779,13 +1779,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kratka": {
-      "t": "Zakleił kratkę? Panie, przecież to dla spalin z termy! U mnie kominiarz zawsze to sprawdza."
+      "t": "Zakleił kratkę?! Panie, przecież tamtędy spaliny z junkersa idą! U mnie kominiarz zawsze to sprawdza."
      },
      "palniki": {
-      "t": "Kuchenką grzeją? Moja świętej pamięci żona też tak chciała. Kominiarz jej wytłumaczył. Głośno."
+      "t": "Kuchenką grzeją? Moja żona, świętej pamięci, też tak chciała. Kominiarz jej wytłumaczył. Głośno."
      }
     },
-    "domysl": "A co ja mam o tym wiedzieć?"
+    "domysl": "A skąd ja mam to wiedzieć?"
    }
   },
   "wizyta": {
@@ -1981,11 +1981,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "corka",
-       "Mnie też boli głowa. Tylko nikt nie pytał."
+       "Mnie też głowa boli. Tylko nikt nie pytał."
       ],
       [
        "kruk",
-       "Oddychaliście tym samym powietrzem. Oboje na badanie i pod tlen. Trzeba było to zlecić od razu."
+       "Oddychaliście tym samym. Oboje na badanie i pod tlen. Trzeba było to zlecić od razu."
       ]
      ]
     },
@@ -2005,11 +2005,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Pani Teresa była splątana. Nikt nie zapytał ośrodka hiperbarycznego."
+       "Ona była splątana. A do ośrodka hiperbarycznego nikt nie zadzwonił."
       ],
       [
        "kruk",
-       "Zapytać to jeszcze nie znaczy wysłać. Telefon nie gryzie. Proszę dzwonić."
+       "Zapytać to jeszcze nie znaczy wysłać. Proszę dzwonić, już."
       ]
      ]
     },
@@ -2041,11 +2041,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Po co jej antybiotyk? Nie ma zakażenia."
+       "Po co jej antybiotyk? Przecież nie ma zakażenia."
       ],
       [
        "kruk",
-       "Na wszelki wypadek. To najbardziej zaraźliwa choroba na tym oddziale. Odstawiamy."
+       "Na wszelki wypadek. Najczęstsze wskazanie na tym oddziale. Odstawiamy."
       ]
      ]
     },
@@ -2132,14 +2132,14 @@ window.PRZYPADKI_D = {
      "corka_bol"
     ],
     "t": "Automat z kawą nalewa wszystkim z tej samej rury. Każdy kubek tak samo gorzki.",
-    "m": "Cała rodzina choruje, sąsiedzi zdrowi. Wirus, który nie umie wyjść na klatkę schodową. Fascynujące. Albo to wcale nie wirus i ktoś z was ruszy się zza biurka i tam pójdzie."
+    "m": "Choruje cała rodzina, a sąsiedzi zdrowi. Wirus tak nie działa. Coś im szkodzi w tym mieszkaniu. Niech ktoś tam wreszcie pojedzie."
    },
    {
     "wym": [
      "pulsoks"
     ],
     "t": "Oddziałowa zakłada sobie pulsoksymetr na palec: 99%. Potem przypala grzankę, a czujnik dymu milczy.",
-    "m": "Aparat pokazał piękny wynik, więc wszyscy odetchnęli. Oprócz pacjentki. On nie odróżnia tlenu od tego, co się pod tlen podszywa. Zlećcie coś, co odróżnia."
+    "m": "Pulsoksymetr pokazał piękny wynik i wszyscy się uspokoili. A on nie odróżnia tlenu od tlenku węgla. Zlećcie badanie, które odróżnia."
    }
   ],
   "wizyty": [
@@ -2285,7 +2285,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "maz",
-      "Kratkę odkleiłem. Osobiście. I termę wymieniamy, mam papier."
+      "Kratkę odkleiłem. Osobiście. I junkersa wymieniamy, mam papier."
      ],
      [
       "kruk",
@@ -2293,15 +2293,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "corka",
-      "Tata wisi teraz nad czujnikiem jak nad telewizorem."
+      "Tata się teraz gapi w ten czujnik jak w telewizor."
      ],
      [
       "pac",
-      "Doktorze, ja im to zrobiłam? Tymi palnikami?"
+      "Doktorze… to ja im to zrobiłam? Tymi palnikami?"
      ],
      [
       "kruk",
-      "Pani im chciała ogrzać kuchnię. Zabijał gaz, nie pani. Gaz zakręciliśmy. Proszę podać to ciasto."
+      "Pani chciała, żeby im było ciepło. Winny jest gaz, nie pani. I proszę podać to ciasto."
      ],
      [
       "tekst",
@@ -2323,7 +2323,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Powinienem był krzyczeć. Na co dzień umiem to doskonale."
+      "Powinienem był krzyczeć."
      ],
      [
       "corka",
@@ -2331,7 +2331,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Wiem. Ona wiedziała pierwsza. Tym razem nikt nie wróci do domu, dopóki sam tam nie wejdę z miernikiem."
+      "Wiem. Zachorowała pierwsza i nikt nie zwrócił uwagi. Nikt z was nie wróci do domu, dopóki sam tam nie wejdę z miernikiem."
      ]
     ]
    },
@@ -2345,11 +2345,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "lis",
-      "Miała dziewięćdziesiąt dziewięć procent. Patrzyłam na tę liczbę i się uspokoiłam."
+      "Miała dziewięćdziesiąt dziewięć procent. Patrzyłam na tę liczbę i byłam spokojna."
      ],
      [
       "kruk",
-      "Wszyscy na nią patrzyliśmy. Dlatego jutro stanie pani na apelu i powie całemu oddziałowi, czego ten aparat nie widzi."
+      "Wszyscy na nią patrzyliśmy. Dlatego jutro powie pani całemu oddziałowi, czego ten aparat nie widzi."
      ],
      [
       "lis",
@@ -2357,7 +2357,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "A ja pójdę do Malinowskich. Ktoś musi powiedzieć tej dziewczynie, że to nie jej wina. Nie przez telefon."
+      "A ja pojadę do Malinowskich. Ktoś musi powiedzieć tej dziewczynie, że to nie jej wina. Nie przez telefon."
      ]
     ]
    }
@@ -2374,7 +2374,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_m"
   },
   "intro": "Piątek, późny wieczór. Marka Zawadę (58 lat), kierowcę autobusu miejskiego, przywiózł kierownik zajezdni: na ostatnim kursie prawie wjechał w krawężnik. Pan Zawada twierdzi, że jest po prostu zmęczony. Widzi podwójnie i ma opadające powieki.",
-  "kruk": "Kruk przygląda się, jak pan Zawada unosi brwi i odchyla głowę, żeby widzieć spod powiek. Kruk: „Patrzy pan na mnie jak spod daszka czapki. Czapki nie ma, za to jest autobus i czterdzieści osób. Komu jeszcze zrobiło się słabo?”",
+  "kruk": "Kruk przygląda się, jak pan Zawada unosi brwi i odchyla głowę, żeby widzieć spod powiek. Kruk: „Odchyla pan głowę, żeby mnie zobaczyć spod powiek. A godzinę temu wiózł pan czterdzieści osób. Komu jeszcze zrobiło się słabo?”",
   "dowody": {
    "dipl": {
     "t": "Podwójne widzenie",
@@ -2546,7 +2546,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Panie doktorze, ja jestem zmęczony i tyle. Dwadzieścia lat za kółkiem, oczy mają prawo się kleić. Od tygodnia tak mam, nie dłużej.",
+      "t": "Panie doktorze, zmęczony jestem i tyle. Dwadzieścia lat za kółkiem, oczy mają prawo się kleić. Od tygodnia tak mam. Nie dłużej.",
       "op": [
        {
         "t": "Jak pan połyka?",
@@ -2567,7 +2567,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "polyk": {
-      "t": "Rano normalnie. Przy kolacji czasem mi staje w gardle i muszę popić.",
+      "t": "Rano normalnie. A przy kolacji to mi czasem w gardle staje i muszę popić.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -2577,7 +2577,7 @@ window.PRZYPADKI_D = {
       "daje": "dysfagia"
      },
      "grypa": {
-      "t": "Grypa w grudniu. Leków żadnych nowych. Po tej grypie jakoś gorzej, to fakt.",
+      "t": "Grypę miałem w grudniu. Leków nowych żadnych. Ale po tej grypie to mi się pogorszyło, fakt.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -2587,7 +2587,7 @@ window.PRZYPADKI_D = {
       "daje": "po_grypie"
      },
      "konserwy": {
-      "t": "Żona robi ogórki i grzybki, jemy je od lat, wszyscy. I nikt nie choruje, tylko ja.",
+      "t": "Żona robi ogórki, grzybki. Od lat to jemy, wszyscy. I nikomu nic nie jest, tylko mnie.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -2609,17 +2609,17 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "jedno_oko": {
-      "t": "…No dobrze. Od jesieni. Jak zamknę jedno oko, to widzę normalnie. Nie mówiłem nikomu, bo by mnie odsunęli od jazdy, a do emerytury mam siedem lat.",
+      "t": "…No dobra. Od jesieni. Jak zamknę jedno oko, to widzę normalnie. Nikomu nie mówiłem, bo by mnie z autobusu zdjęli. A do emerytury siedem lat.",
       "daje": "od_jesieni"
      },
      "zmiana": {
-      "t": "Bo rano lepiej jeżdżę. Wieczorem to już nie to samo. Każdy by poprosił."
+      "t": "No bo rano lepiej mi się jeździ. Wieczorem to już nie to samo. Każdy by poprosił."
      },
      "lod": {
       "t": "Lód na oko? I lepiej widzę? To co to w ogóle jest?"
      }
     },
-    "domysl": "Nie wiem, o co panu chodzi. Ja jestem po prostu zmęczony."
+    "domysl": "Nie wiem, o co panu chodzi. Zmęczony jestem, no."
    },
    "zona": {
     "n": "Danuta Zawada",
@@ -2627,7 +2627,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "On nigdy nie narzeka. Jak już się dał przywieźć do szpitala, to znaczy, że jest źle.",
+      "t": "On nigdy nie stęknie. Jak się dał do szpitala przywieźć, to znaczy, że jest źle.",
       "op": [
        {
         "t": "Co zauważyła pani w domu?",
@@ -2644,7 +2644,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "dom": {
-      "t": "Jak wraca z pracy, to oczy mu się kleją, a przy kolacji mówi coraz bardziej przez nos. Rano jest jak nowy.",
+      "t": "Wraca z pracy i oczy mu się kleją. A przy kolacji to już przez nos mówi. A rano jak nowy!",
       "op": [
        {
         "t": "Rozumiem.",
@@ -2654,7 +2654,7 @@ window.PRZYPADKI_D = {
       "daje": "dyzartria"
      },
      "od": {
-      "t": "Od jesieni. Widziałam, jak w samochodzie zamyka jedno oko. Mówił, że tak mu wygodniej.",
+      "t": "Od jesieni. Widziałam, jak w aucie jedno oko zamyka. „Tak mi wygodniej”, mówi.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -2664,7 +2664,7 @@ window.PRZYPADKI_D = {
       "daje": "jedno_oko"
      },
      "rece": {
-      "t": "Wiesza pranie i musi odpoczywać, ręce mu opadają. Kiedyś wieszał cały kosz za jednym razem.",
+      "t": "Pranie wiesza i musi odpoczywać, tak mu ręce opadają. A kiedyś cały kosz na raz wieszał.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -2676,7 +2676,7 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "grasiczak": {
-      "t": "Guz? Jaki guz? Przecież on tylko oczy… Panie doktorze, czy to rak?"
+      "t": "Guz? Jaki guz?! Przecież on tylko oczy… Panie doktorze, to rak?"
      }
     },
     "domysl": "Nie wiem, panie doktorze. Ja się na tym nie znam."
@@ -2687,7 +2687,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Najlepszy kierowca, jakiego mam. Zero wypadków przez dwadzieścia lat. A w piątek wieczorem prawie wjechał w krawężnik.",
+      "t": "Najlepszy kierowca, jakiego mam. Dwadzieścia lat, zero wypadków. A w piątek o mały włos by w krawężnik przywalił.",
       "op": [
        {
         "t": "O której to było?",
@@ -2700,7 +2700,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "pora": {
-      "t": "Po dwudziestej, ostatni kurs. Rano jeździ jak zawsze, sprawdzałem na kamerach.",
+      "t": "Po dwudziestej, ostatni kurs. Rano jeździ jak ta lala, sam na kamerach sprawdzałem.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -2710,7 +2710,7 @@ window.PRZYPADKI_D = {
       "daje": "wieczor"
      },
      "zmiana": {
-      "t": "Od listopada prosi tylko o ranne zmiany. Myślałem, że chodzi o wnuki.",
+      "t": "Od listopada tylko o ranki prosi. Myślałem, że wnuki.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -2721,7 +2721,7 @@ window.PRZYPADKI_D = {
      }
     },
     "przedstaw": {},
-    "domysl": "Ja tam od autobusów jestem, nie od medycyny."
+    "domysl": "Panie, ja jestem od autobusów, nie od medycyny."
    }
   },
   "bed": {
@@ -2899,11 +2899,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "zona",
-       "Powieki znowu mu opadły, a zupy nie może przełknąć. Miał dostać coś na te mięśnie."
+       "Powieki mu znowu opadły, zupy przełknąć nie może! Miał przecież coś dostać na te mięśnie."
       ],
       [
        "kruk",
-       "Leczymy chorobę, a o człowieku przy kolacji nikt nie pomyślał. Pirydostygmina. Dziś, nie po obchodzie."
+       "Leczymy przyczynę, a o tym, że on dziś nie zje kolacji, nikt nie pomyślał. Pirydostygmina. Teraz, nie po obchodzie."
       ],
       [
        "tekst",
@@ -2933,11 +2933,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "W wypisie jest guz w śródpiersiu. Nie ma ani słowa, kto ma go usunąć."
+       "W wypisie jest guz w śródpiersiu. I ani słowa o tym, kto ma go usunąć."
       ],
       [
        "kruk",
-       "Znaleźliśmy guz i odłożyliśmy go na półkę. Piękna kolekcja. Proszę dzwonić do torakochirurga, zanim pacjent dojdzie do windy."
+       "Znaleźliśmy guz i nikomu o tym nie powiedzieliśmy. Świetnie. Dzwonić do torakochirurga, zanim pacjent dojdzie do windy."
       ],
       [
        "tekst",
@@ -2971,7 +2971,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Gdzieś ktoś może jej dziś naprawdę potrzebować. Proszę nie podawać i odesłać. Z przeprosinami."
+       "A ktoś inny może jej dziś naprawdę potrzebować. Nie podawać. Odesłać i przeprosić."
       ]
      ]
     },
@@ -3106,7 +3106,7 @@ window.PRZYPADKI_D = {
      "wieczor"
     ],
     "t": "Rezydent od rana nosi pudła z dokumentacją. Pierwsze bez trudu, przy dziesiątym drżą mu ręce. Po kawie znowu daje radę.",
-    "m": "Rano siłacz, wieczorem szmaciana lalka, po drzemce znowu siłacz. Lenistwo? Lenistwo nie opuszcza jednej powieki. Co się męczy: mięsień, nerw czy goniec między nimi?"
+    "m": "Rano ma siłę, wieczorem nie, a po drzemce znowu ma. To nie lenistwo. Mięsień zdrowy, nerw zdrowy. Zawodzi połączenie między nimi. Sprawdźcie je."
    },
    {
     "wym": [
@@ -3114,7 +3114,7 @@ window.PRZYPADKI_D = {
      "zrenice"
     ],
     "t": "Kucharz na stołówce wyrzuca puszkę z wybrzuszonym wieczkiem.",
-    "m": "Trucizna z puszki nie wybiera ulubieńca. Jedli wszyscy, choruje jeden, źrenice pracują jak trzeba. Zdejmijcie tę puszkę z tablicy, zanim ktoś się do niej przywiąże."
+    "m": "Te same grzybki jedli wszyscy, a choruje jeden. I źrenice reagują prawidłowo. To nie jest jad kiełbasiany. Skreślcie go."
    }
   ],
   "wizyta": {
@@ -3214,19 +3214,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "kierownik",
-      "Układa grafiki tak, że ludzie sami chcą przychodzić na nocki. Podejrzane."
+      "Tak grafiki układa, że mi się ludzie sami na nocki pchają. Podejrzane."
      ],
      [
       "pacjent",
-      "Bo wiem, kto kiedy ma siłę. Nauczyłem się na sobie."
+      "Bo wiem, kto kiedy ma siłę. Na sobie się nauczyłem."
      ],
      [
       "kruk",
-      "Od jesieni jeździł pan z jednym okiem zamkniętym i czterdziestoma osobami za plecami."
+      "Jeździł pan od jesieni z jednym okiem zamkniętym i z czterdziestoma ludźmi za plecami."
      ],
      [
       "pacjent",
-      "Bałem się, że mnie posadzicie za biurkiem."
+      "Bałem się, że mnie za biurkiem posadzicie."
      ],
      [
       "kruk",
@@ -3234,7 +3234,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Siedzę za biurkiem. I widzę jeden autobus tam, gdzie stoi jeden autobus. Dobre uczucie, doktorze."
+      "No i siedzę za biurkiem. I jak stoi jeden autobus, to widzę jeden autobus. Dobre uczucie, doktorze."
      ]
     ]
    },
@@ -3252,7 +3252,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "U mnie w gabinecie grzeje się kaloryfer. Nie da się spać."
+      "I tak nie śpię."
      ],
      [
       "zona",
@@ -3260,7 +3260,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Wszyscy tak mówią. Ja jestem od tego, żeby nie wierzyć."
+      "Wszyscy tak mówią. Moja praca polega na tym, żeby to sprawdzić."
      ],
      [
       "tekst",
@@ -3278,11 +3278,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "zielinski",
-      "Oddychał. Mówił do mnie. Pomyślałem, że gdyby się dusił, to byłoby to widać."
+      "Oddychał. Mówił do mnie. Myślałem, że jakby się dusił, to bym to zobaczył."
      ],
      [
       "kruk",
-      "W tej chorobie nie widać. Mięśnie, którymi człowiek pokazuje strach, też są słabe."
+      "W tej chorobie nie widać. Nie ma siły walczyć o oddech, więc wygląda spokojnie."
      ],
      [
       "zielinski",
@@ -3290,7 +3290,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Zapamiętać jego twarz. I u następnego policzyć oddechy. Codziennie, także wtedy, gdy się uśmiecha."
+      "Zapamiętać go. A u następnego mierzyć oddech codziennie. Także wtedy, gdy się uśmiecha."
      ]
     ]
    }
@@ -3307,7 +3307,7 @@ window.PRZYPADKI_D = {
    "img": "er_old_m"
   },
   "intro": "Poniedziałek rano. Stanisława Wierzbickiego (76 lat), emerytowanego stolarza, przywiozła córka po kolejnym upadku w kuchni. W karcie od lekarza rodzinnego: „podejrzenie choroby Alzheimera”. Córka chce tylko, żeby ktoś obejrzał mu głowę po upadku.",
-  "kruk": "Kruk prosi pana Stanisława, żeby przeszedł się do okna. Patrzy na stopy: drobne kroki, podeszwy prawie nie odrywają się od podłogi, obrót na kilka razy. Kruk: „Wszyscy przeczytali datę urodzenia i na tym skończyli badanie. Pamięć nie ucieka z nóg, proszę państwa. A tu wszystko zaczęło się od nóg.”",
+  "kruk": "Kruk prosi pana Stanisława, żeby przeszedł się do okna. Patrzy na stopy: drobne kroki, podeszwy prawie nie odrywają się od podłogi, obrót na kilka razy. Kruk: „Wszyscy przeczytali datę urodzenia i uznali, że to Alzheimer. Tylko że Alzheimer zaczyna się od pamięci, proszę państwa. A tu zaczęło się od nóg.”",
   "dowody": {
    "chod": {
     "t": "Drobne, szurające kroki, stopy jakby przyklejone do podłogi",
@@ -3443,7 +3443,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Lekarz powiedział, że to Alzheimer i że nic się nie da zrobić. Ja tylko chcę, żeby ktoś obejrzał mu głowę po tym upadku.",
+      "t": "Lekarz powiedział, że to Alzheimer i że nic się nie da zrobić. Ja tylko chcę, żeby mu ktoś głowę obejrzał po tym upadku.",
       "op": [
        {
         "t": "Co było pierwsze: kłopoty z pamięcią czy z chodzeniem?",
@@ -3460,7 +3460,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "pierw": {
-      "t": "Z chodzeniem. Zaczął się potykać jakieś półtora roku temu. Pamięć dopiero od jesieni, i to nie tak, jak u babci, która nas nie poznawała.",
+      "t": "Chodzenie. Potykać się zaczął, będzie półtora roku. A pamięć to dopiero od jesieni. I nie tak jak babcia, że nas nie poznawała.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -3470,7 +3470,7 @@ window.PRZYPADKI_D = {
       "daje": "najpierw_chod"
      },
      "praca": {
-      "t": "Stolarz. Do zeszłej wiosny robił wnukom meble. Przestał, bo mówił, że nogi go nie słuchają. Ręce miał pewne do końca.",
+      "t": "Stolarz. Jeszcze rok temu wnukom meble robił. Rzucił to, bo mówił, że go nogi nie słuchają. Ręce miał pewne do końca.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -3491,10 +3491,10 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "noc": {
-      "t": "W nocy? Nie zdążył? Mama nic nie mówiła… Może pan zapyta mamę, bo ja już nic nie wiem."
+      "t": "W nocy? Nie zdążył? Mama nic nie mówiła… Niech pan jej zapyta, bo ja już nic nie wiem."
      },
      "tk": {
-      "t": "Czyli to nie Alzheimer? To da się leczyć?"
+      "t": "Czyli to nie Alzheimer? To się da leczyć?"
      }
     },
     "domysl": "Nie wiem, panie doktorze."
@@ -3505,7 +3505,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Staś jest zdrowy jak koń, tylko nogi mu się plączą. Żadnych operacji, on ma swoje lata.",
+      "t": "Staś jest zdrowy jak koń! Tylko mu się nogi plączą. Żadnych operacji, w jego wieku!",
       "op": [
        {
         "t": "Miał kiedyś uraz głowy albo zapalenie opon?",
@@ -3518,7 +3518,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "uraz": {
-      "t": "Dwa lata temu spadł z drabiny w warsztacie. Uderzył się w głowę, leżał kilka dni w szpitalu. Ale wyszedł o własnych siłach.",
+      "t": "A dwa lata temu z drabiny zleciał, w warsztacie. W głowę się uderzył, parę dni w szpitalu leżał. Ale wyszedł na własnych nogach!",
       "op": [
        {
         "t": "Rozumiem.",
@@ -3528,7 +3528,7 @@ window.PRZYPADKI_D = {
       "daje": "uraz"
      },
      "noc": {
-      "t": "Wszystko w porządku. Czasem wstaje, jak każdy w tym wieku.",
+      "t": "Wszystko w porządku. Wstaje czasem, jak to w tym wieku.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -3539,11 +3539,11 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "noc": {
-      "t": "…Siostra panu powiedziała. No tak. Od pół roku. Wstydził się, to kupowałam mu pieluchy w aptece na drugim końcu miasta, żeby nikt nie widział. Córce nie mówiliśmy.",
+      "t": "…Siostra panu powiedziała. No tak. Od pół roku. Wstydził się, to mu pieluchy kupowałam na drugim końcu miasta, żeby nikt nie widział. Córce nie mówiliśmy.",
       "daje": "pol_roku"
      },
      "upust_plus": {
-      "t": "Widziałam, jak szedł do okna. Pierwszy raz od roku nie trzymał się ściany. To co z tą operacją?"
+      "t": "Widziałam, jak do okna szedł. Pierwszy raz od roku się ściany nie trzymał! To co z tą operacją?"
      }
     },
     "domysl": "Nic o tym nie wiem."
@@ -3554,7 +3554,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Ciasteczko, doktorze? Mam w szufladzie, tylko nikomu ani słowa. A pan Stanisław to bardzo kulturalny pan.",
+      "t": "Ciasteczko, doktorze? W szufladzie mam, tylko cicho sza. A pan Stanisław to złoty człowiek.",
       "op": [
        {
         "t": "Jak minęła noc?",
@@ -3567,7 +3567,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "noc": {
-      "t": "Dwa razy nie zdążył do toalety. Przebrałam go po cichu, prosił, żeby córce nie mówić. Wstydził się jak dziecko.",
+      "t": "Dwa razy do toalety nie zdążył. Przebrałam go po cichu. Prosił, żeby córce nie mówić. Wstydził się jak dzieciak.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -3577,7 +3577,7 @@ window.PRZYPADKI_D = {
       "daje": "noc"
      },
      "wahania": {
-      "t": "Nie, cały czas taki sam. Spokojny, trochę zagubiony, ale orientuje się, że jest w szpitalu.",
+      "t": "Nie, cały czas taki sam. Spokojny, trochę pogubiony, ale wie, że jest w szpitalu.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -3588,7 +3588,7 @@ window.PRZYPADKI_D = {
      }
     },
     "przedstaw": {},
-    "domysl": "To już pytanie do lekarzy, doktorze. Ciasteczko?"
+    "domysl": "A to już do lekarzy, doktorze. Ciasteczko?"
    }
   },
   "bed": {
@@ -3818,14 +3818,14 @@ window.PRZYPADKI_D = {
      "najpierw_chod"
     ],
     "t": "W łazience oddziałowej zatkał się odpływ. Woda powoli rośnie, salowe brodzą po kostki, szurając nogami.",
-    "m": "Nogi, pęcherz, głowa. W tej kolejności. Starość jest mniej systematyczna. Tak rozlewa się coś, co nie ma gdzie odpłynąć."
+    "m": "Najpierw nogi, potem pęcherz, na końcu pamięć. Starość nie trzyma się takiej kolejności. Nadmiar płynu w komorach mózgu już tak."
    },
    {
     "wym": [
      "tk"
     ],
     "t": "Hydraulik odkręca korek w zlewie i woda od razu ucieka.",
-    "m": "Upuśćcie trochę płynu i każcie mu przejść się korytarzem. Jeśli ruszy, będziecie wiedzieli, czego było za dużo. I przez ile lat nikomu nie chciało się tego sprawdzić."
+    "m": "Upuśćcie mu trochę płynu i każcie przejść się korytarzem. Jeśli pójdzie lepiej, to zastawka mu pomoże. Nikt tego dotąd nie sprawdził."
    }
   ],
   "zblizenie": {
@@ -3889,7 +3889,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "zona",
-      "Chodzi za mną po całym domu. Pierwszy raz od roku muszę go wyganiać."
+      "Po całym domu za mną łazi! Pierwszy raz od roku muszę go wyganiać."
      ],
      [
       "pac",
@@ -3897,11 +3897,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Krzywa. Ale stoi. O panu zimą nie dało się powiedzieć ani jednego, ani drugiego."
+      "Krzywa. Ale stoi. Pan zimą nie stał wcale."
      ],
      [
       "pac",
-      "Napisali mi: Alzheimer. Już się żegnałem z wnukami, tak po trochu, żeby nie zauważyły."
+      "Alzheimera mi wpisali. Już się z wnukami żegnałem. Tak po trochu, żeby nie zauważyły."
      ],
      [
       "kruk",
@@ -3909,11 +3909,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "pac",
-      "Mam coś dla pana. Skoczek. Z jesionu."
+      "Mam coś dla pana. Skoczek. Z jesionu, sam robiłem."
      ],
      [
       "kruk",
-      "Jedyna figura, która umie przeskoczyć cudzy błąd. Będę grał tylko nim."
+      "Od miesiąca brakowało mi skoczka. Dziękuję."
      ]
     ]
    },
@@ -3927,19 +3927,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "nowicka",
-      "Znalazł pan stare klisze Wierzbickiego?"
+      "Znalazł pan stare zdjęcia Wierzbickiego?"
      ],
      [
       "kruk",
-      "Komory jak balony. Każdy mógł to zobaczyć. Każdy zobaczył metrykę. Najtańsze badanie na świecie: PESEL."
+      "Komory poszerzone już wtedy. Było to widać. A wszyscy spojrzeli na wiek i na tym skończyli."
      ],
      [
       "nowicka",
-      "Nie chodzi już wcale. Dzwoniłam do domu opieki."
+      "Już w ogóle nie chodzi. Dzwoniłam do domu opieki."
      ],
      [
       "kruk",
-      "Proszę zadzwonić jeszcze raz i zapytać, czy lubi szachy. W sobotę mam wolne."
+      "Proszę zadzwonić jeszcze raz i zapytać, czy gra w szachy. W sobotę mam wolne."
      ]
     ]
    }
@@ -3957,7 +3957,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_m"
   },
   "intro": "Czwartek wieczorem. Jerzego Barana (58 lat), stroiciela fortepianów, przywiozło pogotowie z sali koncertowej: w trakcie strojenia chwycił się za głowę, zwymiotował, teraz widzi podwójnie. Dyżurny rezydent na korytarzu mówi „pęknięty tętniak” i dzwoni po angio-TK.",
-  "kruk": "Kruk staje z boku łóżka i czeka. Pan Jerzy zauważa go dopiero, gdy Kruk się odzywa. Kruk: „Słyszy pan ćwierć tonu fałszu, a mnie, metr obok, pan nie zauważył. Schlebiałoby mi, gdybym był niewidzialny. Nie jestem. I to nie zaczęło się dzisiaj.”",
+  "kruk": "Kruk staje z boku łóżka i czeka. Pan Jerzy zauważa go dopiero, gdy Kruk się odzywa. Kruk: „Słyszy pan ćwierć tonu fałszu, a mnie, metr od łóżka, pan nie zauważył. Zwykle ludzie udają, że mnie nie widzą. Pan naprawdę nie widzi. I to nie zaczęło się dzisiaj.”",
   "dowody": {
    "bol": {
     "t": "Nagły, najsilniejszy w życiu ból głowy przy pracy",
@@ -4113,7 +4113,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Panie doktorze, w głowie mi huknęło jak pęknięta struna basowa. A teraz widzę pana podwójnie.",
+      "t": "W głowie mi huknęło, panie doktorze… Jakby basowa struna pękła. I widzę pana podwójnie.",
       "op": [
        {
         "t": "Jak pan widział przed dzisiejszym dniem?",
@@ -4130,7 +4130,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "wzrok": {
-      "t": "Normalnie. Mam okulary do czytania nut, to wszystko.",
+      "t": "Normalnie widziałem. Okulary do nut mam i to wszystko.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -4139,7 +4139,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "leki": {
-      "t": "Nie, żadnych. Nawet aspiryny.",
+      "t": "Nie, nic. Nawet aspiryny.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -4149,7 +4149,7 @@ window.PRZYPADKI_D = {
       "daje": "bez_lekow"
      },
      "samop": {
-      "t": "Starzeję się, panie doktorze. Śpię więcej, marznę. Ale kto nie marznie w filharmonii?",
+      "t": "Starzeję się, i tyle. Śpię więcej, marznę. Ale niech mi pan pokaże kogoś, kto w filharmonii nie marznie.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -4160,14 +4160,14 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "lusterko": {
-      "t": "…Żona panu powiedziała. No tak. Od pół roku nie widzę, co jest z boku. Na skrzyżowaniach kręcę głową jak sowa. Myślałem, że to oczy, a na okulistę nie miałem czasu.",
+      "t": "…Żona panu powiedziała. No tak. Od pół roku nie widzę, co mam z boku. Na skrzyżowaniach kręcę głową jak sowa. Myślałem, że to oczy. A na okulistę wiecznie nie było czasu.",
       "daje": "pol_roku"
      },
      "pole": {
-      "t": "Z boku nic? To dlatego potykam się o pulpity w orkiestrze."
+      "t": "Z boku nic? To dlatego ja się w orkiestrze o pulpity potykam."
      }
     },
-    "domysl": "Nie wiem, panie doktorze. Głowa mi pęka."
+    "domysl": "Nie wiem… Głowa mi pęka."
    },
    "zona": {
     "n": "Krystyna Baran",
@@ -4175,7 +4175,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "On ma słuch absolutny, a ostatnio jakby gorzej widział. Śmialiśmy się z tego.",
+      "t": "On słyszy, jak u sąsiada kran kapie. A mnie w drzwiach nie zauważa. Śmialiśmy się z tego.",
       "op": [
        {
         "t": "Co pani zauważyła?",
@@ -4188,7 +4188,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "co": {
-      "t": "Dwa razy otarł lusterko o bramę garażu. On, który słyszy, że struna jest o ćwierć tonu za nisko!",
+      "t": "Dwa razy lusterko o bramę garażu urwał. On! Człowiek, który słyszy, że struna jest o włos za nisko!",
       "op": [
        {
         "t": "Rozumiem.",
@@ -4198,7 +4198,7 @@ window.PRZYPADKI_D = {
       "daje": "lusterko"
      },
      "zmiana": {
-      "t": "Od roku jest senny, ciągle zmarznięty, na nic nie ma ochoty. Myślałam, że to depresja.",
+      "t": "Od roku śpi i śpi, w swetrze latem chodzi, na nic nie ma ochoty. Myślałam, że to depresja.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -4210,7 +4210,7 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "mr": {
-      "t": "Guz? W głowie? I on z tym stroił fortepiany przez rok?"
+      "t": "Guz? W głowie? I on z tym przez rok fortepiany stroił?"
      }
     },
     "domysl": "Nie wiem, panie doktorze."
@@ -4221,7 +4221,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Byłam przy nim, kiedy to się stało. Strasznie się przestraszyłam.",
+      "t": "Byłam przy tym. Boże, jak ja się przestraszyłam.",
       "op": [
        {
         "t": "Jak to wyglądało?",
@@ -4234,7 +4234,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "jak": {
-      "t": "Stroił. Nagle chwycił się za głowę, krzyknął, że jakby go piorun trafił, i zwymiotował na pedały.",
+      "t": "Stroi, stroi i nagle łapie się za głowę. Krzyknął, że go piorun trafił, i zwymiotował prosto na pedały.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -4244,7 +4244,7 @@ window.PRZYPADKI_D = {
       "daje": "piorun"
      },
      "rat": {
-      "t": "Ratownik mierzył ciśnienie dwa razy. Mówił, że bardzo niskie, i że przy takim bólu to dziwne.",
+      "t": "Ratownik dwa razy ciśnienie mierzył, bo nie wierzył. Bardzo niskie. A przy takim bólu to ponoć dziwne.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -4255,7 +4255,7 @@ window.PRZYPADKI_D = {
      }
     },
     "przedstaw": {},
-    "domysl": "Ja się zajmuję salą, nie medycyną."
+    "domysl": "Ja się salą zajmuję, nie medycyną."
    }
   },
   "bed": {
@@ -4410,11 +4410,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "zona",
-       "A jakieś tabletki? Kontrola? Tu nic nie jest napisane."
+       "A tabletki jakieś? Kontrola? Bo tu nic nie jest napisane."
       ],
       [
        "kruk",
-       "Proszę jeszcze nie wychodzić. Guz siedział w centrali, my zrobiliśmy tam remont i nikt nie sprawdził, czy centrala działa. Hormony. Teraz."
+       "Proszę jeszcze nie wychodzić. Operowaliśmy przysadkę i nikt nie sprawdził, czy dalej produkuje hormony. Nikt, czyli my. Badania, teraz."
       ],
       [
        "nowicka",
@@ -4573,14 +4573,14 @@ window.PRZYPADKI_D = {
      "niskie"
     ],
     "t": "W telewizorze w pokoju lekarskim leci „Dyżur do świtu”. Serialowy lekarz mierzy ciśnienie pacjentowi z bólem głowy: 220 na 120.",
-    "m": "Najgorszy ból głowy w życiu, a ciśnienie leci w dół. W serialu poszłoby w górę, ale serial ma scenarzystę. U nas coś odcięło mu hormony, które to ciśnienie trzymają."
+    "m": "Najgorszy ból głowy w życiu, a ciśnienie spada. Przy takim bólu powinno rosnąć. Zabrakło mu hormonów, które je trzymają. Kto nimi rządzi?"
    },
    {
     "wym": [
      "boki"
     ],
     "t": "Kruk patrzy przez wizjer w drzwiach dyżurki. Widzi środek korytarza, boków nie.",
-    "m": "Widzi środek, nie widzi boków, w obu oczach. Człowiek z dwiema klapkami, a nikt nie zapytał, kto je założył. Co leży tuż pod skrzyżowaniem dróg wzrokowych? Zbadajcie pole widzenia."
+    "m": "Nie widzi boków. W obu oczach. Oczy ma zdrowe. Coś uciska miejsce, w którym nerwy wzrokowe się krzyżują. Zbadajcie pole widzenia, zanim ktoś wypisze mu okulary."
    }
   ],
   "zblizenie": {
@@ -4652,23 +4652,23 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Nie słyszę. Ale ja nie słyszę też, kiedy rezydenci mają rację."
+      "Nie słyszę. Rezydentów też nie słyszę, kiedy mają rację. Taka wada."
      ],
      [
       "pacjent",
-      "Tamten na korytarzu mówił: tętniak."
+      "Ten doktor na korytarzu mówił, że tętniak."
      ],
      [
       "kruk",
-      "Mówił głośno i szybko. To często mylą z wiedzą."
+      "Mówił głośno i szybko. Ludzie często mylą to z wiedzą."
      ],
      [
       "zona",
-      "Bierze tabletki co rano, sama pilnuję. I widzi mnie już nawet z boku."
+      "Tabletki bierze co rano, sama pilnuję. I już mnie widzi, nawet jak stoję z boku!"
      ],
      [
       "kruk",
-      "To akurat radziłbym panu docenić. Połowa mężów tego nie potrafi, a mają zdrowe przysadki."
+      "Niech pan to doceni. Połowa mężów tego nie potrafi, a przysadki mają zdrowe."
      ]
     ]
    },
@@ -4682,7 +4682,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Fortepian stroję dalej. Uszy mi zostały."
+      "Stroję dalej. Uszy mi zostały."
      ],
      [
       "kruk",
@@ -4708,11 +4708,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "nowicka",
-      "Ciśnienie spadało od wieczora. Zapisałam to. Zapisałam i poszłam dalej."
+      "Ciśnienie mu spadało od wieczora. Zapisałam to. Zapisałam i poszłam dalej."
      ],
      [
       "kruk",
-      "Zapisywanie to połowa medycyny. Druga połowa to zdziwić się tym, co się zapisało."
+      "Zapisać umie każdy. Trzeba się jeszcze tym zdziwić."
      ],
      [
       "nowicka",
@@ -4720,11 +4720,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Pójdę do niej ze mną pani czy sama?"
+      "Idę do niej. Pójdzie pani ze mną?"
      ],
      [
       "nowicka",
-      "Z panem."
+      "Pójdę."
      ]
     ]
    }
@@ -4742,7 +4742,7 @@ window.PRZYPADKI_D = {
    "img": "er_old_f"
   },
   "intro": "Poniedziałek. Zofię Kmiecik (74 lata), emerytowaną listonoszkę ze wsi pod lasem, przywiozła córka ze skierowaniem z przychodni: „wodogłowie normotensyjne, do zastawki”. Od ponad roku coraz gorzej chodzi, nie trzyma moczu i zapomina. Rezydent Zieliński już szuka terminu na sali.",
-  "kruk": "Kruk zdejmuje z płaszcza pani Zofii długi, rudy kłak sierści i ogląda go pod lampą. Kruk: „Rude, długie i nie pani. Na skierowaniu jest rozpoznanie, zabieg i pieczątka. Z kim pani mieszka, nie napisano. Gratuluję pieczątki.”",
+  "kruk": "Kruk zdejmuje z płaszcza pani Zofii długi, rudy kłak sierści i ogląda go pod lampą. Kruk: „Rude, długie i na pewno nie pani. Na skierowaniu jest rozpoznanie, zabieg i pieczątka. A z kim pani mieszka, tego nie zapytał nikt.”",
   "dowody": {
    "chod": {
     "t": "Od ponad roku coraz gorzej chodzi, chwieje się",
@@ -4927,7 +4927,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Nogi mnie nie słuchają, panie doktorze. I głowa już nie ta. Czterdzieści lat roznosiłam listy, każdy adres pamiętałam.",
+      "t": "Nogi mnie nie słuchają, panie doktorze. I głowa już nie ta. Czterdzieści lat listy nosiłam, każdy adres w głowie miałam.",
       "op": [
        {
         "t": "Czy coś jeszcze osłabło?",
@@ -4944,7 +4944,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rece": {
-      "t": "Ręce. Lewa bardziej. Szklanki nie utrzymam.",
+      "t": "Ręce. Lewa gorzej. Szklanki nie utrzymam, wszystko mi leci.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -4954,7 +4954,7 @@ window.PRZYPADKI_D = {
       "daje": "rece"
      },
      "leki": {
-      "t": "Nic nie biorę. Zdrowa byłam jak ryba, dopóki to się nie zaczęło.",
+      "t": "Nic nie biorę. Zdrowa byłam jak rydz, póki się to nie zaczęło.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -4964,7 +4964,7 @@ window.PRZYPADKI_D = {
       "daje": "odpornosc"
      },
      "kto": {
-      "t": "Sama. No, z Burkiem. Ale pies to pies, czysty jest, ja o niego dbam.",
+      "t": "Sama. No, z Burkiem. Ale to czysty pies, dopilnowany.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -4975,11 +4975,11 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "myszy": {
-      "t": "…No przynosi te myszy. I sprzątam po nim, jak każdy. Gołymi rękami, rękawiczek nie będę zakładać we własnym ogródku. A myć… nie zawsze, przyznaję.",
+      "t": "…No przynosi te myszy, przynosi. I sprzątam po nim, jak każdy. Gołymi rękami, co ja będę we własnym ogródku w rękawiczkach chodzić? A myć… nie zawsze, przyznaję.",
       "daje": "rece_pies"
      },
      "odrobacz": {
-      "t": "Odrobaczać? Przecież on zdrowy jak koń."
+      "t": "Odrobaczać? Burka? Przecież on zdrowy jak koń!"
      }
     },
     "domysl": "Nie wiem, panie doktorze. Ja się na tym nie znam."
@@ -4990,7 +4990,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "W przychodni powiedzieli: wodogłowie, zastawka i będzie dobrze. Chcę tylko, żeby mama znowu chodziła.",
+      "t": "W przychodni powiedzieli: wodogłowie, wstawią zastawkę i będzie dobrze. Ja tylko chcę, żeby mama znowu chodziła.",
       "op": [
        {
         "t": "Kiedy to się zaczęło?",
@@ -5003,7 +5003,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kiedy": {
-      "t": "Zimą, ponad rok temu. Najpierw nogi, potem pęcherz, potem pamięć. Z miesiąca na miesiąc gorzej.",
+      "t": "Zimą, ponad rok temu. Najpierw nogi, potem pęcherz, potem pamięć. I co miesiąc gorzej.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -5013,7 +5013,7 @@ window.PRZYPADKI_D = {
       "daje": "zima"
      },
      "pies": {
-      "t": "Burka. Kundel, biega luzem po polach, pod sam las. Mama go karmi z ręki i śpi z nim na kanapie.",
+      "t": "Burka. Kundel, lata luzem po polach, aż pod las. Mama go z ręki karmi i śpią razem na kanapie.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -5025,7 +5025,7 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "plyn_eo": {
-      "t": "Zapalenie? Przecież mówili, że to tylko za dużo płynu w głowie."
+      "t": "Jakie zapalenie? Mówili, że to tylko za dużo płynu."
      }
     },
     "domysl": "Nie wiem, panie doktorze."
@@ -5036,7 +5036,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Burek Kmiecików? Znam. Wesoły pies, niczego się nie boi.",
+      "t": "Burek od Kmiecików? A znam, znam! Wesoły pies, niczego się nie boi.",
       "op": [
        {
         "t": "Czym się zajmuje na co dzień?",
@@ -5053,7 +5053,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "mysz": {
-      "t": "Poluje. Myszy łapie lepiej niż kot i przynosi je pani Zofii pod drzwi, jak prezenty.",
+      "t": "Poluje! Myszy lepiej od kota łapie. I pani Zofii pod drzwi znosi, w prezencie.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -5063,7 +5063,7 @@ window.PRZYPADKI_D = {
       "daje": "myszy"
      },
      "odr": {
-      "t": "Sprawdzam kartę… Nigdy. Szczepiony na wściekliznę i tyle.",
+      "t": "Moment, sprawdzę w karcie…  Nigdy. Na wściekliznę szczepiony i tyle.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -5073,7 +5073,7 @@ window.PRZYPADKI_D = {
       "daje": "odrobacz"
      },
      "lis": {
-      "t": "Lisy. Podchodzą pod zabudowania, zwłaszcza zimą.",
+      "t": "Lisy. Pod same domy podchodzą, zwłaszcza zimą.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -5084,7 +5084,7 @@ window.PRZYPADKI_D = {
      }
     },
     "przedstaw": {},
-    "domysl": "To pytanie do lekarza od ludzi."
+    "domysl": "A to już pytanie do lekarza od ludzi."
    },
    "neurolog": {
     "n": "Dr Adam Lipski",
@@ -5092,7 +5092,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Pani Kmiecik? Typowa triada: chód, pęcherz, pamięć. Duże komory w TK. Dałem skierowanie.",
+      "t": "Pani Kmiecik? Klasyka: chód, pęcherz, pamięć, duże komory w tomografii. Dałem skierowanie.",
       "op": [
        {
         "t": "Czy robiono punkcję lędźwiową?",
@@ -5101,7 +5101,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "lp": {
-      "t": "Nie. Widziałem tylko tomografię. Kolejka na rezonans była na pół roku.",
+      "t": "Nie. Miałem samą tomografię. Na rezonans pół roku kolejki.",
       "op": [
        {
         "t": "Dziękuję.",
@@ -5113,13 +5113,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "plyn_eo": {
-      "t": "Eozynofile w płynie? Tego się nie spodziewałem. Dobrze, że ktoś zrobił punkcję."
+      "t": "Eozynofile w płynie? Tego się nie spodziewałem. Dobrze, że ktoś zrobił tę punkcję."
      },
      "rece": {
-      "t": "Ręce też? O tym mi nie mówiła."
+      "t": "Ręce też? Nic mi o tym nie mówiła. A ja nie zapytałem."
      }
     },
-    "domysl": "Proszę pytać o konkrety."
+    "domysl": "Proszę konkretnie. Mam pacjentów."
    }
   },
   "bed": {
@@ -5304,15 +5304,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "corka",
-       "Burek przyniósł mysz. Położył pod drzwiami, jak zawsze."
+       "Burek przyniósł mysz. Pod drzwi położył, jak zawsze."
       ],
       [
        "kruk",
-       "Leczymy panią Zofię, a o psie nikt nie pamiętał. Jaja mogą dalej trafiać do ogrodu. Ten telefon powinienem był wykonać dwa tygodnie temu."
+       "Panią Zofię leczymy, a psa nikt nie odrobaczył. Czyli jaja dalej lądują w jej ogródku. Powinienem był zadzwonić dwa tygodnie temu."
       ],
       [
        "weterynarz",
-       "Przyjadę jutro. I wpiszę go na stałe do kalendarza."
+       "Przyjadę jutro. I wpiszę go do kalendarza na stałe."
       ]
      ]
     },
@@ -5344,11 +5344,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "lis",
-       "Posiewy jałowe, a antybiotyk dalej leci."
+       "Posiewy czyste, a antybiotyk dalej leci."
       ],
       [
        "kruk",
-       "Bakterii nie ma, a pasożyt antybiotyku nie zauważył. Zauważył go tylko żołądek pani Zofii. Odstawiamy."
+       "Bo to nie bakteria. Pasożyta ten antybiotyk nie ruszy. Żołądek pani Zofii już ruszył. Odstawiamy."
       ]
      ]
     },
@@ -5453,7 +5453,7 @@ window.PRZYPADKI_D = {
      "plyn_eo"
     ],
     "t": "Dwie salowe pchają identyczne wózki z pościelą. Na jednym czysta, na drugim brudna. Z daleka nie do odróżnienia.",
-    "m": "Z daleka to wodogłowie normotensyjne: chód, pęcherz, pamięć, duże komory. Z daleka ja też wyglądam na miłego. Z bliska w płynie jest zapalenie. Kto albo co mieszka z panią Zofią?"
+    "m": "Chód, pęcherz, pamięć, duże komory. Wszystko pasuje do wodogłowia normotensyjnego. Oprócz zapalenia w płynie. Kto z was zapytał, z kim ona śpi na kanapie?"
    },
    {
     "wym": [
@@ -5461,7 +5461,7 @@ window.PRZYPADKI_D = {
      "serologia"
     ],
     "t": "Kot oddziałowej przynosi mysz pod drzwi dyżurki i dumnie siada obok.",
-    "m": "Wynik wątpliwy to nie jest wynik ujemny napisany nieśmiało. Mysz, pies, człowiek. Tasiemiec może się zgadzać, tylko nie ten. Zlećcie badanie, które odczyta gatunek."
+    "m": "Wynik wątpliwy to nie jest wynik ujemny. Mysz, pies, człowiek. Tasiemiec się zgadza, tylko gatunek nie ten, którego szukacie. Zlećcie badanie, które go rozpozna."
    }
   ],
   "epilog": {
@@ -5629,27 +5629,27 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Pasożyt na „C”, dziewięć liter. Nie mieści się w kratkach, doktorze."
+      "Pasożyt na „C”, dziewięć liter. Nie mieści się w kratkach, doktorze!"
      ],
      [
       "kruk",
-      "Nic w tej sprawie nie mieściło się w kratkach."
+      "W skierowaniu też się nie zmieścił."
      ],
      [
       "corka",
-      "Mama poznaje nas wszystkich. Burka najszybciej."
+      "Mama już nas wszystkich poznaje. Burka najszybciej."
      ],
      [
       "zielinski",
-      "Oddałem termin na sali. Zastawka by nam wszystko przykryła i nikt by nie wiedział, co jest pod spodem."
+      "Oddałem termin na sali. Wstawiłbym jej zastawkę i nikt by się nie dowiedział, co jest pod spodem."
      ],
      [
       "kruk",
-      "Kolego, to najmądrzejsze zdanie, jakie pan powiedział w tym roku. Jest maj, ale jednak."
+      "To najmądrzejsze zdanie, jakie pan w tym roku powiedział. Fakt, jest dopiero maj."
      ],
      [
       "pacjentka",
-      "Niech go pan nie chwali za bardzo. Rozniesie listy nie tam, gdzie trzeba."
+      "Niech go pan za bardzo nie chwali. Jeszcze mu się w głowie przewróci."
      ]
     ]
    },
@@ -5667,7 +5667,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "My pamiętamy. To na razie musi wystarczyć za dwoje."
+      "My pamiętamy."
      ],
      [
       "nowicka",
@@ -5675,7 +5675,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Od płynu. I od psa. Od tego, co nam się nie chciało sprawdzić za pierwszym razem."
+      "Od płynu. I od psa. Od wszystkiego, czego nam się nie chciało sprawdzić za pierwszym razem."
      ]
     ]
    },
@@ -5693,7 +5693,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Ręce są szybsze od głowy. Dlatego płacą nam za głowę."
+      "A trzeba było najpierw pomyśleć. I to ja miałem pana zatrzymać."
      ],
      [
       "zielinski",
@@ -5720,7 +5720,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_m"
   },
   "intro": "Sobota, popołudnie. Pawła Gawrona (46 lat), prezentera radiowego, przywiozła żona. Od rana widzi podwójnie, opadają mu powieki, a od godziny mówi tak, jakby miał watę w ustach. „Panie doktorze, ja z głosu żyję”. Wczoraj była rodzinna uroczystość u teściowej.",
-  "kruk": "Kruk ogląda nie chorego, tylko jego teściową na korytarzu. Kobieta trzyma się ściany i mruży jedno oko. Kruk: „Zięć nie może przełknąć, teściowa widzi mnie podwójnie. Współczuję, jeden zwykle wystarcza. Dwoje ludzi po jednym obiedzie. Albo zbieg okoliczności, albo przepis.”",
+  "kruk": "Kruk ogląda nie chorego, tylko jego teściową na korytarzu. Kobieta trzyma się ściany i mruży jedno oko. Kruk: „Zięć nie może przełknąć, a teściowa widzi mnie podwójnie. Współczuję, jeden zwykle wystarcza. Dwoje ludzi po tym samym obiedzie. Co było na stole?”",
   "dowody": {
    "dipl": {
     "t": "Podwójne widzenie od rana",
@@ -5955,7 +5955,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Panie doktorze, ja… mam audycję w poniedziałek. Proszę mi dać coś na gardło i już będzie dobrze.",
+      "t": "Panie doktorze… ja mam w poniedziałek audycję. Da mi pan coś na gardło… i będzie dobrze.",
       "op": [
        {
         "t": "Od kiedy pan tak widzi?",
@@ -5976,7 +5976,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "od": {
-      "t": "Obudziłem się i były dwa sufity. Pomyślałem, że to od wina. Ale wina wypiłem jeden kieliszek, naprawdę jeden.",
+      "t": "Budzę się, a tu dwa sufity. Myślałem, że po winie. Ale ja kieliszek wypiłem. Naprawdę jeden.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -5985,7 +5985,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rano": {
-      "t": "Nie, rano było tak samo źle. Przez cały dzień jednakowo. I ciągle mam sucho w ustach, jakbym zjadł kilogram waty.",
+      "t": "Nie, cały dzień tak samo źle. I sucho mi w ustach, jakbym watę żuł.",
       "op": [
        {
         "t": "A w nocy?",
@@ -5999,7 +5999,7 @@ window.PRZYPADKI_D = {
       "daje": "bez_meczliwosci"
      },
      "noc": {
-      "t": "W nocy mnie mdliło, brzuch skręcało, nad ranem biegunka. Myślałem, że po prostu coś mi zaszkodziło.",
+      "t": "Mdliło mnie, brzuch skręcało, nad ranem biegunka. Myślałem, że się czymś strułem i przejdzie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6009,7 +6009,7 @@ window.PRZYPADKI_D = {
       "daje": "brzuch"
      },
      "obiad": {
-      "t": "U teściowej. Rosół, schabowy, no i grzybki. Jej słynne grzybki w occie. Wszyscy je chwalą, więc się je zjada.",
+      "t": "U teściowej. Rosół, schabowy… no i grzybki. Te jej słynne, w occie. Wszyscy chwalą, no to człowiek je.",
       "op": [
        {
         "t": "Kto jeszcze je jadł?",
@@ -6023,7 +6023,7 @@ window.PRZYPADKI_D = {
       "daje": "wczoraj"
      },
      "kto": {
-      "t": "Ja, teściowa i chyba nikt więcej. Żona nie jada octu, dzieciaki rzuciły się na ciasto.",
+      "t": "Ja i teściowa. Więcej chyba nikt. Żona octu nie rusza, a dzieciaki poszły w ciasto.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6033,7 +6033,7 @@ window.PRZYPADKI_D = {
       "daje": "zona_nie"
      },
      "bol": {
-      "t": "Nic mnie nie boli. Głowa nie boli, kark nie boli. Po prostu mi się wszystko wyłącza po kolei.",
+      "t": "Nic mnie nie boli. Ani głowa, ani kark. Tylko mi się wszystko… po kolei wyłącza.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6044,19 +6044,19 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "zrenice": {
-      "t": "Szerokie? Myślałem, że po prostu światło tu takie."
+      "t": "Szerokie? Myślałem, że tu tak ciemno."
      },
      "tesciowa_oczy": {
-      "t": "Mama Genowefa? Ona nigdy nic nie powie. Nawet jak jej coś dolega, to mówi, że od ciśnienia."
+      "t": "Mama Genowefa? Ona się nie przyzna. Jakby jej noga odpadła, toby powiedziała, że to od pogody."
      },
      "vc": {
-      "t": "Nie mogę nabrać powietrza na całe zdanie. W radiu to się od razu słyszy."
+      "t": "Nie starcza mi powietrza… na całe zdanie. W radiu… to się od razu słyszy."
      },
      "sloik_dyzurka": {
-      "t": "Boże. Ktoś jeszcze to je?"
+      "t": "O Boże. Ktoś jeszcze to je?"
      }
     },
-    "domysl": "Nie wiem. Ale skoro mama Genowefa też, to chyba nie przeziębienie."
+    "domysl": "Nie wiem. Ale jak mama Genowefa też… to to chyba nie przeziębienie."
    },
    "zona": {
     "n": "Marta Gawron",
@@ -6064,7 +6064,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Paweł rano żartował, a teraz ledwo mówi. Niech pan mi powie, że to nie udar.",
+      "t": "Paweł rano jeszcze żartował, a teraz ledwo mówi! Niech mi pan powie, że to nie udar.",
       "op": [
        {
         "t": "Kto był na wczorajszym obiedzie?",
@@ -6085,7 +6085,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "obiad": {
-      "t": "My, dzieci, mama i Jurek z pracy Pawła, realizator. Mama gotuje dla wojska, choć siedzi nas sześcioro.",
+      "t": "My, dzieci, mama i Jurek, realizator od Pawła z radia. A jedzenia jak dla wojska, mama inaczej nie umie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6094,7 +6094,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "ja": {
-      "t": "Ja nic. Jestem na diecie, octu nie jadam, więc grzybków nawet nie tknęłam.",
+      "t": "Ja nic. Na diecie jestem, octu nie ruszam. Grzybków nawet nie tknęłam.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6104,7 +6104,7 @@ window.PRZYPADKI_D = {
       "daje": "zona_nie"
      },
      "dzieci": {
-      "t": "Zdrowe jak rydze. Zjadły ciasto i poszły na podwórko. Grzybów nie cierpią.",
+      "t": "Zdrowe! Zjadły ciasto i poleciały na podwórko. Grzyby są „fuj”.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6114,7 +6114,7 @@ window.PRZYPADKI_D = {
       "daje": "dzieci"
      },
      "mama": {
-      "t": "Mama nigdy nie narzeka. Ale dziś rano trzy razy pytała, czemu mam dwie twarze. Myślałam, że żartuje.",
+      "t": "Mama się nie skarży nigdy. Ale rano mnie trzy razy pytała, czemu mam dwie twarze. Myślałam, że to żart…",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6126,13 +6126,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "tesciowa_przyznaje": {
-      "t": "Wypukłe wieczko? I ona to podała na stół? Niech pan z nią porozmawia, bo ja zaraz powiem coś, czego nie odwołam."
+      "t": "Wieczko było wypchnięte?! I ona to na stół postawiła?! Niech pan z nią gada, bo ja zaraz powiem coś, czego nie cofnę."
      },
      "sloik_prezent": {
-      "t": "Mama rozdaje te słoiki wszystkim. To u niej wyraz miłości. Boże, komu jeszcze dała?"
+      "t": "Mama te słoiki wszystkim rozdaje! Ona tak ludzi kocha, słoikami. Boże… komu jeszcze dała?"
      }
     },
-    "domysl": "Jedzenie? Przecież wszyscy jedliśmy to samo."
+    "domysl": "Jedzenie? Przecież wszyscy jedliśmy to samo!"
    },
    "tesciowa": {
     "n": "Genowefa Borowik",
@@ -6140,7 +6140,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Ja do lekarza nie przyszłam, ja przyszłam do zięcia. Ze mną wszystko w porządku, panie doktorze.",
+      "t": "Ja nie do lekarza przyszłam, ja do zięcia przyszłam. Mnie nic nie jest.",
       "op": [
        {
         "t": "Widzi pani dobrze?",
@@ -6161,7 +6161,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "oczy": {
-      "t": "Trochę mi się dwoi. Ale to od ciśnienia, zawsze tak mam na zmianę pogody.",
+      "t": "A trochę mi się dwoi. To od ciśnienia, na zmianę pogody zawsze tak mam.",
       "op": [
        {
         "t": "Od kiedy się dwoi?",
@@ -6174,7 +6174,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "odkad": {
-      "t": "Od rana. No dobrze, od rana. I w gardle sucho. Ale ja mam siedemdziesiąt jeden lat, mnie się należy.",
+      "t": "Od rana. No dobrze, od samego rana. I w gardle sucho. Ale ja mam siedemdziesiąt jeden lat, mnie się należy.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6184,7 +6184,7 @@ window.PRZYPADKI_D = {
       "daje": "tesciowa_oczy"
      },
      "stol": {
-      "t": "Rosół, schabowy, surówka, no i moje grzybki. Robię je od czterdziestu lat i nikt jeszcze nie narzekał.",
+      "t": "Rosół, schabowy, surówka. No i moje grzybki! Czterdzieści lat robię i jeszcze się nikt nie skarżył.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6193,7 +6193,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "sloiki": {
-      "t": "A kto by kupował? Zbieram, marynuję, zakręcam. W piwnicy mam cały regał. Zapraszam i sprawdzam, panie doktorze.",
+      "t": "A kto by tam kupował! Sama zbieram, sama marynuję, sama zakręcam. Pełen regał mam w piwnicy, niech pan przyjdzie zobaczyć.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6202,7 +6202,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "prezent": {
-      "t": "Rozdaję. Słoik to nie pieniądze, to pamięć. Jeden poszedł w prezencie, tydzień temu.",
+      "t": "A rozdaję. Pieniądze człowiek wyda, a słoik pamięta. Jeden poszedł w prezencie, będzie tydzień temu.",
       "op": [
        {
         "t": "Komu?",
@@ -6216,7 +6216,7 @@ window.PRZYPADKI_D = {
       "daje": "sloik_prezent"
      },
      "komu": {
-      "t": "A to już nie moja rzecz opowiadać. Niech pan zapyta Jurka, on wtedy pomagał nosić.",
+      "t": "A to już nie moja rzecz opowiadać. Jurka niech pan spyta, on mi nosił.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -6227,18 +6227,18 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "wieczko": {
-      "t": "No… to wieczko było wypchnięte. Postukałam, syknęło. Ale grzyby pachniały dobrze, a szkoda było wyrzucić cały słoik. Ja przeżyłam gorsze czasy niż jeden słoik.",
+      "t": "No… wieczko było wypchnięte. Postukałam, syknęło. Ale pachniały dobrze! A całego słoika szkoda. Ja gorsze rzeczy w życiu jadłam.",
       "daje": "tesciowa_przyznaje"
      },
      "tesciowa_oczy": {
-      "t": "Dobrze, dobrze. Niech mnie pan zbada. Ale najpierw zięcia, on młodszy."
+      "t": "Dobrze już, dobrze. Niech mnie pan bada. Ale najpierw zięcia, on młodszy."
      },
      "sloik_dyzurka": {
-      "t": "To ten, który dałam siostrze. Panie doktorze, ja jej to dałam z serca…",
+      "t": "To ten, co go siostrze dałam. Panie doktorze… ja jej to z serca dałam.",
       "daje": "siostra"
      }
     },
-    "domysl": "Nie wiem. U mnie w domu nikt się nigdy nie zatruł."
+    "domysl": "Nie wiem. U mnie się nigdy nikt nie zatruł!"
    },
    "realizator": {
     "n": "Jerzy Sikora",
@@ -6246,7 +6246,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Byłem na tym obiedzie. Zdrowy jestem, wziąłem tylko ciasto i rosół. Grzybów nie tykam od dziecka.",
+      "t": "Byłem tam, jadłem. Zdrowy jestem. Ale ja tylko rosół i ciasto, grzybów od dziecka nie ruszam.",
       "op": [
        {
         "t": "Czy ktoś dostał słoik w prezencie?",
@@ -6259,7 +6259,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "sloik": {
-      "t": "Nosiłem reklamówkę do samochodu. Pani Genowefa dała słoik siostrze oddziałowej, tej od was, Lis-Kowalczyk. Mówiła, że to za opiekę nad jej siostrą.",
+      "t": "A, nosiłem jej siatkę do auta. Pani Genowefa dała słoik waszej oddziałowej, tej Lis-Kowalczyk. Za opiekę nad jej siostrą.",
       "op": [
        {
         "t": "Dziękuję. Jeszcze jedno…",
@@ -6269,7 +6269,7 @@ window.PRZYPADKI_D = {
       "daje": "siostra"
      },
      "praca": {
-      "t": "W tygodniu normalnie. Jeszcze w piątek nagrywał zapowiedzi jednym tchem. To przyszło z soboty na niedzielę, jak nożem uciął.",
+      "t": "Normalnie. W piątek nagrał zapowiedzi na jednym oddechu. A dzisiaj jakby ktoś nożem uciął.",
       "op": [
        {
         "t": "Dziękuję. Jeszcze jedno…",
@@ -6281,10 +6281,10 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "sloik_dyzurka": {
-      "t": "To ten sam słoik, przysięgam. Ta sama naklejka z datą."
+      "t": "To ten sam słoik, przysięgam! Nawet naklejka ta sama, z datą."
      }
     },
-    "domysl": "Ja tam się nie znam. Ale głos mu zszedł o oktawę i to nie jest przeziębienie."
+    "domysl": "Nie znam się. Ale słucham go od piętnastu lat i to nie jest przeziębienie."
    }
   },
   "zblizenie": {
@@ -6487,11 +6487,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Nikt nie zlecił pomiarów pojemności życiowej. Zmierzyłam sama. Spada."
+       "Nikt nie zlecił pomiarów oddechu. Zmierzyłam sama. Spada."
       ],
       [
        "kruk",
-       "Antytoksyna zatrzymuje truciznę. Nie cofa tego, co trucizna już zrobiła. Proszę mierzyć dalej i dzwonić na OIOM."
+       "Antytoksyna zatrzymuje truciznę, ale nie naprawia tego, co już zniszczyła. Mierzyć dalej i dzwonić na OIOM."
       ],
       [
        "tekst",
@@ -6516,11 +6516,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "tesciowa",
-       "Reszta słoików? Stoi. Sąsiadka miała dziś wziąć dwa."
+       "A reszta słoików? No stoi. Sąsiadka miała dziś dwa wziąć."
       ],
       [
        "kruk",
-       "Nikt tego nie zgłosił? Wspaniale, reszta słoików czeka w piwnicy. Proszę dzwonić do sąsiadki, a ja dzwonię do sanepidu."
+       "Nikt tego nie zgłosił? Pani dzwoni do sąsiadki. Ja do sanepidu. Teraz."
       ],
       [
        "tekst",
@@ -6726,7 +6726,7 @@ window.PRZYPADKI_D = {
      "tesciowa_oczy"
     ],
     "t": "W bufecie dwie osoby odstawiają ten sam napój w tej samej sekundzie. Trzecia pije dalej, bo wzięła herbatę.",
-    "m": "Choroba, która czyta jadłospis. Kto jadł, leży. Kto był na diecie, stoi i się martwi. To nie są ich nerwy, to przepis."
+    "m": "Kto jadł grzybki, ten choruje. Kto był na diecie, ten jest zdrowy. Pierwszy raz dieta komuś naprawdę pomogła. Szukajcie trucizny, nie zarazka."
    },
    {
     "wym": [
@@ -6734,7 +6734,7 @@ window.PRZYPADKI_D = {
      "bez_meczliwosci"
     ],
     "t": "Kruk przykręca lampę w gabinecie. Płomień gaśnie równo, bez drgnienia, i nie wraca po chwili odpoczynku.",
-    "m": "Miastenia odpoczywa i wraca do pracy, a źrenice ma w porządku. Tu nie wraca nic, a źrenice się obijają. To samo złącze, inny sabotażysta."
+    "m": "W miastenii po odpoczynku jest lepiej, a źrenice są zdrowe. Jemu nic nie wraca, a źrenice są szerokie i leniwe. To nie jest miastenia."
    }
   ],
   "zrodla": [
@@ -6832,15 +6832,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Dobry wieczór, państwu i panu doktorowi, który słucha z termosem w ręku."
+      "Dobry wieczór państwu. I dobry wieczór panu doktorowi, który słucha nas z termosem w ręku."
      ],
      [
       "kruk",
-      "Kawy. Termos jest tylko naczyniem."
+      "W termosie jest kawa. Zaznaczam, bo ludzie pytają."
      ],
      [
       "pacjent",
-      "Dziś o tym, czego nie wolno wyrzucić i czego nie wolno zjeść."
+      "Dziś o tym, czego nie wolno zjeść. Nawet jeśli teściowa patrzy."
      ],
      [
       "tesciowa",
@@ -6848,15 +6848,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "I uratowała pani siostrę oddziałową, bo powiedziała pani prawdę o tym wieczku. Późno, ale powiedziała."
+      "I uratowała pani siostrę oddziałową, bo powiedziała pani prawdę o tym wieczku. Późno. Ale powiedziała."
      ],
      [
       "tesciowa",
-      "Wie pan, co najgorsze? Że ja tym karmiłam z miłości."
+      "Wie pan, co jest najgorsze? Że ja ich tym z miłości karmiłam."
      ],
      [
       "kruk",
-      "Wiem. Dlatego siedzi tu pani jako gość, a nie jako oskarżona. Niech pani nauczy córkę robić te grzyby porządnie. Spróbuję."
+      "Wiem. Niech pani nauczy córkę robić te grzyby jak należy. Spróbuję. Jako drugi."
      ]
     ]
    },
@@ -6870,19 +6870,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Dwa dni. Słyszałem wszystko i nie mogłem powiedzieć ani słowa."
+      "Dwa dni. Wszystko słyszałem… i nie mogłem powiedzieć słowa."
      ],
      [
       "kruk",
-      "Teraz pan może. Proszę mówić wolno, mam czas."
+      "Teraz pan może. Proszę mówić wolno. Mam czas."
      ],
      [
       "zona",
-      "Siostra oddziałowa też tu była. Przez ten sam słoik."
+      "Siostra oddziałowa też tu leżała. Przez ten sam słoik."
      ],
      [
       "kruk",
-      "Przez ten sam słoik i przez czekanie na wynik, który nic już nie zmieniał. Antytoksynę podaje się wcześniej niż pewność."
+      "I przez nasze czekanie na wynik. Antytoksynę podaje się przy podejrzeniu. Nie wtedy, gdy laboratorium się zgodzi."
      ]
     ]
    },
@@ -6900,15 +6900,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Czekaliśmy. Jedno słowo, a w środku dwa dni."
+      "Dwa dni. A on tych dwóch dni nie miał."
      ],
      [
       "lis",
-      "Siostra oddziałowa dostała antytoksynę w cztery godziny. Będzie żyła."
+      "Siostra oddziałowa dostała antytoksynę po czterech godzinach. Będzie żyła."
      ],
      [
       "kruk",
-      "Będzie. Bo on nam pokazał, co się dzieje, kiedy się czeka. To najgorszy sposób uczenia, jaki znam."
+      "Tak. Bo przy niej już wiedzieliśmy, czym się kończy czekanie."
      ]
     ]
    }
@@ -6927,7 +6927,7 @@ window.PRZYPADKI_D = {
    "img": "er_young_f"
   },
   "intro": "Środa, noc. Maję Rybak (23 lata), studentkę konserwacji malarstwa, przywiozła karetka z oddziału psychiatrycznego, gdzie trafiła osiem dni temu z „pierwszym epizodem psychotycznym”. Od wczoraj gorączkuje, nie poznaje matki i co chwilę wykonuje dziwne ruchy ustami. Psychiatra prosi o wykluczenie przyczyny organicznej.",
-  "kruk": "Kruk ogląda nie kartę psychiatryczną, tylko zapis tętna z karetki: raz sto czterdzieści, raz pięćdziesiąt, bez powodu. Kruk: „Tętno sto czterdzieści, potem pięćdziesiąt, bez powodu. Świetnie, że psychoza tłumaczy urojenia. Teraz niech ktoś wytłumaczy tętno. Poczekam.”",
+  "kruk": "Kruk ogląda nie kartę psychiatryczną, tylko zapis tętna z karetki: raz sto czterdzieści, raz pięćdziesiąt, bez powodu. Kruk: „Tętno sto czterdzieści, za chwilę pięćdziesiąt. Bez powodu. Psychoza świetnie tłumaczy urojenia. Niech mi teraz ktoś wytłumaczy to tętno. Poczekam.”",
   "dowody": {
    "psychoza": {
     "t": "Od dwóch tygodni dziwaczne zachowanie, lęk i urojenia",
@@ -7128,7 +7128,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "(patrzy obok ciebie) Oni to nagrywają. Mówiłam już. Proszę zabrać stąd te twarze z obrazu.",
+      "t": "(patrzy obok ciebie) Oni to nagrywają. Mówiłam już. Zabierzcie stąd te twarze.",
       "op": [
        {
         "t": "Majo, jaki dziś mamy dzień?",
@@ -7149,7 +7149,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "dzien": {
-      "t": "Dzień… (milczy pół minuty) Mówiłam już panu. Przecież mówiłam. Mówiłam?",
+      "t": "Dzień… (milczy pół minuty)  Mówiłam już. Przecież mówiłam. Mówiłam?",
       "op": [
        {
         "t": "Spokojnie. Jeszcze jedno pytanie.",
@@ -7191,7 +7191,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "uczelnia": {
-      "t": "Odnawiałam ołtarz. Święty miał popękaną twarz i ja… ja umiem to naprawić. Umiałam. (milknie)",
+      "t": "Ołtarz odnawiałam. Święty miał popękaną twarz i ja… ja to umiem naprawić. Umiałam. (milknie)",
       "op": [
        {
         "t": "Spokojnie. Jeszcze jedno pytanie.",
@@ -7202,13 +7202,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "usg": {
-      "t": "(patrzy na ekran bez zrozumienia) To we mnie? To mnie podmienili."
+      "t": "(patrzy na ekran bez zrozumienia) To we mnie? Podmienili mnie."
      },
      "usta": {
       "t": "(nie odpowiada; ruchy ust trwają dalej)"
      }
     },
-    "domysl": "Nie wiem. Niech pan zapyta mamy. Mama zawsze wie."
+    "domysl": "Nie wiem. Mamy zapytajcie. Mama zawsze wie."
    },
    "matka": {
     "n": "Elżbieta Rybak",
@@ -7216,7 +7216,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Osiem dni temu powiedzieli mi, że to schizofrenia i że tak już będzie. Nie wierzę w to, panie doktorze. To nie moja córka.",
+      "t": "Osiem dni temu powiedzieli mi: schizofrenia, tak już zostanie. A ja w to nie wierzę. To nie jest moja córka, panie doktorze.",
       "op": [
        {
         "t": "Jak zaczęły się objawy?",
@@ -7237,7 +7237,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "poczatek": {
-      "t": "Dwa tygodnie temu zrobiła się dziwna. Potem gorzej z dnia na dzień. To nie przyszło nagle, to narastało.",
+      "t": "Dwa tygodnie temu zrobiła się jakaś dziwna. I z dnia na dzień coraz gorzej. To nie spadło nagle, to rosło.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -7247,7 +7247,7 @@ window.PRZYPADKI_D = {
       "daje": "narastanie"
      },
      "wczesniej": {
-      "t": "Nigdy. Normalne dziecko, dobre oceny, żadnych narkotyków. Pracowita jak jej ojciec.",
+      "t": "Nigdy! Normalna dziewczyna, dobre oceny, żadnych narkotyków. Pracowita, po ojcu.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -7257,7 +7257,7 @@ window.PRZYPADKI_D = {
       "daje": "zdrowa"
      },
      "brzuch": {
-      "t": "(po chwili) Narzekała na podbrzusze. Była u ginekologa wiosną, miał być jakiś USG.",
+      "t": "(po chwili) Na brzuch narzekała. Tu, na dole. Wiosną była u ginekologa, miała mieć jakieś USG.",
       "op": [
        {
         "t": "Zrobiła to USG?",
@@ -7271,7 +7271,7 @@ window.PRZYPADKI_D = {
       "daje": "brzuch_bol"
      },
      "usg": {
-      "t": "Nie pamiętam. Chyba przełożyła. Wtedy miała sesję, same ważne rzeczy.",
+      "t": "Nie pamiętam. Chyba przełożyła. Sesję wtedy miała, ważniejsze rzeczy na głowie.",
       "op": [
        {
         "t": "Kto przełożył tę wizytę?",
@@ -7284,7 +7284,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kto": {
-      "t": "(cisza) Ja. Ja zadzwoniłam i odwołałam. Zrobiłam to dla niej, żeby miała spokój do egzaminów.",
+      "t": "(cisza) Ja. Ja zadzwoniłam i odwołałam. Żeby miała spokój przed egzaminami.",
       "op": [
        {
         "t": "Rozumiem. Wróćmy do początku.",
@@ -7294,7 +7294,7 @@ window.PRZYPADKI_D = {
       "daje": "termin"
      },
      "infekcje": {
-      "t": "Nic takiego. Ani opryszczki, ani zapalenia mózgu, nic. Była zdrowa jak rydz do tych dwóch tygodni.",
+      "t": "Nie, nic. Ani opryszczki, ani żadnego zapalenia. Zdrowa była, póki się to nie zaczęło.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -7306,17 +7306,17 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "noc_drgawki": {
-      "t": "Drgawki? Nikt mi nie powiedział o żadnych drgawkach. (patrzy na Kingę przez szybę)"
+      "t": "Drgawki? Nikt mi nie powiedział o żadnych drgawkach! (patrzy na Kingę przez szybę)"
      },
      "usg": {
-      "t": "Guz? W jajniku? To przez to ona… Panie doktorze, ja odwołałam tę wizytę. Ja to zrobiłam.",
+      "t": "Guz? Na jajniku? I to przez to ona… Panie doktorze, ja tę wizytę odwołałam. Ja to zrobiłam.",
       "daje": "termin"
      },
      "brzuch_bol": {
-      "t": "Mówiła, że boli. Ja mówiłam, że to stres przed sesją."
+      "t": "Mówiła, że boli. A ja jej na to, że to ze stresu."
      }
     },
-    "domysl": "Że to nie jest choroba psychiczna. Tylko tyle wiem i tyle powtarzam od ośmiu dni."
+    "domysl": "Wiem jedno: to nie jest choroba psychiczna. Osiem dni to powtarzam i nikt nie słucha."
    },
    "kinga": {
     "n": "Kinga Mazur",
@@ -7324,7 +7324,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Przyjechałam od razu. Mogę ją zobaczyć? To znaczy… czy ona będzie pamiętać, że przyjechałam?",
+      "t": "Przyjechałam, jak tylko się dowiedziałam. Mogę do niej wejść? A ona… będzie w ogóle pamiętać, że byłam?",
       "op": [
        {
         "t": "Co działo się w akademiku przed przyjęciem?",
@@ -7345,7 +7345,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "akademik": {
-      "t": "Najpierw przestała sypiać i gadała do siebie przy obrazie. Potem zaczęła się bać wszystkiego. Myślałam, że to przemęczenie sesją.",
+      "t": "Najpierw przestała spać i gadała sama do siebie przy tym obrazie. Potem zaczęła się wszystkiego bać. Myślałam, że to przez sesję, no, że jest wykończona.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -7367,7 +7367,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "prawda": {
-      "t": "Trzy noce przed psychiatrią trzęsła się cała, sztywno, chyba ze dwie minuty. Potem spała jak kamień. Nagrałam to telefonem i nikomu nie pokazałam, bo bałam się, że ją zamkną na zawsze. Mam to nagranie.",
+      "t": "Trzy noce przed psychiatrią cała się trzęsła. Sztywna była, ze dwie minuty. A potem nie mogłam jej dobudzić. Nagrałam to. I nikomu nie pokazałam, bo się bałam, że ją zamkną na zawsze. Mam to w telefonie.",
       "op": [
        {
         "t": "Dziękuję. To bardzo ważne.",
@@ -7377,7 +7377,7 @@ window.PRZYPADKI_D = {
       "daje": "noc_drgawki"
      },
      "uzywki": {
-      "t": "Nic. Maja nie piła nawet piwa, bo mówiła, że ręce muszą jej być pewne przy pracy.",
+      "t": "Nic, przysięgam. Maja nawet piwa nie piła. Mówiła, że do obrazów musi mieć pewną rękę.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -7386,7 +7386,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "las": {
-      "t": "Nie, od lata nie. Żadnych kleszczy, nic takiego.",
+      "t": "Nie, ostatni raz latem. Żadnych kleszczy, nic.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -7398,14 +7398,14 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "usg": {
-      "t": "To da się wyciąć? To znaczy… ona wróci? Normalna?"
+      "t": "To się da wyciąć? I ona… wróci? Taka jak była?"
      },
      "eeg": {
-      "t": "Czyli to nagranie coś znaczyło. Powinnam była pokazać od razu.",
+      "t": "Czyli ten film był ważny. Mogłam od razu pokazać.",
       "daje": "noc_drgawki"
      }
     },
-    "domysl": "Że to nie schizofrenia. Maja jest najzdrowszą osobą, jaką znam. Była."
+    "domysl": "To nie jest żadna schizofrenia. Maja jest najnormalniejszą osobą, jaką znam. Była."
    },
    "psychiatra": {
     "n": "dr Marian Felde",
@@ -7413,7 +7413,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Przysłałem ją do państwa, bo coś mi tu nie gra. Pierwszy epizod po dwudziestce u kobiety, owszem, bywa. Ale nie z gorączką i nie z takim tętnem.",
+      "t": "Przysłałem ją, bo coś mi się tu nie zgadza. Pierwszy epizod w tym wieku, owszem, bywa. Ale nie z gorączką. I nie z takim tętnem.",
       "op": [
        {
         "t": "Jak reagowała na leki przeciwpsychotyczne?",
@@ -7430,7 +7430,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "leki": {
-      "t": "Żadnej poprawy, a sztywność rosła. Odstawiłem i nie zamierzam wracać, póki ktoś mi nie wykluczy zapalenia mózgu.",
+      "t": "Zero poprawy, a robiła się coraz sztywniejsza. Odstawiłem. I nie wrócę do nich, dopóki ktoś nie wykluczy zapalenia mózgu.",
       "op": [
        {
         "t": "Jeszcze jedno pytanie.",
@@ -7440,7 +7440,7 @@ window.PRZYPADKI_D = {
       "daje": "leki_bez"
      },
      "niepokoj": {
-      "t": "Te ruchy ust. To nie są ruchy polekowe, bo zaczęły się przed pierwszą tabletką. I to, że ona naprawdę nie pamięta, że jadła obiad.",
+      "t": "Te ruchy ust. To nie od leków, bo zaczęły się przed pierwszą tabletką. I jeszcze jedno: ona naprawdę nie pamięta, że godzinę temu jadła obiad.",
       "op": [
        {
         "t": "Jeszcze jedno pytanie.",
@@ -7450,7 +7450,7 @@ window.PRZYPADKI_D = {
       "daje": "usta"
      },
      "toks": {
-      "t": "Owszem, na przyjęciu. Czysto. Bez dopalaczy, bez amfetaminy, bez niczego.",
+      "t": "Tak, przy przyjęciu. Czysto. Żadnych dopalaczy, amfetaminy, nic.",
       "op": [
        {
         "t": "Jeszcze jedno pytanie.",
@@ -7462,13 +7462,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "nmdar": {
-      "t": "Przeciwciała. Osiem dni trzymałem na oddziale chorą z zapaleniem mózgu. Napiszę o tym pracę, żeby następnej trafiło się lepiej."
+      "t": "Przeciwciała. Czyli osiem dni trzymałem na psychiatrii dziewczynę z zapaleniem mózgu. Opiszę to. Żeby następna nie czekała."
      },
      "noc_drgawki": {
-      "t": "Napad drgawkowy przed przyjęciem? Gdybym to wiedział, nie zacząłbym od neuroleptyku."
+      "t": "Miała napad drgawek przed przyjęciem? Gdybym wiedział, nie dałbym jej neuroleptyku."
      }
     },
-    "domysl": "Organiczne. Jakie, to już państwa działka, ale na pewno nie czysta psychiatria."
+    "domysl": "Przyczyna jest w ciele. Jaka, to już państwo mi powiedzą. Ale to nie jest czysta psychiatria."
    }
   },
   "zblizenie": {
@@ -7705,15 +7705,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Opryszczki jeszcze nie wykluczyliśmy, a acyklowiru nikt nie zlecił."
+       "Opryszczki jeszcze nie wykluczyliśmy. A acyklowiru nikt nie zlecił."
       ],
       [
        "kruk",
-       "A gdyby to była ona?"
+       "A jeśli to jednak opryszczka?"
       ],
       [
        "nowicka",
-       "To właśnie tracilibyśmy czas. Podaję, do wyniku."
+       "To tracimy czas. Podaję, do wyniku."
       ],
       [
        "tekst",
@@ -7878,14 +7878,14 @@ window.PRZYPADKI_D = {
      "tetno"
     ],
     "t": "Na korytarzu monitor pokazuje tętno sprzątaczki, która podłączyła się dla żartu. Liczba skacze, choć kobieta stoi spokojnie i śpiewa pod nosem.",
-    "m": "Urojenia oddaliśmy psychiatrii i wszyscy poczuli ulgę. Ale tętno skacze samo, a usta ruszają się bez jej zgody. To mózg, nie myśli. Proszę oddać ulgę."
+    "m": "Napisano „psychoza” i wszystkim ulżyło. A tętno skacze jej samo i usta ruszają się same. Tego się nie wymyśla. To choruje mózg."
    },
    {
     "wym": [
      "brzuch_bol"
     ],
     "t": "Kruk ogląda w szufladzie dyżurki nieodebrane skierowania. Połowa dotyczy badań, które nic by nie zmieniły. Połowa nie.",
-    "m": "Choroba, która siedzi w głowie, nie zawsze się w głowie zaczyna. Niżej. Jeszcze niżej. Kto obejrzał jej miednicę, a kto uznał, że to nie jego piętro?"
+    "m": "Mózg choruje, ale powód może siedzieć gdzie indziej. Od wiosny boli ją podbrzusze. Kto to sprawdził? Tak myślałem."
    }
   ],
   "zrodla": [
@@ -8009,19 +8009,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Znam kogoś, kto na jedną twarz potrzebował ośmiu dni i się pomylił."
+      "Pani twarzy przyglądano się osiem dni i nikt nie zauważył, że same ruszają się usta."
      ],
      [
       "matka",
-      "Panie doktorze, ja do końca życia będę pamiętać, że odwołałam tamtą wizytę."
+      "Ja do końca życia będę pamiętać, że odwołałam tamtą wizytę."
      ],
      [
       "kruk",
-      "Proszę pamiętać też, że to pani nie dała za wygraną po ośmiu dniach na psychiatrii. Jedno i drugie było pani decyzją."
+      "To niech pani pamięta i to, że przez osiem dni jako jedyna mówiła pani, że to nie psychiatria. I miała pani rację."
      ],
      [
       "pacjentka",
-      "Kinga mi powiedziała o tym nagraniu. Bała się, że ją znienawidzę."
+      "Kinga mi powiedziała o tym filmie. Bała się, że ją znienawidzę."
      ],
      [
       "kruk",
@@ -8029,11 +8029,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Poprosiłam, żeby mi je pokazała. Chcę wiedzieć, co się ze mną działo, skoro sama tego nie pamiętam."
+      "Kazałam jej go sobie pokazać. Ja nic z tego nie pamiętam. A chcę wiedzieć, co się ze mną działo."
      ],
      [
       "kruk",
-      "To najzdrowsze zdanie, jakie dziś usłyszałem. A słyszałem dziś dwie odprawy."
+      "Pierwszy rozsądny człowiek, z którym dziś rozmawiam. A mam za sobą dwie odprawy."
      ]
     ]
    },
@@ -8047,19 +8047,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "matka",
-      "Ona mówi, czyta, poznaje wszystkich. Tylko nie wróci na uczelnię."
+      "Mówi, czyta, wszystkich poznaje. Tylko na studia już nie wróci."
      ],
      [
       "kruk",
-      "Mózg goi się wolniej niż obraz."
+      "Mózg goi się długo. A my zaczęliśmy za późno."
      ],
      [
       "psychiatra",
-      "Trzymałem ją osiem dni. Gdyby przeciwciała zbadano wcześniej…"
+      "Osiem dni u mnie leżała. Gdybyśmy wcześniej zbadali przeciwciała…"
      ],
      [
       "kruk",
-      "Pan ją przysłał. Większość nie przysyła. Niech pan na tym nie poprzestaje i napisze o tym tak, żeby przeczytali to inni."
+      "Pan ją przynajmniej przysłał. Większość nie przysyła. Niech pan to opisze, tak żeby inni przeczytali."
      ]
     ]
    },
@@ -8073,19 +8073,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "nowicka",
-      "Miała dwadzieścia trzy lata i rozpoznanie, które do niej nie pasowało."
+      "Dwadzieścia trzy lata. I rozpoznanie, które do niej nie pasowało."
      ],
      [
       "kruk",
-      "Pasowało wszystkim oprócz niej."
+      "Nie pasowało od pierwszego dnia. Tylko nikomu nie przeszkadzało."
      ],
      [
       "nowicka",
-      "Mówił pan, że tętno zawsze mówi prawdę."
+      "Pan od początku mówił o tym tętnie."
      ],
      [
       "kruk",
-      "Mówiłem. I patrzyłem, jak mówi, przez cztery dni. Proszę usiąść, zagramy jedną partię. Potem obie napiszemy, co trzeba zmienić w przyjęciach z psychiatrii."
+      "Mówiłem. Przez cztery dni mówiłem i na tym się skończyło. Niech pani siada. Napiszemy, co trzeba zmienić w przyjęciach z psychiatrii. Dziś."
      ]
     ]
    }
@@ -8103,7 +8103,7 @@ window.PRZYPADKI_D = {
    "img": "er_young_m"
   },
   "intro": "Wtorek, południe. Kacpra Dudka (19 lat), ucznia zegarmistrza, przywiozła matka. Od roku drżą mu ręce, od wiosny mówi niewyraźnie i wybucha złością. W szkole dostał naganę za przychodzenie na zajęcia po alkoholu.",
-  "kruk": "Kruk podaje Kacprowi kubek z wodą i patrzy nie na ręce, tylko na kącik ust. Kruk: „Szkoła napisała: po alkoholu. Od piwa ręka drży rano. Panu drży od roku, o każdej porze, z zegarmistrzowską dokładnością. Kto to pisał i co wtedy pił?”",
+  "kruk": "Kruk podaje Kacprowi kubek z wodą i patrzy nie na ręce, tylko na kącik ust. Kruk: „Szkoła napisała: przychodzi po alkoholu. Po alkoholu ręka drży rano. Panu drży od roku, o każdej porze. Kto to pisał i co wtedy pił?”",
   "dowody": {
    "drzenie": {
     "t": "Od roku drżą mu ręce, coraz mocniej",
@@ -8272,7 +8272,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Nie piłem. Od tego zacznijmy, bo wszyscy od tego zaczynają. Nie piłem.",
+      "t": "Nie piłem. Od razu mówię, bo wszyscy od tego zaczynają. Nie piłem!",
       "op": [
        {
         "t": "Wierzę panu. Od kiedy drżą ręce?",
@@ -8293,7 +8293,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rece": {
-      "t": "Od zeszłej zimy. Najpierw tylko przy włosie, wie pan, taka sprężynka cieńsza od rzęsy. Teraz nie umiem zapiąć guzika.",
+      "t": "Od zeszłej zimy. Najpierw tylko przy włosie, to taka sprężynka, cieńsza od rzęsy. A teraz guzika nie zapnę.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -8302,7 +8302,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "jedzenie": {
-      "t": "Normalnie. Jem u siebie w pokoju.",
+      "t": "Normalnie. U siebie w pokoju jem.",
       "op": [
        {
         "t": "Dlaczego sam?",
@@ -8315,7 +8315,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "sam": {
-      "t": "Bo się krztuszę. Zupą, chlebem, własną śliną. Mama by zaraz płakała, a ja nie mam siły na płakanie.",
+      "t": "Bo się krztuszę. Zupą, chlebem, śliną nawet. Mama by zaraz ryczała, a ja nie mam na to siły.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -8325,7 +8325,7 @@ window.PRZYPADKI_D = {
       "daje": "krztusi"
      },
      "zlosc": {
-      "t": "Nie wiem. Rzuciłem budzikiem w ścianę. Dobrym budzikiem. Potem godzinę zbierałem sprężynki i nie mogłem ich złapać.",
+      "t": "Nie wiem. Budzikiem o ścianę rzuciłem. Dobrym budzikiem. Potem godzinę zbierałem sprężynki i nie mogłem złapać ani jednej.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -8334,7 +8334,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "warsztat": {
-      "t": "Wskazówka sekundowa. Trzeba ją nasadzić jednym ruchem. Majster mówi: nie oddychaj. Ja nie oddycham, a ona i tak tańczy.",
+      "t": "Wskazówka sekundowa. Nasadza się ją jednym ruchem. Majster mówi: nie oddychaj. No to nie oddycham. A ona i tak tańczy.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -8345,16 +8345,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kf": {
-      "t": "Pierścień? W oku? Mama mówiła, że mam ładne oczy, takie ze złotem."
+      "t": "Obrączka? W oku? Mama zawsze mówiła, że mam ładne oczy. Takie ze złotem."
      },
      "alko": {
-      "t": "No proszę. Niech pan to wydrukuje. Dwa razy, jedno dla szkoły."
+      "t": "No i co? No i co?! Niech pan to wydrukuje. Dwa razy. Jedno dla szkoły."
      },
      "brat": {
-      "t": "Bartek. Miał siedemnaście lat. U nas się o nim nie rozmawia, bo mama wychodzi z pokoju."
+      "t": "Bartek. Siedemnaście lat miał. U nas się o nim nie mówi, bo mama wtedy wychodzi z pokoju."
      }
     },
-    "domysl": "Nie wiem. Ja znam się na zegarkach. Tam, jak coś drży, to czegoś jest za dużo albo za mało."
+    "domysl": "Nie wiem. Ja się na zegarkach znam. Jak zegarek drży, to coś mu do środka wlazło."
    },
    "matka": {
     "n": "Renata Dudek",
@@ -8362,7 +8362,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Panie doktorze, on się zmienił. Szkoła mówi, że pije. Ja sprawdzam plecaki i nic nie znajduję, a on na mnie krzyczy.",
+      "t": "On się zmienił, panie doktorze. Szkoła mówi, że pije. Plecak mu przeszukuję, nic nie ma, a on się na mnie drze.",
       "op": [
        {
         "t": "Czy ktoś w rodzinie miał drżenie albo otępienie?",
@@ -8379,7 +8379,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rodzina": {
-      "t": "Nikt. Rodzice zdrowi, mąż zdrowy, dziadek męża w wieku dziewięćdziesięciu lat nawlekał igłę.",
+      "t": "Nikt. My zdrowi, rodzice zdrowi. Dziadek męża po dziewięćdziesiątce igłę nawlekał.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -8389,7 +8389,7 @@ window.PRZYPADKI_D = {
       "daje": "rodzice"
      },
      "watroba": {
-      "t": "(odwraca wzrok) Coś mu tam wychodziło w szkole podstawowej. Podwyższone. Pani doktor mówiła, że to po wirusie i że przejdzie.",
+      "t": "(odwraca wzrok) Coś mu wychodziło, w podstawówce. Podwyższone. Pani doktor mówiła, że po wirusie i że przejdzie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -8398,7 +8398,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rodzenstwo": {
-      "t": "Hania, czternaście lat. Zdrowa jak ryba.",
+      "t": "Hanię. Czternaście lat. Zdrowa jak ryba.",
       "op": [
        {
         "t": "Tylko Hania?",
@@ -8423,21 +8423,21 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "proby": {
-      "t": "Znowu wątroba? Nie. Proszę, tylko nie wątroba. Bartek też miał wątrobę. Mój starszy syn. Siedemnaście lat, dwa tygodnie i koniec. Nikt nam nie powiedział, od czego.",
+      "t": "Znowu wątroba? Nie. Błagam, tylko nie wątroba. Bartek też miał wątrobę. Mój starszy. Siedemnaście lat. Dwa tygodnie i koniec. Nikt nam nie powiedział, od czego.",
       "daje": "brat"
      },
      "kf": {
-      "t": "Miedź? To się dziedziczy? To Bartek… Mój starszy syn umarł na wątrobę. Miał siedemnaście lat.",
+      "t": "Miedź? I to się dziedziczy? To Bartek… Mój starszy syn umarł na wątrobę. Siedemnaście lat miał.",
       "daje": "brat"
      },
      "alko": {
-      "t": "Czyli mówił prawdę. A ja mu wąchałam kurtkę."
+      "t": "Czyli mówił prawdę. A ja mu kurtkę wąchałam."
      },
      "siostra": {
-      "t": "Hania też? Przywiozę ją dzisiaj. Teraz. Powiedzcie tylko, na które piętro."
+      "t": "Hania też? Przywiozę ją. Dziś, zaraz. Tylko powiedzcie, na które piętro."
      }
     },
-    "domysl": "Myślałam, że to dorastanie. Potem, że złe towarzystwo. Teraz to już boję się myśleć."
+    "domysl": "Najpierw myślałam, że dorasta. Potem, że złe towarzystwo. Teraz to się boję myśleć."
    },
    "majster": {
     "n": "Edward Pilch",
@@ -8445,7 +8445,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Czterdzieści lat uczę chłopaków. Kacper miał najlepszą rękę ze wszystkich. Miał, panie doktorze. I nikt mi nie wmówi, że to wódka.",
+      "t": "Czterdzieści lat chłopaków uczę. Kacper miał najlepszą rękę ze wszystkich. Miał, panie doktorze. I niech mi nikt nie wmawia, że to wódka.",
       "op": [
        {
         "t": "Skąd ta pewność?",
@@ -8462,7 +8462,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "pewnosc": {
-      "t": "Siedzimy ramię w ramię, przy jednej lampie. Czuję, co jadł na śniadanie. Alkoholu nie czułem ani razu.",
+      "t": "Ramię w ramię siedzimy, przy jednej lampie. Ja wiem, co on jadł na śniadanie. Alkoholu nie czułem ani razu.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -8472,7 +8472,7 @@ window.PRZYPADKI_D = {
       "daje": "trzezwy"
      },
      "pomylki": {
-      "t": "Prowadzę zeszyt. Każda naprawa, każda pomyłka. Pierwsza w zeszłym roku w listopadzie. Potem dwie w miesiącu, potem dziesięć. Równo jak zegar, tylko w złą stronę.",
+      "t": "Zeszyt prowadzę. Każda naprawa, każda pomyłka. Pierwsza w listopadzie zeszłego roku. Potem dwie na miesiąc, potem dziesięć. Równiutko. Tylko w złą stronę.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -8482,7 +8482,7 @@ window.PRZYPADKI_D = {
       "daje": "rok"
      },
      "inne": {
-      "t": "Zaczął się garbić nad stołem i trzymać łokieć przy ciele, żeby uciszyć rękę. I wyciera usta. Ciągle wyciera usta.",
+      "t": "Garbi się i łokieć do boku przyciska, żeby tę rękę uspokoić. I usta wyciera. Ciągle usta wyciera.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -8494,13 +8494,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "mr": {
-      "t": "Czyli nie guz. To już coś. Mogę mu powiedzieć, że stołek na niego czeka?"
+      "t": "Czyli nie guz. No, to już coś. Mogę mu powiedzieć, że stołek na niego czeka?"
      },
      "spirala": {
-      "t": "Niech pan patrzy, jakie równe ząbki. Jak kółko wychwytowe. To nie jest pijana ręka."
+      "t": "Niech pan patrzy, jakie równe ząbki. Jak w kole zębatym. Pijany by tak nie narysował."
      }
     },
-    "domysl": "Zegarek, który się spieszy, też nie jest pijany. Coś mu się dostało do mechanizmu."
+    "domysl": "Zegarek jak się spieszy, to też nie jest pijany. Coś się do mechanizmu dostało."
    }
   },
   "dni": {
@@ -8596,11 +8596,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "matka",
-       "Zrobiłam mu wątróbkę. Na wzmocnienie."
+       "Wątróbkę mu usmażyłam! Na wzmocnienie."
       ],
       [
        "kruk",
-       "Wątróbka to miedź na talerzu. Powinna była to pani usłyszeć od nas przed wypisem. Doktor Nowicka zaraz podyktuje całą listę."
+       "Niech on to odłoży. W wątróbce jest najwięcej miedzi. Powinniśmy byli to pani powiedzieć przed wypisem. Doktor Nowicka zaraz podyktuje listę."
       ]
      ]
     },
@@ -8620,11 +8620,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "matka",
-       "Hania? Hania jest zdrowa. Nic jej nie dolega."
+       "Hania? Ale Hania jest zdrowa. Nic jej nie dolega."
       ],
       [
        "kruk",
-       "O jej bracie też tak pani mówiła. Nikt nie zapisał jej na badania. Zapisuję teraz."
+       "O Kacprze też pani tak mówiła. Nikt jej nie zapisał na badania. Zapisuję ją teraz."
       ]
      ]
     },
@@ -8656,11 +8656,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "matka",
-       "Przyszło wezwanie na terapię uzależnień. On nie pije, panie docencie!"
+       "Wezwanie na odwyk przyszło! On nie pije, panie docencie!"
       ],
       [
        "kruk",
-       "Nie pije. My to wiedzieliśmy, a skierowanie i tak wyszło. Odwołuję je i przepraszam syna. Osobiście, nie pismem."
+       "Nie pije. Wiedzieliśmy o tym i mimo to wysłaliśmy skierowanie. Odwołuję. I przeproszę go osobiście."
       ]
      ]
     },
@@ -8787,14 +8787,14 @@ window.PRZYPADKI_D = {
      "proby"
     ],
     "t": "Kruk próbuje oczyścić ekspres w dyżurce. Rurka jest zielona od nalotu, a kawa smakuje jak moneta.",
-    "m": "Ręce poszły do neurologa, wątroba do hepatologa, a pacjent został na korytarzu. A gdyby to była jedna rura, w której coś się odkłada?"
+    "m": "Ręce ogląda neurolog, wątrobę hepatolog, a całego chłopaka nikt. Coś się w nim odkłada. I w wątrobie, i w mózgu. Co?"
    },
    {
     "wym": [
      "brat"
     ],
     "t": "Na tablicy ogłoszeń wisi drzewo genealogiczne z konkursu dla dzieci personelu. Jedna gałąź jest ucięta w pół.",
-    "m": "Dwóch synów, dwie chore wątroby i zdrowi rodzice. Rodzice zdrowi, więc nie dziedziczne? Proszę oddać maturę z biologii. Kto jeszcze wisi na tym drzewie?"
+    "m": "Dwóch synów z chorą wątrobą, rodzice zdrowi. Więc nie dziedziczne? Komuś należy się poprawka z biologii. I przypominam, że oni mają jeszcze córkę."
    }
   ],
   "zrodla": [
@@ -8881,7 +8881,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "majster",
-      "Siedzi. Za pierwszym razem. Panie docencie, niech pan spojrzy."
+      "Siedzi. Za pierwszym razem! Panie docencie, niech pan patrzy."
      ],
      [
       "kruk",
@@ -8889,15 +8889,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "To pański zegarek, panie docencie. Spóźniał się, zanim go dotknąłem."
+      "To pański zegarek. Spóźniał się, zanim go dotknąłem."
      ],
      [
       "matka",
-      "Hania bierze leki od lutego. Nic jej nie jest. Pierwszy raz mam dziecko, któremu nic nie jest, i wiem dlaczego."
+      "Hania bierze leki od lutego. Nic jej nie jest. I pierwszy raz wiem dlaczego."
      ],
      [
       "kruk",
-      "Bartka nikt nie zapytał o oczy. Kacpra zapytano. O jednego za późno, o dwoje w porę."
+      "Bartkowi nikt nie spojrzał w oczy. Kacprowi tak. Hania zdążyła, zanim cokolwiek zaczęło ją boleć."
      ]
     ]
    },
@@ -8911,15 +8911,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "majster",
-      "Stołek trzymam. Powiedziałem mu, że stołek trzymam."
+      "Stołek trzymam. Powiedziałem mu, że trzymam."
      ],
      [
       "pacjent",
-      "Zegary… słyszę. Dobrze słyszę."
+      "Zegary… słyszę. Dobrze… słyszę."
      ],
      [
       "kruk",
-      "Patrzyliśmy na ręce. Trzeba było spojrzeć w oczy. Mieliśmy na to cały rok i jedną lampę."
+      "Wszyscy patrzyli mu na ręce. Trzeba było poświecić w oczy. Mieliśmy na to rok."
      ],
      [
       "majster",
@@ -8927,7 +8927,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "A teraz się leczy. I siostra się leczy. To mniej, niż powinno być, i więcej, niż miał jego brat."
+      "Teraz się leczy. I siostra się leczy. Mało. Ale jego brat nie miał nawet tego."
      ]
     ]
    },
@@ -8941,11 +8941,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "lis",
-      "Miał dziewiętnaście lat. Jego brat siedemnaście."
+      "Dziewiętnaście lat miał. Jego brat siedemnaście."
      ],
      [
       "kruk",
-      "I dwa razy ta sama odpowiedź: nie wiadomo, od czego."
+      "I matka dwa razy usłyszała, że nie wiadomo, od czego."
      ],
      [
       "lis",
@@ -8953,7 +8953,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Więc proszę zadzwonić do matki i umówić dziewczynkę. Dzisiaj. Jeszcze zanim pani zacznie płakać."
+      "Więc niech pani do niej zadzwoni i umówi dziewczynkę. Dzisiaj. Płakać można potem."
      ]
     ]
    }
@@ -8972,7 +8972,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_f"
   },
   "intro": "Sobota, wieczór. Dorota Sawicka (38 lat), fryzjerka, przyjechała z mężem. Od trzech dni boli ją lewa strona szyi, twarzy i głowy. Od lat leczy się na migrenę. Lekarz w nocnej pomocy zapisał jej silniejsze tabletki i kazał spać w ciemności.",
-  "kruk": "Kruk gasi światło w gabinecie, liczy do pięciu i zapala. Patrzy tylko na oczy pacjentki. Kruk: „Migrenę zna pani od dwudziestu lat. Proszę mi ją przedstawić. Bo ta, z którą pani dziś przyszła, podaje się za nią i robi to słabo.”",
+  "kruk": "Kruk gasi światło w gabinecie, liczy do pięciu i zapala. Patrzy tylko na oczy pacjentki. Kruk: „Migrenę zna pani od dwudziestu lat. Proszę mi ją opisać. A teraz ten ból. No właśnie. To nie jest ta sama choroba.”",
   "dowody": {
    "szyja": {
     "t": "Od trzech dni ból lewej strony szyi i twarzy",
@@ -9125,7 +9125,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Mam migrenę od liceum, panie doktorze. Proszę mi dać zastrzyk i pojadę do domu. Jutro mam trzy panny młode od siódmej.",
+      "t": "Migrenę mam od liceum, panie doktorze. Zastrzyk mi pan da i jadę. Jutro od siódmej mam trzy panny młode!",
       "op": [
        {
         "t": "Czy ten ból jest taki jak zawsze?",
@@ -9146,7 +9146,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "taki": {
-      "t": "Nie… Zwykle mnie mdli i muszę spać. A tu ani mdłości, ani sen nie pomaga. I ciągnie od szyi, o tędy, pod szczęką.",
+      "t": "No… nie. Zwykle mnie mdli i muszę się położyć. A tu ani mdłości, ani spanie nie pomaga. I ciągnie od szyi, o, tędy, pod szczękę.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -9156,7 +9156,7 @@ window.PRZYPADKI_D = {
       "daje": "inny"
      },
      "przerwy": {
-      "t": "Bez przerwy. Zaczęło się w środę, przez parę godzin rosło i tak stoi. Oko mi nie łzawi, nos czysty.",
+      "t": "Bez przerwy. W środę się zaczęło, parę godzin rosło i tak stoi. Oko nie łzawi, nos czysty.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -9166,7 +9166,7 @@ window.PRZYPADKI_D = {
       "daje": "ciagly"
      },
      "oczy": {
-      "t": "Klientka mi powiedziała, że mam jedno oko mniejsze. Myślałam, że ze zmęczenia.",
+      "t": "Klientka mi powiedziała, że mam jedno oko mniejsze. Myślałam, że z niewyspania.",
       "op": [
        {
         "t": "Widziała pani przez cały czas dobrze?",
@@ -9179,7 +9179,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "ciemno": {
-      "t": "Wczoraj przy suszarce lewe oko zgasło. Jak zasłona. Parę minut i wróciło. Nie mówiłam mężowi, bo by mnie tu przywiózł wczoraj.",
+      "t": "Wczoraj stoję z suszarką i lewe oko mi zgasło. Jakby ktoś zasłonę spuścił. Parę minut i wróciło. Mężowi nie mówiłam, boby mnie tu od razu przywiózł.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -9189,7 +9189,7 @@ window.PRZYPADKI_D = {
       "daje": "oko"
      },
      "karkiem": {
-      "t": "Nic takiego. (zerka na męża) Byłam się rozluźnić. Fryzjerki mają kark z betonu.",
+      "t": "Nic takiego. (zerka na męża) No, byłam się rozluźnić. My, fryzjerki, mamy karki z betonu.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -9200,16 +9200,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "horner": {
-      "t": "Czyli klientka miała rację. Cały dzień stoję przed lustrem i widzę wszystkich, tylko nie siebie."
+      "t": "Czyli klientka miała rację. Cały dzień przed lustrem stoję i siebie jednej nie widzę."
      },
      "nastawil": {
-      "t": "Igor to dobry chłopak. Chciał pomóc. Chrupnęło, zakręciło mi się w głowie i śmialiśmy się z tego."
+      "t": "Igor to dobry chłopak, chciał pomóc. Chrupnęło, zakręciło mi się w głowie. Śmialiśmy się z tego."
      },
      "angio": {
-      "t": "W tętnicy? Od masażu? A ja jutro miałam czesać panny młode."
+      "t": "Rozdarła się tętnica? Od masażu? A ja jutro panny młode miałam czesać…"
      }
     },
-    "domysl": "Że to migrena. Zawsze to jest migrena."
+    "domysl": "No migrena. U mnie zawsze jest migrena."
    },
    "maz": {
     "n": "Adam Sawicki",
@@ -9217,7 +9217,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Ona zawsze mówi, że to nic. Tym razem przywiozłem ją prawie siłą. Trzymała się za szyję całą drogę.",
+      "t": "Ona zawsze mówi, że to nic. Tym razem ją siłą do auta wsadziłem. Całą drogę się za szyję trzymała.",
       "op": [
        {
         "t": "Co robiła w dniu, kiedy zaczęło boleć, i dzień wcześniej?",
@@ -9234,7 +9234,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "dzien": {
-      "t": "We wtorek była na masażu karku. Dostała karnet na urodziny. Ode mnie. W środę rano już ją bolało.",
+      "t": "We wtorek była na masażu. Karnet dostała na urodziny. Ode mnie. A w środę rano już ją bolało…",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -9244,7 +9244,7 @@ window.PRZYPADKI_D = {
       "daje": "masaz"
      },
      "jeszcze": {
-      "t": "W nocy mnie budzi i pyta, czy słyszę. Szumi jej w lewym uchu, w rytm serca. Ja nic nie słyszę.",
+      "t": "W nocy mnie budzi i pyta, czy słyszę. Szumi jej w lewym uchu, w rytm serca. A ja nic nie słyszę.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -9254,7 +9254,7 @@ window.PRZYPADKI_D = {
       "daje": "szum"
      },
      "leki": {
-      "t": "Te na migrenę, jak boli. I tabletki antykoncepcyjne, od dawna.",
+      "t": "Te na migrenę, jak ją boli. No i antykoncepcyjne, od lat.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -9266,13 +9266,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "oko": {
-      "t": "Straciła wzrok w jednym oku i nic mi nie powiedziała? Dorota!"
+      "t": "Na oko nie widziałaś i nic mi nie powiedziałaś? Dorota!"
      },
      "angio": {
       "t": "To ja jej kupiłem ten karnet. Panie doktorze, to ja go kupiłem."
      }
     },
-    "domysl": "Że się przepracowała. Stoi dziesięć godzin z rękami w górze."
+    "domysl": "Że się przepracowała. Dziesięć godzin dziennie z rękami w górze stoi."
    },
    "masazysta": {
     "n": "Igor Kos",
@@ -9280,7 +9280,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Pani Dorota? Tak, była we wtorek. Zwykły masaż relaksacyjny. Wyszła zadowolona.",
+      "t": "Pani Dorota? A była, we wtorek. Zwykły masaż, relaks. Zadowolona wyszła.",
       "op": [
        {
         "t": "Czy ruszał pan jej głową?",
@@ -9293,7 +9293,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "glowa": {
-      "t": "Lekko. To znaczy normalnie. Wszystko było normalnie.",
+      "t": "Lekko. To znaczy, normalnie. No normalnie wszystko było.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -9302,7 +9302,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "po": {
-      "t": "Dobrze. Może trochę blada. Dałem jej wody.",
+      "t": "Dobrze. No, może trochę zbladła. Wody jej dałem.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -9313,18 +9313,18 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "horner": {
-      "t": "Oko? Od karku? (długo milczy) Skręciłem jej głowę. Tak mocniej, na raz, widziałem to w internecie. Chrupnęło i zrobiła się biała jak ściana. Nie jestem fizjoterapeutą, skończyłem kurs weekendowy.",
+      "t": "Oko? Od karku? (długo milczy) Skręciłem jej głowę. Mocniej, na raz. W internecie widziałem. Chrupnęło i zrobiła się biała jak ściana. Ja nie jestem fizjoterapeutą. Weekendowy kurs mam.",
       "daje": "nastawil"
      },
      "masaz": {
-      "t": "Dobrze, powiem. Nastawiłem jej kark. Jednym ruchem. Chrupnęło, zbladła, usiadła. Myślałem, że tak ma być.",
+      "t": "Dobra, powiem. Kark jej nastawiłem. Jednym ruchem. Chrupnęło, zbladła, usiadła. Myślałem, że tak ma być.",
       "daje": "nastawil"
      },
      "angio": {
-      "t": "Boże. Czy ona będzie żyła? Ja już nikogo nie dotknę."
+      "t": "O Boże. Czy ona będzie żyła? Ja już nikogo nie dotknę."
      }
     },
-    "domysl": "Napięcie mięśni. U fryzjerek to klasyka."
+    "domysl": "Napięcie mięśni. U fryzjerek standard."
    }
   },
   "dni": {
@@ -9423,11 +9423,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "maz",
-       "Siedzę i patrzę, czy ona się równo uśmiecha. Nikt inny nie patrzy."
+       "Siedzę i patrzę, czy się równo uśmiecha. Bo nikt inny nie patrzy."
       ],
       [
        "kruk",
-       "Robi pan to, co powinien robić oddział udarowy. Nie zleciliśmy go. Żonę przenosimy teraz, a pan idzie spać."
+       "Robi pan to, co powinien robić oddział udarowy. Nie zleciliśmy go. Przenosimy żonę teraz. A pan idzie spać."
       ],
       [
        "tekst",
@@ -9452,11 +9452,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "maz",
-       "Kupiłem jej karnet na masaż. Na szyję, taki porządny."
+       "Kupiłem jej karnet na masaż! Na szyję, taki porządny."
       ],
       [
        "kruk",
-       "W wypisie powinno stać dużymi literami: szyi nie ruszać. Nie stoi. To nasz błąd, nie pański."
+       "Nie.  W wypisie powinno być dużymi literami: szyi nie ruszać. Nie ma. To nasz błąd, nie pański."
       ],
       [
        "pacjentka",
@@ -9599,7 +9599,7 @@ window.PRZYPADKI_D = {
      "horner"
     ],
     "t": "W dyżurce miga jedna z dwóch lampek nad lustrem. Elektryk mówi, że żarówka jest dobra, tylko kabel przetarł się w ścianie, za rurą.",
-    "m": "Oko zdrowe, powieka zdrowa, więc wpisano migrenę i wszyscy odetchnęli. Przetarł się kabel. Którędy biegnie i wzdłuż jakiej rury?"
+    "m": "Powieka opadła, źrenica się zwęziła, a oko zdrowe. Nerw do tego oka biegnie przez szyję, tuż przy tętnicy. A szyja ją boli od środy. Połączcie to ktoś."
    },
    {
     "wym": [
@@ -9607,7 +9607,7 @@ window.PRZYPADKI_D = {
      "inny"
     ],
     "t": "Kruk odkręca termos jednym szarpnięciem. Coś chrupie, a kawa cieknie między ściankami, choć z zewnątrz termos jest cały.",
-    "m": "Z zewnątrz ani śladu, więc nic się nie stało. Tak myśli każdy, kto nie widział, jak tynk trzyma się bez ściany. Kto szarpnął ją za szyję dzień przed bólem?"
+    "m": "Na szyi nie ma nawet siniaka, więc uznaliście, że nic się nie stało. Tętnica pęka od środka. Kto jej skręcał kark dzień przed bólem?"
    }
   ],
   "zrodla": [
@@ -9692,19 +9692,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Proszę nie ruszać głową, panie docencie. Ja panu nic nie nastawiam, tylko przycinam."
+      "Proszę głową nie ruszać, panie docencie. Nic panu nie nastawiam, tylko podcinam."
      ],
      [
       "kruk",
-      "Doceniam. Znam panią od tej strony, od której boli."
+      "Doceniam."
      ],
      [
       "maz",
-      "Oddałem karnet. Kupiłem jej za to krzesło na kółkach."
+      "Karnet oddałem. Krzesło na kółkach jej kupiłem."
      ],
      [
       "pacjentka",
-      "Klientka znowu patrzy mi w oko. Mówię jej, że to pamiątka."
+      "Ta klientka znowu mi w oko zagląda. Mówię jej, że to pamiątka."
      ],
      [
       "kruk",
@@ -9716,7 +9716,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Grzywkę zostawiamy. Rezydenci muszą się czegoś bać."
+      "Zostawiamy. Rezydenci muszą się czegoś bać."
      ]
     ]
    },
@@ -9730,15 +9730,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Lewą… też… się da. Krzywo, ale się da."
+      "Lewą… też… się da. Krzywo. Ale się da."
      ],
      [
       "maz",
-      "Strzyże mnie co tydzień. Nie mam już z czego."
+      "Co tydzień mnie strzyże. Już nie bardzo ma co."
      ],
      [
       "kruk",
-      "Miała pani jedno oko mniejsze od środy. W papierach było napisane „migrena” i nikt nie podniósł wzroku znad papierów."
+      "Od środy miała pani jedną źrenicę węższą. W papierach stało „migrena” i nikt nie spojrzał pani w oczy."
      ],
      [
       "maz",
@@ -9746,7 +9746,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Ja podniosłem za późno. Proszę przyjść w sobotę. Mnie też trzeba ostrzyc."
+      "Ja za późno.  Przyjdę w sobotę. Mnie też trzeba ostrzyc."
      ]
     ]
    },
@@ -9760,11 +9760,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "nowicka",
-      "To ja napisałam „migrena”. Na samej górze, drukowanymi."
+      "To ja napisałam „migrena”. Na samej górze. Drukowanymi."
      ],
      [
       "kruk",
-      "Przepisała pani. To co innego. Tak się rodzą rozpoznania: ktoś kiedyś napisał, a reszta przepisuje."
+      "Przepisała pani. Ktoś wcześniej napisał, a reszta przepisywała. Ja to podpisałem."
      ],
      [
       "nowicka",
@@ -9772,7 +9772,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Masażysta. Dzwoni co godzinę i pyta, czy ona się obudziła. Ja odbiorę."
+      "Masażysta. Co godzinę pyta, czy się obudziła. Ja odbiorę."
      ]
     ]
    }
@@ -9791,7 +9791,7 @@ window.PRZYPADKI_D = {
    "img": "er_mid_m"
   },
   "intro": "Piątek, noc. Roberta Mazurka (45 lat), kucharza, przywiozła straż miejska. Zataczał się na przystanku i nie umiał powiedzieć, dokąd jedzie. W karcie ktoś wpisał ołówkiem: „pijany, do wytrzeźwienia”.",
-  "kruk": "Kruk nie pochyla się, żeby powąchać. Podnosi pasek od spodni pacjenta i liczy dziurki. Kruk: „Trzy nowe dziurki, zrobione nożem. A państwo wąchają mu oddech. Ten człowiek nie pije. Ten człowiek znika, a wy szukacie butelki.”",
+  "kruk": "Kruk nie pochyla się, żeby powąchać. Podnosi pasek od spodni pacjenta i liczy dziurki. Kruk: „Trzy nowe dziurki w pasku, zrobione nożem. Schudł, i to szybko. A państwo wąchają mu oddech. On nie jest pijany. Sprawdźcie, kiedy ostatnio coś jadł.”",
   "dowody": {
    "chwieje": {
     "t": "Zatacza się, nie utrzymuje kierunku",
@@ -9949,7 +9949,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Stolik czwarty czeka. Kto wziął moje noże? Proszę pana, tu nie wolno wchodzić, tu jest kuchnia.",
+      "t": "Czwórka czeka! Kto wziął moje noże? Proszę pana, tu nie wolno wchodzić, tu jest kuchnia.",
       "op": [
        {
         "t": "Panie Robercie, gdzie pan jest?",
@@ -9966,7 +9966,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "gdzie": {
-      "t": "Na zmianie. Jest wtorek, danie dnia. Nie. Przystanek. Ja jechałem na przystanek.",
+      "t": "Na zmianie. Wtorek jest, danie dnia. Nie. Przystanek. Ja na przystanek jechałem.",
       "op": [
        {
         "t": "Dobrze. Jeszcze jedno pytanie.",
@@ -9975,7 +9975,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "jadl": {
-      "t": "Próbowałem sosu. Kucharz zawsze próbuje. Potem… potem idę na zaplecze. Nikomu nie mówić.",
+      "t": "Sosu próbowałem. Kucharz zawsze próbuje. A potem… potem idę na zaplecze. Nikomu nie mówić.",
       "op": [
        {
         "t": "Dobrze. Jeszcze jedno pytanie.",
@@ -9984,7 +9984,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "widzi": {
-      "t": "Pan jest dwa razy. Jak zamknę jedno oko, to pan jest raz. Tak jest lepiej.",
+      "t": "Pan jest dwa razy. Jak zamknę jedno oko, to raz. Raz jest lepiej.",
       "op": [
        {
         "t": "Dobrze. Jeszcze jedno pytanie.",
@@ -9995,13 +9995,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "blizny": {
-      "t": "To? To od kuchni. Od kuchni człowiek ma różne blizny."
+      "t": "To? To z kuchni. W kuchni człowiek ma różne blizny."
      },
      "pasek": {
-      "t": "Schudłem. Wreszcie schudłem. Wszyscy mówią, że świetnie wyglądam."
+      "t": "Schudłem. Nareszcie schudłem. Wszyscy mówią, że świetnie wyglądam."
      }
     },
-    "domysl": "Trzeba dosolić. Zawsze trzeba dosolić."
+    "domysl": "Dosolić trzeba. Zawsze trzeba dosolić."
    },
    "zona": {
     "n": "Izabela Mazurek",
@@ -10009,7 +10009,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Pijany? Kto to napisał? Proszę to skreślić. Teraz, przy mnie.",
+      "t": "Pijany? Kto to napisał?! Proszę to skreślić. Teraz, przy mnie.",
       "op": [
        {
         "t": "Czy mąż pije alkohol?",
@@ -10030,7 +10030,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "pije": {
-      "t": "Jego ojciec pił. Robert od dwudziestu lat nie wziął do ust nawet wina do sosu. Każe próbować innym.",
+      "t": "Jego ojciec pił. Robert od dwudziestu lat kropli nie wziął. Nawet wina do sosu nie próbuje, każe chłopakom.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10040,7 +10040,7 @@ window.PRZYPADKI_D = {
       "daje": "niepije"
      },
      "kiedy": {
-      "t": "Od wtorku. Najpierw mówił, że mu się dwoi, potem zaczął się obijać o futryny. Z dnia na dzień gorzej.",
+      "t": "Od wtorku. Najpierw mu się dwoiło, potem zaczął o framugi zahaczać. Z dnia na dzień gorzej.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10050,7 +10050,7 @@ window.PRZYPADKI_D = {
       "daje": "narasta"
      },
      "operacja": {
-      "t": "Nie. To znaczy… był w sanatorium. Dwa tygodnie. Proszę o to nie pytać, obiecałam mu.",
+      "t": "Nie. To znaczy… w sanatorium był. Dwa tygodnie. Niech pan nie pyta, obiecałam mu.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10059,7 +10059,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "je": {
-      "t": "Mało. Schudł, wszyscy go chwalą. (ciszej) Ale ja słyszę, co się dzieje w łazience po każdym obiedzie. Od miesiąca.",
+      "t": "Mało. Schudł, wszyscy go chwalą. Ale ja słyszę, co się dzieje w łazience po każdym obiedzie. Od miesiąca.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10071,15 +10071,15 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "blizny": {
-      "t": "No dobrze. Nie było sanatorium. Miał operację żołądka, siedem tygodni temu, prywatnie. Wstydził się. Kucharz, który nie może jeść. Kazał mi przysiąc, że nikomu nie powiem.",
+      "t": "No dobrze. Nie było sanatorium. Żołądek mu zoperowali, siedem tygodni temu, prywatnie. Kucharz, który nie może jeść. Wstydził się. Kazał mi przysiąc, że nikomu nie powiem.",
       "daje": "operacja"
      },
      "pasek": {
-      "t": "On był z tych dziurek taki dumny. Miał operację, panie doktorze. Zmniejszenie żołądka. Nie mówcie w restauracji.",
+      "t": "On z tych dziurek taki dumny był… Miał operację, panie doktorze. Zmniejszenie żołądka. Tylko nie mówcie w restauracji.",
       "daje": "operacja"
      },
      "alko": {
-      "t": "Zero. Oprawię to sobie i zaniosę na komendę."
+      "t": "Zero! W ramkę to oprawię i zaniosę na komendę."
      }
     },
     "domysl": "Na pewno nie wódka. Wszystko, tylko nie wódka."
@@ -10090,7 +10090,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Orłowska, słucham. Mazurek? Tak, pamiętam. Zabieg bez powikłań. Dlaczego pan dzwoni w nocy?",
+      "t": "Orłowska, słucham. Mazurek? Pamiętam, zabieg bez powikłań. Czemu pan dzwoni w środku nocy?",
       "op": [
        {
         "t": "Czy był na kontroli?",
@@ -10103,7 +10103,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kontrola": {
-      "t": "Nie przyszedł. Dzwoniliśmy dwa razy, mówił, że świetnie się czuje i nie ma czasu. Witaminy miał brać codziennie. Rozumiem, że nie bierze.",
+      "t": "Nie przyszedł. Dzwoniliśmy dwa razy. Mówił, że czuje się świetnie i nie ma czasu. Witaminy miał brać codziennie. Rozumiem, że nie bierze.",
       "op": [
        {
         "t": "Jeszcze jedno pytanie.",
@@ -10113,7 +10113,7 @@ window.PRZYPADKI_D = {
       "daje": "witaminy"
      },
      "boi": {
-      "t": "Zwężenia zespolenia. I niedoborów. Przy długich wymiotach tiamina kończy się pierwsza, a mózg bez niej nie umie spalać cukru.",
+      "t": "Zwężenia zespolenia. I niedoborów. Przy wymiotach pierwsza kończy się tiamina. A bez niej mózg nie spali cukru.",
       "op": [
        {
         "t": "Jeszcze jedno pytanie.",
@@ -10124,17 +10124,17 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "wymioty": {
-      "t": "Od miesiąca? I nikt do mnie nie zadzwonił? Podajcie mu tiaminę, zanim odłożę słuchawkę. Nie po badaniach. Teraz."
+      "t": "Od miesiąca? I nikt do mnie nie zadzwonił?! Tiamina, zanim odłożę słuchawkę. Nie po badaniach. Teraz!"
      },
      "galki": {
-      "t": "Oczy, chód i splątanie po operacji żołądka. Doktorze, pan już wie. Niech pan nie czeka na mnie."
+      "t": "Oczy, chód i splątanie po operacji żołądka? Pan już wie, co to jest. Niech pan nie czeka na mnie."
      },
      "operacja": {
-      "t": "Tak, to moja operacja. Na kontrolę nie przyszedł, a witaminy, jak widać, zostały w szufladzie.",
+      "t": "Tak, to ja go operowałam. Na kontrolę nie przyszedł. A witaminy, jak widzę, leżą w szufladzie.",
       "daje": "witaminy"
      }
     },
-    "domysl": "Bez zbadania chorego nie zgaduję. Ale proszę zapytać, czy wymiotuje."
+    "domysl": "Nie zbadałam go, nie będę zgadywać. Ale zapytajcie, czy wymiotuje."
    }
   },
   "dni": {
@@ -10222,11 +10222,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Tiamina idzie. Magnezu, elektrolitów ani reszty witamin nikt nie zlecił."
+       "Tiamina leci. A magnezu i reszty witamin nikt nie zlecił."
       ],
       [
        "kruk",
-       "Bez magnezu tiamina stoi pod drzwiami i puka. Proszę jej otworzyć."
+       "Bez magnezu tiamina nie zadziała. Podłączyć, teraz."
       ],
       [
        "tekst",
@@ -10250,15 +10250,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "zona",
-       "Kiedy mamy przyjść? I co z tymi wymiotami? Tu nic nie jest napisane."
+       "A kiedy mamy przyjść? I co z tymi wymiotami? Bo tu nic nie jest napisane."
       ],
       [
        "kruk",
-       "Naprawiliśmy głowę, a żołądek odesłaliśmy do domu bez adresu. Proszę usiąść. Tiamina zostaje, a do chirurga dzwonię przy państwu."
+       "Bo nikt o tym nie pomyślał. Proszę usiąść. Tiamina zostaje, a do chirurga dzwonię przy państwu."
       ],
       [
        "chirurg",
-       "Zobaczę go w tym tygodniu."
+       "Niech przyjdzie w tym tygodniu. Dopilnuję go."
       ]
      ]
     },
@@ -10407,7 +10407,7 @@ window.PRZYPADKI_D = {
      "blizny"
     ],
     "t": "Kruk wkłada monetę do automatu z batonikami. Baton się zawiesza za szybą: widać go, ale nie spada.",
-    "m": "On je. Tylko że nic nie dochodzi. Można głodować przy pełnym talerzu, jeśli ktoś przerobił drogę i nie powiesił znaku."
+    "m": "Żona mówi, że je. Je. A potem wszystko zwraca, od miesiąca, po operacji, o której nikt nam nie powiedział. Czego mu już brakuje?"
    },
    {
     "wym": [
@@ -10415,7 +10415,7 @@ window.PRZYPADKI_D = {
      "chwieje"
     ],
     "t": "Salowa podgrzewa zupę na kuchence w dyżurce. Gaz odkręcony na pełno, płomień i tak gaśnie.",
-    "m": "Paliwo jest, a ogień gaśnie. Pierwszy odruch: dolać paliwa. Pierwszy odruch jest głupi. Czego brakuje w palniku?"
+    "m": "Splątany, słaby, więc każdy chce mu podać glukozę. A bez jednej witaminy ta glukoza zrobi mu krzywdę. Najpierw witamina. Która?"
    }
   ],
   "zrodla": [
@@ -10506,11 +10506,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Łyżeczka. Tyle teraz jem naraz. Ale czuję każdy smak osobno."
+      "Łyżeczka. Tyle teraz jem na raz. Ale każdy smak czuję osobno."
      ],
      [
       "zona",
-      "Powiedział wszystkim o operacji. Kelner się przyznał, że miał taką samą."
+      "Wszystkim powiedział o operacji. I wie pan co? Kelner miał taką samą!"
      ],
      [
       "pacjent",
@@ -10518,23 +10518,23 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "U nas w stołówce to duża."
+      "W naszej stołówce to jest duża."
      ],
      [
       "zona",
-      "A ta karta, na której było napisane „pijany”?"
+      "A ta karta, co na niej było „pijany”?"
      ],
      [
       "kruk",
-      "Wisi w dyżurce. Zieliński musi ją przeczytać na głos, zanim kogokolwiek odeśle."
+      "Wisi w dyżurce. Zieliński czyta ją na głos, zanim kogokolwiek odeśle do domu."
      ],
      [
       "pacjent",
-      "I co, brakuje czegoś?"
+      "I co? Brakuje czegoś?"
      ],
      [
       "kruk",
-      "Nie. Pierwszy raz od dawna niczego nie brakuje."
+      "Nie.  Może soli."
      ]
     ]
    },
@@ -10556,19 +10556,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "zona",
-      "Pyta mnie o to co rano. Kto to był ten pan w fartuchu."
+      "Codziennie rano mnie pyta, kim był ten pan w fartuchu."
      ],
      [
       "kruk",
-      "Oczy wróciły w dobę. Pamięć stała w kolejce za badaniami, na które nie trzeba było czekać."
+      "Oczy wróciły w jeden dzień. Pamięć już nie. Czekaliśmy na wyniki, na które nie wolno było czekać."
      ],
      [
       "zona",
-      "Mam mu coś zapisać na kartce?"
+      "Zapisać mu coś na kartce?"
      ],
      [
       "kruk",
-      "Że jest trzeźwy od dwudziestu lat. To niech pamięta."
+      "Że od dwudziestu lat nie pije. To niech wie."
      ]
     ]
    },
@@ -10582,19 +10582,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "zielinski",
-      "Powiedziałem: dajmy mu się wyspać."
+      "To ja powiedziałem: niech się wyśpi."
      ],
      [
       "kruk",
-      "Słyszałem. Nie zaprotestowałem dość głośno."
+      "Słyszałem. I nic nie powiedziałem."
      ],
      [
       "zielinski",
-      "To była jedna ampułka. Mieliśmy ją w szufladzie."
+      "Jedna ampułka. W szufladzie leżała."
      ],
      [
       "kruk",
-      "Proszę wziąć gumkę i zetrzeć to słowo z karty. Potem pójdzie pan do żony i powie jej, że mąż był trzeźwy. Ona musi to usłyszeć od pana."
+      "Niech pan weźmie gumkę i zetrze to słowo z karty. A potem powie żonie, że mąż był trzeźwy. Musi to usłyszeć od pana."
      ]
     ]
    }
@@ -10612,7 +10612,7 @@ window.PRZYPADKI_D = {
    "img": "er_bor"
   },
   "intro": "Środa, wczesny ranek, koniec września. Stanisława Gajdę (67 lat), emerytowanego listonosza, przywiozła żona. Od trzech tygodni ból pleców nie daje mu spać. Od dwóch dni herbata wylewa mu się z ust. W przychodni usłyszał: korzonki i nerwy.",
-  "kruk": "Kruk opowiada pacjentowi dowcip o listonoszu i psie. Dowcip jest dobry. Pan Stanisław mówi „świetne” z twarzą jak maska. Kruk: „Dowcip był świetny, sam go wymyśliłem. Śmieje się pan wyłącznie głosem. Proszę państwa, to nie jest brak poczucia humoru. Gdzie się podziała reszta uśmiechu?”",
+  "kruk": "Kruk opowiada pacjentowi dowcip o listonoszu i psie. Dowcip jest dobry. Pan Stanisław mówi „świetne” z twarzą jak maska. Kruk: „Dowcip był świetny, wiem, bo sam go wymyśliłem. A pan śmieje się tylko głosem. Twarz ani drgnęła. Po obu stronach. Komuś to przeszkadza?”",
   "dowody": {
    "plecy": {
     "t": "Od trzech tygodni palący ból pleców, najgorszy w nocy",
@@ -10764,7 +10764,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Czterdzieści lat nosiłem listy. Żaden pies mnie tak nie urządził jak te plecy. A teraz jeszcze pluję herbatą jak niemowlę.",
+      "t": "Czterdzieści lat listy nosiłem i żaden pies mnie tak nie urządził jak te plecy. A teraz jeszcze herbatą pluję jak niemowlak.",
       "op": [
        {
         "t": "Gdzie dokładnie boli?",
@@ -10781,7 +10781,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "gdzie": {
-      "t": "No właśnie nigdzie na stałe. W poniedziałek pod łopatką, we wtorek w biodrze. Dzisiaj pas pod żebrami, jakby mnie ktoś żelazkiem przejechał.",
+      "t": "A to wędruje! W poniedziałek pod łopatką, we wtorek w biodrze. A dziś pasem pod żebrami, jakby mnie kto żelazkiem przejechał.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10791,7 +10791,7 @@ window.PRZYPADKI_D = {
       "daje": "wedruje"
      },
      "noc": {
-      "t": "W nocy. W dzień jeszcze ujdzie. O drugiej wstaję i chodzę od okna do pieca. Pies już się przyzwyczaił.",
+      "t": "W nocy. W dzień jeszcze ujdzie. A o drugiej wstaję i łażę od okna do pieca. Pies już nawet głowy nie podnosi.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10800,7 +10800,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "skora": {
-      "t": "Na skórze? Nic. Uczulenie jakieś miałem, żona smarowała. Przeszło.",
+      "t": "Na skórze? E, nic. Uczulenie jakieś było, żona smarowała, przeszło.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10811,16 +10811,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "plama": {
-      "t": "A, to! To od gumki w skarpecie. Tak mówiła aptekarka. Duże było, to prawda."
+      "t": "A, to! To od gumki w skarpecie, aptekarka tak powiedziała. Fakt, duże to było."
      },
      "twarz": {
-      "t": "Czyli się nie uśmiecham? A ja cały czas się uśmiecham. W środku."
+      "t": "To ja się nie uśmiecham? A ja się przecież cały czas uśmiecham. W środku."
      },
      "kleszcze": {
-      "t": "Panie, ja kleszcze zdejmuję z psa. Na siebie nie patrzę, bo na co tu patrzeć."
+      "t": "Panie, ja kleszcze z psa zbieram! Siebie nie oglądam, bo co tu oglądać."
      }
     },
-    "domysl": "Korzonki. Torba ważyła dwadzieścia kilo, to się należy."
+    "domysl": "Korzonki. Torba dwadzieścia kilo ważyła, należy mi się."
    },
    "zona": {
     "n": "Janina Gajda",
@@ -10828,7 +10828,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Ja myślałam, że on jest na mnie obrażony. Dwa dni siedzi z taką kamienną miną. A on po prostu nie może.",
+      "t": "Ja myślałam, że on się na mnie obraził. Dwa dni z taką kamienną twarzą siedzi. A on nie może, biedak.",
       "op": [
        {
         "t": "Czy twarz jest lepsza rano albo po odpoczynku?",
@@ -10845,7 +10845,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rano": {
-      "t": "Nie. Rano tak samo, wieczorem tak samo. Oka nie domyka, śpi i patrzy.",
+      "t": "Nie, rano i wieczorem tak samo. I oka nie domyka. Śpi i patrzy na mnie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10855,7 +10855,7 @@ window.PRZYPADKI_D = {
       "daje": "stale"
      },
      "lato": {
-      "t": "W lipcu trzy dni leżał z gorączką. Potem był jakiś taki bez siły. Ale na grzyby i tak poszedł.",
+      "t": "W lipcu trzy dni z gorączką przeleżał. Potem taki bez siły chodził. Ale na grzyby poszedł!",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10864,7 +10864,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "masc": {
-      "t": "Na uczulenie, na łydkę. Drobiazg. Nie ma o czym mówić.",
+      "t": "A, na uczulenie. Na łydce miał. Nie ma o czym mówić.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10875,18 +10875,18 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "masc": {
-      "t": "No dobrze. To była plama. Czerwony krąg, najpierw jak moneta, potem jak talerz, w środku blady. Trzy tygodnie rósł. Chciałam do lekarza, a on mówi: Janka, nie rób wstydu z powodu skarpetki.",
+      "t": "No dobrze. Czerwone kółko, najpierw jak moneta, potem jak talerz, a w środku blade. Trzy tygodnie rosło. Ja go do lekarza, a on: Janka, nie rób wstydu, z powodu skarpetki?",
       "daje": "plama"
      },
      "zmeczony": {
-      "t": "Bo to się zaczęło od tej łydki. Miał czerwony krąg jak talerz, w środku blady. Rósł i rósł, aż zniknął.",
+      "t": "Bo to się wszystko od tej łydki zaczęło. Czerwone kółko, wielkie jak talerz, w środku blade. Rosło, rosło i zniknęło.",
       "daje": "plama"
      },
      "sero": {
-      "t": "Czyli od kleszcza. A ja psu kupuję tabletki co miesiąc. Psu!"
+      "t": "Czyli kleszcz. A ja psu co miesiąc tabletkę kupuję. Psu!"
      }
     },
-    "domysl": "Że to ze starości. On od roku mówi, że wszystko jest ze starości."
+    "domysl": "On od roku mówi, że to starość. Wszystko u niego starość."
    },
    "lesniczy": {
     "n": "Marcin Borek",
@@ -10894,7 +10894,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Pana Stanisława znam od dziecka, nosił nam listy do leśniczówki. Teraz codziennie nosi koszyk.",
+      "t": "Pana Stanisława od dziecka znam, listy nam do leśniczówki nosił. Teraz koszyk nosi. Codziennie.",
       "op": [
        {
         "t": "Jak często bywa w lesie?",
@@ -10907,7 +10907,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "czesto": {
-      "t": "Od czerwca prawie dzień w dzień. O piątej już widzę jego rower pod szlabanem.",
+      "t": "Od czerwca prawie dzień w dzień. O piątej rano jego rower już stoi pod szlabanem.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10917,7 +10917,7 @@ window.PRZYPADKI_D = {
       "daje": "las"
      },
      "duzo": {
-      "t": "W tym roku plaga. Ja wieczorem oglądam całą skórę i co drugi dzień któregoś znajduję. A pan Stanisław? Krótkie spodnie i sandały. Mówię mu, a on, że kleszcz listonosza nie ruszy.",
+      "t": "Plaga w tym roku. Ja się co wieczór oglądam i co drugi dzień jakiegoś mam. A pan Stanisław? Krótkie spodenki, sandały. Mówi, że kleszcz listonosza nie ruszy.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -10929,13 +10929,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "plama": {
-      "t": "Krąg z bladym środkiem? U nas na szkoleniu pokazują takie zdjęcie na pierwszym slajdzie."
+      "t": "Kółko z bladym środkiem? U nas na szkoleniu to jest na pierwszym slajdzie."
      },
      "twarz": {
       "t": "Obie strony? Mój poprzednik miał jedną. Też po kleszczu."
      }
     },
-    "domysl": "Ja się znam na drzewach. Ale jak drzewo choruje, to pytam, co po nim chodziło."
+    "domysl": "Ja się na drzewach znam. Jak drzewo choruje, to patrzę, co po nim łaziło."
    }
   },
   "wizyta": {
@@ -11065,15 +11065,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "pacjent",
-       "Piecze. Jakby mi kto piasku nasypał."
+       "Piecze. Jakby mi kto piachu w oczy nasypał."
       ],
       [
        "nowicka",
-       "Rogówki wysychają. W zleceniach nie ma ani kropli, ani zaklejania na noc."
+       "Rogówki mu wysychają. A nikt nie zlecił kropli ani zaklejania oczu na noc."
       ],
       [
        "kruk",
-       "Uśmiech może wracać tygodniami. Rogówka tyle nie poczeka. Krople, opatrunek i okulista, teraz."
+       "Uśmiech może wracać tygodniami. Rogówka tyle nie wytrzyma. Krople, opatrunek, okulista. Teraz."
       ],
       [
        "tekst",
@@ -11097,11 +11097,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "pacjent",
-       "Lek pewnie dobry. Tylko noc taka sama jak poprzednie."
+       "Lek na pewno dobry. Tylko boli tak samo."
       ],
       [
        "kruk",
-       "Leczymy przyczynę i zapomnieliśmy, że boli dzisiaj."
+       "Bo antybiotyk leczy przyczynę, a nie dzisiejszą noc. Nikt nie zlecił nic na ból."
       ],
       [
        "nowicka",
@@ -11130,11 +11130,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "zona",
-       "Mąż ma brać antybiotyk do przyszłego roku? Brzuch go już od niego boli."
+       "Do przyszłego roku ma ten antybiotyk brać? Jego już brzuch od tego boli!"
       ],
       [
        "kruk",
-       "Ktoś chciał mieć pewność. Pewność ma skutki uboczne. Kurs był pełny, kończymy."
+       "Nie. Ktoś chciał mieć pewność na zapas. Kurację skończył, choroba wyleczona. Odstawiamy."
       ]
      ]
     },
@@ -11270,7 +11270,7 @@ window.PRZYPADKI_D = {
      "twarz"
     ],
     "t": "W radiu w dyżurce gra tylko jeden głośnik. Kruk stuka w drugi i ten pierwszy też milknie.",
-    "m": "Jeden głośnik milknie: pech. Dwa naraz: kabel. A wy chcecie wymieniać głośniki. Co psuje oba nerwy jednocześnie u zdrowego człowieka?"
+    "m": "Jedna strona twarzy: może być pech. Obie naraz to już nie pech. Co potrafi porazić dwa nerwy jednocześnie, i to po lecie w lesie?"
    },
    {
     "wym": [
@@ -11278,7 +11278,7 @@ window.PRZYPADKI_D = {
      "zmeczony"
     ],
     "t": "Sprzątaczka zdejmuje z psa portiera coś małego i wrzuca do słoika. „Od lata już czwarty”, mówi.",
-    "m": "Na psa patrzyli wszyscy, bo pies szczekał. Łydki listonosza nie szczekały. Kto je obejrzał?"
+    "m": "Psa z kleszczy oglądają co wieczór. Pies ma lepszą opiekę niż pan Stanisław. Kto z was obejrzał jego łydki?"
    }
   ],
   "zrodla": [
@@ -11350,19 +11350,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Panie docencie, niech pan uważa. To nie kurka, to lisówka."
+      "Panie docencie, uwaga! To nie kurka, to lisówka."
      ],
      [
       "kruk",
-      "Po czym pan poznaje?"
+      "Po czym pan to poznaje?"
      ],
      [
       "pacjent",
-      "Po uśmiechu. Prawdziwa kurka jest krzywa z jednej strony, jak ja w listopadzie."
+      "Prawdziwa ma uśmiech krzywy z jednej strony. Jak ja w listopadzie."
      ],
      [
       "zona",
-      "Kalosze ma, skarpety ma, a wieczorem oglądam go z lampką jak świąteczny obrus."
+      "Kalosze ma, skarpety ma. A wieczorem z lampką go oglądam, od stóp do głów."
      ],
      [
       "lesniczy",
@@ -11370,11 +11370,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Ruszy. Ale musi najpierw przejść przez Jankę."
+      "Ruszy, ruszy. Ale musi najpierw przejść przez Jankę."
      ],
      [
       "kruk",
-      "Proszę to opowiedzieć mojemu Zielińskiemu. On ogląda tylko zdjęcia."
+      "Niech pan to opowie Zielińskiemu. On chorych ogląda głównie na zdjęciach."
      ]
     ]
    },
@@ -11388,7 +11388,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "zona",
-      "Lubię tę lewą stronę. Jest poważna. A prawa się śmieje."
+      "Tę lewą stronę to ja nawet lubię. Poważna jest. A prawa się śmieje."
      ],
      [
       "pacjent",
@@ -11396,11 +11396,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Trzy tygodnie leczyliśmy panu kręgosłup, który był zdrowy."
+      "Trzy tygodnie leczyliśmy panu kręgosłup. A kręgosłup był zdrowy."
      ],
      [
       "pacjent",
-      "Listy też czasem szły trzy tygodnie. Najważniejsze, że doszły."
+      "Listy też czasem trzy tygodnie szły. Ważne, że doszły."
      ]
     ]
    },
@@ -11414,11 +11414,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "nowicka",
-      "Przyniosła je pani Janina. Powiedziała, że mąż obiecał."
+      "Pani Janina je przyniosła. Mówiła, że mąż obiecał."
      ],
      [
       "kruk",
-      "Monitor pokazywał wolne tętno od przyjęcia."
+      "Od przyjęcia miał wolne tętno. Było na monitorze."
      ],
      [
       "nowicka",
@@ -11426,7 +11426,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Ja też. Niech to pani zapamięta zamiast mnie. Ja zapamiętam grzyby."
+      "Ja też tak pomyślałem. I nie zleciłem EKG."
      ]
     ]
    }
@@ -11445,7 +11445,7 @@ window.PRZYPADKI_D = {
    "img": "er_kzm"
   },
   "intro": "Niedziela, południe, koniec maja. Lidię Kruszynę (44 lata), nauczycielkę biologii, przywiózł mąż. Od rana gorączkuje, boli ją głowa i myli słowa. Męża nazwała „panem dyrektorem”. Kleszcza nie było, tego mąż jest pewien.",
-  "kruk": "Kruk pyta panią Lidię, jaki jest miesiąc, a potem przegląda kalendarz w jej telefonie. Kruk: „Dwa tygodnie temu odwołane lekcje. Tydzień temu góry. Dziś nie wie pani, że jest maj. Jedna choroba w trzech aktach, a państwo wyszli w antrakcie.”",
+  "kruk": "Kruk pyta panią Lidię, jaki jest miesiąc, a potem przegląda kalendarz w jej telefonie. Kruk: „Dwa tygodnie temu gorączka i odwołane lekcje. Tydzień temu zdrowa, w górach. Dziś nie wie, że jest maj. To nie są trzy sprawy, proszę państwa. To jedna choroba, która zrobiła sobie przerwę.”",
   "dowody": {
    "goraczka": {
     "t": "Od rana wysoka gorączka i silny ból głowy",
@@ -11592,7 +11592,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Proszę usiąść, zaraz będzie dzwonek. Kto dziś dyżurny? Tak mi jasno w oczy…",
+      "t": "Proszę siadać, zaraz dzwonek. Kto dziś dyżurny? Tak mi jasno w oczy…",
       "op": [
        {
         "t": "Pani Lidio, co panią boli?",
@@ -11609,7 +11609,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "boli": {
-      "t": "Głowa. Cała głowa, jakby ktoś w niej przestawiał ławki.",
+      "t": "Głowa. Cała głowa. Jakby mi ktoś w środku ławki przestawiał.",
       "op": [
        {
         "t": "Jeszcze jedno pytanie, pani Lidio.",
@@ -11618,7 +11618,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "jadla": {
-      "t": "Ser. Biały, od Jadzi, jeszcze ciepły. Mówiłam dzieciom: to jest lekcja o bakteriach. Dobrych bakteriach.",
+      "t": "Ser. Biały, od Jadzi, jeszcze ciepły. Mówiłam dzieciom: to jest lekcja o bakteriach. Tych dobrych.",
       "op": [
        {
         "t": "Jeszcze jedno pytanie, pani Lidio.",
@@ -11628,7 +11628,7 @@ window.PRZYPADKI_D = {
       "daje": "ser"
      },
      "gory": {
-      "t": "Tydzień temu? Byłam zdrowa. Śpiewałam. Potem ktoś zgasił górę.",
+      "t": "Tydzień temu? Zdrowa byłam. Śpiewałam. A potem ktoś górę zgasił.",
       "op": [
        {
         "t": "Jeszcze jedno pytanie, pani Lidio.",
@@ -11639,13 +11639,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "tk": {
-      "t": "Ładny ten mózg. Trzeba go opisać na tablicy."
+      "t": "Ładny ten mózg. Trzeba go na tablicy podpisać."
      },
      "surowe": {
       "t": "Niegotowane… to było w podręczniku. Rozdział siódmy. Dlaczego ja nie pamiętam rozdziału siódmego?"
      }
     },
-    "domysl": "Niech pan nie podpowiada. Ja sama."
+    "domysl": "Nie podpowiadać. Ja sama."
    },
    "maz": {
     "n": "Paweł Kruszyna",
@@ -11653,7 +11653,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Dwadzieścia lat małżeństwa, a ona do mnie „panie dyrektorze”. Myślałem, że żartuje. Ona zawsze żartuje.",
+      "t": "Dwadzieścia lat małżeństwa, a ona do mnie: panie dyrektorze. Śmiałem się. Ona zawsze żartuje. Tylko że nie żartowała.",
       "op": [
        {
         "t": "Czy chorowała wcześniej w tym miesiącu?",
@@ -11670,7 +11670,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "wczesniej": {
-      "t": "Dwa tygodnie temu. Gorączka, bóle mięśni, pięć dni w łóżku. Zwykła grypa. Potem tydzień jak nowo narodzona, byliśmy w górach. I dziś rano to.",
+      "t": "Dwa tygodnie temu. Gorączka, łamanie w kościach, pięć dni w łóżku. Grypa jak grypa. Potem tydzień jak nowo narodzona, w góry pojechaliśmy. I dziś rano to.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -11680,7 +11680,7 @@ window.PRZYPADKI_D = {
       "daje": "fazy"
      },
      "szczepiona": {
-      "t": "Nie. Mówiła, że musi, co roku mówiła uczniom, że trzeba. Sama nigdy nie znalazła czasu.",
+      "t": "Nie. Co roku uczniom mówiła, że trzeba. A sama nigdy nie miała czasu.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -11690,7 +11690,7 @@ window.PRZYPADKI_D = {
       "daje": "szczep"
      },
      "pewnosc": {
-      "t": "Bo oboje mamy na tym punkcie fioła. Oglądamy się po każdym spacerze. Nie było.",
+      "t": "Bo oboje mamy na tym punkcie fioła. Po każdym spacerze się oglądamy, jak małpy. Nie było.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -11701,10 +11701,10 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "ser": {
-      "t": "Ser od pani Jadwigi? Ja nie jadłem, nie znoszę koziego. Lidia zjadła cały krążek."
+      "t": "Ser od pani Jadwigi? Ja nie jadłem, koziego nie znoszę. A Lidia zjadła cały krążek."
      },
      "wnuk": {
-      "t": "Czyli to nie las. To nasza lodówka."
+      "t": "Czyli to nie z lasu. To z naszej lodówki."
      },
      "igm": {
       "t": "Jest na to lek? Niech pan powie, że jest na to lek."
@@ -11718,7 +11718,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Moje kozy zdrowe! Jak ktoś mówi, że od mojego sera, to niech przyjdzie i spojrzy im w oczy.",
+      "t": "Moje kozy zdrowe! Jak kto gada, że to od mojego sera, to niech przyjdzie i spojrzy im w oczy!",
       "op": [
        {
         "t": "Podgrzewa pani mleko przed zrobieniem sera?",
@@ -11731,7 +11731,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "mleko": {
-      "t": "Podgrzewam, jak trzeba. (poprawia chustkę) Tak jak mama robiła.",
+      "t": "A podgrzewam, podgrzewam. (poprawia chustkę) Jak trzeba. Tak jak mama robiła.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -11740,7 +11740,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kto": {
-      "t": "Połowa wsi. I nikt się nie skarżył.",
+      "t": "Pół wsi! I nikt się nie skarżył.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -11751,23 +11751,23 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "palnik": {
-      "t": "No to po co pan pyta, jak pan widział? Nie gotuję. Gotowany to nie ser, tylko guma. Mama nie gotowała i żyła dziewięćdziesiąt lat.",
+      "t": "To po co pan pyta, jak pan sam widział? Nie gotuję. Gotowany to nie ser, tylko guma. Mama nie gotowała i dziewięćdziesiątki dożyła!",
       "daje": "surowe"
      },
      "ser": {
-      "t": "Od mojego? Pani Lidka? Ona mi wnuka uczyła czytać… Nie gotuję mleka, panie doktorze. Nigdy nie gotowałam.",
+      "t": "Od mojego? Pani Lidka? Ona mi wnuka czytać nauczyła… Nie gotuję mleka, panie doktorze. Nigdy nie gotowałam.",
       "daje": "surowe"
      },
      "fazy": {
-      "t": "Grypa w maju, mówi pan? Mój Krzyś też miał. Tydzień po Lidce. On zjadł pół krążka. Jemu nic nie będzie?",
+      "t": "Grypa w maju? Mój Krzyś też miał. Tydzień po niej. Pół krążka zjadł. Jemu nic nie będzie?",
       "daje": "wnuk"
      },
      "surowe": {
-      "t": "To niech pan i Krzysia obejrzy. Mój wnuk. Też jadł i też gorączkował w maju.",
+      "t": "To niech pan i Krzysia obejrzy, wnuka mojego. Też jadł. I też w maju gorączkował.",
       "daje": "wnuk"
      }
     },
-    "domysl": "Ludzie teraz chorują od wszystkiego. Od powietrza też."
+    "domysl": "Dzisiaj to ludzie od wszystkiego chorują. Od powietrza nawet."
    }
   },
   "wizyta": {
@@ -11881,15 +11881,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Opryszczki nie wykluczyliśmy, a acyklowiru nie ma w zleceniach."
+       "Opryszczki nie wykluczyliśmy. A acyklowiru nie ma w zleceniach."
       ],
       [
        "kruk",
-       "Postawiliśmy wszystko na kleszcza. To był jej mózg, nie nasza stawka."
+       "Bo byliśmy pewni kleszcza. A jeśli się mylimy, zapłaci za to jej mózg."
       ],
       [
        "nowicka",
-       "Podaję do czasu wyniku."
+       "Podaję, do wyniku."
       ],
       [
        "tekst",
@@ -11912,15 +11912,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "maz",
-       "Jest rozpalona i od południa nic nie wypiła. Kogo mam wołać?"
+       "Jest rozpalona i od południa nic nie wypiła. Kogo ja mam wołać?"
       ],
       [
        "nowicka",
-       "Płynów ani nadzoru nie ma w zleceniach. Podłączam."
+       "W zleceniach nie ma ani płynów, ani nadzoru. Podłączam."
       ],
       [
        "kruk",
-       "Na wirusa leku nie ma, więc nikt nie napisał nic. A to, czego nie napisano, było całym leczeniem."
+       "Na wirusa leku nie ma, więc nikt nie zlecił niczego. A płyny i pilnowanie to jest całe leczenie."
       ]
      ]
     },
@@ -11941,15 +11941,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "sasiadka",
-       "Ser? Idzie jak woda. Wczoraj sprzedałam cztery."
+       "Ser? Idzie jak woda! Wczoraj cztery sprzedałam."
       ],
       [
        "kruk",
-       "Nikt pani nie powiedział? To my zapomnieliśmy zgłosić. Proszę nie sprzedawać ani jednego więcej."
+       "Nikt pani nie powiedział? To my nie zgłosiliśmy. Proszę nie sprzedać już ani jednego."
       ],
       [
        "sasiadka",
-       "A wnuk? Gorączkował przecież."
+       "A wnuk? On przecież gorączkował."
       ],
       [
        "kruk",
@@ -11979,11 +11979,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Przyszła szczepionka. Pani Lidia jest już zakażona."
+       "Przyszła szczepionka. Tylko że pani Lidia już jest chora."
       ],
       [
        "kruk",
-       "Parasol po burzy. Elegancki, ale nikogo nie wysuszy. Proszę oddać do apteki."
+       "Szczepi się przed zakażeniem. Teraz nic nie da. Do apteki z tym."
       ]
      ]
     },
@@ -12117,7 +12117,7 @@ window.PRZYPADKI_D = {
      "fazy"
     ],
     "t": "Kruk ogląda w telewizji mecz. Pierwsza połowa, przerwa, wszyscy idą po kawę. „Najgorzej, jak ktoś wyjdzie w przerwie i myśli, że to koniec”, mówi.",
-    "m": "Grypa nie wróciła. Grypa nie wraca po kapcie. To była przerwa. Która choroba gra na dwie połowy?"
+    "m": "Gorączka, tydzień zdrowia, a potem mózg. Grypa tak nie wraca. Jest wirus, który tak właśnie robi. W dwóch rzutach."
    },
    {
     "wym": [
@@ -12125,7 +12125,7 @@ window.PRZYPADKI_D = {
      "ser"
     ],
     "t": "Pielęgniarka wącha mleko z lodówki i wylewa. „Bez terminu, bez etykiety, ktoś przywiózł ze wsi.”",
-    "m": "Kleszcza nie znaleźliście, więc kleszcza nie było. Logika godna podziwu. Nie ugryzł pani Lidii. A kogo ugryzł przed nią i kto podał to na talerzu?"
+    "m": "Na pani Lidii nie było kleszcza, więc wszyscy go skreślili. A kozę ktoś obejrzał? Bo jej mleka nikt nie gotuje."
    }
   ],
   "zrodla": [
@@ -12216,7 +12216,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "sasiadka",
-      "Gotuję. Codziennie gotuję. Siedemdziesiąt jeden lat żyłam bez termometru, a teraz mam trzy."
+      "Gotuję. Codziennie gotuję! Siedemdziesiąt jeden lat żyłam bez termometru, a teraz mam trzy."
      ],
      [
       "pacjentka",
@@ -12224,11 +12224,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "sasiadka",
-      "Gorszy. Ale klienci poznają mężów."
+      "Gorszy. Ale klienci poznają własnych mężów."
      ],
      [
       "maz",
-      "Panie docencie, żona wróciła do pracy. Wczoraj powiedziała do mnie „panie dyrektorze”."
+      "Panie docencie, żona wróciła do pracy. I wczoraj powiedziała do mnie: panie dyrektorze."
      ],
      [
       "kruk",
@@ -12240,7 +12240,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Zaszczepiłam całą klasę. To znaczy namówiłam. Rozdział siódmy przerabiam teraz osobiście."
+      "Całą klasę namówiłam na szczepienie. Rozdział siódmy omawiam teraz z autopsji."
      ]
     ]
    },
@@ -12254,19 +12254,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Pamiętam łacińskie nazwy wszystkich pająków. Nie pamiętam, czy wyłączyłam gaz."
+      "Łacińskie nazwy pająków pamiętam. Wszystkie. A czy zakręciłam gaz, nie pamiętam."
      ],
      [
       "maz",
-      "Wyłączyłaś. Ja teraz sprawdzam. To moje nowe hobby."
+      "Zakręciłaś. Ja teraz sprawdzam."
      ],
      [
       "kruk",
-      "Wirusa nie umiemy leczyć. Umiemy tylko pilnować, żeby nie zabrał za dużo."
+      "Na tego wirusa nie ma leku. Zostaje pilnować chorego. A myśmy nie dopilnowali."
      ],
      [
       "pacjentka",
-      "Zabrał hałas. Tęsknię za hałasem, panie docencie."
+      "W klasie jest za głośno, nie wytrzymuję. A ja za tym hałasem tak tęsknię, panie docencie."
      ]
     ]
    },
@@ -12280,7 +12280,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "lis",
-      "Pani Jadwiga przyniosła. Pyta, czy to od niej."
+      "Pani Jadwiga go przyniosła. Pyta, czy to od niej."
      ],
      [
       "kruk",
@@ -12292,7 +12292,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Dobrze. To prawda. Resztę powie jej sanepid, ja jutro zadzwonię, że wnuk jest zdrowy. Ktoś musi jej to powiedzieć najpierw."
+      "Dobrze. To prawda. Resztę powie jej sanepid. Ja zadzwonię pierwszy, że wnuk jest zdrowy."
      ]
     ]
    }
@@ -12311,7 +12311,7 @@ window.PRZYPADKI_D = {
    "img": "er_zyl"
   },
   "intro": "Czwartek, wieczór. Natalię Zych (29 lat), graficzkę i biegaczkę, przywiózł trener. W niedzielę przebiegła maraton w upale. Od poniedziałku boli ją głowa, codziennie mocniej. Dziś w tramwaju straciła przytomność i miała drgawki.",
-  "kruk": "Kruk ogląda medal Natalii, waży go w dłoni i kładzie na poduszce. Pacjentka krzywi się i siada. Kruk: „Na siedząco boli mniej. Migrena woli leżeć, a ta wyraźnie nie cierpi poduszek. Medal zostawiam, etykietę zabieram. Komu przeszkadza leżenie?”",
+  "kruk": "Kruk ogląda medal Natalii, waży go w dłoni i kładzie na poduszce. Pacjentka krzywi się i siada. Kruk: „Usiadła pani i od razu boli mniej. Przy migrenie ludzie się kładą, a pani od leżenia jest gorzej. To nie jest migrena. Co się dzieje w głowie, kiedy się kładziemy?”",
   "dowody": {
    "bol": {
     "t": "Ból głowy narasta od czterech dni",
@@ -12464,7 +12464,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Trzy godziny trzydzieści osiem. Życiówka. I potem ta głowa. Ja nie mam czasu na głowę.",
+      "t": "Trzy godziny trzydzieści osiem. Życiówka! A potem ta głowa. Ja nie mam czasu na głowę.",
       "op": [
        {
         "t": "Kiedy boli najbardziej?",
@@ -12481,7 +12481,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kiedy": {
-      "t": "Jak leżę. O czwartej rano budzi mnie i muszę usiąść. Jak kaszlnę, to mam w oczach takie… no, te… świeci się, w lampie.",
+      "t": "Jak leżę. O czwartej rano mnie budzi i muszę usiąść. A jak kaszlnę, to mam przed oczami takie… no, te… co się w lampie świeci.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -12491,7 +12491,7 @@ window.PRZYPADKI_D = {
       "daje": "lezenie"
      },
      "leki": {
-      "t": "Żadnych. Magnez. Coś na głowę. Nic takiego.",
+      "t": "Żadnych. Magnez. Coś na głowę.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -12500,7 +12500,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "nagle": {
-      "t": "Nie, rósł. Poniedziałek taki, wtorek większy, wczoraj już nie mogłam patrzeć w ekran.",
+      "t": "Nie, rósł. Poniedziałek taki sobie, wtorek większy, a wczoraj już w ekran patrzeć nie mogłam.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -12511,13 +12511,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "tabletki": {
-      "t": "A, tabletki antykoncepcyjne? To nie są leki. To są… no, tabletki. Dziesięć lat biorę."
+      "t": "A, antykoncepcyjne? Ale to nie leki. To są… no, tabletki. Dziesięć lat biorę."
      },
      "nazywanie": {
-      "t": "Wiem, co to jest! Wiem, tylko to słowo stoi za drzwiami i nie wchodzi."
+      "t": "Wiem, co to jest! No wiem! Mam to słowo na końcu języka i nie mogę… nie mogę."
      },
      "mrv": {
-      "t": "Zakrzep? W głowie? Przecież ja mam tętno spoczynkowe czterdzieści osiem."
+      "t": "Zakrzep? W głowie? Ale ja mam tętno spoczynkowe czterdzieści osiem!"
      }
     },
     "domysl": "Odwodnienie. Wszyscy mówią, że odwodnienie."
@@ -12528,7 +12528,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Piękny bieg. Naprawdę piękny. Końcówka w trzydziestu stopniach. Ja jej mówiłem, że głowa musi boleć.",
+      "t": "Piękny bieg. Naprawdę piękny! Końcówka w trzydziestu stopniach. Mówiłem jej, po czymś takim głowa ma prawo boleć.",
       "op": [
        {
         "t": "Jak się czuła zaraz po mecie?",
@@ -12541,7 +12541,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "meta": {
-      "t": "Trochę wymiotowała. Każdy wymiotuje. To znaczy nie każdy, ale zdarza się.",
+      "t": "Wymiotowała trochę. Każdy wymiotuje. No, nie każdy… ale zdarza się.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -12550,7 +12550,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "pila": {
-      "t": "Miała pić. Dostała ode mnie butelkę. (obraca gwizdek w palcach) No, mówiła, że pije.",
+      "t": "Miała pić. Butelkę jej dałem. (obraca gwizdek w palcach) No, mówiła, że pije.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -12561,15 +12561,15 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "woda": {
-      "t": "Pełna? Nie ruszyła? Bo ona mi pisała w poniedziałek, że wymiotuje i nic jej nie wchodzi. Odpisałem: zaciśnij zęby. Mam to w telefonie.",
+      "t": "Pełna? Nie ruszyła? Bo ona mi w poniedziałek napisała, że wymiotuje i nic jej nie wchodzi. A ja odpisałem: zaciśnij zęby. Mam to w telefonie.",
       "daje": "odwod"
      },
      "napad": {
-      "t": "Ja tam byłem. W tramwaju. Trzymałem jej głowę. Dwa dni prawie nic nie piła, wymiotowała, wiedziałem o tym i nic nie zrobiłem.",
+      "t": "Byłem przy tym, w tramwaju. Głowę jej trzymałem. Ona od dwóch dni prawie nic nie piła, wymiotowała. Wiedziałem. I nic nie zrobiłem.",
       "daje": "odwod"
      },
      "mrv": {
-      "t": "To przez bieg? Przeze mnie?"
+      "t": "To od biegu? Przeze mnie?"
      }
     },
     "domysl": "Skurcz. Albo elektrolity. U nas zawsze elektrolity."
@@ -12580,7 +12580,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Ja jej mówiłam: dziewczyno, po co ty tak biegasz, przed czym? A ona, że przed niczym, że dla zdrowia.",
+      "t": "Mówiłam jej: dziewczyno, po co ty tak biegasz, przed czym? A ona, że przed niczym. Dla zdrowia.",
       "op": [
        {
         "t": "Czy ktoś w rodzinie miał zakrzepicę?",
@@ -12593,7 +12593,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rodzina": {
-      "t": "Ja miałam, w nodze, po porodzie. Zastrzyki w brzuch pół roku. A moja mama umarła na zator. Myśli pan, że to ważne? Nigdy jej nie mówiłam, nie chciałam straszyć.",
+      "t": "Ja miałam, w nodze, po porodzie. Pół roku zastrzyki w brzuch. A moja mama umarła na zator. To ważne? Nigdy jej nie mówiłam. Nie chciałam straszyć.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -12603,7 +12603,7 @@ window.PRZYPADKI_D = {
       "daje": "matka"
      },
      "migreny": {
-      "t": "Nigdy. To zdrowe dziecko. Aspiryny w domu nie miała.",
+      "t": "Nigdy. Zdrowe dziecko. Aspiryny w domu nie miała.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -12614,7 +12614,7 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "tabletki": {
-      "t": "Hormony? Mnie po tej nodze zabronili. Ona o tym nie wie. Bo jej nie powiedziałam."
+      "t": "Hormony? Mnie po tej nodze zabronili. A ona o tym nie wie. Bo jej nie powiedziałam."
      },
      "mrv": {
       "t": "Czyli to samo co u mnie, tylko w głowie. Moja mama, ja i teraz ona."
@@ -12758,15 +12758,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "trener",
-       "Znowu ją trzęsło. Mierzyłem czas, bo co innego mogłem."
+       "Znowu ją trzęsło. Czas mierzyłem, bo co innego mogłem zrobić."
       ],
       [
        "nowicka",
-       "Jeden napad już miała, a leku przeciwpadaczkowego nikt nie zlecił."
+       "Jeden napad już miała. A leku przeciwpadaczkowego nikt nie zlecił."
       ],
       [
        "kruk",
-       "Musiała nam przypomnieć sama. Proszę podać."
+       "No to mamy drugi. Podać teraz."
       ]
      ]
     },
@@ -12785,11 +12785,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "matka",
-       "Bierze je dalej. Nikt nie mówił, żeby przestała."
+       "Ona je dalej bierze. Nikt nie mówił, żeby przestała."
       ],
       [
        "kruk",
-       "Leczymy zakrzep, a obok leży jego współautor. Tabletki odstawiamy dzisiaj. Do tego płyny i badania krzepnięcia."
+       "Leczymy zakrzep, a obok łóżka leżą tabletki, które do niego dołożyły. Odstawiamy dzisiaj. Płyny i badania krzepnięcia też dziś."
       ],
       [
        "pacjentka",
@@ -12931,7 +12931,7 @@ window.PRZYPADKI_D = {
      "lezenie"
     ],
     "t": "Zlew w dyżurce jest pełny, chociaż kran ledwo kapie. Kruk nie zakręca kranu. Szuka zatyczki.",
-    "m": "Wszyscy pytają, czy krew dopływa. Hydraulik zapytałby jeszcze, którędy odpływa. Może trzeba było przyjąć hydraulika."
+    "m": "Wszyscy sprawdzili tętnice, czyli którędy krew do mózgu wpływa. A kto sprawdził, którędy wypływa?"
    },
    {
     "wym": [
@@ -12939,7 +12939,7 @@ window.PRZYPADKI_D = {
      "odwod"
     ],
     "t": "Kruk miesza kisiel dla kolegi z oddziału. Za mało wody i łyżka staje w kubku.",
-    "m": "Rodzina dała gęstą krew, upał odparował wodę. Została trzecia łyżka proszku. Pytaliście o leki, a ona nie uważa tego za lek. Zapytajcie jeszcze raz, tym razem po ludzku."
+    "m": "Zakrzepica w rodzinie, odwodnienie po maratonie. Brakuje trzeciego. Pytaliście, czy bierze leki. Zapytajcie, czy bierze tabletki. Dla niej to różnica."
    }
   ],
   "zrodla": [
@@ -13028,7 +13028,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Radek, wypiłam litr. Chlupocze we mnie."
+      "Radek, litr wypiłam. Chlupie we mnie!"
      ],
      [
       "kruk",
@@ -13044,11 +13044,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "matka",
-      "Powiedziałam wszystkim. Siostrze, siostrzenicom, wszystkim. Koniec z tajemnicami o nogach."
+      "Powiedziałam wszystkim. Siostrze, siostrzenicom, całej rodzinie. Koniec z tajemnicami o nogach."
      ],
      [
       "kruk",
-      "To najlepszy wynik na tym stadionie."
+      "I to jest dzisiaj najlepszy wynik na tym stadionie."
      ]
     ]
    },
@@ -13062,7 +13062,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "To jest… to się nakręca, pokazuje… nie. Niech pan nie mówi. Gwizdek."
+      "To jest… to się bierze do ust i… nie. Niech pan nie mówi! Gwizdek."
      ],
      [
       "trener",
@@ -13070,11 +13070,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Czwartek od niedzieli dzieliły cztery dni. Każdy kosztował trochę słów."
+      "Od niedzieli do czwartku minęły cztery dni. Tyle nam zajęło, żeby to potraktować poważnie."
      ],
      [
       "pacjentka",
-      "Zostało mi dużo. Policzyłam. Wystarczy na książkę."
+      "Dużo słów mi zostało. Policzyłam."
      ]
     ]
    },
@@ -13088,7 +13088,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "zielinski",
-      "Trener go zostawił. Powiedział, że nie umie wziąć."
+      "Trener go zostawił. Nie potrafił go zabrać."
      ],
      [
       "kruk",
@@ -13096,11 +13096,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "zielinski",
-      "Czy gdyby odpisał jej w poniedziałek coś innego."
+      "Czy by żyła, gdyby jej w poniedziałek odpisał co innego."
      ],
      [
       "kruk",
-      "Proszę mu nie odpowiadać dzisiaj. Jutro ja z nim usiądę. Na trybunach."
+      "Niech pan mu dziś nie odpowiada. Jutro z nim usiądę."
      ]
     ]
    }
@@ -13118,7 +13118,7 @@ window.PRZYPADKI_D = {
    "img": "er_kil"
   },
   "intro": "Wtorek, południe. Konstantego Walewicza (57 lat), dyrygenta, przywiozła żona prosto z próby. Od pół roku zapomina partytur, kupił trzy fortepiany i ogłosił, że napisze operę dla wszystkich miast Europy naraz. Dwóch lekarzy mówiło: wypalenie. Trzeci: otępienie.",
-  "kruk": "Maestro dyryguje kroplówką. Kruk zapala mu latarkę przed okiem, potem podsuwa pod nos własny długopis. Kruk: „Na światło nie reaguje pan wcale, a na mój długopis owszem. Trzech lekarzy pytało pana o nerwy. Żaden nie miał latarki. Ani, jak rozumiem, wstydu.”",
+  "kruk": "Maestro dyryguje kroplówką. Kruk zapala mu latarkę przed okiem, potem podsuwa pod nos własny długopis. Kruk: „Na światło źrenice nie reagują wcale. A gdy przysuwam długopis, zwężają się pięknie. Trzech lekarzy pytało pana o stres. Żaden nie poświecił panu w oczy.”",
   "dowody": {
    "pamiec": {
     "t": "Od pół roku zapomina partytur, które znał na pamięć",
@@ -13261,7 +13261,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Ciszej! Drugie skrzypce, ciszej! Pan z latarką niech usiądzie w rzędzie altówek. Zaczynamy od końca, bo koniec mam najlepszy.",
+      "t": "Ciszej! Drugie skrzypce, ciszej! Pan z latarką siądzie przy altówkach. Zaczynamy od końca, bo koniec mam najlepszy!",
       "op": [
        {
         "t": "Nad czym pan pracuje, maestro?",
@@ -13278,7 +13278,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "opera": {
-      "t": "Dla wszystkich miast Europy. Jednocześnie. Zamówiłem trzy fortepiany, czwarty jest w drodze. Żona płacze ze wzruszenia.",
+      "t": "Opera! Dla wszystkich miast Europy, jednocześnie! Trzy fortepiany kupiłem, czwarty jedzie. Żona płacze ze wzruszenia.",
       "op": [
        {
         "t": "Wróćmy do pierwszego taktu.",
@@ -13287,7 +13287,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "choroba": {
-      "t": "Chory? Ja? Byłem chory raz, w Lizbonie, na miłość. Leon panu powie. Nie, Leon nic nie powie, to grób.",
+      "t": "Chory? Ja? Raz, w Lizbonie, z miłości. Leon panu powie. Nie, Leon nie powie. Leon to grób.",
       "op": [
        {
         "t": "Wróćmy do pierwszego taktu.",
@@ -13296,7 +13296,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "sen": {
-      "t": "Sen jest dla publiczności.",
+      "t": "Śpi publiczność. Ja pracuję.",
       "op": [
        {
         "t": "Wróćmy do pierwszego taktu.",
@@ -13307,16 +13307,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "zrenice": {
-      "t": "Światło jest do sceny. Nie do oczu."
+      "t": "Światło jest na scenę, młody człowieku. Nie w oczy."
      },
      "trasa": {
-      "t": "Lizbona… Był marzec. Miałem trzydzieści dwa lata i frak, który pachniał morzem. Zapomniałem, jak miała na imię. Pan rozumie? To imię też mi zabrało."
+      "t": "Lizbona… Marzec był. Trzydzieści dwa lata miałem i nowy frak. Zapomniałem, jak miała na imię. Rozumie pan? Nawet to zapomniałem."
      },
      "bazgroly": {
-      "t": "To nie ja pisałem. To pisał ktoś stary."
+      "t": "To nie ja pisałem. To jakiś stary człowiek pisał."
      }
     },
-    "domysl": "Zazdrość. Diagnoza brzmi: zazdrość dyrekcji."
+    "domysl": "Zazdrość! Dyrekcja mi zazdrości."
    },
    "zona": {
     "n": "Helena Walewicz",
@@ -13324,7 +13324,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Dwóch lekarzy powiedziało, że to wypalenie. Trzeci dał mi ulotkę o otępieniu. A on wczoraj oddał portierowi nasz samochód.",
+      "t": "Dwóch lekarzy mówiło, że wypalenie. Trzeci dał mi ulotkę o otępieniu. A on wczoraj oddał portierowi nasz samochód.",
       "op": [
        {
         "t": "Czy mąż pije alkohol?",
@@ -13351,7 +13351,7 @@ window.PRZYPADKI_D = {
       "daje": "trzezwy"
      },
      "nogi": {
-      "t": "Nogi. Od lat. Siedzi i nagle krzyczy, jakby go prąd poraził. Mówił, że to reumatyzm dyrygentów.",
+      "t": "Nogi. Od lat. Siedzi i nagle krzyczy, jakby go prąd kopnął. Mówił, że to od stania przy pulpicie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -13361,7 +13361,7 @@ window.PRZYPADKI_D = {
       "daje": "bole"
      },
      "tajemnica": {
-      "t": "O co pan pyta? (obraca obrączkę) Pobraliśmy się dwadzieścia lat temu. Co było wcześniej, o to nie pytałam. On też nie pytał.",
+      "t": "O co pan pyta? (obraca obrączkę) Pobraliśmy się dwadzieścia lat temu. O to, co było wcześniej, nie pytałam. On też nie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -13372,16 +13372,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "trasa": {
-      "t": "Przed naszym ślubem. Więc to nie jest zdrada. Dziwne, że w takiej chwili pierwsze, co czuję, to ulga."
+      "t": "Przed naszym ślubem. Czyli mnie nie zdradził. Boże, on jest ciężko chory, a mnie ulżyło."
      },
      "sero": {
-      "t": "Czy ja też powinnam się zbadać? Dobrze. Jutro. I nikt mi nie powie, że to wstyd: to bakteria."
+      "t": "Ja też powinnam się zbadać? Dobrze. Jutro. I niech mi nikt nie mówi o wstydzie. To bakteria."
      },
      "rys": {
-      "t": "On rysował mi zegary na serwetkach. Każdy pokazywał godzinę, o której się poznaliśmy."
+      "t": "On mi rysował zegary na serwetkach. Zawsze na dziesiątą dwadzieścia. O tej się poznaliśmy."
      }
     },
-    "domysl": "Że go tracę po jednym takcie."
+    "domysl": "Myślę, że go tracę. Codziennie po trochu."
    },
    "inspicjent": {
     "n": "Leon Sroka",
@@ -13389,7 +13389,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Trzydzieści lat daję mu wejścia. Wiem, kiedy bierze oddech. Od wiosny bierze go w złym miejscu.",
+      "t": "Trzydzieści lat daję mu znak do wejścia. Wiem, kiedy bierze oddech. Od wiosny bierze go w złym miejscu.",
       "op": [
        {
         "t": "Był pan z nim w Lizbonie?",
@@ -13402,7 +13402,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "lizbona": {
-      "t": "Byłem. Ładne miasto. (poprawia słuchawki na szyi) Prosił, żebym o tym nie mówił, to nie mówię.",
+      "t": "Byłem. Ładne miasto. (poprawia słuchawki na szyi) Prosił, żebym nie mówił, to nie mówię.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -13411,7 +13411,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "proby": {
-      "t": "Połamał batutę, bo mu drżała. Powiedział orkiestrze, że to drży budynek.",
+      "t": "Batutę połamał, bo mu drżała. Orkiestrze powiedział, że to budynek drży.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -13422,19 +13422,19 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "list": {
-      "t": "Czyli pan to znalazł. Dobrze. Miał rankę, nic nie bolało, śmiał się z tego. Potem wysypkę na dłoniach. Myślał, że od rękawiczek. Dwadzieścia pięć lat temu.",
+      "t": "Czyli pan to znalazł. Dobrze. Rankę miał. Nie bolało, śmiał się z tego. Potem wysypkę na dłoniach, myślał, że od rękawiczek. Dwadzieścia pięć lat temu.",
       "daje": "trasa"
      },
      "trasa": {
-      "t": "Jeden zastrzyk dostał. Na następną wizytę nie poszedł, bo była premiera. Potem trasa, potem następna premiera. I tak ćwierć wieku.",
+      "t": "Jeden zastrzyk dostał. Na następną wizytę nie poszedł, bo była premiera. Potem trasa, potem znowu premiera. I tak ćwierć wieku.",
       "daje": "przerwane"
      },
      "zrenice": {
-      "t": "Coś z oczami… U nas w teatrze był kiedyś stary aktor, miał tak samo. Mówili, że to od choroby francuskiej. Kostek miał to w Lizbonie. Najpierw ranka, potem wysypka na dłoniach. Dwadzieścia pięć lat temu.",
+      "t": "Z oczami coś… U nas w teatrze był stary aktor, miał tak samo. Mówili, że od choroby francuskiej. Kostek miał to w Lizbonie. Najpierw rankę, potem wysypkę na dłoniach. Dwadzieścia pięć lat temu.",
       "daje": "trasa"
      }
     },
-    "domysl": "Ja nie jestem od zdawania się. Ja jestem od dawania znaku."
+    "domysl": "Ja jestem od dawania znaków. Zdania niech mają inni."
    }
   },
   "wizyta": {
@@ -13558,7 +13558,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "pacjent",
-       "Zimno. Kto otworzył kulisy?"
+       "Zimno. Kto kulisy otworzył?"
       ],
       [
        "zielinski",
@@ -13566,7 +13566,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Nie. To reakcja na ginące bakterie. Nie odstawiamy, tylko pilnujemy. Trzeba było pilnować od początku."
+       "Nie. Tak reaguje ciało, gdy bakterie giną wszystkie naraz. Leczymy dalej. Tylko ktoś miał przy nim siedzieć od początku."
       ]
      ]
     },
@@ -13590,11 +13590,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Przeoczyliśmy to. Powinna się pani zbadać. I wyznaczymy mężowi kontrole."
+       "Przeoczyliśmy to. Pani też musi się zbadać. A mąż dostaje terminy kontroli, na piśmie."
       ],
       [
        "zona",
-       "Proszę mówić wprost. Trzydzieści lat żyję z dyrygentem."
+       "Proszę mówić wprost. Ja od dwudziestu lat żyję z dyrygentem."
       ]
      ]
     },
@@ -13734,7 +13734,7 @@ window.PRZYPADKI_D = {
      "zrenice"
     ],
     "t": "Czujnik światła na korytarzu się zepsuł. Lampa nie reaguje na dzień ani na noc, ale gdy Kruk podchodzi blisko, zapala się.",
-    "m": "Światło nic, bliskość owszem. Ktoś przeciął jeden kabel z dwóch i zrobił to elegancko. Kto tak umie?"
+    "m": "Źrenica nie zwęża się od światła, ale zwęża się, gdy patrzy z bliska. To jest podpis jednej choroby. Starej, wstydliwej i do wyleczenia."
    },
    {
     "wym": [
@@ -13742,7 +13742,7 @@ window.PRZYPADKI_D = {
      "pamiec"
     ],
     "t": "Stroiciel ogląda fortepian w holu. „Mól”, mówi. „Wszedł dwadzieścia lat temu, a pan go słyszy dopiero dziś.”",
-    "m": "Zaczęło się pół roku temu, mówicie. Pół roku temu zrobiło się głośno. Kiedy weszła po cichu i czemu wszyscy czerwienią się na samo pytanie?"
+    "m": "Pół roku temu to on zaczął kupować fortepiany. Zakaził się dużo wcześniej. Zapytajcie Leona o Lizbonę. I nie czerwieńcie się przy tym."
    }
   ],
   "zrodla": [
@@ -13826,15 +13826,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Leonie, w którym miejscu mam oddychać?"
+      "Leonie, gdzie ja mam oddychać?"
      ],
      [
       "inspicjent",
-      "Tam gdzie zawsze, maestro. Ja pokażę."
+      "Tam gdzie zawsze, maestro. Pokażę."
      ],
      [
       "zona",
-      "Zaznaczyłam ci w nutach. Czerwone to oddech, niebieskie to ja."
+      "Zaznaczyłam ci w nutach. Czerwone to oddech. Niebieskie to ja."
      ],
      [
       "kruk",
@@ -13842,7 +13842,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Panie docencie, dwa razy w życiu wysłano mnie na kontrolę. Raz była premiera."
+      "Dwa razy w życiu kazano mi iść na kontrolę, panie docencie. Za pierwszym razem była premiera."
      ],
      [
       "kruk",
@@ -13850,7 +13850,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Dziś też jest premiera. Kontrolę miałem o ósmej."
+      "Dziś też jest premiera. Na kontroli byłem o ósmej rano."
      ]
     ]
    },
@@ -13872,11 +13872,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Tak? No to nie był taki dobry."
+      "Tak? No, to nie był taki dobry."
      ],
      [
       "kruk",
-      "Trzech lekarzy patrzyło mu w papiery. Wystarczyło poświecić w oczy. Papier nie ma źrenic."
+      "Trzech lekarzy czytało jego papiery. Latarka kosztuje mniej niż teczka na te papiery."
      ]
     ]
    },
@@ -13890,19 +13890,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "inspicjent",
-      "Milczałem dwadzieścia pięć lat, bo prosił. Myślałem, że to lojalność."
+      "Dwadzieścia pięć lat milczałem, bo mnie prosił. Myślałem, że to lojalność."
      ],
      [
       "kruk",
-      "A co to było?"
+      "Była. Tylko że to my powinniśmy byli zapytać wcześniej."
      ],
      [
       "inspicjent",
-      "Nie wiem. Pan jest od nazywania."
+      "Pan by to z niego wyciągnął?"
      ],
      [
       "kruk",
-      "Nie wszystkiego, panie Leonie. Niech pan usiądzie."
+      "Nie wiem, panie Leonie. Niech pan usiądzie."
      ]
     ]
    }
@@ -13920,7 +13920,7 @@ window.PRZYPADKI_D = {
    "img": "er_ins"
   },
   "intro": "Piątek, siódma rano. Weronikę Maj (36 lat), motorniczą, przywiozło pogotowie z zajezdni. O czwartej trzydzieści mówiła od rzeczy, potem miała drgawki. Od roku leczona na padaczkę, trzecim już lekiem. Bez skutku.",
-  "kruk": "Kruk czyta kartę i je drożdżówkę. Pacjentka patrzy na drożdżówkę, nie na Kruka. Kruk: „Cztery napady, cztery razy przed szóstą rano. Padaczka punktualna jak pierwszy tramwaj. Ja w taką punktualność nie wierzę. Kto układa ten rozkład?”",
+  "kruk": "Kruk czyta kartę i je drożdżówkę. Pacjentka patrzy na drożdżówkę, nie na Kruka. Kruk: „Cztery napady i wszystkie przed szóstą rano. Padaczka nie nosi zegarka. Głód nosi. Co pani jadła wczoraj na noc?”",
   "dowody": {
    "napady": {
     "t": "Od roku napady drgawkowe i chwile dziwnego zachowania",
@@ -14066,7 +14066,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Który to był kurs? Zero pierwszy? Kto za mnie pojechał? Błagam, niech mi pan nie zabiera tramwaju.",
+      "t": "Który to był kurs? Zero pierwszy? Kto za mnie pojechał? Błagam, niech mi pan tramwaju nie zabiera.",
       "op": [
        {
         "t": "Co pani czuje przed napadem?",
@@ -14083,7 +14083,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "przed": {
-      "t": "Zimny pot. Ręce mi latają. Wszystko jest za szybą, a ja robię się zła. Na wszystkich. Potem nic.",
+      "t": "Zimny pot. Ręce mi latają. Wszystko jak za szybą i robię się wściekła. Na wszystkich. A potem nic.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14092,7 +14092,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "waga": {
-      "t": "Czternaście kilo w rok. Wszyscy mówią: pani Weroniko, mniej jeść. Próbowałam nie jeść. Wtedy jest najgorzej.",
+      "t": "Czternaście kilo w rok. Wszyscy mi mówią: pani Weroniko, mniej jeść. Próbowałam nie jeść. Wtedy jest najgorzej.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14102,7 +14102,7 @@ window.PRZYPADKI_D = {
       "daje": "tyje"
      },
      "sen": {
-      "t": "Normalnie. (patrzy w okno) Śpię normalnie.",
+      "t": "Normalnie. (patrzy w okno) Normalnie śpię.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14117,17 +14117,17 @@ window.PRZYPADKI_D = {
       "daje": "noc"
      },
      "budzik": {
-      "t": "Jak o drugiej nie zjem, to o piątej jest napad. Sama to sobie wyliczyłam. Nikomu nie mówiłam, bo to brzmi jak wymówka grubasa.",
+      "t": "Jak o drugiej nie zjem, to o piątej mam napad. Sama to wyliczyłam. Nikomu nie mówiłam, bo to brzmi jak wymówka grubasa.",
       "daje": "noc"
      },
      "sok": {
-      "t": "Bo sok działa. Tabletki nie, a sok działa. Pani doktor powiedziała, że to siła sugestii."
+      "t": "Bo sok działa! Tabletki nie, a sok tak. Pani doktor powiedziała, że to sugestia."
      },
      "peptyd": {
-      "t": "Czyli to nie głowa. I nie słaba wola. Mogę to dostać na piśmie?"
+      "t": "Czyli to nie głowa. I nie słaba wola. Dostanę to na piśmie?"
      }
     },
-    "domysl": "Że będzie: proszę schudnąć i brać tabletki."
+    "domysl": "Że usłyszę: proszę schudnąć i brać tabletki."
    },
    "maz": {
     "n": "Łukasz Maj",
@@ -14135,7 +14135,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Ja już umiem. Na bok, zegarek, nic do ust. Cztery razy w tym roku. Człowiek się nie powinien w tym robić dobry.",
+      "t": "Ja już umiem. Na bok, zegarek do ręki, nic do ust. Cztery razy w tym roku. Człowiek nie powinien być w tym dobry.",
       "op": [
        {
         "t": "O jakiej porze są napady?",
@@ -14148,7 +14148,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "pora": {
-      "t": "Rano. Zawsze zanim zje. I raz w Wigilię, jak czekaliśmy z kolacją na teściów.",
+      "t": "Rano. Zawsze zanim coś zje. I raz w Wigilię, jak na teściów z kolacją czekaliśmy.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14158,7 +14158,7 @@ window.PRZYPADKI_D = {
       "daje": "pora"
      },
      "co": {
-      "t": "Jak jeszcze kontaktuje, daję jej sok. Kilka minut i jest z powrotem moja Weronika. Mówiłem o tym lekarzowi, ale nie zapisał.",
+      "t": "Jak jeszcze kontaktuje, to jej sok daję. Parę minut i mam z powrotem moją Weronikę. Mówiłem lekarzowi. Nie zapisał.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14170,16 +14170,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "noc": {
-      "t": "Wiem, że je w nocy. Udaję, że śpię. Myślałem, że jak powiem, to będzie jej przykro."
+      "t": "Wiem, że je w nocy. Udaję, że śpię. Myślałem, że jak coś powiem, to jej będzie przykro."
      },
      "lodowka": {
-      "t": "To ja kupuję te soki. Piętnaście kartonów na tydzień. Pani w sklepie pyta, czy mamy przedszkole."
+      "t": "To ja te soki kupuję. Piętnaście kartonów na tydzień. Pani w sklepie pyta, czy mamy przedszkole."
      },
      "eus": {
-      "t": "Taki mały? Rok z życia przez coś takiego małego?"
+      "t": "Taki mały? Rok nam życie rozwalało coś takiego małego?"
      }
     },
-    "domysl": "Nie wiem. Ale to coś ma zegarek."
+    "domysl": "Nie wiem. Ale zawsze przychodzi przed śniadaniem."
    },
    "dyspozytor": {
     "n": "Henryk Baran",
@@ -14200,7 +14200,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "alkomat": {
-      "t": "Bełkotała, to musiałem. Dwa razy w tym roku. Zero i zero. Przepraszałem ją potem ciastkiem.",
+      "t": "Bełkotała, to musiałem. Dwa razy w tym roku. Zero i zero. Ciastko jej potem kupiłem, na przeprosiny.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14210,7 +14210,7 @@ window.PRZYPADKI_D = {
       "daje": "alkomat"
      },
      "dziwne": {
-      "t": "Nie. (zdejmuje okulary, przeciera) Nic, co by wymagało raportu.",
+      "t": "Nie. (zdejmuje okulary, przeciera) Nic, co by trzeba w raport wpisać.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14221,15 +14221,15 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "pora": {
-      "t": "Rano, na czczo… Panie doktorze, ja muszę coś powiedzieć. W marcu stanęła na pętli i pytała mnie, jaki to jest numer. Dałem jej batonik i po chwili pojechała. Nie wpisałem tego. Wiem, co by się stało, gdyby to było na skrzyżowaniu.",
+      "t": "Rano, na czczo… Panie doktorze, muszę coś powiedzieć. W marcu stanęła na pętli i pytała mnie, jaki to numer. Batonik jej dałem i zaraz pojechała. Nie wpisałem tego. Wiem, co by było, gdyby to się stało na skrzyżowaniu.",
       "daje": "petla"
      },
      "alkomat": {
-      "t": "No i jest jeszcze jedno. W marcu na pętli nie wiedziała, gdzie jest. Batonik i przeszło. Nie zgłosiłem.",
+      "t": "No i jest jeszcze jedno. W marcu, na pętli, nie wiedziała, gdzie jest. Batonik i przeszło. Nie zgłosiłem.",
       "daje": "petla"
      }
     },
-    "domysl": "Ja tam myślę, że ona śniadań nie je, i tyle."
+    "domysl": "A ja myślę, że ona śniadań nie je, i tyle."
    }
   },
   "wizyta": {
@@ -14402,11 +14402,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Pani Weronika jest mokra od potu i nie wie, gdzie jest. Cukier bardzo niski."
+       "Jest mokra od potu i nie wie, gdzie jest. Cukier bardzo niski."
       ],
       [
        "kruk",
-       "Zaplanowaliśmy operację i zapomnieliśmy o kolacji. Glukoza teraz. Potem jedzenie, w nocy też, i lek, który przytrzyma insulinę."
+       "Glukoza, teraz. Zaplanowaliśmy operację, a o jedzeniu w nocy nikt nie pomyślał. Kanapka przy łóżku i lek, który przyhamuje insulinę."
       ],
       [
        "tekst",
@@ -14435,11 +14435,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Zabrania teraz. Do operacji żadnego tramwaju. Powinienem był to napisać, a nie tylko pomyśleć."
+       "Zabrania teraz. Do operacji żadnego tramwaju. Powinienem był to napisać."
       ],
       [
        "pacjentka",
-       "Panie Henryku, proszę mnie zdjąć z grafiku."
+       "Panie Henryku, niech mnie pan zdejmie z grafiku."
       ]
      ]
     },
@@ -14471,11 +14471,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "maz",
-       "Terapeuta pytał ją o dzieciństwo, a jej drżały ręce. Zjadła cukierka i przeszło."
+       "Terapeuta ją o dzieciństwo pytał, a jej ręce latały. Cukierka zjadła i przeszło."
       ],
       [
        "kruk",
-       "Cukierek postawił trafniejsze rozpoznanie niż nasze skierowanie. Sesje odwołujemy."
+       "Czyli cukierek był lepszym lekarzem od nas. Sesje odwołujemy."
       ]
      ]
     },
@@ -14582,7 +14582,7 @@ window.PRZYPADKI_D = {
      "sok"
     ],
     "t": "Automat z kawą na korytarzu staje codziennie o piątej. Technik nie wymienia części, tylko dosypuje kawy.",
-    "m": "Maszyna nie jest zepsuta. Jest pusta. Wy szukacie zwarcia, a ona prosi o śniadanie. Kto ją opróżnia co noc?"
+    "m": "Napad po głodzie, a po soku przechodzi. To nie jest padaczka. Mózgowi brakuje cukru. Zmierzcie go, zanim ktoś ją nakarmi."
    },
    {
     "wym": [
@@ -14590,7 +14590,7 @@ window.PRZYPADKI_D = {
      "tyje"
     ],
     "t": "Kruk patrzy, jak salowa podlewa fikus, w którym ktoś wywiercił dziurę w doniczce. „Pije jak smok, a ciągle sucho.”",
-    "m": "Je w nocy, tyje, a cukru brakuje. Ktoś tu już szykuje dla niej dietę. Zabrać jedzenie komuś, kogo okradają: znakomity pomysł. Kto kradnie?"
+    "m": "Je w nocy i tyje, więc ktoś zaleci dietę. Kobiecie, której spada cukier. Znakomicie. Zapytajcie lepiej, dlaczego ma za dużo insuliny."
    }
   ],
   "zrodla": [
@@ -14669,11 +14669,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "dyspozytor",
-      "Melduję: motornicza po śniadaniu. Sprawdziłem osobiście, jajecznica."
+      "Melduję: motornicza po śniadaniu. Sprawdziłem osobiście. Jajecznica."
      ],
      [
       "pacjentka",
-      "Panie Henryku, proszę to wpisać w raport."
+      "Panie Henryku, to do raportu!"
      ],
      [
       "dyspozytor",
@@ -14681,7 +14681,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "maz",
-      "Wiecie, co jest najdziwniejsze? Lodówka. Jest w niej miejsce na warzywa."
+      "Wiecie, co jest najdziwniejsze? Lodówka. Warzywa się w niej mieszczą."
      ],
      [
       "kruk",
@@ -14693,7 +14693,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Proszę wsiadać, panie Zieliński. Pani motornicza opowie panu o sugestii. Trasa ma czternaście przystanków."
+      "Panie Zieliński, wsiadać. Pani motornicza opowie panu o sugestii. Trasa ma czternaście przystanków."
      ]
     ]
    },
@@ -14707,7 +14707,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Znam rozkład na pamięć. Tylko nie wiem, w którą stronę jest rondo."
+      "Rozkład znam na pamięć. Tylko nie wiem, w którą stronę jest rondo."
      ],
      [
       "maz",
@@ -14715,11 +14715,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Zmierzenie cukru trwa pięć sekund. Zajęło nam to rok."
+      "Zmierzenie cukru trwa pięć sekund. Nam zajęło rok."
      ],
      [
       "pacjentka",
-      "Opóźnienia się zdarzają. Ale trzeba je ogłosić pasażerom."
+      "Opóźnienia się zdarzają. Tylko trzeba je ogłosić."
      ]
     ]
    },
@@ -14737,7 +14737,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Proszę zostawić."
+      "Niech pan zostawi."
      ],
      [
       "tekst",
@@ -14759,7 +14759,7 @@ window.PRZYPADKI_D = {
    "img": "er_cys"
   },
   "intro": "Poniedziałek, noc. Bartosza Wilka (31 lat), nauczyciela, przywiozła współlokatorka. Od miesiąca po kilka razy dziennie widzi w lewym rogu pokoju oczy. Zasłonił lustra. Dziś jedno „mrugnęło”, a potem zesztywniał i dostał drgawek. Trzy lata temu uczył przez rok w wiejskiej szkole w Ameryce Środkowej.",
-  "kruk": "Bartosz pokazuje palcem: tam, zawsze tam. Kruk przesuwa parawan w inny róg sali. Oczy przesuwają się razem ze wzrokiem pacjenta, w lewo. Kruk: „Duchy mieszkają w domu. Pańskie mieszkają w pańskim polu widzenia i nie płacą czynszu. To ułatwia eksmisję, a psychiatrę możemy na razie odwołać.”",
+  "kruk": "Bartosz pokazuje palcem: tam, zawsze tam. Kruk przesuwa parawan w inny róg sali. Oczy przesuwają się razem ze wzrokiem pacjenta, w lewo. Kruk: „Przesunąłem parawan, a oczy poszły za panem. Zawsze w lewo. Duchy nie wędrują za wzrokiem. Takie rzeczy robi mózg. Pan nie zwariował. Psychiatrę możemy na razie odwołać.”",
   "dowody": {
    "oczy": {
     "t": "Kilka razy dziennie widzi oczy, zawsze po lewej, przez minutę lub dwie",
@@ -14924,7 +14924,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "co": {
-      "t": "Oczy. Dwoje, czasem więcej. Zielone, świecą. Zaczyna się od iskier, potem się składają. Minuta i gasną, a mnie boli głowa.",
+      "t": "Oczy. Jedna para, czasem więcej. Zielone, świecą. Najpierw lecą iskry, potem się z nich robią oczy. Minuta i gasną. A potem łeb mi pęka.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14933,7 +14933,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "wierzy": {
-      "t": "Nie. I to jest najgorsze. Wiem, że ich nie ma, a one i tak patrzą. Dlatego nikomu nie mówiłem. Kto da wariatowi dzieci do uczenia?",
+      "t": "Nie. I to jest najgorsze. Wiem, że ich nie ma, a one się gapią. Nikomu nie mówiłem. Kto da wariatowi dzieci do uczenia?",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14943,7 +14943,7 @@ window.PRZYPADKI_D = {
       "daje": "wie"
      },
      "szkola": {
-      "t": "Najlepszy rok życia. Trzydzieścioro dzieci, jedna mapa. Wszyscy jedliśmy razem.",
+      "t": "Najlepszy rok w życiu. Trzydzieścioro dzieciaków i jedna mapa. Wszyscy razem jedliśmy, z jednego gara.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14954,16 +14954,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "rysunki": {
-      "t": "Rysowałem, żeby sprawdzić, czy się zmieniają. Nie zmieniają się. Uczę przyrody, umiem prowadzić obserwację."
+      "t": "Rysowałem, żeby sprawdzić, czy się zmieniają. Nie zmieniają się. Przyrody uczę, umiem prowadzić obserwację."
      },
      "eeg": {
-      "t": "Czyli to napad? Oczy to napad? Panie docencie, ja się jeszcze nigdy tak nie ucieszyłem z choroby."
+      "t": "To napad? Oczy to napad padaczki? Panie docencie, ja się nigdy tak z choroby nie ucieszyłem."
      },
      "mr": {
-      "t": "To są larwy? Moje oczy to larwy? Ale ja nie jem mięsa!"
+      "t": "Larwy? W mojej głowie? Ale ja nie jem mięsa!"
      }
     },
-    "domysl": "Że oszalałem. Proszę powiedzieć to od razu, bez okrążania."
+    "domysl": "Że zwariowałem. Niech pan to powie od razu, bez owijania."
    },
    "wspollokatorka": {
     "n": "Nina Rudzka",
@@ -14971,7 +14971,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Od miesiąca śpi przy świetle. Lustra zasłonił prześcieradłem. Powiedział, że kurz.",
+      "t": "Od miesiąca śpi przy świetle. Lustra prześcieradłem zasłonił. „Od kurzu”, mówi.",
       "op": [
        {
         "t": "Czy te chwile są do siebie podobne?",
@@ -14984,7 +14984,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "podobne": {
-      "t": "Identyczne. Patrzy w lewo, milknie, łapie się krawędzi stołu. Minuta, czasem dwie. Potem głowa i do łóżka.",
+      "t": "Identyczne. Patrzy w lewo, milknie, łapie się stołu. Minuta, czasem dwie. Potem trzyma się za głowę i idzie do łóżka.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -14994,7 +14994,7 @@ window.PRZYPADKI_D = {
       "daje": "te_same"
      },
      "je": {
-      "t": "Kaszę. On nie je mięsa od dziecka, nawet żelków. Czy to ważne?",
+      "t": "Kaszę. Mięsa nie je od dziecka, nawet żelków. A to ważne?",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -15006,16 +15006,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "wege": {
-      "t": "No mówię, żelków. Sprawdza skład."
+      "t": "No mówię, że nawet żelków. On skład czyta."
      },
      "rysunki": {
-      "t": "Znalazłam je tydzień temu. Myślałam, że to o mnie, że go śledzę. Nie odezwałam się do niego dwa dni."
+      "t": "Znalazłam je tydzień temu. Myślałam, że to o mnie, że go niby śledzę. Dwa dni się do niego nie odzywałam."
      },
      "kucharz": {
-      "t": "Czyli wystarczyło, że ktoś nie umył rąk? I przez trzy lata nic?"
+      "t": "Czyli wystarczyło, że ktoś rąk nie umył? I przez trzy lata nic?"
      }
     },
-    "domysl": "Że coś z tamtego roku. Wrócił inny. Ale wtedy myślałam, że to tęsknota."
+    "domysl": "Coś z tamtego roku. Wrócił inny. Myślałam, że tęskni."
    },
    "koordynator": {
     "n": "Julian Wrona",
@@ -15023,7 +15023,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Program jest bezpieczny. Mamy procedury, szczepienia, ubezpieczenie. O co chodzi?",
+      "t": "Program jest bezpieczny. Mamy procedury, szczepienia, ubezpieczenie. W czym rzecz?",
       "op": [
        {
         "t": "Czy ktoś jeszcze wrócił chory?",
@@ -15036,7 +15036,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "chory": {
-      "t": "Biegunki, jak wszędzie. (dłuższa cisza w słuchawce) Nic, co bym łączył.",
+      "t": "Biegunki, jak wszędzie. (dłuższa cisza w słuchawce) Nic, co bym z tym łączył.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -15056,15 +15056,15 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "mr": {
-      "t": "Larwy. Niech pan powtórzy. Dobrze. Dwoje innych wolontariuszy z tej szkoły ma padaczkę. Dowiedziałem się rok temu i napisałem notatkę. Notatkę.",
+      "t": "Larwy. Niech pan powtórzy. Dobrze. Jeszcze dwoje wolontariuszy z tej szkoły ma padaczkę. Wiem od roku. Napisałem notatkę. Notatkę.",
       "daje": "inni"
      },
      "zdjecie": {
-      "t": "Ta miska… Tak. Nie było bieżącej wody. Kucharz miał tasiemca, leczyliśmy go po wyjeździe Bartosza. Nikomu tego nie napisałem.",
+      "t": "Ta miska… Tak. Bieżącej wody tam nie było. Kucharz miał tasiemca, leczyliśmy go po wyjeździe Bartosza. Nikomu tego nie napisałem.",
       "daje": "kucharz"
      },
      "sero": {
-      "t": "To już trzecia osoba. Kucharz miał tasiemca, wiemy to od roku. Gotował dla wszystkich.",
+      "t": "To już trzecia osoba. Kucharz miał tasiemca, od roku o tym wiemy. Gotował dla wszystkich.",
       "daje": "kucharz"
      }
     },
@@ -15217,11 +15217,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Leku przeciwpadaczkowego i steroidu nie ma w zleceniach."
+       "W zleceniach nie ma leku przeciwpadaczkowego. Steroidu też nie."
       ],
       [
        "kruk",
-       "Zajęliśmy się lokatorem, a dom się trząsł. Najpierw mózg. Pasożyt poczeka kilka dni."
+       "Rzuciliśmy się na pasożyta, a mózg zostawiliśmy bez osłony. Najpierw te dwa leki. Pasożyt poczeka parę dni."
       ]
      ]
     },
@@ -15248,11 +15248,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "koordynator",
-       "Kucharz? Gotuje, jak zawsze. A czemu pan pyta?"
+       "Kucharz? A gotuje, jak zawsze. Czemu pan pyta?"
       ],
       [
        "kruk",
-       "Bo trzy osoby z jednej kuchni to nie przypadek. Powinniśmy byli zadzwonić od razu. Proszę zbadać wszystkich, kucharza też."
+       "Bo mam trzech chorych z jednej kuchni. Powinienem był zadzwonić od razu. Proszę zbadać wszystkich. Od kucharza zacząć."
       ]
      ]
     },
@@ -15377,7 +15377,7 @@ window.PRZYPADKI_D = {
      "te_same"
     ],
     "t": "Zepsuty automat z napojami co kwadrans wyświetla to samo zdjęcie pomarańczy. Zielińskiemu chce się już pić.",
-    "m": "Wyobraźnia się nie powtarza. Moja przynajmniej ma ambicję. Powtarza się zwarcie. Gdzie w mózgu wisi ten ekran?"
+    "m": "Zawsze te same oczy, zawsze z lewej, zawsze minuta. Wyobraźnia tak się nie powtarza. Napad padaczkowy tak. Która część mózgu widzi lewą stronę?"
    },
    {
     "wym": [
@@ -15385,7 +15385,7 @@ window.PRZYPADKI_D = {
      "podroz"
     ],
     "t": "W kantynie kucharka odkłada widelec, którym mieszała mięso, i bierze czysty do sałatki. Potem poprawia czepek tą samą ręką.",
-    "m": "Nie jadł wieprzowiny, więc skreśliliście pasożyta. Brawo. On nie zjadł świni, on zjadł to samo, co świnia. Czyje ręce to podały?"
+    "m": "Nie je wieprzowiny, więc skreśliliście tasiemca. Brawo. Tym się nie zaraża od świni. Tym się zaraża od człowieka, który nie umył rąk. Kto mu gotował?"
    }
   ],
   "zrodla": [
@@ -15468,11 +15468,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "wspollokatorka",
-      "Dyrektorka prosiła, żeby nie pokazywał przed obiadem."
+      "Dyrektorka prosiła, żeby nie przed obiadem."
      ],
      [
       "koordynator",
-      "Studnia działa. Notatek już nie piszę, tylko dzwonię."
+      "Studnia działa. Notatek już nie piszę. Dzwonię."
      ],
      [
       "kruk",
@@ -15480,11 +15480,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Trzydzieścioro par. Patrzą z każdej strony. I wszystkie mrugają."
+      "Trzydzieści par. Gapią się z każdej strony. I wszystkie mrugają."
      ],
      [
       "kruk",
-      "To się nazywa wyzdrowienie."
+      "I te proszę traktować poważnie."
      ]
     ]
    },
@@ -15498,19 +15498,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Dzieci wiedzą, że trzeba podchodzić z prawej. Najmłodsza zrobiła mi znak: „pan Bartosz, wejście tędy”."
+      "Dzieciaki wiedzą, że trzeba podchodzić z prawej. Najmłodsza zrobiła mi znak: „Pan Bartosz, wejście tędy”."
      ],
      [
       "wspollokatorka",
-      "Siadam zawsze po jego lewej. Żeby ktoś tam był."
+      "Zawsze siadam po jego lewej. Żeby tam ktoś był."
      ],
      [
       "kruk",
-      "Przez miesiąc nikt nie wiedział, że pan coś widzi."
+      "Miesiąc pan to widział i bał się powiedzieć. A my nie zapytaliśmy."
      ],
      [
       "pacjent",
-      "Trzeba było przynieść rysunki wcześniej."
+      "Trzeba było przynieść te rysunki wcześniej."
      ]
     ]
    },
@@ -15524,7 +15524,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "lis",
-      "Wszystko zapisał. Czas, stronę, kolor. Lepiej niż my."
+      "Wszystko zapisał. Godzinę, stronę, kolor. Lepiej niż my."
      ],
      [
       "kruk",
@@ -15536,7 +15536,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Niech pani to powiesi w dyżurce. Nie jako przypadek. Jako instrukcję, jak słuchać."
+      "Niech pani to powiesi w dyżurce. Żeby każdy pytał o takie rzeczy, zanim chory się odważy."
      ]
     ]
    }
@@ -15554,7 +15554,7 @@ window.PRZYPADKI_D = {
    "img": "er_oph"
   },
   "intro": "Czwartek, przedpołudnie. Helenę Morawską (62 lata), emerytowaną kucharkę, przyprowadził wnuk. Dziewięć lat mieszkała nad jeziorem w południowo-wschodniej Australii, wróciła dwa miesiące temu. Od kwartału zapomina przepisów i straciła humor. Od roku bierze leki tłumiące odporność z powodu nadmiaru eozynofilów.",
-  "kruk": "Pani Helena opowiada Krukowi przepis na pierogi i trzeci raz soli ciasto. Kruk wylicza coś na palcach. Kruk: „Rok temu płuca, potem brzuch, teraz głowa. Za każdym razem inny oddział i inny sukces. Pożar nie chodzi po schodach, proszę państwa. Co chodzi?”",
+  "kruk": "Pani Helena opowiada Krukowi przepis na pierogi i trzeci raz soli ciasto. Kruk wylicza coś na palcach. Kruk: „Rok temu płuca, potem brzuch, teraz głowa. Trzy oddziały, trzy rozpoznania. I każdy oddział z siebie zadowolony. A mnie się wydaje, że to jest jedno i to samo. I że się rusza.”",
   "dowody": {
    "pamiec": {
     "t": "Od trzech miesięcy zapomina, straciła humor",
@@ -15690,7 +15690,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rok": {
-      "t": "Kaszel, brzuch, poty. Robili zdjęcia i za każdym razem plama była gdzie indziej. Doktor mówił: wędrujące. Ja mówiłam: jak ja.",
+      "t": "Kaszel, brzuch, poty. Zdjęcia mi robili i ta plama za każdym razem była gdzie indziej. Doktor mówi: wędrująca. A ja mu: jak ja.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -15700,7 +15700,7 @@ window.PRZYPADKI_D = {
       "daje": "wedrowka"
      },
      "kuchnia": {
-      "t": "Pierogi! Dwieście na niedzielę. Z tym, co rosło. Tam wszystko rośnie, tylko trzeba… (urywa) Co trzeba, Kuba?",
+      "t": "Pierogi! Dwieście na niedzielę. Z tego, co rosło. Tam wszystko rośnie, tylko trzeba… (urywa) Kuba, co trzeba?",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -15709,7 +15709,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "leki": {
-      "t": "Biorę. Chyba biorę. Te małe od rana czasem zostają w pudełku.",
+      "t": "Biorę. Chyba biorę. Te małe, poranne, to mi czasem w pudełku zostają.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -15720,16 +15720,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "szpinak": {
-      "t": "Szpinak znad jeziora! Rwałam codziennie. Sąsiadki się dziwiły, a potem prosiły o przepis."
+      "t": "A, mój szpinak znad jeziora! Codziennie rwałam. Sąsiadki się dziwiły, a potem o przepis prosiły."
      },
      "waz": {
-      "t": "A, Stefan. On tam mieszkał przed nami. Nic nie robił, tylko wisiał. Nigdy go nie dotknęłam, żeby nie było."
+      "t": "A, Stefan. On tam mieszkał przed nami. Nic nie robił, wisiał tylko. Nigdy go nie dotknęłam, żeby nie było."
      },
      "mr": {
-      "t": "Czyli jest tam coś? Bo ja mówiłam Kubie: ktoś mi przestawia garnki w głowie."
+      "t": "Czyli ktoś tam jest? Bo ja Kubie mówiłam: ktoś mi w głowie garnki przestawia."
      }
     },
-    "domysl": "Że starość. Ale starość nie przychodzi tak z dnia na dzień, prawda?"
+    "domysl": "Że starość. Ale starość to nie przychodzi tak nagle, prawda?"
    },
    "wnuk": {
     "n": "Kuba Morawski",
@@ -15737,7 +15737,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Babcia prowadziła kuchnię na osiemdziesiąt osób z pamięci. Teraz pisze sobie na ręce „wyłącz gaz”.",
+      "t": "Babcia prowadziła kuchnię na osiemdziesiąt osób. Z pamięci. A teraz pisze sobie na ręce: wyłącz gaz.",
       "op": [
        {
         "t": "Od kiedy jest gorzej?",
@@ -15750,7 +15750,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kiedy": {
-      "t": "Od trzech miesięcy. W czerwcu byłem u niej i ograła mnie w szachy cztery razy z rzędu. To nie przychodziło latami.",
+      "t": "Od trzech miesięcy. W czerwcu ograła mnie w szachy, cztery razy pod rząd! To nie szło latami.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -15760,7 +15760,7 @@ window.PRZYPADKI_D = {
       "daje": "nagle"
      },
      "jadla": {
-      "t": "Wszystko, co zielone. Rwała taki dziki szpinak znad wody i jadła prosto z ręki. Mam zdjęcia, mogę pokazać dom.",
+      "t": "Wszystko, co zielone. Taki dziki szpinak znad wody rwała i jadła prosto z ręki. Mam zdjęcia, pokazać panu dom?",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -15775,7 +15775,7 @@ window.PRZYPADKI_D = {
       "t": "Stefan! Serio, tak go nazwała. Mam z nim selfie. To znaczy on ma ze mną."
      },
      "pytony": {
-      "t": "Zaraz. Czyli wąż, liście, babcia? To brzmi jak łańcuch pokarmowy, tylko w złą stronę."
+      "t": "Zaraz, zaraz. Wąż, liście, babcia? To brzmi jak łańcuch pokarmowy. Tylko w złą stronę."
      },
      "mr": {
       "t": "To rak? Niech mi pan powie teraz, jak ona nie słyszy."
@@ -15789,7 +15789,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Dobry wieczór, u nas już wieczór. Mówię po polsku po mamie, proszę wybaczyć akcent. Szpital dzwoni do mnie zwykle z powodu ukąszeń. Kogo ugryzło?",
+      "t": "Dobry wieczór, u nas już wieczór! Po mamie mówię po polsku, przepraszam za akcent. Szpitale dzwonią do mnie o ukąszenia. Kogo ugryzło?",
       "op": [
        {
         "t": "Nikogo. Jakie węże żyją nad jeziorami w tym regionie?",
@@ -15802,7 +15802,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "jakie": {
-      "t": "Głównie pytony dywanowe. Łagodne. Wiszą na werandach i ludzie nadają im imiona.",
+      "t": "Głównie pytony dywanowe. Łagodne jak kotki. Wiszą na werandach i ludzie im dają imiona.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -15811,7 +15811,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "zarazic": {
-      "t": "Ugryzieniem nie. Ale one brudzą, proszę państwa, a potem pada deszcz.",
+      "t": "Ugryzieniem nie. Ale one brudzą, moi państwo. A potem pada deszcz.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -15822,22 +15822,22 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "waz": {
-      "t": "Piękny okaz, dywanowy. Zobaczmy… One mają w żołądku nicienia, Ophidascaris robertsi. Jaja wychodzą z kałem na trawę, zjadają je małe ssaki i larwa po nich wędruje. Po małych ssakach. O człowieku w mózgu wiem jeden opis.",
+      "t": "O, piękny! Dywanowy. One mają w sobie nicienia, Ophidascaris robertsi. Jaja lądują w trawie, zjada je mysz albo opos i larwa po nich wędruje. O człowieku z tym w mózgu znam jeden opis.",
       "daje": "pytony"
      },
      "szpinak": {
-      "t": "Surowy, znad wody, gdzie są pytony? Jaja nicienia Ophidascaris są na liściach, gołym okiem ich nie widać. Zwykle zjada je mysz albo opos. Larwa potem wędruje po narządach.",
+      "t": "Surowy? Znad wody, gdzie są pytony? Tam na liściach są jaja nicienia, Ophidascaris. Gołym okiem nie widać. Zjada je mysz albo opos i larwa im potem wędruje po narządach.",
       "daje": "pytony"
      },
      "liscie": {
-      "t": "Te liście rosną tam, gdzie poluje pyton. W jego kale są jaja nicienia Ophidascaris robertsi. Larwa wędruje po narządach żywiciela.",
+      "t": "Te liście rosną tam, gdzie poluje pyton. A w jego kale są jaja nicienia, Ophidascaris robertsi. Larwa potem wędruje po narządach.",
       "daje": "pytony"
      },
      "wedrowka": {
-      "t": "Wędrujące zmiany? Moje oposy tak mają. Ale pacjentka nie jest oposem?"
+      "t": "Zmiany, które wędrują? Moje oposy tak mają. Ale pacjentka nie jest oposem?"
      }
     },
-    "domysl": "Ja się znam na wężach. Od ludzi są państwo."
+    "domysl": "Ja jestem od węży. Od ludzi są państwo."
    }
   },
   "wizyta": {
@@ -15973,7 +15973,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Wyprosiliśmy lokatora i zostawiliśmy otwarte drzwi. Z kartką: zapraszamy."
+       "A to one pozwoliły larwie dojść aż do mózgu. Dzwonić."
       ],
       [
        "nowicka",
@@ -16009,7 +16009,7 @@ window.PRZYPADKI_D = {
    "kroki": [
     "Pani Helena podpisuje zgodę i prosi, żeby nie ruszać pierogów. Kuba pyta, czy to da się w ogóle ominąć.",
     "Kraniotomia nad prawym płatem czołowym. Nawigacja prowadzi do zmiany. Opona otwarta, kora spokojna, pod mikroskopem jaśniejszy fragment.",
-    "W ognisku widać coś jak nitkę. Asystent mówi: „naczynie?”. Kruk, zza szyby: „Naczynia nie są czerwone w ten sposób.”",
+    "W ognisku widać coś jak nitkę. Asystent mówi: „naczynie?”. Kruk, zza szyby: „To nie jest naczynie. Naczynia się nie ruszają.”",
     "Szczypczyki, powoli. Nitka wychodzi cała, długa jak palec. I się rusza. Na sali robi się bardzo cicho.",
     "„Do pojemnika. Żywe”, mówi neurochirurg. Kontrola ogniska wokoło: drugiego nie ma. Hemostaza, zamknięcie opony.",
     "Zdjęcie idzie do doktor Baird. Odpowiedź po czterech minutach: „Ophidascaris. Gratuluję i współczuję”. Badanie DNA ma to potwierdzić."
@@ -16116,7 +16116,7 @@ window.PRZYPADKI_D = {
      "wedrowka"
     ],
     "t": "Dozorca kładzie łapkę w piwnicy. Tydzień temu słychać było na parterze, wczoraj na drugim piętrze.",
-    "m": "Plama zmieniła miejsce, a wy opisujecie ją za każdym razem od nowa. Plamy nie spacerują. To ślad. Kto go zostawia?"
+    "m": "Ta sama zmiana trzy razy w innym miejscu. I za każdym razem opisano ją jak nową. Guz tak nie wędruje. Co wędruje?"
    },
    {
     "wym": [
@@ -16124,7 +16124,7 @@ window.PRZYPADKI_D = {
      "eozyn"
     ],
     "t": "Zieliński je jabłko prosto z torby. Kruk zabiera mu je, myje i oddaje bez słowa.",
-    "m": "Zapisaliście pierogi. Pięknie, z cebulką. A co było na tych liściach, zanim trafiły do garnka?"
+    "m": "Zapisaliście, że gotowała pierogi. Pięknie. A te liście jadła też na surowo. Co po nich pełzało, zanim je zerwała?"
    }
   ],
   "zrodla": [
@@ -16203,7 +16203,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Raz, dwa, trzy. Trzy wody. Potem na patelnię. Surowe jedzą króliki."
+      "Raz, dwa, trzy. Trzy wody! Potem na patelnię. Surowe to króliki jedzą."
      ],
      [
       "wnuk",
@@ -16211,27 +16211,27 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Węże jedzą króliki, Kuba. Uważaj na lekcjach."
+      "Węże jedzą króliki, Kuba. Trzeba było uważać na lekcjach."
      ],
      [
       "herpetolog",
-      "Państwa nicień ma osobną szufladę w kolekcji. Bardzo ładnie się prezentuje."
+      "Wasz nicień ma u mnie osobną szufladę. Bardzo ładnie się prezentuje!"
      ],
      [
       "kruk",
-      "Panie Zieliński, co było na trzecim miejscu pana listy?"
+      "Panie Zieliński, co pan miał na trzecim miejscu listy?"
      ],
      [
       "zielinski",
-      "Tasiemiec."
+      "Tasiemca."
      ],
      [
       "kruk",
-      "Blisko. Tylko o jednego węża za mało."
+      "Blisko. Zabrakło jednego węża."
      ],
      [
       "pacjentka",
-      "Pierogów? Dwieście zrobiłam. Z pamięci."
+      "Pierogów? Dwieście ulepiłam. Z pamięci."
      ]
     ]
    },
@@ -16245,7 +16245,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "wnuk",
-      "Czytam jej przepis, a ona mówi: „kto to wymyślił, dobre”."
+      "Czytam jej własny przepis, a ona mówi: kto to wymyślił, dobre."
      ],
      [
       "pacjentka",
@@ -16253,11 +16253,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Szukaliśmy choroby. Trzeba było wcześniej zapytać o dom."
+      "Pytaliśmy o objawy. O to, jak pani tam mieszkała, zapytaliśmy za późno."
      ],
      [
       "pacjentka",
-      "Panie doktorze, a czy ja panu mówiłam o Stefanie?"
+      "Panie doktorze, a mówiłam ja panu o Stefanie?"
      ],
      [
       "kruk",
@@ -16275,19 +16275,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "wnuk",
-      "Wszystko tu było. Od pierwszego dnia miałem to na ekranie."
+      "Wszystko tu było. Od pierwszego dnia miałem to na laptopie."
      ],
      [
       "kruk",
-      "Wszyscy to mieliśmy na ekranie."
+      "Pokazywał pan nam te zdjęcia."
      ],
      [
       "wnuk",
-      "To dlaczego nikt nie powiedział?"
+      "To czemu nikt nic nie powiedział?"
      ],
      [
       "kruk",
-      "Bo wyglądało na wakacje."
+      "Bo zobaczyliśmy ładne wakacje. A trzeba było zobaczyć węża."
      ]
     ]
    }
@@ -16306,7 +16306,7 @@ window.PRZYPADKI_D = {
    "img": "er_met"
   },
   "intro": "Niedziela, wieczór. Grzegorz Wrona (47 lat), stolarz, wraca z sobotniego wesela siostrzenicy. Rano czuł się dobrze, zjadł nawet jajecznicę. Po południu wróciły ból głowy i mdłości, a teraz widzi jak przez zamieć. W skierowaniu jedno słowo: „kac”.",
-  "kruk": "Kruk wręcza choremu zaproszenie ślubne i prosi o przeczytanie daty. Pan Grzegorz długo mruży oczy i mówi, że ładna czcionka. Kruk: „Bardzo ładna. Trzyma ją pan do góry nogami. Kac odbiera godność, proszę państwa. Wzroku nie odbiera.”",
+  "kruk": "Kruk wręcza choremu zaproszenie ślubne i prosi o przeczytanie daty. Pan Grzegorz długo mruży oczy i mówi, że ładna czcionka. Kruk: „Bardzo ładna. Tylko trzyma ją pan do góry nogami. Po kacu boli głowa, proszę państwa. Po kacu się nie ślepnie.”",
   "dowody": {
    "mgla": {
     "t": "Od popołudnia widzi jak w śnieżycy",
@@ -16464,7 +16464,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Proszę zgasić to śnieżenie. Telewizor na suficie śnieży i śnieży.",
+      "t": "Zgaście to, błagam… Ten telewizor na suficie śnieży i śnieży. Łeb mi pęka.",
       "op": [
        {
         "t": "Co dokładnie pan widzi?",
@@ -16481,7 +16481,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "widzi": {
-      "t": "Biało. Kropki. Panią widzę jak przez firankę. W zawodzie mam jedno oko dobre do sęków, a teraz sęka bym nie znalazł, choćby mi wyrósł na nosie.",
+      "t": "No biało. Biało i takie kropki latają. Was tu widzę jak przez firankę. Stolarz jestem, a sęka bym teraz nie znalazł, jakbym na nim usiadł.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16490,7 +16490,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kiedy": {
-      "t": "Po obiedzie. Rano było dobrze. Śmiałem się, że w tym wieku kac mnie ominął.",
+      "t": "No po obiedzie. Rano, słowo daję, jak młody bóg! Jeszcze się śmiałem, że kac mnie ominął.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16499,7 +16499,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "pil": {
-      "t": "To, co stało. Najpierw z banderolą. Potem Zdzichu postawił swoją, „dla rodziny”.",
+      "t": "Oj, a czego ja nie piłem… Co stało, to się piło. Najpierw normalnie, sklepową. A potem Zdzichu wyjął swoją. „Dla rodziny”, mówi.",
       "op": [
        {
         "t": "Jak smakowała ta „swoja”?",
@@ -16512,7 +16512,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "swoja": {
-      "t": "Normalnie. Nic nie poczułem. I to mnie teraz wkurza najbardziej.",
+      "t": "No wódka jak wódka. Nic nie poczułem, kompletnie nic. I to mnie teraz najbardziej wkurza.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16523,16 +16523,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kwas": {
-      "t": "Zakwaszony? Jak ogórek? To niech mnie pan odkwasi, bo we wtorek mam odbiór schodów."
+      "t": "Zakwaszony? Że co, jak ogórek? To odkwaście mnie, ludzie, bo ja we wtorek schody oddaję!"
      },
      "kanister": {
-      "t": "Z kanistra? Zdzichu mówił, że z butelki. Zdzichu!"
+      "t": "Z jakiego kanistra? Zdzichu mówił, że z butelki. Zdzichu! Chodź no tu!"
      },
      "dno": {
-      "t": "Oczy mam chore od środka? Ja z oczu żyję, doktorze."
+      "t": "Od środka mam chore? Kurczę… Doktorze, ja z oczu żyję."
      }
     },
-    "domysl": "Kac. Tylko jakiś taki głupi, spóźniony."
+    "domysl": "No kac, a co. Tylko jakiś taki… spóźniony."
    },
    "zona": {
     "n": "Bożena Wrona",
@@ -16540,7 +16540,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Odesłali nas z przychodni. „Niech się wyśpi”. Trzydzieści lat go budzę po weselach i jeszcze nigdy nie pytał mnie, kto przyszedł.",
+      "t": "Z przychodni nas odesłali. Niech się wyśpi, powiedzieli. Trzydzieści lat go budzę po weselach. I jeszcze nigdy mnie nie spytał: a kto to?",
       "op": [
        {
         "t": "Jak czuł się dziś rano?",
@@ -16557,7 +16557,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rano": {
-      "t": "Zdrowy jak koń! Jajecznica, kawa, rozkładał z chłopakami krzesła. A o czwartej usiadł i mówi, że mgła weszła do domu.",
+      "t": "Zdrowy jak koń! Jajecznicę zjadł, kawę wypił, krzesła z chłopakami nosił. A o czwartej siada i mówi: Bożena, skąd ta mgła w kuchni?",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16567,7 +16567,7 @@ window.PRZYPADKI_D = {
       "daje": "przerwa"
      },
      "ile": {
-      "t": "Tyle co zawsze. Tańczył do drugiej. Pijany nie zatańczy oberka, a on zatańczył.",
+      "t": "Tyle co zawsze. Do drugiej tańczył! Oberka! Niech mi ktoś zatańczy oberka po pijaku.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16576,7 +16576,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "inni": {
-      "t": "Połowa wsi choruje, bo było wesele. Zdzicha niech pan pyta, on usadzał rodzinę.",
+      "t": "Pół wsi leży, normalnie, po weselu. Ale Zdzicha niech pan przyciśnie. On rodzinę przy stole sadzał.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16587,16 +16587,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kanister": {
-      "t": "Z kanistra?! Ja go zabiję. Najpierw niech pan ratuje jednego, a potem ja zajmę się drugim."
+      "t": "Z kanistra?! Zabiję go. No zabiję! Pan mi męża ratuje, a ja idę do Zdzicha."
      },
      "wujek": {
-      "t": "Heniek? Heniek ma siedemdziesiąt lat i mieszka sam. Kto do niego zagląda?"
+      "t": "Heniek? Matko Boska. Heniek ma siedemdziesiąt lat i sam mieszka! Kto tam do niego zajrzy?"
      },
      "etanol": {
-      "t": "Czyli trzeźwy. To dlaczego chodzi po ścianie?"
+      "t": "Czyli trzeźwy. To czemu mi po ścianach chodzi?"
      }
     },
-    "domysl": "Że on udaje, żeby nie myć garów. Tak myślałam do czwartej."
+    "domysl": "Myślałam, że udaje, żeby garów nie myć. Do czwartej tak myślałam."
    },
    "szwagier": {
     "n": "Zdzisław Pyrka",
@@ -16604,7 +16604,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Wesele jak wesele. Wszystko z rachunkami. Prawie wszystko.",
+      "t": "No wesele jak wesele. Wszystko legalnie, z paragonem. No… prawie wszystko.",
       "op": [
        {
         "t": "Skąd była „swojska”?",
@@ -16621,7 +16621,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "swoja": {
-      "t": "(poprawia krawat) Z pewnego źródła. Rodzinnego.",
+      "t": "(poprawia krawat) A ze sprawdzonego źródła. Od swoich.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16630,7 +16630,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kto": {
-      "t": "Swoi. Grzesiek, ja, Heniek, dwóch kuzynów, kierowca orkiestry. Ja prawie nie piłem, bo mam wrzody.",
+      "t": "No swoi. Grzesiek, ja, Heniek, dwóch kuzynów i kierowca od orkiestry. Ja to ledwo usta umoczyłem, bo mam wrzody.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16639,7 +16639,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "zdrowi": {
-      "t": "Heniek zadzwonił, że się nie podniesie. No ale Heniek zawsze tak po weselu.",
+      "t": "Heniek dzwonił, że z łóżka nie wstanie. Ale Heniek po weselu zawsze tak ma.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16651,22 +16651,22 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "butelki": {
-      "t": "Był pan w remizie… Dobra. Kanister. Pięć litrów. Rozrobiliśmy z wodą i z sokiem z cytryny, po ludzku.",
+      "t": "Byliście w remizie… No dobra. Był kanister. Pięć litrów. Rozrobiliśmy z wodą i cytryną, po ludzku.",
       "daje": "kanister"
      },
      "mgla": {
-      "t": "Nie widzi? Jak to nie widzi? (siada) To z kanistra było. Pięć litrów. Myślałem, że oszczędzam młodym.",
+      "t": "Jak to: nie widzi? Grzesiek nie widzi? (siada) O Jezu. To z tego kanistra. Pięć litrów tego było. Chciałem młodym trochę oszczędzić…",
       "daje": "kanister"
      },
      "kanister": {
-      "t": "Od faceta na parkingu przy obwodnicy. Mówił, że czysty spirytus, a jak nie wypijemy, to do szyb też dobry. Ja myślałem, że to był żart.",
+      "t": "Od gościa z parkingu, przy obwodnicy. Czysty spirytus, mówił. A jak nie wypijecie, to będzie do szyb. Ja myślałem, że on żartuje!",
       "daje": "zrodlo"
      },
      "kwas": {
-      "t": "Ja nie wiem, co to znaczy, ale widzę po pana minie."
+      "t": "Ja się na tym nie znam. Ale po minie widzę, że jest źle."
      }
     },
-    "domysl": "Że mu zaszkodziła sałatka jarzynowa. Ja bym sprawdził sałatkę."
+    "domysl": "Sałatka jarzynowa. Mówię wam, sałatka. Ja bym sprawdził sałatkę."
    }
   },
   "wizyta": {
@@ -16784,15 +16784,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "zona",
-       "Panie docencie, Heniek nie odbiera. Od południa nie odbiera."
+       "Panie docencie, Heniek nie odbiera! Od południa do niego dzwonię!"
       ],
       [
        "kruk",
-       "Wyleczyliśmy jednego i zadowoleni umyliśmy ręce. A przy stole siedziało sześciu. Kto z państwa nie umie liczyć do sześciu?"
+       "Przy stole piło sześciu. Wyleczyliśmy jednego. Kto zadzwonił do pozostałych? Nikt."
       ],
       [
        "nowicka",
-       "Karetka już jedzie. Do wszystkich."
+       "Karetki już jadą. Do wszystkich."
       ],
       [
        "tekst",
@@ -16829,11 +16829,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Podaliśmy węgiel. Metanol nawet go nie zauważył."
+       "Podaliśmy węgiel. Nic nie dał."
       ],
       [
        "kruk",
-       "Węgiel nie wiąże alkoholi. Zyskaliśmy czarną pościel. Dalej już tylko odtrutka i dializa."
+       "Bo węgiel nie wiąże alkoholi. Straciliśmy czas i czystą pościel. Teraz odtrutka i dializa."
       ]
      ]
     },
@@ -16950,14 +16950,14 @@ window.PRZYPADKI_D = {
      "przerwa"
     ],
     "t": "Automat w korytarzu połyka monetę, milczy, a po minucie wydaje kawę, której nikt już nie chce. Kruk przygląda się temu z uznaniem.",
-    "m": "Kac płaci się od razu. Kto przysyła rachunek dopiero nazajutrz? Coś, co organizm najpierw musi przerobić."
+    "m": "Kac przychodzi rano. A ten człowiek rano jadł jajecznicę i nosił krzesła. Czyli wypił coś, co organizm musiał najpierw przerobić na truciznę. Co?"
    },
    {
     "wym": [
      "wujek"
     ],
     "t": "Zieliński rozdaje rezydentom cukierki. Kruk bierze jednego, wącha i odkłada. „Pan pierwszy”, mówi uprzejmie.",
-    "m": "Zbiorowa migrena nie istnieje, chyba że na odprawie. Dwóch chorych, jeden stół. Co na nim stało?"
+    "m": "Dwóch chorych przy jednym stole to nie przypadek. Nie pytajcie, co im jest. Zapytajcie, co pili."
    }
   ],
   "zrodla": [
@@ -17038,15 +17038,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Trzy na tej desce. I plamę po kawie na pana krawacie."
+      "Trzy na tej desce. I kawę na pana krawacie."
      ],
      [
       "kruk",
-      "To nie kawa. To Zieliński. Podlał mnie, gdy usłyszał słowo „etanol” w zleceniach."
+      "To Zieliński. Wylał na mnie cały kubek, kiedy przeczytał, że zlecam panu etanol."
      ],
      [
       "zona",
-      "Zdzichu przeprasza. Na urodziny kupił ci wódkę. Z banderolą, w pudełku, z paragonem."
+      "Zdzichu przeprasza. Wódkę ci kupił na urodziny. Sklepową! Z paragonem!"
      ],
      [
       "pacjent",
@@ -17054,11 +17054,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "zona",
-      "Umyłam szyby."
+      "Okna umyłam."
      ],
      [
       "kruk",
-      "Wreszcie ktoś w tej rodzinie używa alkoholu zgodnie z przeznaczeniem."
+      "Pierwsza rozsądna decyzja w tej rodzinie."
      ]
     ]
    },
@@ -17072,15 +17072,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Dotykiem poznam buk od jesionu. Ale nie wiem, czy świeci słońce, dopóki nie poczuję."
+      "Buka od jesionu palcami odróżnię. Ale czy jest dzień, czy noc… to mi żona mówi."
      ],
      [
       "zona",
-      "W papierach napisali „kac”."
+      "A w papierach napisali: kac."
      ],
      [
       "kruk",
-      "Tak. Trzy litery, które zwalniają z myślenia. Podpisał je lekarz, a powtórzyło pół szpitala."
+      "Tak. Jeden lekarz to napisał, a reszta przepisała. Bez badania."
      ],
      [
       "pacjent",
@@ -17088,7 +17088,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Ja powinienem był krzyczeć głośniej."
+      "A ja za cicho protestowałem."
      ]
     ]
    },
@@ -17102,19 +17102,19 @@ window.PRZYPADKI_D = {
      ],
      [
       "zielinski",
-      "To ja powiedziałem, że był na weselu i że nie muszę rozwijać."
+      "„Był na weselu, nie muszę rozwijać”. To ja tak powiedziałem."
      ],
      [
       "kruk",
-      "Pamiętam. Dowcip był niezły. Kosztował człowieka."
+      "Pamiętam. I nikt z nas nie zapytał, co on tam pił."
      ],
      [
       "zielinski",
-      "Co mam zrobić?"
+      "Co mam teraz zrobić?"
      ],
      [
       "kruk",
-      "Pójść do sześciu domów. Przy tamtym stole siedziało sześciu. Pięciu jeszcze żyje i nie wie, co wypiło."
+      "Znaleźć pozostałych. Przy tamtym stole piło sześciu. Pięciu jeszcze żyje i nie wie, co wypiło."
      ]
     ]
    }
@@ -17133,7 +17133,7 @@ window.PRZYPADKI_D = {
    "img": "er_gca"
   },
   "intro": "Wtorek, południe. Irena Sadowska (73 lata), emerytowana krawcowa. Od miesiąca boli ją głowa, a wczoraj na kilka minut „ktoś zasłonił jej prawe oko”. Przeszło. Lekarz rodzinny pisze: napięciowy ból głowy, proszę o uspokojenie pacjentki.",
-  "kruk": "Kruk podaje pani Irenie grzebień i lusterko. Lusterko bierze. Grzebień kładzie na kocu, jak najdalej od siebie. Kruk: „Czterdzieści lat pilnowała pani, żeby ludziom nic nie odstawało, a sama wygląda pani, jakby uciekła fryzjerowi z fotela. To nie jest zaniedbanie. Grzebień panią boli.”",
+  "kruk": "Kruk podaje pani Irenie grzebień i lusterko. Lusterko bierze. Grzebień kładzie na kocu, jak najdalej od siebie. Kruk: „Czterdzieści lat pilnowała pani, żeby ludziom nic nie odstawało. A dziś przyszła pani nieuczesana. Pani się nie zaniedbała. Panią boli, kiedy grzebień dotyka skóry.”",
   "dowody": {
    "bol": {
     "t": "Nowy ból głowy od miesiąca, po prawej stronie",
@@ -17294,7 +17294,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Proszę nie patrzeć na włosy. Doktor rodzinny też patrzył i zapisał mi coś na nerwy.",
+      "t": "Proszę mi na włosy nie patrzeć. Rodzinny też patrzył i zapisał mi coś na nerwy.",
       "op": [
        {
         "t": "Dlaczego się pani nie czesze?",
@@ -17311,7 +17311,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "wlosy": {
-      "t": "Bo boli. Jakby ktoś wszył mi szpilki pod skórę. Kapelusza też nie noszę. Nawet poduszka mnie kłuje.",
+      "t": "Bo boli. Jakby mi kto szpilki pod skórę powtykał. Kapelusza nie włożę. Nawet poduszka kłuje.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -17321,7 +17321,7 @@ window.PRZYPADKI_D = {
       "daje": "czes"
      },
      "je": {
-      "t": "Zupę. Od trzech tygodni jem zupę. Przy chlebie szczęka mdleje mi po czterech kęsach. Odpocznę i znowu mogę cztery.",
+      "t": "Zupę. Od trzech tygodni zupa i zupa. Chleba ugryzę cztery razy i szczęka mi omdlewa. Odpocznę i znowu cztery.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -17331,7 +17331,7 @@ window.PRZYPADKI_D = {
       "daje": "zucie"
      },
      "oko": {
-      "t": "Jakby ktoś spuścił roletę, od góry do dołu. Zdążyłam sprawdzić, czy to nie żarówka. Potem roleta poszła w górę.",
+      "t": "Jakby ktoś roletę spuścił, z góry na dół. Sprawdziłam jeszcze, czy to nie żarówka. A potem roleta poszła do góry.",
       "op": [
        {
         "t": "Powiedziała pani o tym komuś?",
@@ -17344,7 +17344,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "komu": {
-      "t": "Lekarzowi. Kazał odpocząć. W moim wieku każą odpoczywać, zanim człowiek skończy zdanie.",
+      "t": "Lekarzowi. Kazał odpocząć. W moim wieku każą człowiekowi odpoczywać, zanim skończy zdanie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -17355,13 +17355,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "skron": {
-      "t": "O, tam. Tam pan trafił. Niech pan zabierze rękę, zanim zapomnę, że jestem dobrze wychowana."
+      "t": "O, tam! Tam pan trafił. I niech pan zabierze rękę, zanim zapomnę, że jestem dobrze wychowana."
      },
      "szew": {
-      "t": "Widział pan ten szew. (cicho) Prułam go trzy razy. Nie widziałam, że krzywy."
+      "t": "Widział pan ten szew. (cicho) Trzy razy prułam. Nie widziałam, że krzywy."
      },
      "ob": {
-      "t": "To znaczy, że nie zmyślam? Proszę to napisać. Większymi literami."
+      "t": "Czyli nie zmyślam? To proszę napisać. Dużymi literami."
      }
     },
     "domysl": "Starość. Wszyscy mi mówią, że starość, to pewnie starość."
@@ -17372,7 +17372,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Mam pół godziny. Mama ma napięciowe bóle głowy, tak jest w papierach. Potrzebuje magnezu i towarzystwa.",
+      "t": "Mam pół godziny. Mama ma napięciowe bóle głowy, tak stoi w papierach. Magnez i trochę towarzystwa.",
       "op": [
        {
         "t": "Jak mama funkcjonuje rano?",
@@ -17389,7 +17389,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rano": {
-      "t": "Rano nie podniesie rąk. Zapinam ją, jak przyjeżdżam. W południe już wiesza zasłony. Myślałam, że to dla uwagi.",
+      "t": "Rano rąk nie podniesie, zapinam ją, jak przyjadę. A w południe firanki wiesza! Myślałam, że to na pokaz.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -17399,7 +17399,7 @@ window.PRZYPADKI_D = {
       "daje": "barki"
      },
      "waga": {
-      "t": "Spódnice zwęża. Wieczorami ma trzydzieści siedem i pół, codziennie. Mówi, że to od żelazka.",
+      "t": "Spódnice sobie zwęża. I codziennie wieczorem ma trzydzieści siedem i pół. Mówi, że to od żelazka.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -17420,13 +17420,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "zasl": {
-      "t": "Oślepła na jedno oko i powiedziała mi, że „nic takiego”?"
+      "t": "Oślepła na jedno oko i mówi mi, że „nic takiego”?!"
      },
      "zucie": {
-      "t": "Myślałam, że ma niedopasowaną protezę. Umówiłam jej dentystę na przyszły miesiąc."
+      "t": "Myślałam, że proteza źle leży. Dentystę jej umówiłam. Na przyszły miesiąc."
      },
      "dno": {
-      "t": "Drugie oko też jest zagrożone? Dzwonię, że dziś nie wracam."
+      "t": "Drugie oko też może stracić? Dzwonię do pracy, że dziś nie wracam."
      }
     },
     "domysl": "Że mama jest samotna. Od tego się nie ślepnie, prawda?"
@@ -17437,7 +17437,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Pani Irenka? Trzydzieści lat chleb ze skórką, dobrze wypieczony. A teraz bułki mleczne. Ja się na ludziach znam po pieczywie.",
+      "t": "Pani Irenka? Trzydzieści lat chleb ze skórką, mocno wypieczony. A teraz bułeczki mleczne. Ja ludzi po pieczywie poznaję.",
       "op": [
        {
         "t": "Od kiedy kupuje bułki?",
@@ -17450,7 +17450,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kiedy": {
-      "t": "Trzy tygodnie. I każe okrawać. Powiedziałem jej: pani Irenko, albo zęby, albo miłość. Nie zaśmiała się.",
+      "t": "Trzy tygodnie. I skórkę każe okrawać! Mówię: pani Irenko, albo zęby, albo miłość. Nawet się nie uśmiechnęła.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -17460,7 +17460,7 @@ window.PRZYPADKI_D = {
       "daje": "chleb"
      },
      "widzi": {
-      "t": "Wczoraj podała mi guzik zamiast monety. Przeprosiła i podała drugi guzik.",
+      "t": "Wczoraj mi guzik podała zamiast monety. Przeprosiła i podała drugi guzik.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -17471,13 +17471,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "zucie": {
-      "t": "Cztery kęsy i odpoczynek? Mój ojciec tak miał z łydką. Szedł i stawał. To była tętnica."
+      "t": "Cztery kęsy i odpoczynek? Mój ojciec tak miał z łydką. Szedł i stawał, szedł i stawał. To była tętnica."
      },
      "szew": {
-      "t": "Krzywo uszyła? Pani Irenka? To niech pan się pośpieszy, panie doktorze."
+      "t": "Krzywo uszyła? Pani Irenka?! To niech się pan pośpieszy, panie doktorze."
      }
     },
-    "domysl": "Że to zęby. Ale ja jestem od chleba."
+    "domysl": "Zęby, myślę. Ale ja jestem od chleba."
    }
   },
   "wizyta": {
@@ -17607,11 +17607,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "pacjentka",
-       "Głowa nie bolała, więc odstawiłam tabletki. Z dnia na dzień. Po co truć organizm?"
+       "Głowa nie bolała, to odstawiłam tabletki. Z dnia na dzień. Po co się truć?"
       ],
       [
        "kruk",
-       "Pani Ireno, zdrowie pani odzyskała. Instrukcji obsługi nikt pani nie dał. To akurat wina zespołu, nie pani."
+       "Nikt pani nie powiedział, że tego leku nie wolno odstawić nagle. To nasza wina, nie pani."
       ],
       [
        "lis",
@@ -17643,15 +17643,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Za pół roku to można oglądać krokusy. Panno Nowicka, proszę wziąć panią pod rękę i wejść do okulisty bez pukania."
+       "Za pół roku może nie mieć czego badać. Pani doktor Nowicka, bierze pani panią Irenę pod rękę i wchodzicie do okulisty. Bez pukania."
       ],
       [
        "nowicka",
-       "A jeśli zapyta, kto pozwolił?"
+       "A jak zapyta, kto pozwolił?"
       ],
       [
        "kruk",
-       "Proszę podać moje nazwisko. I od razu wyjść z zasięgu głosu."
+       "Niech pani poda moje nazwisko. I odsunie się od drzwi."
       ],
       [
        "tekst",
@@ -17686,11 +17686,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "pacjentka",
-       "Zęby wyrwali, a żuchwa bolała dalej. Przeszło dopiero po steroidzie."
+       "Zęby mi wyrwali, a szczęka bolała dalej. Przeszło dopiero po steroidzie."
       ],
       [
        "kruk",
-       "Zęby były zdrowe, chora była tętnica. Pani zapłaciła za nasz pośpiech dwoma trzonowcami. Przepraszam."
+       "Bo zęby były zdrowe. Chora była tętnica. Straciła pani dwa trzonowce przez nasz pośpiech. Przepraszam."
       ]
      ]
     },
@@ -17804,7 +17804,7 @@ window.PRZYPADKI_D = {
      "zucie"
     ],
     "t": "Kruk wchodzi po schodach za starym portierem. Portier staje co pół piętra, rozciera łydkę i rusza dalej. Kruk wraca biegiem.",
-    "m": "Łydka staje na schodach, bo nie dopływa do niej krew. A co staje po czterech kęsach?"
+    "m": "Szczęka boli dopiero po czterech kęsach, a po odpoczynku przechodzi. To nie zęby. Tak boli mięsień, do którego nie dopływa krew."
    },
    {
     "wym": [
@@ -17812,7 +17812,7 @@ window.PRZYPADKI_D = {
      "zasl"
     ],
     "t": "Woda w gabinecie leci coraz słabiej. Hydraulik puka w rurę: „Z zewnątrz ładna, a w środku ledwie szpara”.",
-    "m": "Skóra głowy, szczęka i oko piją z jednej rury. Połóż palec na skroni i sprawdź, czy rura jeszcze jest drożna."
+    "m": "Skóra głowy, szczęka i oko. Wszystkie zasila ta sama rodzina tętnic. Dotknijcie jej skroni. I pośpieszcie się, bo ona ma jeszcze drugie oko."
    }
   ],
   "zrodla": [
@@ -17888,11 +17888,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "piekarz",
-      "Dla pani Irenki. Ze skórką. Najtwardszy, jaki miałem."
+      "Dla pani Irenki. Ze skórką. Najtwardszy, jaki miałem!"
      ],
      [
       "pacjentka",
-      "Panie docencie, proszę stanąć bliżej okna. Ten płaszcz szył panu wróg?"
+      "Panie docencie, proszę bliżej okna. Ten płaszcz szył panu wróg?"
      ],
      [
       "kruk",
@@ -17904,15 +17904,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Dwanaście lat noszę ten płaszcz na wizyty. Trzydziestu lekarzy, żaden nie zauważył."
+      "Dwanaście lat w nim chodzę. Trzydziestu lekarzy widzi mnie codziennie i żaden nie zauważył."
      ],
      [
       "pacjentka",
-      "Bo patrzyli w papiery. Zdejmuje pan czy mam prosić?"
+      "Bo patrzą w papiery. Zdejmuje pan, czy mam prosić?"
      ],
      [
       "kruk",
-      "Panie Zieliński, proszę notować. Tak wygląda badanie przedmiotowe."
+      "Panie Zieliński, niech pan patrzy i notuje. Tak się ogląda człowieka."
      ]
     ]
    },
@@ -17926,7 +17926,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "corka",
-      "Świeci słońce, mamo."
+      "Słońce świeci, mamo."
      ],
      [
       "pacjentka",
@@ -17960,7 +17960,7 @@ window.PRZYPADKI_D = {
    "img": "er_n2o"
   },
   "intro": "Czwartek, rano. Oskar Bednarz (22 lata), student, chodzi po taśmie rozpiętej między drzewami. Od trzech tygodni mrowią go stopy, od tygodnia spada z taśmy, a dziś w nocy przewrócił się w drodze do łazienki. Badania krwi z przychodni prawidłowe. Witamina B12 też.",
-  "kruk": "Kruk gasi światło. Słychać łomot i słowo, którego nie ma w podręczniku. Kruk zapala. Oskar wisi na poręczy łóżka. Kruk: „Proszę państwa, oto linoskoczek, którego pokonał wyłącznik. Nogi ma zdrowe. Tylko nikt mu nie mówi, gdzie one są.”",
+  "kruk": "Kruk gasi światło. Słychać łomot i słowo, którego nie ma w podręczniku. Kruk zapala. Oskar wisi na poręczy łóżka. Kruk: „Zgasiłem światło i linoskoczek leży. Nogi ma silne. Tylko nie czuje, gdzie one są, więc musi na nie patrzeć. Kto wie, dlaczego?”",
   "dowody": {
    "mrow": {
     "t": "Mrowienie stóp od trzech tygodni, wchodzi coraz wyżej",
@@ -18126,7 +18126,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Spoko, jest okej. Nogi mi tylko zasnęły. Od trzech tygodni śpią, takie leniwe.",
+      "t": "Spoko, wszystko gra. Nogi mi tylko zdrętwiały. Od trzech tygodni takie są, leniwe.",
       "op": [
        {
         "t": "Co dokładnie czujesz w stopach?",
@@ -18143,7 +18143,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "nogi": {
-      "t": "Mrówki. I jakbym chodził w grubych skarpetach. Po taśmie szedłem i nagle nie wiedziałem, czy już na niej stoję.",
+      "t": "Mrówki. I jakbym w grubych skarpetach chodził. Idę po taśmie i nagle nie wiem, czy ja na niej w ogóle stoję.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -18152,7 +18152,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "je": {
-      "t": "Wszystko jem. Kebab, jajka, ser. Żadnych operacji. Hania mówi, że jestem jak śmietnik, tylko z nogami.",
+      "t": "Wszystko jem. Kebab, jajka, ser. Żadnych operacji. Hania mówi, że jestem śmietnik na nogach.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -18186,18 +18186,18 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "naboje": {
-      "t": "Byłeś u nas… No dobra. Balony. Z tego do śmietany. Najpierw na imprezach, a teraz codziennie, sam. To przecież gaz od dentysty. Jest legalny.",
+      "t": "Byłeś u nas… No dobra. Balony. Z tych nabojów do śmietany. Najpierw na imprezach. A teraz codziennie, sam. Ale to jest gaz od dentysty! Legalny!",
       "daje": "balony"
      },
      "butla": {
-      "t": "Bruno wygadał? Tak. Codziennie. Po balonie przez minutę nic mnie nie boli i nikt niczego ode mnie nie chce.",
+      "t": "Bruno wygadał? No tak. Codziennie. Po balonie przez minutę nic mnie nie boli i nikt nic ode mnie nie chce.",
       "daje": "balony"
      },
      "homo": {
-      "t": "To ta witamina jest i nie działa? Jak ja na trzecim roku."
+      "t": "Czyli ta witamina jest, ale nie działa? Jak ja na trzecim roku."
      },
      "mrszyja": {
-      "t": "To jest mój rdzeń? I to jasne to dziura? (długo milczy) Da się to cofnąć?"
+      "t": "To jest mój rdzeń? I to jasne to… dziura? (długo milczy) To się da cofnąć?"
      }
     },
     "domysl": "Że za dużo trenuję. Tak bym wolał."
@@ -18208,7 +18208,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "On powie, że jest okej. Zawsze mówi, że jest okej. W nocy zebrałam go z podłogi, bo zgasła żarówka.",
+      "t": "On powie, że jest okej. On zawsze mówi, że jest okej! A w nocy go z podłogi zbierałam, bo żarówka się przepaliła.",
       "op": [
        {
         "t": "Kiedy to się zaczęło?",
@@ -18225,7 +18225,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kiedy": {
-      "t": "Pod koniec listopada. Najpierw palce, potem całe stopy, teraz kolana. Powoli. Tydzień po tygodniu.",
+      "t": "Pod koniec listopada. Najpierw palce, potem całe stopy, teraz już kolana. Po trochu, co tydzień wyżej.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -18235,7 +18235,7 @@ window.PRZYPADKI_D = {
       "daje": "wolno"
      },
      "dom": {
-      "t": "Od wakacji co weekend impreza. Bruno robi śmietanę. Nikt nigdy nie zjadł tam żadnego ciasta.",
+      "t": "Od wakacji co weekend impreza. Bruno robi bitą śmietanę. Tylko że ja tam nigdy nie widziałam ciasta.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -18245,7 +18245,7 @@ window.PRZYPADKI_D = {
       "daje": "imprezy"
      },
      "zmiana": {
-      "t": "Zrobił się drażliwy. I ciągle sam siedzi w łazience. Śmieje się tam. Potem wychodzi i jest smutny.",
+      "t": "Drażliwy się zrobił. I siedzi sam w łazience. Śmieje się tam. A potem wychodzi smutny.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -18256,13 +18256,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "balony": {
-      "t": "Codziennie? (siada) Myślałam, że to takie śmieszne głosy na imprezach."
+      "t": "Codziennie? (siada) Ja myślałam, że to takie śmieszne głosy na imprezach."
      },
      "naboje": {
-      "t": "Te srebrne? Zbierałam je do słoika. Myślałam, że zrobię z nich lampę."
+      "t": "Te srebrne? Ja je do słoika zbierałam. Lampę chciałam z nich zrobić."
      },
      "babin": {
-      "t": "Paluch idzie w górę i to źle? To niech pan mu powie, że źle. Mnie nie słucha."
+      "t": "Palec idzie do góry i to źle? To niech mu pan powie, że źle! Bo mnie nie słucha."
      }
     },
     "domysl": "Że mnie okłamuje. Tylko nie wiem, w czym."
@@ -18273,7 +18273,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Ja nic nie wiem. A jeśli wiem, to jest to legalne.",
+      "t": "Ja nic nie wiem. A jak wiem, to to jest legalne.",
       "op": [
        {
         "t": "Co podajecie na tych imprezach?",
@@ -18286,7 +18286,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "impreza": {
-      "t": "Truskawki. Ze śmietaną. Dużo śmietany. Jesteśmy fanami nabiału.",
+      "t": "Truskawki. Ze śmietaną. Dużo śmietany. No co, lubimy nabiał.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -18295,7 +18295,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "oskar": {
-      "t": "Chodzi jak bocian. Podnosi nogi i patrzy na nie. Nagrałem to nawet, bo śmieszne. Teraz mniej śmieszne.",
+      "t": "Chodzi jak bocian. Nogi podnosi i się na nie gapi. Nagrałem to nawet, bo śmieszne było. Teraz jakby mniej.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -18306,18 +18306,18 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "naboje": {
-      "t": "Dobra. Naboje są po osiem gramów, idą jak chipsy. Dlatego kupiliśmy dużą butlę. Wychodzi taniej. Oskar ma ją u siebie za zasłoną.",
+      "t": "Dobra. Naboje idą jak chipsy, to kupiliśmy dużą butlę. Taniej wychodzi. Oskar ją trzyma u siebie, za zasłoną.",
       "daje": "butla"
      },
      "imprezy": {
-      "t": "Hania powiedziała o śmietanie? No to… nie ma śmietany. Jest gaz. Małe naboje się nie opłacały, więc wzięliśmy butlę.",
+      "t": "Hania powiedziała o śmietanie? No to… nie ma żadnej śmietany. Gaz jest. Naboje się nie opłacały, to wzięliśmy butlę.",
       "daje": "butla"
      },
      "balony": {
-      "t": "On ma to codziennie? Ja w sobotę, raz. Może dwa. Panie doktorze, czy ja też mam podejść po ciemku do łazienki?"
+      "t": "On to codziennie? Ja tylko w soboty, raz. No, dwa. Panie doktorze… to ja też mam sprawdzić, czy trafię po ciemku do łazienki?"
      }
     },
-    "domysl": "Że to od tej taśmy. Lina szkodzi, zawsze to mówiłem."
+    "domysl": "To od tej taśmy. Zawsze mówiłem, że to niezdrowe."
    }
   },
   "wizyta": {
@@ -18451,11 +18451,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "hania",
-       "Żarówka znowu padła. Leży na półpiętrze i mówi, że jest okej."
+       "Żarówka znowu padła. Leży na półpiętrze i mówi, że jest okej!"
       ],
       [
        "kruk",
-       "Wypisaliśmy linoskoczka bez siatki. Światło nocne kosztuje mniej niż gips, ale kto by o tym pamiętał, skoro nie jest na receptę."
+       "Bez światła on nie wie, gdzie ma nogi. A myśmy go wypisali i nikt nie powiedział o lampce na noc."
       ],
       [
        "lis",
@@ -18495,11 +18495,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "lis",
-       "Immunoglobuliny zamówione. Na chorobę, której on nie ma."
+       "Immunoglobuliny przyszły. Na chorobę, której on nie ma."
       ],
       [
        "kruk",
-       "Drogie lekarstwo na cudze rozpoznanie. Zwracamy, zanim ktoś je podłączy."
+       "Drogi lek na nie to rozpoznanie. Zwrócić, zanim ktoś mu to podłączy."
       ]
      ]
     },
@@ -18638,14 +18638,14 @@ window.PRZYPADKI_D = {
      "b12n"
     ],
     "t": "Kruk wkłada do latarki nowe baterie. Nie świeci. Wyjmuje je, ogląda pod lampą: obie zalane kawą Zielińskiego.",
-    "m": "Baterie są. Policzone, obecne, w normie. Tylko nie działają. Kto zalał mu witaminę?"
+    "m": "Witamina B12 w normie, więc wszyscy poszli do domu. Ona jest, tylko nie działa. Coś ją wyłączyło. Zbadajcie, czy pracuje, a nie, ile jej jest."
    },
    {
     "wym": [
      "naboje"
     ],
     "t": "W stołówce podają truskawki bez śmietany. „Śmietana wyszła”, mówi kucharka. Kruk odkłada łyżkę bardzo powoli.",
-    "m": "Setki nabojów i ani grama śmietany. Co się robi z gazem, którego nikt nie wpuścił do deseru? Pokaż mu te naboje, gdy będziecie sami."
+    "m": "Setki nabojów do śmietany i ani jednego ciasta. Ten gaz niszczy witaminę B12. Pokażcie mu te naboje. Kiedy będzie sam, nie przy dziewczynie."
    }
   ],
   "zrodla": [
@@ -18737,11 +18737,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Cztery kroki. Z zamkniętymi oczami, panie docencie!"
+      "Cztery kroki! Z zamkniętymi oczami, panie docencie!"
      ],
      [
       "kruk",
-      "Pół metra nad trawą. W cyrku nazwaliby to rozgrzewką. Imponujące."
+      "Pół metra nad trawą. Dobrze."
      ],
      [
       "hania",
@@ -18753,11 +18753,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "hania",
-      "Bruno piecze ciasta. Prawdziwe. Śmietanę ubija ręcznie."
+      "Bruno piecze ciasta. Prawdziwe! Śmietanę ręcznie ubija."
      ],
      [
       "kruk",
-      "Wiem. Przyniósł mi tort. Zieliński zjadł trzy kawałki i sprawdził sobie Romberga."
+      "Wiem, przyniósł mi tort. Zieliński zjadł trzy kawałki i na wszelki wypadek stanął z zamkniętymi oczami."
      ]
     ]
    },
@@ -18775,7 +18775,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Wynik w normie. Tak panu napisano, prawda?"
+      "Napisali panu, że wynik w normie."
      ],
      [
       "pacjent",
@@ -18783,7 +18783,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Papier zniesie wszystko. Rdzeń nie. Trzeba było zapytać pana bez dziewczyny za drzwiami."
+      "A trzeba było porozmawiać z panem w cztery oczy. Bez dziewczyny za drzwiami."
      ]
     ]
    },
@@ -18797,7 +18797,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "hania",
-      "Chciałam z nich zrobić lampę."
+      "Lampę chciałam z nich zrobić."
      ],
      [
       "kruk",
@@ -18805,11 +18805,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "hania",
-      "Czy on coś powiedział? Komuś?"
+      "Czy on coś mówił? Komukolwiek?"
      ],
      [
       "kruk",
-      "Powiedział, że bierze magnez. Usłyszeliśmy, że kłamie, i nikt nie wrócił, żeby zapytać drugi raz. Ja też nie."
+      "Powiedział, że bierze magnez. Wiedzieliśmy, że kłamie, i nikt nie wrócił zapytać drugi raz. Ja też nie."
      ]
     ]
    }
@@ -18827,7 +18827,7 @@ window.PRZYPADKI_D = {
    "img": "er_cjd"
   },
   "intro": "Poniedziałek, rano. Prof. Barbara Lindner (67 lat), językoznawczyni. Mąż przyniósł nagrania jej wykładów. Wrzesień: bez zarzutu. Październik: szuka słów. Listopad: mówi „to, czym się świeci”. Dwa oddziały napisały już „otępienie, choroba Alzheimera” i życzyły powodzenia.",
-  "kruk": "Kruk upuszcza metalową tacę. Pani profesor podskakuje całym ciałem, jak szarpnięta za sznurek. Kruk podnosi tacę i upuszcza drugi raz. Znowu. Kruk: „Przepraszam, niezdara ze mnie. Od trzydziestu lat niczego nie upuściłem przypadkiem. Alzheimer, proszę państwa, nie spieszy się tak i nie podskakuje.”",
+  "kruk": "Kruk upuszcza metalową tacę. Pani profesor podskakuje całym ciałem, jak szarpnięta za sznurek. Kruk podnosi tacę i upuszcza drugi raz. Znowu. Kruk: „Przepraszam. Tacę upuściłem specjalnie, dwa razy. I dwa razy podskoczyła pani całym ciałem. Alzheimer tak nie robi, proszę państwa. I nie idzie tak szybko.”",
   "dowody": {
    "slowa": {
     "t": "Gubi słowa i drogę do własnej kuchni",
@@ -19000,7 +19000,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Dzień dobry. Pan jest… ten od głowy. Mam na pana słowo, tylko mi je ktoś przestawił.",
+      "t": "Dzień dobry. Pan jest… ten od głowy. Mam na pana słowo. Tylko mi je ktoś przestawił.",
       "op": [
        {
         "t": "Jak się pani czuje?",
@@ -19017,7 +19017,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "jak": {
-      "t": "Jak biblioteka po powodzi. Regały stoją. A książki są mokre.",
+      "t": "Jak biblioteka po powodzi. Regały stoją. A książki mokre.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19026,7 +19026,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "boi": {
-      "t": "Że Jurek będzie mnie poprawiał. On mnie nigdy nie poprawiał. Teraz zaczyna zdanie i czeka.",
+      "t": "Że Jurek zacznie mnie poprawiać. Nigdy mnie nie poprawiał. Teraz zaczyna zdanie i czeka.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19035,7 +19035,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "chce": {
-      "t": "(bardzo wyraźnie) Tak. Całe życie walczyłam z eufemizmami. Proszę mi tego na koniec nie robić.",
+      "t": "(bardzo wyraźnie) Tak. Całe życie walczyłam z eufemizmami. Niech mi pan tego na koniec nie robi.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19049,13 +19049,13 @@ window.PRZYPADKI_D = {
       "t": "Ładne. Jak pismo na… na tym, co się pisze. Moje?"
      },
      "fiszki": {
-      "t": "Moje fiszki. Czterdzieści tysięcy. Każde słowo ma tam adres. A ja nie pamiętam ulicy."
+      "t": "Moje fiszki. Czterdzieści tysięcy. Każde słowo ma tam swój adres. A ja nie pamiętam ulicy."
      },
      "rtq": {
-      "t": "Nazwał pan to. Dziękuję. Rzecz, która ma nazwę, jest mniejsza."
+      "t": "Nazwał pan to. Dziękuję. Jak coś ma nazwę, to jest mniejsze."
      }
     },
-    "domysl": "Że gaśnie światło, pokój po pokoju. Niech pan powie to szybko, póki stoję w tym oświetlonym."
+    "domysl": "Że gaśnie światło, pokój po pokoju. Niech pan mówi szybko, póki stoję w tym jasnym."
    },
    "maz": {
     "n": "Jerzy Lindner",
@@ -19063,7 +19063,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Mówią: Alzheimer, proszę się przyzwyczaić. Moja teściowa miała Alzheimera. Osiem lat. A Basia we wrześniu dostała medal.",
+      "t": "Mówią: Alzheimer, proszę się przyzwyczaić. Moja teściowa miała Alzheimera. Osiem lat. A Basia we wrześniu odbierała medal.",
       "op": [
        {
         "t": "Zauważył pan coś poza pamięcią?",
@@ -19080,7 +19080,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "chod": {
-      "t": "Zatacza się. Strąca filiżanki. Myślałem, że wzrok. I wzdryga się, kiedy bije zegar, całym ciałem.",
+      "t": "Zatacza się. Filiżanki strąca, myślałem, że to wzrok. I wzdryga się, jak zegar bije. Całym ciałem.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19090,7 +19090,7 @@ window.PRZYPADKI_D = {
       "daje": "chwieje"
      },
      "leki": {
-      "t": "Na ciśnienie, jedną tabletkę. Wino w imieniny. Operacji mózgu nie było. Lit? Nie, skąd.",
+      "t": "Na ciśnienie, jedną tabletkę. Kieliszek wina na imieniny. Operacji mózgu nie było. Lit? Nie, skąd.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19100,7 +19100,7 @@ window.PRZYPADKI_D = {
       "daje": "bezlek"
      },
      "rodzina": {
-      "t": "Nikt. Jej ojciec w wieku dziewięćdziesięciu lat poprawiał gazety czerwonym ołówkiem.",
+      "t": "Nikt. Jej ojciec po dziewięćdziesiątce poprawiał gazety czerwonym ołówkiem.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19114,13 +19114,13 @@ window.PRZYPADKI_D = {
       "t": "Ta jasna linia. To jest to, tak? Widzę po panu."
      },
      "tempo": {
-      "t": "Trzy miesiące. Policzyłem w dniach. Dziewięćdziesiąt cztery."
+      "t": "Trzy miesiące. W dniach liczyłem. Dziewięćdziesiąt cztery."
      },
      "rtq": {
-      "t": "Ile czasu? (chwila) Nie, niech pan powie jej. Ona pierwsza chciała wiedzieć."
+      "t": "Ile czasu? (chwila) Nie. Niech pan powie jej. Ona pierwsza chciała wiedzieć."
      }
     },
-    "domysl": "Że to moja wina, bo za późno przyszedłem. Proszę powiedzieć, że nie."
+    "domysl": "Że to moja wina, bo za późno przyszedłem. Niech pan powie, że nie."
    },
    "ola": {
     "n": "Ola Wierzba",
@@ -19128,7 +19128,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Nagrywałam wszystkie wykłady do archiwum. Nie wiedziałam, że nagrywam to.",
+      "t": "Nagrywałam wszystkie wykłady pani profesor, do archiwum. Nie wiedziałam, że nagrywam… to.",
       "op": [
        {
         "t": "Co słychać na nagraniach?",
@@ -19141,7 +19141,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "nagr": {
-      "t": "Wrzesień: czysto. Październik: osiem razy „no, to”. Listopad: przestała używać rzeczowników. Policzyłam. Co miesiąc jest o połowę gorzej.",
+      "t": "Wrzesień: czysto. Październik: osiem razy „no, to”. Listopad: zero rzeczowników. Liczyłam. Co miesiąc o połowę gorzej.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19151,7 +19151,7 @@ window.PRZYPADKI_D = {
       "daje": "tasmy"
      },
      "zach": {
-      "t": "Nie. Zapomniała mojego nazwiska, więc nazywała mnie „ta mądra”. Nie poprawiałam.",
+      "t": "Nie. Zapomniała mojego nazwiska, to mówiła na mnie: ta mądra. Nie poprawiałam jej.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19162,16 +19162,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "fiszki": {
-      "t": "To jej pismo? Ja je znam. To nie jest… Proszę dać mi chwilę."
+      "t": "To jej pismo? Ja je znam. To nie jest… Przepraszam. Chwilę."
      },
      "eeg": {
-      "t": "Równo, co sekundę. Jak metronom. Albo jak ktoś, kto puka."
+      "t": "Równo, co sekundę. Jakby ktoś pukał."
      },
      "nazyw": {
-      "t": "Ona czyta słowniki do snu. A tu nie nazwała klucza."
+      "t": "Ona słowniki do snu czytała. A teraz nie wiedziała, jak się nazywa klucz."
      }
     },
-    "domysl": "Że da się to nagrać od nowa."
+    "domysl": "Myślę… że chciałabym to nagrać od nowa."
    }
   },
   "wizyta": {
@@ -19309,11 +19309,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "maz",
-       "W nocy szarpie nią całą. Boi się każdego trzaśnięcia drzwiami."
+       "W nocy nią całą szarpie. Drzwi trzasną, a ona się boi."
       ],
       [
        "kruk",
-       "Powiedzieliśmy prawdę i wyszliśmy. Przyczyny nie wyleczymy. Zrywy i lęk leczyć umiemy, tylko nikt tego nie zapisał."
+       "Powiedzieliśmy jej prawdę i wyszliśmy. Choroby nie wyleczymy. Ale na szarpnięcia i na lęk są leki, tylko nikt ich nie zlecił."
       ],
       [
        "tekst",
@@ -19338,19 +19338,19 @@ window.PRZYPADKI_D = {
       ],
       [
        "lis",
-       "Pytają, dlaczego na probówkach z płynem nie było ostrzeżenia."
+       "Laboratorium dzwoni. Pytają, czemu na probówkach z płynem nie było ostrzeżenia."
       ],
       [
        "kruk",
-       "Bo zajmowaliśmy się wielkimi sprawami i nikt nie nakleił małej naklejki. Klasyka gatunku."
+       "Bo wszyscy myśleli, że nakleił ktoś inny. Ktoś się zakłuł?"
       ],
       [
        "nowicka",
-       "Nikt się nie zakłuł. Sprawdziłam wszystkich."
+       "Nikt. Sprawdziłam wszystkich."
       ],
       [
        "kruk",
-       "Dobrze. Następnym razem proszę być zbędną: sprawdzić przedtem."
+       "Dobrze. Następnym razem sprawdzamy przed wysłaniem."
       ],
       [
        "tekst",
@@ -19503,14 +19503,14 @@ window.PRZYPADKI_D = {
      "tempo"
     ],
     "t": "Kruk przewija taśmę z wykładem na podwójnej prędkości. Technik mówi, że tak się nie słucha. „Tak się choruje”, odpowiada Kruk.",
-    "m": "Otępienie z podręcznika idzie piechotą. To biegnie. Co potrafi przebiec mózg w trzy miesiące?"
+    "m": "Alzheimer zabiera pamięć latami. Jej starczyły trzy miesiące. Nie pytajcie, jakie to otępienie. Zapytajcie, co jest tak szybkie."
    },
    {
     "wym": [
      "dwi"
     ],
     "t": "W stołówce ktoś źle złożył serwetkę. Następne w stosie układają się tak samo krzywo. Kruk patrzy na nie i nie je.",
-    "m": "Jedno źle złożone białko uczy następne. Nie ma tam ani bakterii, ani wirusa. Jest tylko kształt. Zapytaj o to płyn."
+    "m": "Nie ma bakterii, nie ma wirusa, nie ma zapalenia. Jest jedno źle złożone białko, które psuje następne. Da się je wykryć w płynie."
    }
   ],
   "zrodla": [
@@ -19586,7 +19586,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "maz",
-      "„Kruk. Ptak czarny, mądry, hałaśliwy”. To jej fiszka z siedemdziesiątego czwartego."
+      "„Kruk. Ptak czarny, mądry, hałaśliwy”. To jej fiszka, z siedemdziesiątego czwartego."
      ],
      [
       "kruk",
@@ -19598,7 +19598,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Dwa razy. Pani pamięta akurat to. Oczywiście."
+      "Dwa razy. I akurat to pani pamięta."
      ],
      [
       "ola",
@@ -19610,7 +19610,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Trzydzieści lat uczę lekarzy, jak to powiedzieć. Pani zmieściła to na kartce. Zabieram ją na odprawę, jeśli wolno."
+      "Trzydzieści lat uczę lekarzy, jak to powiedzieć. Pani zmieściła to na jednej kartce. Mogę ją wziąć na odprawę?"
      ]
     ]
    },
@@ -19624,15 +19624,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "maz",
-      "Pytała mnie, co się z nią dzieje. Mówiłem: nic, kochanie. Bo nikt nie powiedział mi, co mam mówić."
+      "Pytała mnie, co się z nią dzieje. A ja mówiłem: nic, kochanie. Bo nikt mi nie powiedział, co mam mówić."
      ],
      [
       "ola",
-      "Prosiła, żeby jej nie oszukiwać."
+      "A ona prosiła, żeby jej nie oszukiwać."
      ],
      [
       "kruk",
-      "Prosiła nas. Głośno i pełnym zdaniem, jednym z ostatnich. A my szukaliśmy ładniejszego terminu."
+      "Prosiła nas. Pełnym zdaniem, jednym z ostatnich. A my czekaliśmy na lepszy moment."
      ]
     ]
    }
@@ -19651,7 +19651,7 @@ window.PRZYPADKI_D = {
    "img": "er_rop"
   },
   "intro": "Czwartek, 16:40. Zenon Tarka (52 lata), trębacz orkiestry strażackiej, zafałszował na pogrzebie. Pierwszy raz od trzydziestu lat. Powietrze ucieka mu lewym kącikiem ust. Od tygodnia boli go głowa, a dziś upuścił ustnik z lewej ręki. W skierowaniu napisano: „porażenie nerwu twarzowego, przewiało go”.",
-  "kruk": "Kruk czyta skierowanie i oddaje je Zielińskiemu dwoma palcami. Kruk: „Przewiało. Gdyby wiatr robił to ludziom, na Helu nikt by się nie uśmiechał. Panie Zenonie, proszę zmarszczyć czoło. Dziękuję. Czoło gra czysto. Fałszują tylko usta.”",
+  "kruk": "Kruk czyta skierowanie i oddaje je Zielińskiemu dwoma palcami. Kruk: „»Przewiało go«. Gdyby od wiatru opadały usta, na Helu nikt by się nie uśmiechał. Czoło pan marszczy normalnie, tylko usta nie chcą. To nie jest nerw twarzowy. To jest mózg.”. Gdyby od wiatru opadały usta, na Helu nikt by się nie uśmiechał. Czoło pan marszczy normalnie, tylko usta nie chcą. To nie jest nerw twarzowy. To jest mózg.”",
   "dowody": {
    "usta": {
     "t": "Powietrze ucieka lewym kącikiem ust",
@@ -19831,7 +19831,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Panie doktorze, pogrzeb był. „Cisza” się nazywa, dwanaście taktów. A ja im zagrałem jak czajnik.",
+      "t": "Panie doktorze, pogrzeb był. „Cisza”, dwanaście taktów. A ja im zagrałem jak czajnik.",
       "op": [
        {
         "t": "Kiedy to się zaczęło?",
@@ -19848,7 +19848,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "w0": {
-      "t": "Dzisiaj. No, może trochę wcześniej. Ustnik mi nie leżał. Mówiłem, że to wina ustnika.",
+      "t": "Dzisiaj. No… może trochę wcześniej. Ustnik mi nie leżał. Mówiłem, że to ustnik.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19866,7 +19866,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "w2": {
-      "t": "Upuściłem ustnik. Posrebrzany, po ojcu. Trzydzieści lat go nie upuściłem.",
+      "t": "Ustnik upuściłem. Posrebrzany, po ojcu. Trzydzieści lat go nie upuściłem.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19877,17 +19877,17 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kieszen": {
-      "t": "No dobrze. Ząb. Dwa miesiące. Goździk kładę, tabletkę biorę co parę godzin i gram. Trębacz bez zęba to nie trębacz, rozumie pan? Bałem się, że wyrwą.",
+      "t": "No dobrze. Ząb. Dwa miesiące. Goździk kładę, tabletkę łykam co parę godzin i gram. Trębacz bez zęba to nie trębacz, rozumie pan? Bałem się, że wyrwą.",
       "daje": "zabprz"
      },
      "mr": {
-      "t": "To mam dziurę w głowie? Od grania?"
+      "t": "To ja mam dziurę w głowie? Od grania?"
      },
      "stoma": {
-      "t": "Ale wyrywać nie będziecie? Można leczyć? To trzeba było tak od razu."
+      "t": "Ale wyrywać nie będziecie? Można leczyć? To trzeba było tak od razu!"
      }
     },
-    "domysl": "Że to starość. Trębacze tracą usta, piłkarze kolana."
+    "domysl": "Że to starość. Piłkarzom siadają kolana, trębaczom usta."
    },
    "kapelmistrz": {
     "n": "Celina Dudek",
@@ -19895,7 +19895,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Zenek nie fałszuje. Zenkiem stroję resztę orkiestry. Proszę to naprawić przed niedzielą.",
+      "t": "Zenek nie fałszuje. Do Zenka stroję całą resztę. Proszę to naprawić przed niedzielą.",
       "op": [
        {
         "t": "Kiedy usłyszała pani pierwszy fałsz?",
@@ -19908,7 +19908,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "w0": {
-      "t": "Trzy tygodnie temu, w środę. Potem co próba gorzej. Zapisuję takie rzeczy ołówkiem w nutach. Tydzień temu skończył mi się ołówek.",
+      "t": "Trzy tygodnie temu, w środę. Potem co próba gorzej. Zaznaczam ołówkiem w nutach. Tydzień temu skończył mi się ołówek.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19918,7 +19918,7 @@ window.PRZYPADKI_D = {
       "daje": "narasta"
      },
      "w1": {
-      "t": "Nakrzyczał na tubę. Na tubę się nie krzyczy, ona jest wrażliwa.",
+      "t": "Na tubę nakrzyczał. Na Staszka z tuby! Zenek muchy nie skrzywdzi, a tu taka awantura.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19929,13 +19929,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kieszen": {
-      "t": "Goździki! A ja myślałam, że to nowa woda po goleniu. Cała sekcja pachniała piernikiem."
+      "t": "Goździki! A ja myślałam, że nową wodę po goleniu kupił. Cała sekcja pachniała piernikiem."
      },
      "kosz": {
-      "t": "To wszystko jego? Przez dwa miesiące? I ja kazałam mu grać głośniej."
+      "t": "To wszystko jego? Przez dwa miesiące? A ja mu kazałam grać głośniej."
      }
     },
-    "domysl": "Że się zakochał. Oni wtedy też wchodzą za wcześnie."
+    "domysl": "Że się zakochał. Zakochani też wchodzą za wcześnie."
    },
    "corka": {
     "n": "Iga Tarka",
@@ -19943,7 +19943,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Tata mówi, że wszystko gra. Tata od miesiąca nic nie gra. W sensie: nie tak.",
+      "t": "Tata mówi, że wszystko gra. Tata od miesiąca nic nie gra. To znaczy: nie tak.",
       "op": [
        {
         "t": "Co się zmieniło w domu?",
@@ -19960,7 +19960,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "w0": {
-      "t": "Wybucha o byle co, potem siedzi i patrzy w ścianę. W niedzielę zapomniał własnej solówki. Gra ją, odkąd się urodziłam.",
+      "t": "Wybucha o byle co, a potem siedzi i gapi się w ścianę. W niedzielę zapomniał własnej solówki. On ją gra, odkąd się urodziłam!",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19970,7 +19970,7 @@ window.PRZYPADKI_D = {
       "daje": "zachow"
      },
      "w1": {
-      "t": "Nie mierzył. Pocił się w nocy, ale mówi, że to kołdra. U nas w domu wszystko jest winą kołdry.",
+      "t": "Nie mierzył. W nocy cały mokry, ale mówi, że to kołdra. U nas w domu wszystko jest winą kołdry.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -19993,7 +19993,7 @@ window.PRZYPADKI_D = {
       "t": "Dwa miesiące?! I jadł zupę, bo „lubi zupę”!"
      },
      "dwi": {
-      "t": "Ropa. Z zęba. W głowie. Dobrze. Powiem mu to ja, mnie nie przerwie."
+      "t": "Ropa. Z zęba. W głowie. Dobra. Ja mu powiem. Mnie nie przerwie."
      }
     },
     "domysl": "Myślałam, że udar. Wsadziłam go do auta i jechałam na czerwonych."
@@ -20178,7 +20178,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Wypompowaliśmy piwnicę i zostawiliśmy odkręcony kran. Dentysta, dziś. Pan Zenon może trzymać córkę za rękę."
+       "Czyli ropień usunęliśmy, a to, z czego powstał, siedzi dalej w szczęce. Dentysta, dzisiaj. Córka może trzymać go za rękę."
       ]
      ]
     }
@@ -20202,7 +20202,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Kora płata czołowego po ropniu jest drażliwa jak pan przed śniadaniem. Lek proszę włączyć teraz i to zapamiętać."
+       "Po ropniu mózg jest podrażniony i napad był do przewidzenia. Lek włączyć teraz."
       ]
      ]
     }
@@ -20342,14 +20342,14 @@ window.PRZYPADKI_D = {
      "kieszen"
     ],
     "t": "W kantynie wykipiał gar. Kucharka wyłącza czujnik dymu i wraca do krojenia. Gar dymi dalej.",
-    "m": "Tak się leczy ząb tabletkami. Alarm milczy, wszyscy zadowoleni, kuchnia płonie. Co jeszcze wyciszyły te tabletki?"
+    "m": "Dwa miesiące łyka tabletki przeciwbólowe, a one zbijają też gorączkę. Termometr pokazuje, że jest zdrowy. Od czego on je bierze? Zajrzyjcie mu do ust."
    },
    {
     "wym": [
      "mr"
     ],
     "t": "Zieliński wygrzebuje z szuflady dwa identyczne pudełka po ciastkach. W jednym są ciastka, w drugim nici.",
-    "m": "Każdy widzi pudełko i już się oblizuje. Pierścień to pudełko. Pan zamiast zgadywać niech potrząśnie. Rezonans to umie, trzeba go tylko poprosić."
+    "m": "Pierścień w mózgu to może być guz albo ropień. Na oko nikt tego nie rozróżni. Jest sekwencja rezonansu, na której ropa świeci. Poproście o nią."
    }
   ],
   "zrodla": [
@@ -20435,11 +20435,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "corka",
-      "Tata był u dentysty. Sam. Potem zadzwonił, żeby się pochwalić."
+      "Tata był u dentysty. Sam! A potem zadzwonił, żeby się pochwalić."
      ],
      [
       "pacjent",
-      "Straszniejsze niż pożar. Ale mają tam radio, i ktoś fałszował."
+      "Gorsze niż pożar. Ale mają tam radio. Trębacz fałszował."
      ],
      [
       "kruk",
@@ -20451,7 +20451,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Pierwszy raz w tym szpitalu to dobra wiadomość."
+      "U Zielińskiego to by mnie zmartwiło. U pana cieszy."
      ]
     ]
    },
@@ -20473,7 +20473,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Wiedzieliśmy, że czoło jest zdrowe. To wystarczyło, żeby szukać dalej. I nie wystarczyło nam."
+      "Od pierwszej minuty wiedzieliśmy, że to mózg. I nie szukaliśmy dość szybko."
      ]
     ]
    },
@@ -20495,7 +20495,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Nam powiedział. Ustami, ręką i goździkami. Byliśmy za wolni."
+      "A my widzieliśmy usta, rękę i goździki w kieszeni. Byliśmy za wolni."
      ]
     ]
    }
@@ -20525,7 +20525,7 @@ window.PRZYPADKI_D = {
    "img": "er_chl"
   },
   "intro": "Środa, 18:20. Aurelia Srebrna (68 lat), emerytowana iluzjonistka, upuściła karty na urodzinach wnuka sąsiadki. Dwa miesiące temu lekarz znalazł u niej guz mózgu, a po tygodniu leczenia guz zniknął. Wypisano ją jako cud. Od trzech tygodni myli kolejność sztuczek, a lewa ręka gubi asy.",
-  "kruk": "Kruk ogląda wypis pod światło, jakby szukał znaku wodnego, i pyta, gdzie był gołąb, gdy znikał w jej numerze. Aurelia mruga: w rękawie, kochany. Kruk: „Guz zniknął. Oklaski. Gołąb też znikał, dwa razy dziennie, a siedział w rękawie. Zieliński, szukamy rękawa.”",
+  "kruk": "Kruk ogląda wypis pod światło, jakby szukał znaku wodnego, i pyta, gdzie był gołąb, gdy znikał w jej numerze. Aurelia mruga: w rękawie, kochany. Kruk: „Guz zniknął w tydzień i wypisano panią jako cud. Pani wie najlepiej, że jak coś znika, to ktoś to schował. Zieliński, jaki lek dostała?”",
   "dowody": {
    "karty": {
     "t": "Lewa ręka upuszcza karty",
@@ -20686,7 +20686,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Proszę wybrać kartę. Dowolną. Ta, co leży na podłodze, też się liczy.",
+      "t": "Proszę wybrać kartę. Dowolną. Ta na podłodze też się liczy.",
       "op": [
        {
         "t": "Co się dzieje z rękami?",
@@ -20703,7 +20703,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "w0": {
-      "t": "Prawa pamięta wszystko. Lewa zachowuje się jak asystent w pierwszym tygodniu pracy.",
+      "t": "Prawa pamięta wszystko. A lewa zachowuje się jak asystent w pierwszym tygodniu pracy.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -20712,7 +20712,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "w1": {
-      "t": "W prawym mam duchy. Szare nitki, pływają, gdy patrzę w niebo. Od zimy. Nikt nie pytał, więc uznałam, że to mój prywatny numer.",
+      "t": "Prawym widzę nitki. Szare, pływają, jak patrzę w niebo. Od zimy. Nikt nie pytał, to nie mówiłam.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -20722,7 +20722,7 @@ window.PRZYPADKI_D = {
       "daje": "mety"
      },
      "w2": {
-      "t": "Cudownie! Cały tydzień. Potem ktoś powoli gasił światła na widowni.",
+      "t": "Cudownie! Cały tydzień. A potem ktoś powoli gasił światła na widowni.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -20733,16 +20733,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "stare": {
-      "t": "Ach. Czyli on tylko wszedł za kotarę. Znam to, kochany. Robiłam tak dwa razy dziennie."
+      "t": "Ach. Czyli on tylko wszedł za kotarę. Znam to, kochany. Dwa razy dziennie tak robiłam."
      },
      "mr": {
-      "t": "Wrócił na scenę. Bez zapowiedzi. Brak profesjonalizmu."
+      "t": "Wrócił na scenę. Bez zapowiedzi! Żadnej klasy."
      },
      "notes": {
-      "t": "Czytał pan? Proszę nikomu nie mówić, jak działa szafa."
+      "t": "Czytał pan? To proszę nikomu nie mówić, jak działa szafa."
      }
     },
-    "domysl": "Że publiczność przestała klaskać i dlatego się mylę. To łatwiejsze niż prawda."
+    "domysl": "Mówię sobie, że to trema. To łatwiejsze niż prawda."
    },
    "asystent": {
     "n": "Feliks Motyl",
@@ -20750,7 +20750,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Czterdzieści lat przecinała mnie na pół. Ani razu się nie pomyliła. W sobotę zapomniała mnie złożyć.",
+      "t": "Czterdzieści lat przecinała mnie na pół i ani razu się nie pomyliła. W sobotę zapomniała mnie złożyć.",
       "op": [
        {
         "t": "Od kiedy się myli?",
@@ -20767,7 +20767,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "w0": {
-      "t": "Od trzech tygodni. Najpierw jedna sztuczka, potem dwie. Teraz stoi z chustką w ręku i nie wie, co miało z niej wyjść.",
+      "t": "Od trzech tygodni. Najpierw jedna sztuczka, potem dwie. Teraz stoi z chustką i nie wie, co miało z niej wyjść.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -20777,7 +20777,7 @@ window.PRZYPADKI_D = {
       "daje": "gubi"
      },
      "w1": {
-      "t": "To samo, tylko krócej. Doktor dał tabletki i po tygodniu tasowała jak dawniej. Płakałem. We fraku.",
+      "t": "To samo, tylko krócej. Doktor dał tabletki i po tygodniu tasowała jak dawniej. Popłakałem się. We fraku.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -20797,13 +20797,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "asy": {
-      "t": "Lewa. Tak. Podsuwałem jej karty z prawej i udawałem, że to nowy numer."
+      "t": "Lewa, tak. Podsuwałem jej karty z prawej i udawałem, że to nowy numer."
      },
      "steroid": {
-      "t": "Czyli te tabletki nie leczyły? Tylko zasłaniały?"
+      "t": "Czyli te tabletki nie leczyły? Tylko go schowały?"
      }
     },
-    "domysl": "Że to trema. Po siedemdziesiątce wraca, mówią."
+    "domysl": "Trema. Po siedemdziesiątce podobno wraca."
    },
    "lekarz": {
     "n": "Adrian Kosiński",
@@ -20811,7 +20811,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Pani Srebrna? Pamiętam. Mój najlepszy wynik w tym roku. Guz zniknął w tydzień.",
+      "t": "Pani Srebrna? Pamiętam! Mój najlepszy wynik w tym roku. Guz zniknął w tydzień.",
       "op": [
        {
         "t": "Co jej pan podał?",
@@ -20824,7 +20824,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "w0": {
-      "t": "Steroid na obrzęk. Standard. A tu proszę, zmiana znika. Czasem ma się rękę.",
+      "t": "Steroid na obrzęk, standard. A tu proszę, zmiana znika. Czasem ma się rękę.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -20846,13 +20846,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "mr": {
-      "t": "Wróciła? W tym samym miejscu? (cisza) Pokazywałem ten przypadek na konferencji. Jako sukces."
+      "t": "Wróciła? W tym samym miejscu? (cisza) Ja to na konferencji pokazywałem. Jako sukces."
      },
      "oko": {
-      "t": "O mętach mówiła. Zapisałem „zaćma?”. Ze znakiem zapytania, na swoją obronę."
+      "t": "Mówiła o nitkach w oku. Zapisałem: zaćma. Ze znakiem zapytania."
      }
     },
-    "domysl": "Ognisko zapalne. Skoro steroid pomógł, to było zapalenie. Logiczne."
+    "domysl": "Ognisko zapalne. Steroid pomógł, więc zapalenie. Logiczne."
    }
   },
   "zblizenie": {
@@ -21029,15 +21029,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "asystent",
-       "Głowa ją boli i ręka znów słabsza. Można jej jakoś ulżyć?"
+       "Głowa ją boli i ręka znowu słabsza. Można jej jakoś ulżyć?"
       ],
       [
        "lis",
-       "Steroidu nie ma w zleceniach. Baliśmy się go tak bardzo, że zapomnieliśmy włączyć go potem."
+       "Steroidu nie ma w zleceniach. Tak się go baliśmy przed biopsją, że zapomnieliśmy włączyć go potem."
       ],
       [
        "kruk",
-       "Przed biopsją był złodziejem dowodów. Po biopsji jest lekiem. Różnica wynosi jeden dzień. Proszę włączyć."
+       "Przed biopsją szkodził, bo zacierał wynik. Wycinki już mamy, więc teraz pomaga. Włączyć."
       ]
      ]
     }
@@ -21057,15 +21057,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "pacjentka",
-       "Karty wracają. Duchy w oku zostały."
+       "Karty wracają. Nitki w oku zostały."
       ],
       [
        "nowicka",
-       "Oka nikt nie sprawdził przed leczeniem. Hematolog pyta dlaczego."
+       "Oka nikt nie zbadał przed leczeniem. Hematolog pyta dlaczego."
       ],
       [
        "kruk",
-       "Bo szukaliśmy gościa w salonie, a jego płaszcz wisiał w przedpokoju. Okulista dziś, plan do poprawki."
+       "Bo zajęliśmy się głową i o oku zapomnieliśmy. A ten chłoniak lubi siedzieć w obu. Okulista dzisiaj, plan leczenia do poprawki."
       ]
      ]
     }
@@ -21198,14 +21198,14 @@ window.PRZYPADKI_D = {
      "zniklo"
     ],
     "t": "Zieliński chowa pączka przed Nowicką do szuflady. „Zniknął”, mówi. Z szuflady sypie się cukier puder.",
-    "m": "Pączek nie wyzdrowiał. Pączek jest w szufladzie. Kto zamknął szufladę pani Aurelii i czym?"
+    "m": "Po steroidzie zniknął, po odstawieniu wrócił. Większość guzów tak nie robi. Jeden robi prawie zawsze."
    },
    {
     "wym": [
      "steroid"
     ],
     "t": "Sprzątaczka myje szybę w pracowni. Lis jęczy: na szybie był odcisk palca, którego szukała cały dzień.",
-    "m": "Czysto, pięknie i po dowodach. Steroid też tak sprząta. Najpierw odcisk, potem ścierka. Kto tu trzyma ścierkę?"
+    "m": "Jeszcze jedna dawka steroidu i biopsja nic nie pokaże. Najpierw igła, potem steroid. Zadzwońcie do tamtego doktora, zanim komuś znowu ręka się wyciągnie."
    }
   ],
   "zrodla": [
@@ -21297,7 +21297,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Proszę wybrać kartę, docencie. I proszę jej nie analizować."
+      "Proszę wybrać kartę, docencie. I niech pan jej nie analizuje."
      ],
      [
       "kruk",
@@ -21305,7 +21305,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "W lewej. Właśnie na to miał pan patrzeć."
+      "W lewej! Właśnie na to miał pan patrzeć."
      ],
      [
       "lekarz",
@@ -21313,7 +21313,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Tak samo jak pański steroid. Nic nie znika. Tylko nie widać."
+      "Jak pański steroid. Nic nie znika. Tylko przez chwilę nie widać."
      ]
     ]
    },
@@ -21327,7 +21327,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "asystent",
-      "Trzymam karty, ona mówi, co z nimi robić. Nowy numer. Na cztery ręce, z czego trzy sprawne."
+      "Ja trzymam karty, a ona mówi, co z nimi robić. Nowy numer. Na cztery ręce, z czego trzy sprawne."
      ],
      [
       "pacjentka",
@@ -21335,7 +21335,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Mieliśmy to w rękach. Dowód był w wypisie, w pierwszym zdaniu."
+      "Wszystko było w wypisie, w pierwszym zdaniu: po steroidzie zniknął. Przeczytaliśmy i nie zapytaliśmy dlaczego."
      ]
     ]
    },
@@ -21357,7 +21357,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Raz nas uprzedził, że umie znikać. Powinniśmy byli zapytać, dokąd."
+      "Ten guz raz już zniknął. Wiedzieliśmy, że wróci. I nie zdążyliśmy."
      ]
     ]
    }
@@ -21387,7 +21387,7 @@ window.PRZYPADKI_D = {
    "img": "er_chi"
   },
   "intro": "Wtorek, po porze obiadowej. Bogna Rondel (38 lat), szefowa kuchni w barze mlecznym „Pod Chochlą”. Trzecie oparzenie w tym miesiącu i znów nic nie poczuła. Do tego talerze lecą jej z rąk, a przy śmiechu boli ją tył głowy. Inspektor napisał: „rażąca nieostrożność”.",
-  "kruk": "Kruk kładzie na dłoni pani Bogny dwie łyżeczki. Jedna przyjechała z lodówki, druga prosto z herbaty. Pani Bogna mówi, że obie są ładne. Kruk: „Ładne. A która parzy? Proszę państwa, inspektor widzi tu nieostrożność. Ja widzę kobietę, której odcięto alarm przeciwpożarowy, a potem ukarano ją za pożar.”",
+  "kruk": "Kruk kładzie na dłoni pani Bogny dwie łyżeczki. Jedna przyjechała z lodówki, druga prosto z herbaty. Pani Bogna mówi, że obie są ładne. Kruk: „Jedna łyżeczka z lodówki, druga z wrzątku, a pani mówi, że obie ładne. Inspektor zapisał nieostrożność. Pani jest ostrożna. Pani po prostu nie czuje, że parzy.”",
   "dowody": {
    "oparz": {
     "t": "Parzy dłonie i nie czuje bólu",
@@ -21560,7 +21560,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Dziesięć minut, panie doktorze. Mam sto dwadzieścia pierogów na jutro, a one same się nie skleją.",
+      "t": "Dziesięć minut, panie doktorze. Sto dwadzieścia pierogów na jutro, same się nie skleją.",
       "op": [
        {
         "t": "Jak doszło do oparzenia?",
@@ -21577,7 +21577,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "oparz": {
-      "t": "Zdjęłam garnek z ognia. Normalnie, rękami. Dopiero Gienia krzyknęła, że coś się pali. To byłam ja.",
+      "t": "Garnek z ognia zdjęłam. Normalnie, rękami. Dopiero Gienia krzyknęła, że coś się pali. To byłam ja.",
       "op": [
        {
         "t": "Kiedy zdarzyło się to pierwszy raz?",
@@ -21590,7 +21590,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "pierwsze": {
-      "t": "Trzy lata temu. Śmiałam się, że mam ręce kucharki. Mama mówiła, że to zawodowe. Do pięćdziesiątki będę wyjmować z piekarnika bez ścierki.",
+      "t": "Trzy lata temu. Śmiałam się, że mam ręce kucharki. Mama mówiła, że to zawodowe. Do pięćdziesiątki będę blachy bez ścierki wyjmować.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -21600,7 +21600,7 @@ window.PRZYPADKI_D = {
       "daje": "lata"
      },
      "glowa": {
-      "t": "Jak się śmieję. Albo kichnę. Od karku w górę, jakby ktoś mnie zdzielił patelnią. Trwa chwilę i puszcza. Dlatego ostatnio słucham tylko smutnych piosenek.",
+      "t": "Jak się śmieję. Albo kichnę. Od karku w górę, jakby mnie kto patelnią zdzielił. Chwila i puszcza. To teraz słucham samych smutnych piosenek.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -21609,7 +21609,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rece": {
-      "t": "Chudną. Reszta nie chce, a ręce chudną. Nóż mi się obraca w palcach. Nóż! Trzymam go od piętnastego roku życia.",
+      "t": "Chudną. Reszta nie chce, a ręce chudną! I nóż mi się w palcach obraca. Nóż. Od piętnastego roku życia go trzymam.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -21620,10 +21620,10 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "mr": {
-      "t": "Jama? W środku? To co tam jest, skoro mnie tam nie ma?"
+      "t": "Dziura? W rdzeniu? To ja się od środka pusta robię?"
      },
      "czucie": {
-      "t": "Czyli nie jestem nieostrożna. Może mi pan to dać na piśmie? Dla Pacuły."
+      "t": "Czyli nie jestem nieostrożna! Da mi pan to na piśmie? Dla Pacuły."
      },
      "kubek": {
       "t": "Gorący? (patrzy na kubek i odstawia go powoli) Myślałam, że wystygł."
@@ -21637,7 +21637,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Ja ją znam od obierania ziemniaków. Ona nie jest roztargniona. Ona pamięta, kto w dziewięćdziesiątym ósmym nie dopłacił za kompot.",
+      "t": "Ja ją znam od obierania ziemniaków. Ona roztargniona? Ona pamięta, kto w dziewięćdziesiątym ósmym za kompot nie dopłacił!",
       "op": [
        {
         "t": "Czy coś zmieniło się przy jedzeniu?",
@@ -21654,7 +21654,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "je": {
-      "t": "Krztusi się. Zupą! Własną! Łyżka, kaszel, łyżka, kaszel. Mówi, że za dużo pieprzu. Ja próbowałam. Pieprzu jest w sam raz.",
+      "t": "Krztusi się. Zupą! Własną! Łyżka i kaszel, łyżka i kaszel. Mówi, że za dużo pieprzu. A ja próbowałam. Pieprzu w sam raz.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -21664,7 +21664,7 @@ window.PRZYPADKI_D = {
       "daje": "krztusi"
      },
      "zima": {
-      "t": "W styczniu, minus piętnaście, wychodzi po mleko w podkoszulku. Ramiona sine, a ona pyta, czemu zamknęłam okno.",
+      "t": "W styczniu, piętnaście stopni mrozu, a ona po mleko w podkoszulku. Ręce sine! I jeszcze pyta, czemu okno zamknęłam.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -21674,7 +21674,7 @@ window.PRZYPADKI_D = {
       "daje": "zimno"
      },
      "smiech": {
-      "t": "Kiedyś na całą salę. Teraz łapie się za kark i robi się biała. Raz oparła się o lodówkę i przez chwilę nie wiedziała, gdzie jest.",
+      "t": "Kiedyś na całą salę. Teraz łapie się za kark i blednie. Raz się o lodówkę oparła i przez chwilę nie wiedziała, gdzie jest.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -21685,16 +21685,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "oparz": {
-      "t": "Trzecie w tym miesiącu. Ja wiem kiedy, bo ja kupuję plastry."
+      "t": "Trzecie w tym miesiącu. Wiem, bo ja plastry kupuję."
      },
      "mr": {
-      "t": "Móżdżek jej zjechał? Zawsze mówiłam, żeby tyle nie dźwigała."
+      "t": "Móżdżek jej zjechał? Zawsze mówiłam, żeby tyle nie dźwigała!"
      },
      "protokol": {
-      "t": "Pacuła! On liczy oparzenia, a nie policzył, że ani razu nie krzyknęła."
+      "t": "Pacuła! Oparzenia policzył. A że ani razu nie krzyknęła, tego nie zauważył."
      }
     },
-    "domysl": "Że ją coś ściska od środka. I że to nie jest żal za byłym mężem."
+    "domysl": "Coś tam jest w środku. I to nie jest żal po byłym mężu."
    },
    "inspektor": {
     "n": "Gustaw Pacuła",
@@ -21749,14 +21749,14 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "czucie": {
-      "t": "Nie czuje? To znaczy, że moje rękawice… że ona nie wiedziała, kiedy je założyć. Dwanaście razy pisałem i ani razu nie zapytałem.",
+      "t": "Nie czuje? To te moje rękawice… to skąd ona miała wiedzieć, kiedy je założyć? Dwanaście razy pisałem i ani razu nie zapytałem.",
       "daje": "protokol"
      },
      "apteczka": {
-      "t": "Plastry mają termin ważności? Sprawdzę. (po chwili) Przepraszam. To z przyzwyczajenia."
+      "t": "Plastry mają termin ważności? Sprawdzę. (po chwili) Przepraszam. Z przyzwyczajenia."
      }
     },
-    "domysl": "Lekceważenie przepisów. Choroba nie ma swojej rubryki."
+    "domysl": "Lekceważenie przepisów. Choroba nie ma u mnie rubryki."
    }
   },
   "zblizenie": {
@@ -21895,11 +21895,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "kasjerka",
-       "Głowa nie boli, śmieje się na całą salę. A wczoraj oparła łokieć na blasze i rozmawiała o rabarbarze."
+       "Głowa nie boli, śmieje się na całą salę. A wczoraj oparła łokieć o blachę i gadała o rabarbarze!"
       ],
       [
        "kruk",
-       "Naprawiliśmy hydraulikę i pogratulowaliśmy sobie. Nikt nie powiedział pani Bognie, że alarm dalej nie działa."
+       "Operacja nie przywraca czucia i trzeba było jej to powiedzieć. Dalej nie poczuje, że parzy."
       ],
       [
        "nowicka",
@@ -21927,11 +21927,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "pacjentka",
-       "Znowu gorzej trzymam nóż. Kontroli nikt mi nie zapisał, to pomyślałam, że jestem zdrowa."
+       "Znowu gorzej trzymam nóż. Kontroli nikt nie zapisał, to myślałam, że zdrowa jestem."
       ],
       [
        "kruk",
-       "Rozumowanie bez zarzutu. Zarzut mam do wypisu. Kończy się słowem „powodzenia”."
+       "Też bym tak pomyślał. W wypisie nie ma ani słowa o kontroli."
       ],
       [
        "lis",
@@ -22112,14 +22112,14 @@ window.PRZYPADKI_D = {
      "potylica"
     ],
     "t": "W stołówce ktoś wciska za duży korek do butelki po oleju. Kruk uderza w dno dłonią. Korek siada głębiej.",
-    "m": "Kaszel robi dokładnie to samo. Pcha z góry na korek. Co w czaszce może być korkiem, panie Zieliński? Oprócz pana?"
+    "m": "Głowa boli ją przy śmiechu, kaszlu i kichaniu. Za każdym razem ciśnienie w czaszce rośnie. Coś blokuje odpływ na samym dole. Obejrzyjcie to miejsce."
    },
    {
     "wym": [
      "czucie"
     ],
     "t": "Pielęgniarka narzuca pani Bognie szpitalną pelerynkę. Kruk obrysowuje ją palcem: barki, ramiona, dłonie. „Dokładnie tyle”, mówi.",
-    "m": "Choroba uszyła jej pelerynę. Od środka. Bólu nie ma, dotyk jest. Tylko jedno miejsce kroi czucie w ten sposób."
+    "m": "Dotyk czuje, a gorąca i bólu nie. Na ramionach i na rękach, z obu stron. To nie są nerwy w dłoniach. To środek rdzenia."
    }
   ],
   "zrodla": [
@@ -22232,7 +22232,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Widzę, Gieniu. Osiemdziesiąt siedem stopni, na termometrze. Mam oczy."
+      "Widzę, Gieniu. Osiemdziesiąt siedem stopni na termometrze. Mam oczy."
      ],
      [
       "kruk",
@@ -22248,7 +22248,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Trzydzieści lat walczę o tę rubrykę w szpitalu. A wystarczyło zatrudnić kogoś z zupą."
+      "Trzydzieści lat proszę o taką rubrykę w szpitalu. Przyjdzie pan do nas na inspekcję?"
      ]
     ]
    },
@@ -22262,15 +22262,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "kasjerka",
-      "Przyniosłam pierogi. Moje, więc nie obiecuję."
+      "Pierogi przyniosłam. Moje, więc nie obiecuję."
      ],
      [
       "pacjentka",
-      "Smakują dobrze, Gieniu. Tylko karmić mnie nie musisz. Jeszcze nie."
+      "Dobre, Gieniu. Tylko karmić mnie nie musisz. Jeszcze nie."
      ],
      [
       "kruk",
-      "Trzy lata mówiły nam o tym jej ręce. Czytaliśmy protokoły."
+      "Trzy lata miała te oparzenia na rękach. Wszyscy je opisywali. Nikt nie zapytał, czy bolały."
      ]
     ]
    },
@@ -22292,7 +22292,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "Pan przynajmniej przyszedł. My mieliśmy ją na oddziale."
+      "Pan nie jest lekarzem. My mieliśmy ją na oddziale."
      ]
     ]
    }
@@ -22310,7 +22310,7 @@ window.PRZYPADKI_D = {
    "img": "er_lgi"
   },
   "intro": "Czwartek, rano. Klemens Kukułka (64 lata), zegarmistrz. Od sześciu tygodni wypada mu z ręki pęseta. Od czterech gubi wczorajszy dzień. Miesiąc temu dostał lek przeciwpadaczkowy, a po nim wysypkę. Pęseta wypada dalej.",
-  "kruk": "Kruk siada przy łóżku ze stoperem i milczy. Mija jedenaście minut. Prawa ręka pana Klemensa szarpie się w górę, kącik ust ucieka w bok i już po wszystkim. Kruk: „Jedna sekunda. W karcie napisano: »chory roztargniony«. Roztargniony jest ten, kto to pisał. Zegarek chodzi, proszę państwa. Tylko coś w nim przeskakuje.”",
+  "kruk": "Kruk siada przy łóżku ze stoperem i milczy. Mija jedenaście minut. Prawa ręka pana Klemensa szarpie się w górę, kącik ust ucieka w bok i już po wszystkim. Kruk: „Jedenaście minut siedziałem i patrzyłem. Ręka i kącik ust, razem, przez sekundę. W karcie napisali »roztargniony«. To są napady padaczkowe. Bardzo krótkie i bardzo częste.”. To są napady padaczkowe. Bardzo krótkie i bardzo częste.”",
   "dowody": {
    "peseta": {
     "t": "Pęseta wypada z prawej ręki dziesiątki razy dziennie",
@@ -22483,7 +22483,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Dzień dobry. Czy my się już poznaliśmy? Bo jeśli tak, to przepraszam, a jeśli nie, to też przepraszam.",
+      "t": "Dzień dobry. Czy my się już znamy? Bo jeśli tak, to przepraszam. A jeśli nie, to też przepraszam.",
       "op": [
        {
         "t": "Co się dzieje z ręką?",
@@ -22500,7 +22500,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "reka": {
-      "t": "Skacze. Jak wychwyt, który opuszcza ząb. Raz i znowu idzie równo. W zegarku wiedziałbym, gdzie szukać.",
+      "t": "Skacze. Raz szarpnie i znowu spokój. W zegarku wiedziałbym, gdzie szukać.",
       "op": [
        {
         "t": "Ile razy dziennie?",
@@ -22545,10 +22545,10 @@ window.PRZYPADKI_D = {
       "t": "Mój notes. Czterdzieści siedem. To był dobry dzień czy zły?"
      },
      "lgi1": {
-      "t": "Moje własne ciało sypie mi piasek w tryby? Po tylu latach współpracy?"
+      "t": "Moje własne ciało mnie atakuje? Po tylu latach współpracy?"
      },
      "mr": {
-      "t": "O, tu jest usterka. Widać. Usterka, którą widać, to już połowa naprawy."
+      "t": "O, tu jest usterka. Widać ją. Jak widać, to już połowa naprawy."
      }
     },
     "domysl": "Że trzeba mnie wyczyścić, naoliwić i złożyć od nowa. Tylko kto ma takie małe śrubokręty?"
@@ -22559,7 +22559,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Czterdzieści lat słucham, jak wszystko w domu tyka. Teraz tyka wszystko oprócz niego.",
+      "t": "Czterdzieści lat słucham, jak wszystko w domu tyka. Teraz tyka wszystko, tylko nie on.",
       "op": [
        {
         "t": "Kiedy to się zaczęło?",
@@ -22580,7 +22580,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kiedy": {
-      "t": "We wrześniu był zdrowy. Zdrowy! Kłócił się ze mną o datę naszego ślubu i miał rację. Sześć tygodni i nie wie, który jest rok.",
+      "t": "We wrześniu był zdrowy. Zdrowy! O datę ślubu się ze mną kłócił i miał rację. Sześć tygodni i nie wie, który jest rok.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -22590,7 +22590,7 @@ window.PRZYPADKI_D = {
       "daje": "tempo"
      },
      "noc": {
-      "t": "Nie sypia. Siada w ciemności i nakręca coś, czego nie ma. Krzyczy, że się spóźni. Rano nic nie pamięta.",
+      "t": "Nie śpi. Siada po ciemku i nakręca coś, czego nie ma. Krzyczy, że się spóźni. A rano nic nie pamięta.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -22600,7 +22600,7 @@ window.PRZYPADKI_D = {
       "daje": "sen"
      },
      "je": {
-      "t": "Soli. Wszystko soli. W poniedziałek posolił herbatę i wypił do dna.",
+      "t": "Soli. Wszystko soli! W poniedziałek herbatę posolił i wypił do dna.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -22610,7 +22610,7 @@ window.PRZYPADKI_D = {
       "daje": "sol"
      },
      "lek": {
-      "t": "Że padaczka. Dał tabletki, wyszły czerwone plamy na całych plecach. A ręka jak skakała, tak skacze.",
+      "t": "Że padaczka. Dał tabletki i całe plecy w czerwonych plamach. A ręka jak skakała, tak skacze.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -22624,13 +22624,13 @@ window.PRZYPADKI_D = {
       "t": "To małe szarpnięcie? Ja myślałam, że on się tak do mnie uśmiecha. Krzywo, ale zawsze."
      },
      "sod": {
-      "t": "Mało soli? A ja mu chowałam solniczkę!"
+      "t": "Za mało soli? A ja przed nim solniczkę chowałam!"
      },
      "lgi1": {
-      "t": "To się leczy? Proszę powtórzyć. Proszę to powiedzieć jeszcze raz, powoli."
+      "t": "To się leczy? Niech pan powtórzy. Jeszcze raz, powoli."
      }
     },
-    "domysl": "Że odchodzi. Kawałek co noc. A ja nie wiem, gdzie on to odkłada."
+    "domysl": "Że odchodzi. Co noc po kawałku."
    },
    "czeladnik": {
     "n": "Tymon Wskaz",
@@ -22638,7 +22638,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Szef mnie uczy, że zegar zawsze mówi, co mu dolega. Tylko trzeba przestać gadać. No to przestałem i patrzyłem.",
+      "t": "Szef mnie uczy, że najpierw trzeba zegara posłuchać, a dopiero potem go otwierać. No to siedziałem cicho i patrzyłem.",
       "op": [
        {
         "t": "Co pan zauważył?",
@@ -22655,7 +22655,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "co": {
-      "t": "Ręka i usta. Zawsze razem i zawsze prawa strona. Jakby ktoś pociągnął za jeden sznurek. Nagrałem telefonem, ale to trwa tyle co mrugnięcie.",
+      "t": "Ręka i usta. Zawsze razem i zawsze prawa strona. Nagrałem telefonem, ale to trwa tyle, co mrugnięcie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -22665,7 +22665,7 @@ window.PRZYPADKI_D = {
       "daje": "grymas"
      },
      "praca": {
-      "t": "Rozkręca to, co złożył. Potem składa. Klienci myślą, że taki dokładny. Trzy tygodnie poprawiam po nim nocami i nic mu nie mówię.",
+      "t": "Rozkręca to, co złożył. I składa od nowa. Klienci myślą, że taki dokładny. Trzy tygodnie po nocach po nim poprawiam. On nie wie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -22674,7 +22674,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "konkurencja": {
-      "t": "Majster Pilch z drugiej strony rynku. Przyszedł, popatrzył i powiedział: „Uczeń też mi tak upuszczał, a okazało się, że miedź”. Tylko że u szefa ręka nie drży. Ona skacze.",
+      "t": "Majster Pilch, z drugiej strony rynku. Popatrzył i mówi: „Uczeń mi tak upuszczał i to była miedź”. Tylko że szefowi ręka nie drży. Ona skacze.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -22685,14 +22685,14 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kreski": {
-      "t": "To szefa notes. On stawia kreskę, zanim podniesie pęsetę. A nad ustami mu w tej samej chwili drga. Zawsze.",
+      "t": "To notes szefa. Jak go szarpnie, stawia kreskę. A usta drgają mu w tej samej chwili. Zawsze.",
       "daje": "grymas"
      },
      "zegary": {
-      "t": "Wiedziałem, że pan to znajdzie. Proszę nie mówić szefowi, że poprawiałem."
+      "t": "Wiedziałem, że pan to znajdzie. Niech pan szefowi nie mówi, że poprawiałem."
      }
     },
-    "domysl": "Że to nie starość. Starość się nie wyrabia w sekundę."
+    "domysl": "To nie jest starość. Starość nie szarpie."
    }
   },
   "zblizenie": {
@@ -22846,19 +22846,19 @@ window.PRZYPADKI_D = {
       ],
       [
        "nowicka",
-       "Sód spadł jeszcze niżej. Był napad, duży. Opanowany."
+       "Sód spadł jeszcze niżej. Miał duży napad. Opanowany."
       ],
       [
        "kruk",
-       "Leczyliśmy wielką, rzadką chorobę z łaciną w nazwie. Sód był na tej samej kartce, linijkę niżej."
+       "Zajęliśmy się przeciwciałami, a niski sód był na tej samej kartce, linijkę niżej. Wyrównać. Powoli."
       ],
       [
        "zona",
-       "A ja mu znowu schowałam solniczkę."
+       "A ja mu znowu solniczkę schowałam."
       ],
       [
        "kruk",
-       "Pani jedna patrzyła na sól. Proszę nie przepraszać."
+       "Pani jedna zauważyła tę sól. To my mamy za co przepraszać."
       ],
       [
        "tekst",
@@ -22882,19 +22882,19 @@ window.PRZYPADKI_D = {
       ],
       [
        "czeladnik",
-       "Szef upuścił dziś pęsetę. Dwa razy. Powiedział, że śliska."
+       "Szef upuścił dziś pęsetę. Dwa razy. Mówi, że śliska."
       ],
       [
        "kruk",
-       "Śliska. Ulubione rozpoznanie wszystkich, którym nikt nie wyznaczył kontroli."
+       "To nie pęseta, to nawrót. A kontroli nikt mu nie wyznaczył."
       ],
       [
        "zona",
-       "Myślałam, że to już zawsze będzie dobrze."
+       "Myślałam, że już zawsze będzie dobrze."
       ],
       [
        "lis",
-       "Będzie. Tylko teraz z kalendarzem."
+       "Będzie. Tylko teraz z kontrolami."
       ],
       [
        "tekst",
@@ -23037,14 +23037,14 @@ window.PRZYPADKI_D = {
      "kreski"
     ],
     "t": "Zegar w gabinecie opuszcza jedno tyknięcie. Zieliński puka w szkło. Nic. Kruk czeka. Po chwili znowu brak jednego.",
-    "m": "Kto puka, ten nie zobaczy. Kto usiądzie i poczeka, ten policzy. Czy ktoś z państwa usiadł przy panu Klemensie na dłużej niż trzy minuty?"
+    "m": "W trzyminutowej wizycie nikt tego nie zobaczy. Usiądźcie przy nim, włączcie stoper i patrzcie na rękę i na usta. Naraz."
    },
    {
     "wym": [
      "sod"
     ],
     "t": "W stołówce ktoś odkłada pustą solniczkę na półkę z pełnymi. Kruk bierze ją do ręki i nie oddaje.",
-    "m": "Zepsuta pamięć i brak soli. Państwo leczą to w dwóch różnych klinikach. A jeśli jeden złodziej okradł oba piętra?"
+    "m": "Pamięć leczy jeden oddział, niski sód drugi, a rękę trzeci. To jest jedna choroba. Własne przeciwciała atakują mu mózg. Szukajcie ich."
    }
   ],
   "zrodla": [
@@ -23141,23 +23141,23 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Docencie, pański zegarek. Spóźniał się cztery minuty na dobę."
+      "Docencie, pański zegarek. Cztery minuty na dobę się spóźniał."
      ],
      [
       "kruk",
-      "Od jedenastu lat. Lubiłem go takim."
+      "Od jedenastu lat. Miałem na kogo zwalić."
      ],
      [
       "czeladnik",
-      "Szef złożył go za jednym razem. Sprawdziłem w nocy. Nie było czego poprawiać."
+      "Szef złożył go za pierwszym razem. Sprawdziłem w nocy. Nie było czego poprawiać."
      ],
      [
       "zona",
-      "I wie, jaki dziś dzień. Rano powiedział mi: środa, Honorato, twoje imieniny. Były w styczniu."
+      "I wie, jaki dziś dzień! Rano mi mówi: środa, Honorato, twoje imieniny. Były w styczniu."
      ],
      [
       "kruk",
-      "Środa się zgadza. Reszta to nie choroba, proszę pani. Reszta to małżeństwo."
+      "Środa się zgadza. Imieniny to już nie neurologia, proszę pani. To mąż."
      ]
     ]
    },
@@ -23171,15 +23171,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "zona",
-      "Przyniosłam mu kukułkę. Nakręca ją ładnie. Potem pyta, jak mam na imię."
+      "Przyniosłam mu kukułkę. Nakręca ją ładnie. A potem pyta, jak mam na imię."
      ],
      [
       "czeladnik",
-      "Zostawiłem szyld bez zmian. „K. Kukułka”."
+      "Szyld zostawiłem. „K. Kukułka”."
      ],
      [
       "kruk",
-      "Jedna sekunda, czterdzieści siedem razy dziennie. Mieliśmy czterdzieści siedem szans dziennie."
+      "Czterdzieści siedem napadów dziennie. Każdy z nas wchodził do tej sali i mógł zobaczyć chociaż jeden."
      ]
     ]
    }
@@ -23198,7 +23198,7 @@ window.PRZYPADKI_D = {
    "img": "er_myo"
   },
   "intro": "Poniedziałek, rano. Eryk Mocny (36 lat), kandydat na burmistrza. Jutro o ósmej ma mieć wycięty pęcherzyk żółciowy. Anestezjolog zauważył, że pacjent nie puścił jego dłoni na powitanie, i poprosił o konsultację. Dopisał: „pewnie nic, ale nie zasnę”.",
-  "kruk": "Kruk podaje kandydatowi rękę. Pan Eryk ściska ją serdecznie. Ściska dalej. Mija chwila, uśmiech gaśnie, a palce wciąż trzymają. Kruk: „Proszę się nie wstydzić, panie Eryku. Polityk, który nie umie puścić, to nic nowego. Ale u pana to nie charakter. To mięsień.”",
+  "kruk": "Kruk podaje kandydatowi rękę. Pan Eryk ściska ją serdecznie. Ściska dalej. Mija chwila, uśmiech gaśnie, a palce wciąż trzymają. Kruk: „Polityk, który nie chce puścić, to nic nowego. Ale pan chce, panie Eryku, i nie może. To jest choroba mięśni. A jutro o ósmej mają panu dać narkozę.”",
   "dowody": {
    "dlugo": {
     "t": "Ludzie mówią, że „za długo trzyma rękę”",
@@ -23370,7 +23370,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Mocny. Nazwisko zobowiązuje, prawda? (wyciąga rękę, potem ją chowa) Lepiej się ukłonię.",
+      "t": "Mocny. Nazwisko zobowiązuje, prawda? (wyciąga rękę, potem ją chowa) Może się ukłonię.",
       "op": [
        {
         "t": "Dlaczego nie podaje pan ręki?",
@@ -23387,7 +23387,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "reka": {
-      "t": "Bo potem nie wiem, jak skończyć. Kolega z listy żartuje, że trzymam elektorat. A ja stoję i czekam, aż mi palce pozwolą.",
+      "t": "Bo potem nie umiem skończyć. Kolega z listy żartuje, że trzymam elektorat. A ja stoję i czekam, aż mi palce puszczą.",
       "op": [
        {
         "t": "Kiedy jest najgorzej?",
@@ -23400,7 +23400,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kiedy": {
-      "t": "Rano. Klamka od łazienki trzyma mnie jak pies. A zimą? Na jarmarku wziąłem kiełbasę i oddałem ją dopiero w ciepłym aucie.",
+      "t": "Rano. Klamka od łazienki, i stoję. A zimą? Na jarmarku wziąłem kiełbasę i oddałem ją dopiero w ciepłym aucie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -23410,7 +23410,7 @@ window.PRZYPADKI_D = {
       "daje": "klamka"
      },
      "sen": {
-      "t": "Na swoich! Na cudzych to jeszcze rozumiem. Śpię osiem godzin i w południe jestem jak po nocnej zmianie.",
+      "t": "Na własnych! Na cudzych to jeszcze rozumiem. Osiem godzin śpię, a w południe jestem jak po nocce.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -23430,16 +23430,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "uscisk": {
-      "t": "Zmierzył pan? I to nie jest normalne? Myślałem, że wszyscy tak mają, tylko lepiej to kryją."
+      "t": "Zmierzył pan? I to nie jest normalne? Myślałem, że wszyscy tak mają, tylko lepiej się kryją."
      },
      "ekg": {
-      "t": "Serce też nie puszcza? Ja tylko pęcherzyk przyszedłem oddać."
+      "t": "Serce też? Ja tylko przyszedłem oddać pęcherzyk."
      },
      "dna": {
-      "t": "Czyli mam to od urodzenia. A Nadia? Ona rodzi za dwa miesiące. Doktorze, najpierw Nadia."
+      "t": "Czyli mam to od urodzenia. A Nadia? Ona rodzi za dwa miesiące! Doktorze, najpierw Nadia."
      }
     },
-    "domysl": "Stres. Kampania. Jutro wytną mi kamienie i będzie po kłopocie."
+    "domysl": "Stres. Kampania. Jutro wytną kamienie i po kłopocie."
    },
    "matka": {
     "n": "Ludwika Mocna",
@@ -23447,7 +23447,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "U nas wszyscy mają mocny uścisk. Dziadek witał się tak, że listonosz zostawiał listy na płocie.",
+      "t": "U nas wszyscy mają mocny uścisk. Dziadek witał się tak, że listonosz listy na płocie zostawiał.",
       "op": [
        {
         "t": "Jaki był jako dziecko?",
@@ -23464,7 +23464,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "dziecko": {
-      "t": "Grzeczny. Tylko kredy nie oddawał. Nauczyciel krzyczał: „Mocny, oddaj kredę!”, a on płakał, że oddaje. Myślałam, że uparty po mężu.",
+      "t": "Grzeczny. Tylko kredy nie oddawał. Nauczyciel krzyczał: „Mocny, oddaj kredę!”, a on w płacz, że oddaje. Myślałam, że uparty, po mężu.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -23474,7 +23474,7 @@ window.PRZYPADKI_D = {
       "daje": "szkola"
      },
      "oczy": {
-      "t": "Zdrowa jestem. Zaćmę mi usunęli, jak miałam czterdzieści siedem lat. Doktor się dziwił, że tak młodo. A filiżankę odstawiam długo, bo lubię.",
+      "t": "Zdrowa jestem. Zaćmę mi usunęli, jak miałam czterdzieści siedem lat, doktor się dziwił, że tak młodo. A filiżankę odstawiam długo, bo lubię.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -23484,7 +23484,7 @@ window.PRZYPADKI_D = {
       "daje": "zacma"
      },
      "dziadek": {
-      "t": "Na serce. We śnie. Mężczyźni u nas krótko żyją, za to porządnie się witają.",
+      "t": "Na serce. We śnie. U nas mężczyźni krótko żyją. Ale witają się porządnie.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -23495,16 +23495,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "zacma": {
-      "t": "Czterdzieści siedem, tak. To coś znaczy? Ja myślałam, że to od haftowania."
+      "t": "Czterdzieści siedem, tak. To coś znaczy? Myślałam, że od haftowania."
      },
      "dna": {
-      "t": "To ode mnie? (chowa dłonie pod torebkę) Dałam mu nazwisko, dom i to."
+      "t": "To ode mnie? (chowa dłonie pod torebkę) Dałam mu nazwisko, dom… i to."
      },
      "portrety": {
       "t": "Wszyscy podobni, prawda? Fotograf mówił, że ma z nami łatwo: jedna mina na trzy pokolenia."
      }
     },
-    "domysl": "Że się przepracował. My się wszyscy przepracowujemy."
+    "domysl": "Przepracował się. My się wszyscy przepracowujemy."
    },
    "siostra": {
     "n": "Nadia Mocna",
@@ -23512,7 +23512,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Proszę się nie przejmować brzuchem. Jestem w siódmym miesiącu i jako jedyna w rodzinie mówię, co myślę.",
+      "t": "Brzuchem proszę się nie przejmować. Siódmy miesiąc. I jako jedyna w tej rodzinie mówię, co myślę.",
       "op": [
        {
         "t": "Pani dłonie puszczają od razu?",
@@ -23529,7 +23529,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "rece": {
-      "t": "(patrzy na rękę) Rano odklejam palce od szczotki do włosów. Po jednym. Myślałam, że to opuchlizna ciążowa.",
+      "t": "(patrzy na rękę) Rano palce od szczotki do włosów odklejam. Po jednym. Myślałam, że to od ciąży puchnę.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -23539,7 +23539,7 @@ window.PRZYPADKI_D = {
       "daje": "siostra"
      },
      "brat": {
-      "t": "Schudła mu twarz. Tylko twarz. Na plakacie grafik dorysował mu policzki. Powiedzieli, że tak będzie bardziej prezydencko.",
+      "t": "Twarz mu schudła. Tylko twarz. Na plakacie grafik mu policzki dorysował! Żeby było bardziej prezydencko.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -23559,14 +23559,14 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "uscisk": {
-      "t": "Pokażę panu coś. (ściska poręcz krzesła, liczy) Raz… dwa… trzy… cztery… Teraz puściło. To samo, prawda?",
+      "t": "Coś panu pokażę. (ściska poręcz krzesła, liczy) Raz… dwa… trzy… cztery… Teraz puściło. To samo, prawda?",
       "daje": "siostra"
      },
      "dna": {
-      "t": "Mogę to przekazać dziecku. Dobrze. Powiedział pan to jak człowiek. Kto mi teraz powie, co dalej?"
+      "t": "Mogę to przekazać dziecku. Dobrze. Przynajmniej powiedział pan po ludzku. To co teraz robimy?"
      },
      "jutro": {
-      "t": "Jutro ósma. Pan ma minę, jakby to był termin egzekucji."
+      "t": "Jutro o ósmej. Czemu ma pan taką minę?"
      }
     },
     "domysl": "Że w tej rodzinie nikt nigdy nie powie głośno, że coś jest nie tak."
@@ -23720,15 +23720,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "siostra",
-       "Urodziła się wiotka. Nie płakała. Wszyscy biegali i nikt nie wiedział, czego szuka."
+       "Urodziła się wiotka. Nie płakała. Wszyscy biegali i nikt nie wiedział, czego szukać."
       ],
       [
        "kruk",
-       "My wiedzieliśmy. Od dwóch miesięcy. Leczyliśmy pana Eryka i zapomnieliśmy, że choroba ma nazwisko. Rodowe."
+       "A my wiedzieliśmy od dwóch miesięcy, że to rodzinne. I nikomu nie powiedzieliśmy. Zieliński, dokumentacja do neonatologów, natychmiast."
       ],
       [
        "lis",
-       "Neonatolodzy dostali całą dokumentację. Mała oddycha już sama."
+       "Już ją mają. Mała oddycha sama."
       ],
       [
        "siostra",
@@ -23756,11 +23756,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "pacjent",
-       "Potknąłem się na schodach ratusza. Znowu. Tym razem z kamerą."
+       "Potknąłem się na schodach ratusza. Znowu. Tym razem przy kamerach."
       ],
       [
        "kruk",
-       "Zabezpieczyliśmy panu serce i znieczulenie. O nogach, na których to wszystko stoi, nikt nie pomyślał. Drobiazg."
+       "Zajęliśmy się sercem i znieczuleniem, a stopy mu opadają i nikt o tym nie pomyślał."
       ],
       [
        "nowicka",
@@ -23803,11 +23803,11 @@ window.PRZYPADKI_D = {
       ],
       [
        "pacjent",
-       "Siedzę w domu, jak pan kazał. Mama przynosi mi rosół i patrzy, jakbym umierał."
+       "Siedzę w domu, jak pan kazał. Mama nosi mi rosół i patrzy, jakbym umierał."
       ],
       [
        "kruk",
-       "Kto to panu zalecił? A. My. Odwołuję. Pan ma chorobę mięśni, a nie karę."
+       "Kto to panu zalecił? A. My. Odwołuję. Ma pan chorobę mięśni, a nie areszt domowy."
       ],
       [
        "tekst",
@@ -23938,7 +23938,7 @@ window.PRZYPADKI_D = {
      "klamka"
     ],
     "t": "Drzwi do windy zacinają się na Zielińskim. Trzymają, trzymają i nagle puszczają. Zieliński mówi, że to mechanizm.",
-    "m": "Właśnie. Zamknąć potrafią. Otwieranie im nie idzie. A teraz niech pan sobie wyobrazi, że tak zacina się serce."
+    "m": "Zacisnąć umie, rozluźnić nie. I nie chodzi tylko o rękę. Serce to też mięsień. Zróbcie mu EKG, zanim ktoś go uśpi."
    },
    {
     "wym": [
@@ -23946,7 +23946,7 @@ window.PRZYPADKI_D = {
      "jutro"
     ],
     "t": "Na tablicy bloku ktoś dopisał kredą: „Mocny, 8:00, standard”. Kruk ściera ostatnie słowo rękawem.",
-    "m": "Standard to lek, który działa na wszystkich. On nie jest wszyscy. Kto z państwa zadzwoni na blok, zanim zrobi to prokurator?"
+    "m": "Jutro o ósmej dostanie zwykłe znieczulenie. Przy tej chorobie zwykły lek na zwiotczenie może mu zacisnąć szczęki. Kto dzwoni na blok?"
    }
   ],
   "zrodla": [
@@ -24040,15 +24040,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "Proszę się nie obrazić, docencie. Ręki nie podam. Trzymam je za plecami, razem."
+      "Bez urazy, docencie, ręki nie podam. Trzymam je z tyłu, jedną drugą."
      ],
      [
       "siostra",
-      "To jest Mela. Ma dwa miesiące i trzech lekarzy. Wszyscy wiedzieli przed nią."
+      "To jest Mela. Dwa miesiące i trzech lekarzy. Wszyscy wiedzieli, zanim się urodziła."
      ],
      [
       "matka",
-      "A ja byłam u kardiologa. Pierwszy raz w życiu. Powiedział, że dobrze, że przyszłam. Nikt mi tak dawno nie powiedział."
+      "A ja byłam u kardiologa. Pierwszy raz w życiu. Powiedział, że dobrze, że przyszłam."
      ],
      [
       "kruk",
@@ -24056,7 +24056,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjent",
-      "To zdanie jest warte więcej głosów niż mój program."
+      "Lepsze niż całe moje hasło wyborcze."
      ]
     ]
    },
@@ -24074,11 +24074,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "matka",
-      "Mówiłam, że u nas wszyscy zdrowi. Pytali mnie, a ja tak powiedziałam."
+      "Pytali mnie. A ja powiedziałam, że u nas wszyscy zdrowi."
      ],
      [
       "kruk",
-      "Pani mogła nie wiedzieć. My podaliśmy mu rękę i wiedzieliśmy."
+      "Pani mogła nie wiedzieć. My wiedzieliśmy od pierwszego uścisku ręki."
      ]
     ]
    },
@@ -24092,11 +24092,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "siostra",
-      "Powiedzieli, że to był mały zabieg."
+      "Powiedzieli, że to mały zabieg."
      ],
      [
       "kruk",
-      "Bo był. Tylko chory nie był standardowy. Jeden człowiek z tego szpitala nie mógł przez to spać i poprosił nas o pomoc."
+      "Bo był mały. Niebezpieczne było znieczulenie. Jeden lekarz to przeczuł i poprosił nas o pomoc. A my nie zdążyliśmy."
      ],
      [
       "tekst",
@@ -24118,7 +24118,7 @@ window.PRZYPADKI_D = {
    "img": "er_fnd"
   },
   "intro": "Piątek, przed południem. Oliwia Skoczna (29 lat), listonoszka. Trzy tygodnie temu wywróciła się na rowerze i stłukła biodro. Od tamtej pory lewa noga nie rusza. Trzy szpitale, trzy wypisy. W ostatnim jedno słowo: „symulacja”.",
-  "kruk": "Kruk czyta wypis na głos, dochodzi do słowa „symulacja” i wyjmuje długopis. Skreśla je starannie, dwa razy. Kruk: „W tym szpitalu symuluje tylko drukarka w rejestracji. Udaje, że działa. Pani Oliwio, wierzę pani nodze. Teraz zapytamy ją, czego zapomniała.”",
+  "kruk": "Kruk czyta wypis na głos, dochodzi do słowa „symulacja” i wyjmuje długopis. Skreśla je starannie, dwa razy. Kruk: „»Symulacja«. Skreślam to. W tym szpitalu udaje tylko drukarka w rejestracji, że działa. Pani noga naprawdę nie rusza, pani Oliwio. Sprawdzimy dlaczego.”. Skreślam to. W tym szpitalu udaje tylko drukarka w rejestracji, że działa. Pani noga naprawdę nie rusza, pani Oliwio. Sprawdzimy dlaczego.”",
   "dowody": {
    "noga": {
     "t": "Lewa noga nie słucha od upadku z roweru",
@@ -24277,7 +24277,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "jak": {
-      "t": "Pies, krawężnik, kierownica. Leżałam na jezdni i przez minutę nie czułam nóg. Obu. Myślałam: to koniec. Potem prawa wróciła.",
+      "t": "Pies, krawężnik, kierownica. Leżałam na jezdni i przez minutę nie czułam nóg. Obu. Myślałam: koniec. Potem prawa wróciła.",
       "op": [
        {
         "t": "A lewa?",
@@ -24291,7 +24291,7 @@ window.PRZYPADKI_D = {
       "daje": "strach"
      },
      "lewa": {
-      "t": "Lewa też wróciła. Na chwilę. A w szpitalu spojrzałam na nią, kazałam jej się ruszyć i nic. Jakbym zapomniała hasła.",
+      "t": "Lewa też wróciła, na chwilę. A w szpitalu spojrzałam na nią, każę jej się ruszyć i nic. Jakbym hasło zapomniała.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -24300,7 +24300,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "bol": {
-      "t": "Bolało biodro, tydzień. Przeszło. Pleców nie czuję, w stopę nie strzela. Mogłabym chodzić. Gdyby ona chciała.",
+      "t": "Biodro bolało, z tydzień. Przeszło. Plecy nie bolą, w stopę nie strzela. Mogłabym chodzić. Gdyby ona chciała.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -24310,7 +24310,7 @@ window.PRZYPADKI_D = {
       "daje": "bol"
      },
      "praca": {
-      "t": "Siedzę. Mój rejon ma sto osiemdziesiąt skrzynek. Przejęłam go po panu Gajdzie, znam każdego psa. Teraz listy nosi ktoś, kto myli piętra.",
+      "t": "Siedzę. Sto osiemdziesiąt skrzynek mam, po panu Gajdzie, każdego psa znam z imienia. A teraz nosi ktoś, kto piętra myli.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -24321,13 +24321,13 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "hoover": {
-      "t": "Zaraz. Ona nacisnęła? Sama? (patrzy na nogę) To ona działa. To ona cały czas działa!"
+      "t": "Zaraz. Ona nacisnęła? Sama? (patrzy na nogę) To ona działa. Ona cały czas działa!"
      },
      "kot": {
       "t": "Bałam się panu powiedzieć. Pomyśli pan, że udaję."
      },
      "karta": {
-      "t": "Wiem, co tam jest napisane. Czytałam w tramwaju. Musiałam usiąść, a i tak siedziałam."
+      "t": "Wiem, co tam jest. W tramwaju przeczytałam. Musiałam usiąść, a przecież siedziałam."
      }
     },
     "domysl": "Że wariuję. Albo że kłamię i sama o tym nie wiem."
@@ -24338,7 +24338,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Noszę ją na trzecie piętro. Nie narzekam, tylko mówię, że to nie jest symulacja. Nikt nie symuluje mojego kręgosłupa.",
+      "t": "Na trzecie piętro ją noszę. Nie narzekam. Tylko mówię: to nie jest symulacja. Mój kręgosłup też nie symuluje.",
       "op": [
        {
         "t": "Czy noga choć raz się ruszyła?",
@@ -24351,7 +24351,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kot": {
-      "t": "(zerka na drzwi) Kot wskoczył na poręcz balkonu. Trzecie piętro. Oliwia była przy nim pierwsza. Cztery kroki. Potem spojrzała w dół i noga się pod nią złożyła.",
+      "t": "(zerka na drzwi) Kot wlazł na poręcz balkonu. Trzecie piętro! Oliwia była przy nim pierwsza. Cztery kroki. Spojrzała w dół i noga jej siadła.",
       "op": [
        {
         "t": "Dlaczego nikt nam o tym nie powiedział?",
@@ -24365,7 +24365,7 @@ window.PRZYPADKI_D = {
       "daje": "kot"
      },
      "mowic": {
-      "t": "Bo wiem, jak to brzmi. A ja widziałem jej twarz. Ona była bardziej zdziwiona niż kot.",
+      "t": "Bo wiem, jak to brzmi. A ja jej twarz widziałem. Była bardziej zdziwiona niż kot.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -24374,7 +24374,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "przed": {
-      "t": "Tańczyła. W kuchni, w windzie, na poczcie. Ma w domu matę do tańca i rekord całej klatki schodowej.",
+      "t": "Tańczyła. W kuchni, w windzie, na poczcie. Matę do tańca ma w domu i rekord całej klatki.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -24385,16 +24385,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "mata": {
-      "t": "Włączyłem muzykę, żeby jej było weselej. Siedziała na kanapie i lewa stopa… no, ona tańczyła. Zgasiłem, bo się przestraszyłem."
+      "t": "Muzykę puściłem, żeby jej było weselej. Siedzi na kanapie, a lewa stopa… no, tańczy! Wyłączyłem, bo się przestraszyłem."
      },
      "hoover": {
       "t": "Czyli to się da naprawić? Bez krojenia?"
      },
      "karta": {
-      "t": "Kto to napisał? Nie, nie będę nikogo bił. Chcę mu tylko wnieść coś ciężkiego na trzecie piętro."
+      "t": "Kto to napisał? Nie, bić nikogo nie będę. Niech ją tylko raz wniesie na trzecie piętro."
      }
     },
-    "domysl": "Że ta noga się obraziła. I że trzeba ją jakoś przeprosić."
+    "domysl": "Że ta noga się na nią obraziła. I że trzeba ją jakoś przeprosić."
    },
    "lekarka": {
     "n": "Edyta Grot",
@@ -24402,7 +24402,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Skoczna? Rezonanse czyste. Człowiek zdrowy, a nie chodzi. Proszę samemu dopowiedzieć resztę.",
+      "t": "Skoczna? Rezonanse czyste. Zdrowa, a nie chodzi. Resztę proszę sobie dopowiedzieć.",
       "op": [
        {
         "t": "Jak pani ją badała?",
@@ -24419,7 +24419,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "badala": {
-      "t": "Kazałam unieść nogę. Nie uniosła. Cztery minuty, proszę pana. Za drzwiami miałam udar.",
+      "t": "Kazałam unieść nogę. Nie uniosła. Miałam cztery minuty, proszę pana. Za drzwiami czekał udar.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -24429,7 +24429,7 @@ window.PRZYPADKI_D = {
       "daje": "grot"
      },
      "slowo": {
-      "t": "Bo formularz ma jedno okienko. „Nie wiem” się w nim nie zmieściło. (cisza) To nie jest dobra odpowiedź, prawda?",
+      "t": "Bo formularz ma jedno okienko. „Nie wiem” się nie zmieściło. (cisza) To nie jest dobra odpowiedź, prawda?",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -24453,13 +24453,13 @@ window.PRZYPADKI_D = {
       "daje": "grot"
      },
      "kot": {
-      "t": "Czyli jednak chodzi! …A, rozumiem. Chodzi, dopóki nie patrzy. Dwadzieścia lat mówiłam na to „przyłapana”."
+      "t": "Czyli jednak chodzi! …A, rozumiem. Chodzi, dopóki nie patrzy. Dwadzieścia lat mówiłam na to: przyłapana."
      },
      "stare": {
-      "t": "Proszę bardzo. Czyste jak łza. Tylko że czyste zdjęcie nie jest rozpoznaniem. Wiem. Teraz wiem."
+      "t": "Proszę bardzo. Czyste jak łza. Tylko że czyste zdjęcie to nie rozpoznanie. Teraz już wiem."
      }
     },
-    "domysl": "Że przyjdzie rozprawa o odszkodowanie. Zawsze przychodzi. (po chwili) U niej jeszcze nie przyszła."
+    "domysl": "Że chodzi o odszkodowanie. Zawsze chodzi. (po chwili) U niej jakoś jeszcze nikt o nie nie zapytał."
    }
   },
   "zblizenie": {
@@ -24596,15 +24596,15 @@ window.PRZYPADKI_D = {
       ],
       [
        "pacjentka",
-       "Noga dalej chodzi. Ale wczoraj zadrżała i spanikowałam. Nie wiedziałam, do kogo zadzwonić, to przyjechałam."
+       "Noga chodzi. Ale wczoraj zadrżała i spanikowałam. Nie wiedziałam, do kogo dzwonić, to przyjechałam."
       ],
       [
        "kruk",
-       "I nowy lekarz właśnie zleca pani czwarty rezonans. Oczywiście. Wypisaliśmy panią znakomicie i donikąd."
+       "I nowy lekarz zleca pani czwarty rezonans. Bo wypisaliśmy panią i nie powiedzieliśmy, kto się panią dalej zajmie."
       ],
       [
        "nowicka",
-       "Mój numer. Kontrola co miesiąc. Dzwonić przed paniką, nie po."
+       "Mój numer. Kontrola co miesiąc. I dzwonić przed paniką, nie po."
       ],
       [
        "tekst",
@@ -24632,7 +24632,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Nauczyliśmy nogę chodzić. Strachu nikt nie zapytał, dokąd się wybiera."
+       "Zajęliśmy się nogą. O strach po wypadku nikt nie zapytał."
       ],
       [
        "lis",
@@ -24777,14 +24777,14 @@ window.PRZYPADKI_D = {
      "kot"
     ],
     "t": "Zieliński nagle zapomina PIN do ekspresu, którego używa od lat. Odwraca się, rozmawia o meczu, a palce same wpisują kod.",
-    "m": "Palce pamiętały. Przeszkadzał im pan. Teraz proszę zamienić ekspres na nogę i przestać się śmiać."
+    "m": "Kiedy na nogę patrzy, noga stoi. Kiedy o niej zapomni, noga działa. Zajmijcie czymś jej uwagę i sprawdźcie siłę jeszcze raz."
    },
    {
     "wym": [
      "karta"
     ],
     "t": "Kruk zbiera ze stołu trzy wypisy, układa jeden na drugim i patrzy pod światło. „Trzy warstwy papieru i ani jednego rozpoznania”.",
-    "m": "Wszyscy napisali, czego nie znaleźli. Czy ktoś szukał czegoś, co JEST? Ten objaw da się wykazać. W pół minuty, gołą ręką."
+    "m": "Trzy wypisy i w każdym lista tego, czego nie ma. A ta choroba ma własny objaw, który można pokazać. Gołą ręką, w pół minuty. I jej też go pokażcie."
    }
   ],
   "zrodla": [
@@ -24889,11 +24889,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Od doktor Grot. Czytałam w windzie, przepraszam. Jest tam słowo „przepraszam”."
+      "Od doktor Grot. W windzie przeczytałam, przepraszam. Ona też pisze „przepraszam”."
      ],
      [
       "partner",
-      "Wczoraj pobiła mój rekord na macie. Obiema nogami."
+      "Wczoraj pobiła mój rekord na macie. Obiema nogami!"
      ],
      [
       "kruk",
@@ -24905,7 +24905,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kruk",
-      "To najlepszy wynik badania, jaki widziałem w tym roku."
+      "To najlepszy wynik badania, jaki słyszałem w tym roku."
      ]
     ]
    },
@@ -24919,15 +24919,15 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Pytali, czy na pewno nie mogę. Powiedziałam, że już nie wiem."
+      "Pytali, czy na pewno nie mogę. Powiedziałam, że już sama nie wiem."
      ],
      [
       "partner",
-      "Noszę ją na trzecie. Przyzwyczaiłem się. To jest najgorsze."
+      "Noszę ją na trzecie. Przyzwyczaiłem się. I to jest najgorsze."
      ],
      [
       "kruk",
-      "Noga była zdrowa. Zepsuło się coś innego: nikt jej tego nie pokazał. Zabrakło nam pół minuty."
+      "Mogliśmy jej pokazać, że ta noga działa. Pół minuty. Nikt tego nie zrobił, więc uwierzyła, że nie działa."
      ]
     ]
    }

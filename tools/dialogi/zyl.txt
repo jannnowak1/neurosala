@@ -1,0 +1,47 @@
+K | [observant] Usiadła pani i od razu boli mniej. Przy migrenie ludzie się kładą, a pani od leżenia jest gorzej. [sharp] To nie jest migrena. Co się dzieje w głowie, kiedy się kładziemy? | [observant] You sat up, and right away it hurts less. With a migraine people lie down, and lying down makes yours worse. [sharp] This isn't a migraine. What changes in your head when you lie down?
+pacjentka.s | [tired, driven] Trzy godziny trzydzieści osiem. Życiówka! [wincing] A potem ta głowa. Ja nie mam czasu na głowę. | [tired, driven] Three hours thirty-eight. Personal best! [wincing] And then this head. I don't have time for a headache.
+pacjentka.kiedy | [struggling for words] Jak leżę. O czwartej rano mnie budzi i muszę usiąść. A jak kaszlnę, to mam przed oczami takie… no, te… co się w lampie świeci. | [struggling for words] When I lie down. It wakes me up at four and I have to sit. And when I cough I see these… you know, those… that thing that glows in a lamp.
+pacjentka.leki | [dismissive] Żadnych. Magnez. Coś na głowę. | [dismissive] None. Magnesium. Something for the headache.
+pacjentka.nagle | Nie, rósł. Poniedziałek taki sobie, wtorek większy, a wczoraj już w ekran patrzeć nie mogłam. | No, it built up. Monday was so-so, Tuesday was worse, and yesterday I couldn't even look at a screen.
+pacjentka!tabletki | [surprised] A, antykoncepcyjne? Ale to nie leki. To są… no, tabletki. Dziesięć lat biorę. | [surprised] Oh, birth control? But that's not medicine. It's just… you know, the pill. I've been on it ten years.
+pacjentka!nazywanie | [frustrated, near tears] Wiem, co to jest! No wiem! Mam to słowo na końcu języka i nie mogę… [breath catching] nie mogę. | [frustrated, near tears] I know what that is! I know it! The word's on the tip of my tongue and I can't… [breath catching] I can't.
+pacjentka!mrv | [disbelief] Zakrzep? W głowie? Ale ja mam tętno spoczynkowe czterdzieści osiem! | [disbelief] A clot? In my head? But my resting pulse is forty-eight!
+pacjentka~ | Odwodnienie. Wszyscy mówią, że odwodnienie. | Dehydration. Everybody says dehydration.
+trener.s | [upbeat, defensive] Piękny bieg. Naprawdę piękny! Końcówka w trzydziestu stopniach. Mówiłem jej, po czymś takim głowa ma prawo boleć. | [upbeat, defensive] Beautiful race. Really beautiful! The last miles were in ninety-degree heat. I told her, after that your head's supposed to hurt.
+trener.meta | [uneasy] Wymiotowała trochę. Każdy wymiotuje. No, nie każdy… ale zdarza się. | [uneasy] She threw up a little. Everybody throws up. Okay, not everybody… but it happens.
+trener.pila | Miała pić. Butelkę jej dałem. (obraca gwizdek w palcach) [uneasy] No, mówiła, że pije. | She was supposed to. I gave her a bottle. (turns the whistle in his fingers) [uneasy] I mean, she said she was drinking.
+trener!woda | [stunned] Pełna? Nie ruszyła? [ashamed] Bo ona mi w poniedziałek napisała, że wymiotuje i nic jej nie wchodzi. A ja odpisałem: zaciśnij zęby. Mam to w telefonie. | [stunned] It's full? She didn't touch it? [ashamed] 'Cause she texted me Monday that she was throwing up and couldn't keep anything down. And I texted back: tough it out. It's on my phone.
+trener!napad | [shaken] Byłem przy tym, w tramwaju. Głowę jej trzymałem. [ashamed] Ona od dwóch dni prawie nic nie piła, wymiotowała. Wiedziałem. I nic nie zrobiłem. | [shaken] I was there, on the streetcar. I held her head. [ashamed] She'd barely had a drink in two days, she was throwing up. I knew. And I didn't do anything.
+trener!mrv | [quietly] To od biegu? [pause] Przeze mnie? | [quietly] Is it from the race? [pause] Is it me?
+trener~ | [confident] Skurcz. Albo elektrolity. U nas zawsze elektrolity. | [confident] A cramp. Or electrolytes. With us it's always electrolytes.
+matka.s | [worried, exasperated] Mówiłam jej: dziewczyno, po co ty tak biegasz, przed czym? A ona, że przed niczym. Dla zdrowia. | [worried, exasperated] I told her: honey, what are you running from? And she says nothing. It's for my health.
+matka.rodzina | [hesitant] Ja miałam, w nodze, po porodzie. Pół roku zastrzyki w brzuch. A moja mama umarła na zator. [uneasy] To ważne? Nigdy jej nie mówiłam. Nie chciałam straszyć. | [hesitant] I had one, in my leg, after she was born. Six months of shots in the belly. And my mother died of a clot in her lung. [uneasy] Does that matter? I never told her. I didn't want to scare her.
+matka.migreny | Nigdy. Zdrowe dziecko. Aspiryny w domu nie miała. | Never. Healthy kid. She didn't even keep aspirin in the house.
+matka!tabletki | [alarmed] Hormony? Mnie po tej nodze zabronili. [guilty] A ona o tym nie wie. Bo jej nie powiedziałam. | [alarmed] Hormones? They told me never again, after my leg. [guilty] And she doesn't know that. Because I never told her.
+matka!mrv | [quiet, devastated] Czyli to samo co u mnie, tylko w głowie. Moja mama, ja i teraz ona. | [quiet, devastated] So it's the same thing I had, only in her head. My mother, me, and now her.
+matka~ | Przemęczenie. I ten upał. | Overdoing it. And that heat.
+PB0 | [confident] Wszyscy sprawdzili tętnice, czyli którędy krew do mózgu wpływa. [slower] A kto sprawdził, którędy wypływa? | [confident] Everybody checked the arteries, how blood gets into the brain. [slower] Who checked how it gets out?
+PB1 | [sharp] Zakrzepica w rodzinie, odwodnienie po maratonie. Brakuje trzeciego. [dry] Pytaliście, czy bierze leki. Zapytajcie, czy bierze tabletki. Dla niej to różnica. | [sharp] Clots in the family, dehydrated after a marathon. There's a third thing missing. [dry] You asked if she takes any medication. Ask if she's on the pill. To her there's a difference.
+dobry.1.trener | [strict, caring] Okrążenie. Jedno. Spacerem. | [strict, caring] One lap. One. Walking.
+dobry.2.pacjentka | [amused] Wiem. | [amused] I know.
+dobry.3.trener | [strict] I pijesz. | [strict] And you're drinking.
+dobry.4.pacjentka | [laughing] Radek, litr wypiłam. Chlupie we mnie! | [laughing] Radek, I drank a quart. I'm sloshing!
+dobry.5.kruk | [dry] Czas? | [dry] Time?
+dobry.6.trener | [deadpan] Siedem minut czterdzieści. Na czterysta metrów. | [deadpan] Seven minutes forty. For a quarter mile.
+dobry.7.pacjentka | [happy] Życiówka. | [happy] Personal best.
+dobry.8.matka | [relieved] Powiedziałam wszystkim. Siostrze, siostrzenicom, całej rodzinie. Koniec z tajemnicami o nogach. | [relieved] I told everybody. My sister, my nieces, the whole family. No more secrets about legs.
+dobry.9.kruk | [warmly] I to jest dzisiaj najlepszy wynik na tym stadionie. | [warmly] And that's the best result in this stadium today.
+zly.1.pacjentka | [slow, searching for words] To jest… to się bierze do ust i… nie. Niech pan nie mówi! [pause] Gwizdek. | [slow, searching for words] That's a… you put it in your mouth and… no. Don't tell me! [pause] Whistle.
+zly.2.trener | [choked up] Gwizdek. | [choked up] Whistle.
+zly.3.kruk | [quiet, serious] Od niedzieli do czwartku minęły cztery dni. Tyle nam zajęło, żeby to potraktować poważnie. | [quiet, serious] Sunday to Thursday is four days. That's how long it took us to take this seriously.
+zly.4.pacjentka | [slow, brave] Dużo słów mi zostało. Policzyłam. | [slow, brave] I've got a lot of words left. I counted.
+smierc.1.zielinski | [quiet] Trener go zostawił. Nie potrafił go zabrać. | [quiet] Her coach left it. He couldn't take it with him.
+smierc.2.kruk | [quiet] Pytał o coś? | [quiet] Did he ask anything?
+smierc.3.zielinski | [quiet, shaken] Czy by żyła, gdyby jej w poniedziałek odpisał co innego. | [quiet, shaken] If she'd be alive if he'd texted her something else on Monday.
+smierc.4.kruk | [quiet, grave] Niech pan mu dziś nie odpowiada. Jutro z nim usiądę. | [quiet, grave] Don't answer him today. I'll sit down with him tomorrow.
+b1.1.trener | [shaken] Znowu ją trzęsło. Czas mierzyłem, bo co innego mogłem zrobić. | [shaken] She was shaking again. I timed it, because what else could I do.
+b1.2.nowicka | [concerned] Jeden napad już miała. A leku przeciwpadaczkowego nikt nie zlecił. | [concerned] She'd already had one seizure. And nobody ordered seizure medication.
+b1.3.kruk | [serious] No to mamy drugi. Podać teraz. | [serious] So now we have two. Give it now.
+b2.1.matka | [uneasy] Ona je dalej bierze. Nikt nie mówił, żeby przestała. | [uneasy] She's still taking them. Nobody told her to stop.
+b2.2.kruk | [serious] Leczymy zakrzep, a obok łóżka leżą tabletki, które do niego dołożyły. Odstawiamy dzisiaj. Płyny i badania krzepnięcia też dziś. | [serious] We're treating a clot, and the pills that helped cause it are sitting by her bed. They stop today. Fluids and clotting tests, today too.
+b2.3.pacjentka | [wry] Zapiszę sobie. Dużymi literami. | [wry] I'll write it down. In big letters.

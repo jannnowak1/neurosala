@@ -377,10 +377,10 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 <div class="modal" id="modal" hidden><div class="mbox panel" id="mbox"></div></div>
 
 <script src="data/choroby.js?v=64f19045"></script>
-<script src="data/przypadki_d.js?v=6acc5d49"></script>
+<script src="data/przypadki_d.js?v=8166b227"></script>
 <script src="data/wiedza.js?v=606e7e56"></script>
 <script src="data/operacje.js?v=d10d7b03"></script>
-<script src="data/glosy.js?v=5f2d6fba"></script>
+<script src="data/glosy.js?v=c25cc63d"></script>
 <script src="assets/scene_home_bath.hit.js"></script>
 <script src="assets/scene_kitchen.hit.js"></script>
 <script src="assets/scene_garage.hit.js"></script>
@@ -1413,7 +1413,7 @@ edhs:{n:'Upadek po imprezie',sub:'Uraz głowy · alkohol · podchwytliwy',par:12
  mentor0:'Alkohol to najlepszy kamuflaż urazu głowy. Nie zakładaj, że senność to tylko promile. Ale też nie każdy krwiak trzeba operować.',
  v:{hr:96,sbp:118,dbp:70,spo2:96},gcs:13,det:0,
  tick:m=>{if(s.gcsF<15&&!s.flags.worse){s.gcsF=Math.min(15,s.gcsF+m*.012)}},
- words:{5:'Nic mi nie jest… chcę do domu…',4:'Gdzie… gdzie są wszyscy? Co tu robię?',3:'schody… impreza…'},
+ words:{5:'Nic mi nie jest… chcę do domu…',4:'Gdzie… gdzie są wszyscy? Co ja tu robię?',3:'schody… impreza…'},
  hx:'alkohol, upadek ze schodów, uderzenie lewą skronią',abc:'stabilna, drogi oddechowe drożne, wymiotowała raz',
  bed:{oczy:{oczoplas:'poziomy'},mozdzek:{chod:'niemozliwy'},lp:{masa:true}},
  exam:{
@@ -1612,7 +1612,7 @@ sah:{n:'Najgorszy ból głowy',sub:'Krwotok podpajęczynówkowy · tętniak · t
  mentor0:'Piorunujący ból głowy to krwotok, dopóki nie udowodnisz, że nie. I uwaga: tu nie ma urazu, więc reguły dotyczące ciśnienia się zmieniają.',
  v:{hr:92,sbp:188,dbp:104,spo2:96},gcs:13,det:.8,
  tick:m=>{if(!s.flags.bpc&&!s.flags.evac&&s.t>45&&!s.flags.rebleed){s.flags.rebleed=1;s.gcsF=Math.max(3,s.gcsF-4);s.harm+=2;const w='Ponowne krwawienie z niezabezpieczonego tętniaka! Do czasu zabezpieczenia tętniaka ciśnienie skurczowe utrzymuje się poniżej 160 mmHg.';s.lessons.push(w);s.mistakes++;log('Ponowne krwawienie z tętniaka','bad');s.mentor=w;s.v.sbp=210;s.v.hr=58}},
- words:{4:'Boli… strasznie boli głowa… zgaście światło…',3:'głowa… głowa…',5:'Strasznie boli mnie głowa. Jakby ktoś mnie uderzył.'},
+ words:{4:'Boli… strasznie boli głowa… zgaście światło…',3:'głowa… głowa…',5:'Strasznie boli mnie głowa. Jakby mnie ktoś uderzył.'},
  hx:'piorunujący ból głowy przy wysiłku, wymioty, światłowstręt, nadciśnienie, pali papierosy',abc:'wydolna, ciśnienie 188/104',
  bed:{mozdzek:{chod:'niemozliwy'},lp:{masa:true}},
  exam:{
@@ -1756,7 +1756,7 @@ tumor:{n:'Pierwszy napad',sub:'Guz mózgu · tryb planowy · średni',par:140,
  mentor0:'Pierwszy napad u dorosłego to objaw, nie rozpoznanie. Szukamy przyczyny. Dziś nikt nie jest w stanie zagrożenia życia, więc nie śpiesz się z nożem.',
  v:{hr:88,sbp:142,dbp:86,spo2:97},gcs:14,det:0,
  tick:m=>{if(s.gcsF<15)s.gcsF=Math.min(15,s.gcsF+m*.03);if(!s.flags.aed&&s.t>35&&!s.flags.sz2){s.flags.sz2=1;s.harm+=1;s.mistakes++;const w='Drugi napad na izbie przyjęć. Pacjent z guzem po napadzie dostaje lek przeciwpadaczkowy, np. lewetyracetam.';s.lessons.push(w);log('Kolejny napad drgawek','bad');s.mentor=w;s.gcsF=11}},
- words:{4:'Co się stało? Bolał mnie język…',5:'Głowa mnie boli od tygodni, rano najgorzej.'},
+ words:{4:'Co się stało? Boli mnie język…',5:'Głowa mnie boli od tygodni. Rano najgorzej.'},
  hx:'pierwszy napad uogólniony, od tygodni poranne bóle głowy, zmiana zachowania',abc:'stabilny, przygryziony język',
  bed:{dno:{tarcza:'zastoinowa'},lp:{masa:true}},
  exam:{
@@ -1922,12 +1922,12 @@ function edgeDist(p,P){let m=1e9;for(let i=0;i<P.length;i++){const a=P[i],b=P[(i
 const rightSide=()=>s.or.pos===sideCode();
 function teamAct(k){const o=s.or;if(k==='hyper'){hyperAct();return}if(k==='fluid'){medAct(s.flags.noblood?'nacl':'krew');return}const L={scrub:'Chirurgiczne mycie rąk',gloves:'Jałowy fartuch i rękawice',posR:'Ułożenie: głowa w lewo, prawa strona do góry',posL:'Ułożenie: głowa w prawo, lewa strona do góry',prep:'Golenie i dezynfekcja pola',abx:'Antybiotyk przed cięciem',to:'Time-out',anes:'Znieczulenie ogólne i intubacja'};
  if(k==='fluid'){if(o.fluidT>0){s.mentor='Anestezjolog: „Już przetaczam, daj mi chwilę.”';render();return}
-  o.loss=Math.max(0,o.loss-(s.flags.noblood?14:30));o.fluidT=8;advance(1);log('Anestezjolog: płyny i krew','ok');s.mentor=s.flags.noblood?'Anestezjolog: „Krew dopiero się krzyżuje, daję na razie krystaloidy.”':'Anestezjolog: „Przetaczam krew, ciśnienie powinno wrócić.”';render();return}
+  o.loss=Math.max(0,o.loss-(s.flags.noblood?14:30));o.fluidT=8;advance(1);log('Anestezjolog: płyny i krew','ok');s.mentor=s.flags.noblood?'Anestezjolog: „Krew dopiero się krzyżuje, na razie lecą krystaloidy.”':'Anestezjolog: „Przetaczam krew, ciśnienie powinno wrócić.”';render();return}
  if(k==='posR'||k==='posL'){if(o.mark){s.mentor='Pacjent jest już obłożony. Teraz nie zmieniamy pozycji.';render();return}o.pos=k==='posR'?'R':'L';o.prep=0;o.to=0;advance(3);log(POSN[MODE()]&&k==='posR'?POSN[MODE()]:L[k],'ok');s.mentor=MODE()==='dek'?'Na brzuchu, głowa w uchwycie, szyja lekko zgięta. Nie za mocno: zgięta szyja uciska żyły.':['aspi','biop'].includes(MODE())?'Na plecach, głowa w lewo, prawe czoło na górze. Nawigacja nakłada rezonans na głowę i pokazuje linię igły.':MODE()==='lar'?'Głowa w lewo, prawe czoło na górze. Nawigacja widzi pacjentkę i rezonans.':MODE()==='tss'?'Na plecach, głowa prosto, lekko odgięta. Dostęp przez nos: bez cięcia skóry.':MODE()==='spine'?'Na brzuchu, na podpórkach, brzuch wolny. Plecy na górze.':MODE()==='shunt'?'Na plecach, głowa w lewo: prawe czoło, szyja i brzuch dostępne naraz.':MODE()==='evd'?'Na plecach, głowa w lewo, prawe czoło na górze. Dren zakłada się zwykle po prawej, w półkuli niedominującej.':k==='posR'&&MODE()==='mvd'?'Prawa strona u góry, za uchem dostęp do kąta mostowo-móżdżkowego.':k==='posR'?'Prawa okolica skroniowo-ciemieniowa jest na górze.':'Lewa strona głowy jest na górze.';render();return}
  if(o[k])return;
  if(k==='gloves'&&!o.scrub){mistake('Najpierw chirurgiczne mycie rąk, dopiero potem jałowy fartuch i rękawice.',0,'Rękawice bez mycia rąk');render();return}
- if(k==='prep'&&!o.pos){s.mentor='Pielęgniarka: „Najpierw ułóżmy pacjenta, wtedy przygotuję pole.”';render();return}
- if(k==='to'){if(!o.pos){s.mentor='Pielęgniarka: „Time-out robimy, gdy pacjent jest ułożony.”';render();return}
+ if(k==='prep'&&!o.pos){s.mentor='Pielęgniarka: „Najpierw ułóżmy pacjenta, potem przygotuję pole.”';render();return}
+ if(k==='to'){if(!o.pos){s.mentor='Pielęgniarka: „Time-out robimy, jak pacjent jest ułożony.”';render();return}
   if(o.pos!==sideCode()){const hs=PR().side==='L'?'lewej':'prawej',ps=PR().side==='L'?'prawej':'lewej';o.pos=null;o.prep=0;advance(2);log('Time-out: niezgodność strony!','bad');s.mentor=`Pielęgniarka: „Stop! Planowana strona jest ${hs==='lewej'?'lewa':'prawa'}, a pole przygotowane po ${ps}.”`+' Po to jest time-out. Ułóż pacjenta jeszcze raz.';render();return}
   o.to=1;advance(2);log('Time-out: zgodność strony','ok');s.mentor=`Time-out: ${C().pat.name}, ${PR().what}, ${MODE()==='lar'?'rezonans':'TK'} na ekranie`+(o.abx?', antybiotyk podany.':'. Pielęgniarka pyta: „A antybiotyk?”');render();return}
  o[k]=1;advance(k==='scrub'?5:k==='anes'?6:2);log(L[k],'ok');if(k==='anes')s.mentor='Anestezjolog: „Śpi i jest zaintubowany. Trzymam ciśnienie powyżej 110.”';render()}
@@ -2044,12 +2044,12 @@ function orTick(dt){const o=s.or;if(!o||o.closed)return;if(opLimit())return;if(o
  if(!s.flags.evac){s.gcsF=Math.max(3,s.gcsF-gm*.035*D().det*(C().det||0)*(s.flags.mann?.6:1));s.minGcs=Math.min(s.minGcs,s.gcsF)}
  const sc=o.bleed.filter(b=>b.on).length,mma=o.mma?1:0,det=D().det*(s.flags.coag?2.2:1);
  o.blood=Math.min(1,o.blood+((o.ret?sc*.003:0)+mma*.04*det+(o.boneOff&&o.clots.length?.003:0))*dt);
- if(SEQ[MODE()]&&!o.dip&&o.lar&&o.lar.st>=2){o.dip=1;o.dipT=0;ANS('Ciśnienie spada po znieczuleniu, to nie krwawienie. Sól fizjologiczna albo noradrenalina, twoja decyzja.');SND.play('clip');render()}if(o.dip===1)o.dipT+=dt;
+ if(SEQ[MODE()]&&!o.dip&&o.lar&&o.lar.st>=2){o.dip=1;o.dipT=0;ANS('Ciśnienie siada po znieczuleniu, to nie krwawienie. Sól fizjologiczna albo noradrenalina, decyduj.');SND.play('clip');render()}if(o.dip===1)o.dipT+=dt;
  o.loss+=(sc*.22+mma*3)*det*dt;o.fluidT=Math.max(0,o.fluidT-dt);
  const tg={sbp:Math.max(40,124-o.loss*.55+(o.noraT>0&&o.dip!==1?22:0)-(o.dip===1?D().auto?40:40+Math.min(16,o.dipT*.4):0)),hr:Math.min(160,74+o.loss*.45)};
  s.v.sbp+=(tg.sbp-s.v.sbp)*Math.min(1,dt*.5);s.v.hr+=(tg.hr-s.v.hr)*Math.min(1,dt*.5);s.v.dbp=s.v.sbp*.6;s.v.spo2+=((o.anes?99:96)-(s.v.sbp<70?6:0)-s.v.spo2)*Math.min(1,dt*.3);
  if(s.v.sbp<75){o.lowT+=dt;if(o.lowT>18){o.lowT=0;s.harm+=1;if(!s.lessons.includes(LOWBP))s.lessons.push(LOWBP);s.mistakes++;log('Hipotensja na sali','bad')}
-  if(!o.warnBP&&o.dip===1){o.warnBP=1;ANS('Mózg dostaje za mało krwi. Zdecyduj wreszcie: sól fizjologiczna albo noradrenalina!');render()}else if(!o.warnBP){o.warnBP=1;ANS('Ciśnienie leci na łeb! Daj mi krew albo chociaż sól fizjologiczną. I zatamuj to krwawienie.');render()}}else o.warnBP=0;orTick2(dt);checkDeath()}
+  if(!o.warnBP&&o.dip===1){o.warnBP=1;ANS('Mózg dostaje za mało krwi! Decyduj wreszcie: sól fizjologiczna albo noradrenalina!');render()}else if(!o.warnBP){o.warnBP=1;ANS('Ciśnienie leci na łeb! Daj mi krew albo chociaż sól fizjologiczną! I zatamuj to krwawienie!');render()}}else o.warnBP=0;orTick2(dt);checkDeath()}
 
 /* rysowanie pola: współrzędne gry 800x520 (W,H), obraz 320x208 z warstw assets/ (skala SC), na końcu przyciąganie do palety */
 const SC=LW/W,BX=16,BY=38;   /* or_skin przesunięte tak, żeby ucho wypadło w (200,182), jak w logice gry */
@@ -2112,24 +2112,24 @@ const NOOSMO='Leczenie osmotyczne bez wskazań: nic nie podnosi teraz ciśnienia
 function medAct(k,force){const o=s.or;if(!o)return;o.meds=o.meds||{};const n=o.meds[k]||0;
  if(k==='nacl'||k==='krew'){if(o.fluidT>0){ANS('Już przetaczam, daj mi chwilę.');render();return}
   if(k==='nacl'&&o.dip===1){o.dip=2;o.fluidT=6;advance(1);log('0,9% NaCl: ciśnienie wyrównane','ok');ANS('Płyn izotoniczny leci, ciśnienie wraca. Możesz operować.')}
-  else if(k==='krew'&&o.dip===1&&o.loss<12){o.fluidT=6;advance(1);log('Krew bez wskazań','bad');ANS('Krwi nie brakuje. Naczynia się rozszerzyły, krew tu nie pomoże. Daj sól fizjologiczną albo noradrenalinę.')}
-  else if(k==='nacl'){o.loss=Math.max(0,o.loss-15);o.fluidT=6;advance(1);log('0,9% NaCl','ok');ANS(s.v.sbp<90?'Sól fizjologiczna leci szeroko. Kupi nam chwilę, ale krew dalej ucieka.':'Sól fizjologiczna, płyn izotoniczny. Podtrzymuję.')}
-  else if(s.flags.noblood){o.loss=Math.max(0,o.loss-6);o.fluidT=8;advance(2);log('Krew: jeszcze niegotowa','bad');ANS('Krew dopiero się krzyżuje, nikt jej nie zamówił na izbie. Na razie sól fizjologiczna.')}
-  else{o.loss=Math.max(0,o.loss-30);o.fluidT=8;advance(1);log('Przetoczenie krwi','ok');ANS(s.v.sbp<100?'Przetaczam krew. Ciśnienie powinno wrócić.':'Krew podłączona, choć ciśnienie było dobre. Oszczędzajmy ją.')}}
+  else if(k==='krew'&&o.dip===1&&o.loss<12){o.fluidT=6;advance(1);log('Krew bez wskazań','bad');ANS('Krwi mu nie brakuje. Naczynia się rozszerzyły, krew tu nie pomoże. Daj sól fizjologiczną albo noradrenalinę.')}
+  else if(k==='nacl'){o.loss=Math.max(0,o.loss-15);o.fluidT=6;advance(1);log('0,9% NaCl','ok');ANS(s.v.sbp<90?'Sól fizjologiczna leci pełną parą. Da nam chwilę, ale krew dalej ucieka.':'Sól fizjologiczna, płyn izotoniczny. Dobrze, podtrzymuję.')}
+  else if(s.flags.noblood){o.loss=Math.max(0,o.loss-6);o.fluidT=8;advance(2);log('Krew: jeszcze niegotowa','bad');ANS('Krew dopiero się krzyżuje, nikt jej na izbie nie zamówił! Na razie sól fizjologiczna.')}
+  else{o.loss=Math.max(0,o.loss-30);o.fluidT=8;advance(1);log('Przetoczenie krwi','ok');ANS(s.v.sbp<100?'Krew leci. Ciśnienie powinno wrócić.':'Podłączyłem krew, choć ciśnienie było dobre. Oszczędzajmy ją.')}}
  else if(k==='glu'){if(!force&&D().warn){warn('Anestezjolog unosi brwi: „5% glukoza? U chorego z chorym mózgiem? Na pewno?”',()=>medAct('glu',true),'Podaj mimo to');return}
-  advance(1);mistake(HYPOTONIC,1,'5% glukoza');if(o.icp!=null)o.icp+=7;if(!s.flags.evac)s.gcsF=Math.max(3,s.gcsF-1);ANS('Podłączam, ale zapisuję w karcie, że to twoje zlecenie.')}
+  advance(1);mistake(HYPOTONIC,1,'5% glukoza');if(o.icp!=null)o.icp+=7;if(!s.flags.evac)s.gcsF=Math.max(3,s.gcsF-1);ANS('Podłączam. Ale w karcie zapisuję, że to twoje zlecenie.')}
  else if(k==='mann'||k==='hts'){const nm=k==='mann'?'Mannitol':'Hipertoniczna sól';advance(1);
-  if(!MASS()){mistake(NOOSMO,0,nm+' bez wskazań');ANS('Podaję, ale ciśnienie w głowie nie jest teraz problemem.')}
-  else{s.flags.mann=1;if(o.icp!=null)o.icp=Math.max(10,o.icp-6);log(nm,'ok');ANS('Poszło. To tylko pomost: mózg trzeba odbarczyć.')}
+  if(!MASS()){mistake(NOOSMO,0,nm+' bez wskazań');ANS('Podaję, ale ciśnienie w głowie to teraz nie jest nasz problem.')}
+  else{s.flags.mann=1;if(o.icp!=null)o.icp=Math.max(10,o.icp-6);log(nm,'ok');ANS('Poszło. Ale to tylko na chwilę, mózg trzeba odbarczyć.')}
   if(k==='mann'&&n>=1)mistake(MANN2,0,'Kolejna dawka mannitolu')}
- else if(k==='nora'){if(o.dip===1){o.dip=2;advance(1);log('Noradrenalina: ciśnienie wyrównane','ok');ANS('Mała pompa, wielka różnica. Ciśnienie wraca.');o.meds[k]=n+1;render();return}if(s.v.sbp>=100){if(s.cid==='sah')mistake('Przy niezabezpieczonym tętniaku nie podnosi się ciśnienia bez potrzeby: grozi ponownym krwawieniem.',1,'Wazopresor przy tętniaku');ANS('Ciśnienie jest dobre, wazopresor niepotrzebny.');o.meds[k]=n+1;render();return}
-  o.noraT=10;advance(1);log('Noradrenalina we wlewie','ok');ANS(o.loss>25?'Włączam noradrenalinę, ale przy takim krwawieniu to tylko na chwilę. Potrzebuję krwi.':'Noradrenalina we wlewie, podciągnę ciśnienie.')}
- else if(k==='aed'){if(n){ANS('Lek przeciwpadaczkowy już podany.');render();return}advance(1);log('Lek przeciwpadaczkowy','ok');ANS('Lek przeciwpadaczkowy podany.')}
+ else if(k==='nora'){if(o.dip===1){o.dip=2;advance(1);log('Noradrenalina: ciśnienie wyrównane','ok');ANS('Noradrenalina ruszyła. I proszę, ciśnienie wraca.');o.meds[k]=n+1;render();return}if(s.v.sbp>=100){if(s.cid==='sah')mistake('Przy niezabezpieczonym tętniaku nie podnosi się ciśnienia bez potrzeby: grozi ponownym krwawieniem.',1,'Wazopresor przy tętniaku');ANS('Ciśnienie jest dobre, wazopresor niepotrzebny.');o.meds[k]=n+1;render();return}
+  o.noraT=10;advance(1);log('Noradrenalina we wlewie','ok');ANS(o.loss>25?'Włączam noradrenalinę, ale przy takim krwawieniu to na krótko. Potrzebuję krwi!':'Noradrenalina we wlewie, podciągam ciśnienie.')}
+ else if(k==='aed'){if(n){ANS('Lek przeciwpadaczkowy już dostał.');render();return}advance(1);log('Lek przeciwpadaczkowy','ok');ANS('Lek przeciwpadaczkowy podany.')}
  o.meds[k]=n+1;render()}
-function hyperAct(){const o=s.or;if(!o.anes){ANS('Najpierw muszę go zaintubować.');render();return}if(o.hypT>0){ANS('Już hiperwentyluję.');render();return}
+function hyperAct(){const o=s.or;if(!o.anes){ANS('Najpierw muszę zaintubować.');render();return}if(o.hypT>0){ANS('Już hiperwentyluję.');render();return}
  o.hyp=(o.hyp||0)+1;advance(1);
- if(!MASS()||o.hyp>2){mistake(HYPERV,1,'Hiperwentylacja bez wskazań');o.hypT=6;ANS('Zwiększam wentylację, EtCO₂ spada. Nie trzymałbym tego długo.')}
- else{o.hypT=8;log('Krótka hiperwentylacja','ok');ANS('Hiperwentyluję, EtCO₂ około 31. To pomost do odbarczenia: dłużej grozi niedokrwieniem.')}
+ if(!MASS()||o.hyp>2){mistake(HYPERV,1,'Hiperwentylacja bez wskazań');o.hypT=6;ANS('Zwiększam wentylację, EtCO₂ spada. Długo bym tego nie ciągnął.')}
+ else{o.hypT=8;log('Krótka hiperwentylacja','ok');ANS('Hiperwentyluję, EtCO₂ około 31. Tylko do odbarczenia, dłużej grozi niedokrwieniem.')}
  render()}
 function orTick2(dt){const o=s.or,v=s.v,gm=dt/6;if(v.temp==null){v.temp=36.6;v.etco2=0}
  o.hypT=Math.max(0,(o.hypT||0)-gm);o.noraT=Math.max(0,(o.noraT||0)-gm);
@@ -2137,7 +2137,7 @@ function orTick2(dt){const o=s.or,v=s.v,gm=dt/6;if(v.temp==null){v.temp=36.6;v.e
  if(o.hypT>0&&!s.flags.evac)s.gcsF+=gm*.02;
  if(o.icp!=null){const tg=MODE()==='evd'?12:9;o.icp+=(tg-o.icp)*Math.min(1,dt*.12)}
  if(o.hypT>0)o.hadHyp=1;else if(o.hadHyp){o.hadHyp=0;ANS('Wracam do normowentylacji, EtCO₂ 38.');render()}
- if(v.hr>120&&!o.acHR){o.acHR=1;ANS('Tętno przyspiesza, tracimy objętość. Daj mi krew.');render()}}
+ if(v.hr>120&&!o.acHR){o.acHR=1;ANS('Tętno przyspiesza, tracimy objętość! Daj mi krew!');render()}}
 function vEx(){if(!s||s.scene!=='or'||!s.or)return'';const v=s.v,o=s.or,op=o.anes,a=c=>c?' al':'';
  return `<div class="et${a(op&&(v.etco2<29||v.etco2>46))}"><span>EtCO₂</span><b>${op?Math.round(v.etco2||0):'--'}</b></div><div class="tp"><span>Temp °C</span><b>${(v.temp||36.6).toFixed(1)}</b></div>`+(o.drain&&isV()&&o.icp!=null?`<div class="ic${a(o.icp>22)}"><span>ICP mmHg</span><b>${Math.round(o.icp)}</b></div>`:'')}
 /* z gabinetu Kruka na salę i z powrotem */
@@ -2236,7 +2236,7 @@ function kBaza(id){const D=CHB[id],known=kAllEv(),have=new Set(known.map(e=>K.ev
 function kFlashAvail(){const P=K.P,known=kAllEv();K.pbUsed=K.pbUsed||[];return (P.przeblyski||[]).findIndex((x,i)=>!K.pbUsed.includes(i)&&x.wym.every(e=>known.includes(e)))}
 function kFlash(){const P=K.P,i=kFlashAvail(),pb=i>=0?P.przeblyski[i]:null,rest=(P.przeblyski||[]).filter((x,j)=>!K.pbUsed.includes(j)).length;kHours(.5);
  if(pb){K.pbUsed.push(i);K.glow=pb.wym;K.flashes=(K.flashes||0)+1}
- const t=pb?pb.t:rest?'Automat połyka monetę i nic nie daje. Kruk pije kawę z termosu i milczy.':'Kruk dopija kawę. Na korytarzu cisza.',m=pb?pb.m:rest?'Za mało wiem. Porozmawiaj z ludźmi albo zbadaj chorego, wtedy wrócimy do kawy.':'Wszystko już mamy. Reszta jest na tablicy.';
+ const t=pb?pb.t:rest?'Automat połyka monetę i nic nie daje. Kruk pije kawę z termosu i milczy.':'Kruk dopija kawę. Na korytarzu cisza.',m=pb?pb.m:rest?'Za mało wiem. Porozmawiaj z ludźmi albo zbadaj chorego. Kawa poczeka, chory nie.':'Wszystko już mamy. Spójrz na tablicę i przestań szukać wymówek.';
  $('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>${pb?'PRZEBŁYSK':'PRZERWA NA KAWĘ'}</span><span>${kCzas()}</span></div><div class="pb"><canvas id="pbCv" width="512" height="192" style="width:100%;image-rendering:pixelated" aria-hidden="true"></canvas>
  <p>${t}</p><p class="ksay"><b>Kruk:</b> „${m}”</p>${pb?`<p class="ok">W skrzynce i na tablicy świecą dowody: ${pb.wym.map(e=>'„'+K.ev[e].t+'”').join(' + ')}.</p>`:''}
  <div class="row"><button class="btn pri" id="pbX">Wróć do gabinetu</button></div></div>`;openM();
@@ -2308,7 +2308,7 @@ function larTrace(q,P,r,snd){const L=larS();let nw=0;P.forEach((k,i)=>{if(!L.cov
 function larHit(q,P,r){const L=larS(),i=P.findIndex((k,j)=>!L.pts[j]&&dist(q,k)<r);if(i>=0){L.pts[i]=1;L.n++}return i}
 const larOnce=(k,...a)=>{const L=larS();if(L[k]){s.mentor=a[0];return}L[k]=1;mistake(...a)};
 function larDown(p){const o=s.or,L=larS(),q=larQ(p),X=tool,[need,v]=LAS[L.st];if(o.closed)return;
- if(v==='szalka'){if(!L.foto){L.foto=performance.now();advance(4);SND.play('click');larMow('herpetolog','Ophidascaris. Gratuluję i współczuję.');log('Larwa w szalce: 80 mm, żywa','ok');s.mentor='Zdjęcie poszło. Doktor Baird odpisuje po czterech minutach: „Ophidascaris. Gratuluję i współczuję.” Gatunek potwierdzi badanie DNA. Kliknij jeszcze raz: wracamy do mikroskopu.';render()}
+ if(v==='szalka'){if(!L.foto){L.foto=performance.now();advance(4);SND.play('click');larMow('herpetolog','Ophidascaris! Gratuluję. I współczuję.');log('Larwa w szalce: 80 mm, żywa','ok');s.mentor='Zdjęcie poszło. Doktor Baird odpisuje po czterech minutach: „Ophidascaris! Gratuluję. I współczuję.” Gatunek potwierdzi badanie DNA. Kliknij jeszcze raz: wracamy do mikroskopu.';render()}
   else if(performance.now()-L.foto>500)larGo(13,'Ognisko puste. Skoro była jedna, sprawdzamy, czy nie ma drugiej: SKALPEL, dookoła ogniska.');return}
  if(!X){s.mentor='Wybierz narzędzie z tacki pod polem operacyjnym.';render();return}
  if(X==='mono'&&(v==='kora'||v==='ogn')){larOnce('eM','Nóż jednobiegunowy na mózgu to ryzyko oparzenia kory. Tu używa się bipolaru.',1,'Monopolar na korze');render();return}
@@ -2327,7 +2327,7 @@ function larDown(p){const o=s.or,L=larS(),q=larQ(p),X=tool,[need,v]=LAS[L.st];if
  if([5,7,13].includes(L.st)){down=true;larMove(p);return}
  if(L.st===6){if(!larIn(q,LAB)){s.mentor='Podważ płat w jego środku.';render();return}advance(3);SND.play('crunch');o.boneOff=1;L.flap=performance.now();log('Płat kostny zdjęty','ok');larGo(7,'Opona gładka i spokojna, tętni. SKALPEL: łuk, z zawiasem u góry.');return}
  if(L.st===8){const i=larHit(q,LAV,20);if(i<0)s.mentor='Celuj w pulsujące naczynka wokół żółtawego miejsca. Dużych naczyń nie ruszamy.';else{advance(1);SND.play('zap');if(L.n===3){larGo(9,'Sucho. SKALPEL: małe nacięcie w środku żółtawego miejsca, tam gdzie pokazuje nawigacja.');return}s.mentor='Zamknięte ('+L.n+' z 3).'}render();return}
- if(L.st===9){advance(4);SND.play('scalpel');log('Kora otwarta nad ogniskiem','ok');larMow('kruk','Naczynia nie są czerwone w ten sposób.');larGo(10,'Jesteśmy w ognisku. Mętny płyn, a w nim coś jak nitka. Asystent pyta: „Naczynie?” Kruk, zza szyby: „Naczynia nie są czerwone w ten sposób.” SSAK.');return}
+ if(L.st===9){advance(4);SND.play('scalpel');log('Kora otwarta nad ogniskiem','ok');larMow('kruk','To nie jest naczynie. Naczynia się nie ruszają.');larGo(10,'Jesteśmy w ognisku. Mętny płyn, a w nim coś jak nitka. Asystent pyta: „Naczynie?” Kruk, zza szyby: „To nie jest naczynie. Naczynia się nie ruszają.” SSAK.');return}
  if(L.st===10){down=true;larMove(p);return}
  if(L.st===11){if(L.len>2?dist(q,{x:L.hx,y:L.hy})>40:!larIn(q,{...LAO,rx:LAO.rx+12,ry:LAO.ry+12})){s.mentor='Chwyć nitkę tam, gdzie ją widać: '+(L.len>2?'za wolny koniec.':'w środku ogniska.');render();return}
   L.grab=1;down=true;L.hx=q.x;L.hy=q.y;SND.play('click');s.mentor=L.len>2?'Masz ją znowu. Spokojnie.':'Trzymasz. To się… rusza. Ciągnij powoli, ma wyjść w całości.';render();return}
@@ -2425,7 +2425,7 @@ const SEQ={lar:LAS,
  ['ssak','siodlo','Weź SSAK, przytrzymaj i przesuwaj po ciemnej krwi, aż zobaczysz guz.',{r:'plyn',e:SIO,snd:'suck',adv:3,log:'Krwotok odessany',msg:'Widać guz: miękki, śliwkowy, w kawałkach. Pomarańczowa fasolka na dole to zdrowa przysadka, jej nie ruszamy. KLESZCZYKI.'}],
  ['kleszcz','siodlo','Weź KLESZCZYKI: chwyć kawałek guza, przytrzymaj i wyciągnij go poza kostne okno. Pomarańczową przysadkę na dole zostaw.',{r:'wyjmij',P:SIC,R:40,adv:2,log:'Guz usunięty w kawałkach',msg:'Tyle widać na wprost. Guz lubi chować się za brzegiem. ENDOSKOP: zajrzyj dookoła.'}],
  ['endo','siodlo','Weź ENDOSKOP, przytrzymaj i obejrzyj cały brzeg okna, punkt po punkcie.',{r:'slad',P:SIK,d:22,snd:'click',adv:4,log:'Kontrola brzegów endoskopem',msg:'Jest. Resztka guza za prawym górnym brzegiem. KLESZCZYKI.'}],
- ['kleszcz','siodlo','Weź KLESZCZYKI i wyciągnij ostatni kawałek, przy prawym górnym brzegu.',{r:'wyjmij',P:[SIR],adv:3,log:'Skrzyżowanie wzrokowe odbarczone',msg:'Czysto. Błona u góry opada, skrzyżowanie wzrokowe ma wreszcie miejsce. Teraz trzeba to szczelnie zamknąć: PRZESZCZEP.',done(){s.flags.evac=1;s.or.evac=1;larMow('kruk','Skrzyżowanie wzrokowe odzyskało oddech. Teraz niech pan domknie drzwi za sobą.')}}],
+ ['kleszcz','siodlo','Weź KLESZCZYKI i wyciągnij ostatni kawałek, przy prawym górnym brzegu.',{r:'wyjmij',P:[SIR],adv:3,log:'Skrzyżowanie wzrokowe odbarczone',msg:'Czysto. Błona u góry opada, skrzyżowanie wzrokowe ma wreszcie miejsce. Teraz trzeba to szczelnie zamknąć: PRZESZCZEP.',done(){s.flags.evac=1;s.or.evac=1;larMow('kruk','Nerwy wzrokowe są wolne. Teraz proszę to szczelnie zamknąć, zanim pacjentowi zacznie cieknąć z nosa.')}}],
  ['graft','siodlo','Weź PRZESZCZEP i kliknij w środek okna: płytka kości z przegrody nosa zamknie dno siodła.',{r:'klik',at:SIO,d:100,far:'Przeszczep zakłada się w środek okna.',snd:'clip',adv:4,log:'Dno siodła zamknięte przeszczepem',msg:'Płytka siedzi. KLEJ na cały brzeg, żeby płyn mózgowo-rdzeniowy nie ciekł do nosa.',done(){s.or.graft=1}}],
  ['klej','siodlo','Weź KLEJ, przytrzymaj i prowadź dookoła przeszczepu.',{r:'slad',P:LAE(254,168,146,129,-90,270,41),d:24,snd:'splash',adv:3,log:'Brzeg uszczelniony klejem',end:1}]],
  mvd:[
@@ -2436,7 +2436,7 @@ const SEQ={lar:LAS,
  ['skalpel','kosc2','Weź SKALPEL, przytrzymaj i natnij oponę po żółtym łuku.',{r:'slad',P:MVD,d:13,snd:'scalpel',adv:3,log:'Opona otwarta, mikroskop',msg:'Kąt mostowo-móżdżkowy. Żółta wstęga to nerw trójdzielny, a tętnica bije w niego przy każdym skurczu. Najpierw SKALPEL: przetnij zgrubiałe pasma między nimi.'}],
  ['skalpel','kat','Weź SKALPEL i kliknij trzy białe pasma nad nerwem. Samego nerwu nie dotykaj.',{r:'punkty',P:KAW,d:18,snd:'scalpel',adv:2,log:'Pasma przecięte, tętnica ruchoma',far:'Celuj w białe pasma między tętnicą a nerwem.',txt:'Pasmo przecięte',msg:'Tętnica puściła. ELEWATOR: podeprzyj pętlę i unieś ją powoli w górę.'}],
  ['elew','kat','Weź ELEWATOR: chwyć pętlę tętnicy przy nerwie, przytrzymaj i unieś POWOLI w górę, aż pasek się wypełni.',{r:'unies',U:{x:KAN.x,y:KAN.y-12,dx:0,dy:-1,R:26},far:'Podeprzyj pętlę tętnicy tam, gdzie dotyka nerwu.',masz:'Masz ją. Powoli w górę, tętnica nie lubi szarpania.',zle:['Szarpnięcie tętnicy: naczynie się obkurcza, a od niego odchodzą drobne gałązki do pnia mózgu. Unosi się je powoli.',1,'Szarpnięta tętnica'],adv:3,log:'Tętnica odsunięta od nerwu',msg:'Trzymam ją. Widzisz wgniecenie na nerwie? Tu bolało. ŁATKA TEFLONOWA w tę szczelinę.'}],
- ['teflon','kat','Weź ŁATKĘ TEFLONOWĄ i kliknij w szczelinę między uniesioną tętnicą a nerwem.',{r:'klik',at:{x:KAN.x,y:KAN.y-20},d:24,far:'Łatka idzie dokładnie w szczelinę między tętnicą a nerwem.',snd:'clip',adv:6,log:'Gąbka teflonowa między tętnicą a nerwem',msg:'Leży. Tętnica bije teraz w miękką gąbkę, a nerw ma spokój. IRYGACJA, dwa razy, i patrzymy, czy nic się nie przesunęło.',done(){s.or.pad=1;s.flags.evac=1;larMow('kruk','Tyle bólu, a winna była jedna niecierpliwa tętnica.')}}],
+ ['teflon','kat','Weź ŁATKĘ TEFLONOWĄ i kliknij w szczelinę między uniesioną tętnicą a nerwem.',{r:'klik',at:{x:KAN.x,y:KAN.y-20},d:24,far:'Łatka idzie dokładnie w szczelinę między tętnicą a nerwem.',snd:'clip',adv:6,log:'Gąbka teflonowa między tętnicą a nerwem',msg:'Leży. Tętnica bije teraz w miękką gąbkę, a nerw ma spokój. IRYGACJA, dwa razy, i patrzymy, czy nic się nie przesunęło.',done(){s.or.pad=1;s.flags.evac=1;larMow('kruk','Tyle bólu. A wystarczyła jedna mała tętnica, która uciskała nerw.')}}],
  ['irr','kat','Weź IRYGACJĘ i kliknij dwa razy: sprawdzasz, czy gąbka trzyma się na miejscu.',{r:'razy',n:2,snd:'splash',adv:1,log:'Gąbka stabilna, sucho',txt:'Płuczesz',msg:'Trzyma się. Móżdżek wraca na swoje miejsce, wychodzimy. NICI: opona.'}],
  ['nici','kosc2','Weź NICI i kliknij trzy punkty na nacięciu opony.',{r:'punkty',P:MVN,d:17,snd:'stitch',adv:2,log:'Opona zszyta',far:'Szew na linii nacięcia, w żółtych punktach.',txt:'Szew opony',msg:'Szwy trzymają. KLEJ na linię, żeby było szczelnie.',done(){s.or.szew=1}}],
  ['klej','kosc2','Weź KLEJ, przytrzymaj i prowadź po linii szwu.',{r:'slad',P:MVD,d:13,snd:'splash',adv:2,log:'Szew uszczelniony',msg:'Szczelnie. PŁYTKI: okrągła płytka tytanowa zamiast kości.',done(){s.or.klej=1}}],
@@ -2458,7 +2458,7 @@ SEQ.shunt=[
  ['dren','mozg','Weź DREN: przytrzymaj na otworze w czaszce i prowadź cewnik prosto w dół, po żółtych punktach, do niebieskiej komory.',{r:'slad',P:MOP,d:16,kol:1,kd:28,km:['Cewnik zszedł z toru: trzeba go wycofać i wprowadzić jeszcze raz. Każda dodatkowa próba to ryzyko krwawienia w mózgu.',2,'Cewnik poza torem'],snd:'click',adv:4,log:'Cewnik w komorze bocznej',msg:'Jest płyn: przejrzysty, wypływa spokojnie. Teraz ZASTAWKA, za uchem.',done(){s.or.drain={x:470,y:176};s.or.icp=9}}],
  ['zastaw','cialo','Weź ZASTAWKĘ i kliknij za uchem (na obrazie: na lewo od ucha).',{r:'klik',at:ZAV,d:20,far:'Zastawka leży pod skórą za uchem, na płaskiej kości.',snd:'clip',adv:5,log:'Zastawka pod skórą za uchem',msg:'Zawór otwiera się dopiero przy nadmiarze płynu. TUNELIZATOR: tuż pod skórą, szyją i klatką piersiową, aż do brzucha.',done(){s.or.valve=1}}],
  ['tunel','cialo','Weź TUNELIZATOR: przytrzymaj przy zastawce i prowadź powoli po żółtych punktach, szyją i klatką piersiową, do brzucha.',{r:'slad',P:TUP,d:16,kol:1,kd:30,km:['Tunelizator zszedł z toru. Ma iść cały czas tuż pod skórą: głębiej są naczynia i narządy.',2,'Tunelizator poza torem'],snd:'suck',adv:7,log:'Dren przeprowadzony pod skórą do brzucha',msg:'Koniec drenu wyszedł przy małym cięciu na brzuchu. Zanim go schowamy, sprawdź układ: ZASTAWKA, naciśnij zbiorniczek.',done(){s.or.tunDone=1}}],
- ['zastaw','cialo','Weź ZASTAWKĘ i naciśnij jej zbiorniczek trzy razy. Patrz, czy z końca drenu kapie płyn.',{r:'razy',n:3,at:ZAV,d:22,far:'Naciśnij zbiorniczek zastawki, za uchem.',snd:'click',adv:1,txt:'Kapie',log:'Układ drożny: płyn kapie z końca drenu',msg:'Drożny na całej długości. DREN: koniec do jamy otrzewnej.',done(){larMow('kruk','Kilka kropel. Czasem tyle dzieli człowieka od własnych nóg.')}}],
+ ['zastaw','cialo','Weź ZASTAWKĘ i naciśnij jej zbiorniczek trzy razy. Patrz, czy z końca drenu kapie płyn.',{r:'razy',n:3,at:ZAV,d:22,far:'Naciśnij zbiorniczek zastawki, za uchem.',snd:'click',adv:1,txt:'Kapie',log:'Układ drożny: płyn kapie z końca drenu',msg:'Drożny na całej długości. DREN: koniec do jamy otrzewnej.',done(){larMow('kruk','Kilka kropel i już leci. Dzięki temu będzie chodził.')}}],
  ['dren','brzuch','Weź DREN i kliknij w ciemny otwór w otrzewnej.',{r:'klik',at:BRO,d:26,far:'Koniec drenu idzie do otworu w otrzewnej, w środku pola.',snd:'suck',adv:4,log:'Dren w jamie otrzewnej',msg:'Leży swobodnie. Otrzewna wchłonie ten płyn. NICI: szew wokół drenu.',done(){s.or.perit=1;s.flags.evac=1;s.or.evac=1}}],
  ['nici','brzuch','Weź NICI i kliknij trzy punkty wokół drenu.',{r:'punkty',P:BRS,d:18,snd:'stitch',adv:2,far:'Szew w żółtych punktach wokół drenu.',txt:'Szew',log:'Otrzewna zszyta wokół drenu',msg:'Brzuch zamknięty. Została głowa. ZSZYWACZ.'}],
  ['zszyw','skora','Weź ZSZYWACZ, przytrzymaj i prowadź wzdłuż cięcia na głowie.',{r:'slad',P:KOP,d:13,snd:'staple',adv:1,log:'Skóra zamknięta',end:1}]];
@@ -2478,11 +2478,11 @@ const igKr=(k,cel)=>{const P=IGP[k],B=SEQ.shunt.slice(0,5).map(x=>[x[0],x[1],x[2
 const igW=k=>['bigla','prze','Weź IGŁĘ: przytrzymaj przy celu i wycofaj ją tą samą drogą, po żółtych punktach w górę.',{r:'slad',P:[...IGP[k]].reverse(),d:15,kol:1,kd:26,km:['Igłę wycofuje się tą samą drogą, którą weszła. Szarpnięcie w bok rozrywa naczynia.',1,'Igła wycofana krzywo'],snd:'click',adv:2,log:'Igła wycofana, bez krwawienia',msg:'Igła na zewnątrz, z otworu nie krwawi. ZSZYWACZ.'}];
 const igZ=()=>['zszyw','skora','Weź ZSZYWACZ, przytrzymaj i prowadź wzdłuż cięcia.',{...SEQ.shunt[11][3]}];
 SEQ.aspi=igKr('aspi','ropnia');Object.assign(SEQ.aspi[5][3],{log:'Igła w ropniu',msg:'Opór i nagle luz: igła przeszła przez torebkę. STRZYKAWKA: odciągaj powoli.'});
-SEQ.aspi.push(['strzyk','prze','Weź STRZYKAWKĘ: chwyć jej tłok, przytrzymaj i ciągnij POWOLI w dół, aż pasek się wypełni.',{r:'unies',U:{x:STZ.x,y:STZ.y,dx:0,dy:1,R:30},far:'Chwyć tłok strzykawki, po prawej stronie obrazu.',masz:'Ciągniesz. Powoli, ściana ropnia ma opaść sama.',zle:['Za mocne ssanie: ściana ropnia zapada się gwałtownie i może krwawić. Ropę odciąga się powoli.',1,'Gwałtowne odsysanie'],adv:4,log:'Ropa odciągnięta, ropień się zapadł',msg:'Gęsta, żółta. Ropień się zapadł i mózg ma więcej miejsca. Teraz najważniejsze: STRZYKAWKA, probówki na posiew.',done(){s.flags.evac=1;s.or.evac=1;larMow('kruk','Proszę. Oto fałszywa nuta. Do probówki z nią.')}}],
+SEQ.aspi.push(['strzyk','prze','Weź STRZYKAWKĘ: chwyć jej tłok, przytrzymaj i ciągnij POWOLI w dół, aż pasek się wypełni.',{r:'unies',U:{x:STZ.x,y:STZ.y,dx:0,dy:1,R:30},far:'Chwyć tłok strzykawki, po prawej stronie obrazu.',masz:'Ciągniesz. Powoli, ściana ropnia ma opaść sama.',zle:['Za mocne ssanie: ściana ropnia zapada się gwałtownie i może krwawić. Ropę odciąga się powoli.',1,'Gwałtowne odsysanie'],adv:4,log:'Ropa odciągnięta, ropień się zapadł',msg:'Gęsta, żółta. Ropień się zapadł i mózg ma więcej miejsca. Teraz najważniejsze: STRZYKAWKA, probówki na posiew.',done(){s.flags.evac=1;s.or.evac=1;larMow('kruk','Ropa. A w skierowaniu pisali, że go przewiało. Do probówki z nią.')}}],
  ['strzyk','igr','Weź STRZYKAWKĘ i napełnij obie probówki: niebieską i czerwoną.',{r:'punkty',P:IGQ,d:20,snd:'splash',adv:1,far:'Ropa ma trafić do probówek w stojaku, po prawej.',txt:'Probówka',log:'Ropa wysłana na posiew',msg:'Posiew powie, która to bakteria i który antybiotyk na nią działa. IGŁA: wycofaj ją tą samą drogą.'}],igW('aspi'),igZ());
 SEQ.biop=igKr('biop','zmiany');Object.assign(SEQ.biop[5][3],{log:'Igła na brzegu zmiany',msg:'Jesteśmy na miejscu. IGŁA: cztery małe wycinki, z każdej strony czubka jeden.'});
 SEQ.biop.push(['bigla','prze','Weź IGŁĘ i kliknij cztery żółte punkty wokół jej czubka: z każdego będzie jeden wycinek.',{r:'punkty',P:IGW,d:9,snd:'pick',adv:2,far:'Wycinki bierze się tuż przy czubku igły, w żółtych punktach.',txt:'Wycinek',log:'Cztery wycinki pobrane',msg:'Wystarczy. Guza nie wycinamy. KLESZCZYKI: przenieś jeden wycinek na szkiełko, patolog czeka przy mikroskopie.',done(){s.flags.evac=1;s.or.evac=1}}],
- ['kleszcz','igt','Weź KLESZCZYKI i kliknij szkiełko mikroskopowe, po prawej: patolog obejrzy wycinek od razu.',{r:'klik',at:IGS,d:32,far:'Wycinek ma trafić na szkiełko, po prawej stronie stolika.',snd:'clink',adv:6,log:'Badanie śródoperacyjne: materiał z ogniska',msg:'Patolog dzwoni na salę: w wycinku jest tkanka zmiany, materiału wystarczy. IGŁA: wycofaj ją tą samą drogą.',done(){s.or.szkl=1;larMow('kruk','Cztery okruszki. Wystarczą, żeby nazwać rzecz po imieniu.')}}],igW('biop'),igZ());
+ ['kleszcz','igt','Weź KLESZCZYKI i kliknij szkiełko mikroskopowe, po prawej: patolog obejrzy wycinek od razu.',{r:'klik',at:IGS,d:32,far:'Wycinek ma trafić na szkiełko, po prawej stronie stolika.',snd:'clink',adv:6,log:'Badanie śródoperacyjne: materiał z ogniska',msg:'Patolog dzwoni na salę: w wycinku jest tkanka zmiany, materiału wystarczy. IGŁA: wycofaj ją tą samą drogą.',done(){s.or.szkl=1;larMow('kruk','Cztery małe wycinki. Teraz przynajmniej wiemy, co leczymy, zamiast się cieszyć, że zniknęło.')}}],igW('biop'),igZ());
 SEQ.spine=[
  ['marker','rtg','Zdjęcie na stole, z boku. Weź MARKER i kliknij krążek L4/L5. Licz od dołu: pierwszy krążek nad kością krzyżową to L5/S1, drugi to L4/L5.',{r:'klik',at:{x:RTD[3][0],y:RTD[3][1]},d:24,far:'Policz jeszcze raz, od kości krzyżowej w górę: L5/S1, potem L4/L5.',snd:'click',adv:3,log:'RTG: poziom L4/L5 potwierdzony',msg:'Zgadza się: L4/L5. Zaznaczyłam to miejsce na skórze. SKALPEL, w linii środkowej.',done(){s.or.mark=PLT}}],
  ['skalpel','plecy','Weź SKALPEL, przytrzymaj i prowadź po fioletowej linii, środkiem pleców.',{r:'slad',P:PLP,d:12,ster:1,snd:'scalpel',adv:1,log:'Cięcie w linii środkowej',msg:'HAKI: mięśnie na boki.',done(){s.or.cutDone=1}}],
@@ -2490,7 +2490,7 @@ SEQ.spine=[
  ['perf','luk','Weź PERFORATOR, przytrzymaj i obrysuj okienko w łukach po żółtych punktach.',{r:'slad',P:LUE,d:16,snd:'drill',adv:5,log:'Okienko w łukach L4 i L5',msg:'Szerokie okienko, bo ucisk jest duży. SKALPEL: tylko żółte więzadło, warstwa po warstwie.',done(){s.or.okno=1}}],
  ['skalpel','luk','Weź SKALPEL, przytrzymaj i natnij żółte więzadło, z góry na dół.',{r:'slad',P:LUW,d:13,snd:'scalpel',adv:3,log:'Kanał kręgowy otwarty, mikroskop',msg:'Worek oponowy, w nim korzenie ogona końskiego. Jest napięty, coś go wypycha od prawej. ELEWATOR: odsuń go delikatnie na lewo.'}],
  ['elew','worek','Weź ELEWATOR: chwyć prawy brzeg worka, przytrzymaj i odsuń go POWOLI w lewo, aż pasek się wypełni.',{r:'unies',U:{x:318,y:160,dx:-1,dy:0,R:28},far:'Oprzyj elewator o prawy brzeg worka, tuż nad korzeniem.',masz:'Trzymasz. Powoli w lewo, te nerwy już dość wycierpiały.',zle:['Szarpnięcie worka: uciśnięte korzenie źle znoszą pociąganie. Odsuwa się je powoli.',1,'Szarpnięte korzenie'],adv:3,log:'Worek oponowy odsunięty',msg:'Jest winowajca: wypadnięty krążek, w kawałkach. KLESZCZYKI.',done(){s.or.odsun=1}}],
- ['kleszcz','worek','Weź KLESZCZYKI: chwyć kremowy fragment krążka, przytrzymaj i wyciągnij go w prawo, poza okienko. Worka nie dotykaj.',{r:'wyjmij',P:KRF,R:26,out:{x:300,y:166,rx:104,ry:112},far:'Chwyć kremowy fragment krążka, na prawo od worka.',adv:2,log:'Wypadnięty krążek usunięty',msg:'Worek od razu się rozprężył. Wyjmujemy tylko to, co wypadło. ELEWATOR: sprawdź jeszcze, czy nic nie zostało pod workiem.',done(){s.flags.evac=1;s.or.evac=1;larMow('kruk','Kawałek chrząstki, a odebrał człowiekowi pół życia. Niech pan mu je odda.')}}],
+ ['kleszcz','worek','Weź KLESZCZYKI: chwyć kremowy fragment krążka, przytrzymaj i wyciągnij go w prawo, poza okienko. Worka nie dotykaj.',{r:'wyjmij',P:KRF,R:26,out:{x:300,y:166,rx:104,ry:112},far:'Chwyć kremowy fragment krążka, na prawo od worka.',adv:2,log:'Wypadnięty krążek usunięty',msg:'Worek od razu się rozprężył. Wyjmujemy tylko to, co wypadło. ELEWATOR: sprawdź jeszcze, czy nic nie zostało pod workiem.',done(){s.flags.evac=1;s.or.evac=1;larMow('kruk','Kawałek dysku. Taki mały, a człowiek nie mógł przez niego chodzić ani się wysikać.')}}],
  ['elew','worek','Weź ELEWATOR, przytrzymaj i przesuń nim wzdłuż worka, punkt po punkcie.',{r:'slad',P:KRS,d:15,snd:'click',adv:3,log:'Korzenie wolne, bez resztek krążka',msg:'Pusto, korzenie luźne. IRYGACJA, dwa razy.'}],
  ['irr','worek','Weź IRYGACJĘ i kliknij dwa razy.',{r:'razy',n:2,snd:'splash',adv:1,txt:'Płuczesz',log:'Pole wypłukane, sucho',msg:'Sucho. Haki precz, mięśnie wracają na miejsce. ZSZYWACZ.'}],
  ['zszyw','plecy','Weź ZSZYWACZ, przytrzymaj i prowadź wzdłuż cięcia.',{r:'slad',P:PLP,d:12,snd:'staple',adv:1,log:'Skóra zamknięta',end:1}]];
@@ -2506,7 +2506,7 @@ SEQ.dek=[
  ['perf','dkosc','Weź PERFORATOR, przytrzymaj i obrysuj okienko w kości potylicznej po żółtych punktach, aż do otworu wielkiego.',{r:'slad',P:DKK,d:15,snd:'drill',adv:8,log:'Kość przy otworze wielkim zdjęta',msg:'Najważniejsza jest kość przy samym otworze wielkim, to ona ściska. Większe okno tylko szkodzi: móżdżek mógłby opaść. PERFORATOR: teraz łuk pierwszego kręgu, w dwóch miejscach.',done(){s.or.pot=1}}],
  ['perf','dkosc','Weź PERFORATOR i kliknij łuk pierwszego kręgu w dwóch żółtych punktach. Nie dalej na boki.',{r:'punkty',P:DKC,d:14,far:'Przetnij łuk w żółtych punktach, blisko środka.',txt:'Łuk przecięty',snd:'drill',adv:3,log:'Łuk C1 usunięty',msg:'Łuk wyjęty. Pod spodem opona, sina i napięta. SKALPEL, w linii środkowej.',done(){s.or.boneOff=1}}],
  ['skalpel','dopona','Weź SKALPEL, przytrzymaj i natnij oponę po żółtej linii, z góry na dół.',{r:'slad',P:DKN,d:12,snd:'scalpel',adv:4,log:'Opona otwarta, mikroskop',msg:'Oto winowajcy: dwa migdałki móżdżku, wciśnięte tam, gdzie powinien być tylko rdzeń. Nic ostrego. IRYGACJA, dwa razy.',done(){s.or.dura=1}}],
- ['irr','migd','Weź IRYGACJĘ i kliknij dwa razy: zobacz, czy między migdałkami a rdzeniem rusza płyn.',{r:'razy',n:2,snd:'splash',adv:3,txt:'Płyn zaczyna krążyć',log:'Płyn krąży swobodnie',msg:'Płyn przepływa, jest ruch w obie strony. Teraz trzeba dać im więcej miejsca na stałe: PRZESZCZEP, łata z okostnej.',done(){s.flags.evac=1;s.or.evac=1;larMow('kruk','Trzy lata płyn stał w korku. Jeden otwór i rusza. Drogowcy mogliby się uczyć.')}}],
+ ['irr','migd','Weź IRYGACJĘ i kliknij dwa razy: zobacz, czy między migdałkami a rdzeniem rusza płyn.',{r:'razy',n:2,snd:'splash',adv:3,txt:'Płyn zaczyna krążyć',log:'Płyn krąży swobodnie',msg:'Płyn przepływa, jest ruch w obie strony. Teraz trzeba dać im więcej miejsca na stałe: PRZESZCZEP, łata z okostnej.',done(){s.flags.evac=1;s.or.evac=1;larMow('kruk','Trzy lata pouczeń na piśmie. A trzeba było zrobić płynowi trochę miejsca.')}}],
  ['graft','dopona','Weź PRZESZCZEP i kliknij w środek otwartej opony: łata z okostnej poszerzy worek.',{r:'klik',at:DKL,d:40,far:'Łata idzie w środek otwartej opony.',snd:'clip',adv:4,log:'Łata z okostnej na miejscu',msg:'Leży luźno i tak ma być, bo ma zrobić miejsce. NICI, dookoła, szczelnie.',done(){s.or.lata=1}}],
  ['nici','dopona','Weź NICI i kliknij osiem punktów wokół łaty. Szew musi być szczelny.',{r:'punkty',P:DKS,d:14,far:'Szew na brzegu łaty, w żółtych punktach.',txt:'Szew łaty',snd:'stitch',adv:1,log:'Łata wszyta szczelnie',msg:'Szczelnie, nic nie cieknie. Kości nie wstawiamy, właśnie o to miejsce chodziło. NICI: mięśnie warstwami i skóra.',done(){s.or.szew=1}}],
  ['nici','skora','Weź NICI i kliknij sześć punktów wzdłuż cięcia.',{r:'punkty',P:DKZ,d:15,far:'Szwy na linii cięcia, w żółtych punktach.',txt:'Szew skóry',snd:'stitch',adv:1,log:'Mięśnie i skóra zamknięte',end:1}]];

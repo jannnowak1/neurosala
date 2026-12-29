@@ -1,0 +1,41 @@
+K | [sarcastic] »Przewiało go«. Gdyby od wiatru opadały usta, na Helu nikt by się nie uśmiechał. [serious] Czoło pan marszczy normalnie, tylko usta nie chcą. To nie jest nerw twarzowy. To jest mózg. | [sarcastic] ‘He sat in a draft.’ If wind did this to people, nobody in Chicago could smile. [serious] Your forehead moves fine, it's only your mouth. This isn't the facial nerve. This is the brain.
+pacjent.s | [embarrassed, slightly slurred] Panie doktorze, pogrzeb był. „Cisza”, dwanaście taktów. [ashamed] A ja im zagrałem jak czajnik. | [embarrassed, slightly slurred] Doc, it was a funeral. The farewell call, twelve bars. [ashamed] And I sounded like a teakettle.
+pacjent.w0 | [evasive] Dzisiaj. No… może trochę wcześniej. Ustnik mi nie leżał. Mówiłem, że to ustnik. | [evasive] Today. Well… maybe a little before that. The mouthpiece didn't sit right. I said it was the mouthpiece.
+pacjent.w1 | [too quickly] Nie. Nic. Zdrowy jestem. (Odwraca prawy policzek od światła.) | [too quickly] No. Nothing. I'm healthy. (Turns his right cheek away from the light.)
+pacjent.w2 | [hurt] Ustnik upuściłem. Posrebrzany, po ojcu. Trzydzieści lat go nie upuściłem. | [hurt] I dropped my mouthpiece. Silver-plated, it was my dad's. Thirty years, I never dropped it.
+pacjent!kieszen | [sheepish] No dobrze. Ząb. Dwa miesiące. Goździk kładę, tabletkę łykam co parę godzin i gram. Trębacz bez zęba to nie trębacz, rozumie pan? Bałem się, że wyrwą. | [sheepish] Okay, fine. It's a tooth. Two months. I put a clove on it, take a pill every few hours, and I play. A trumpet player with no tooth's no trumpet player, you get me? I was scared they'd pull it.
+pacjent!mr | [stunned] To ja mam dziurę w głowie? Od grania? | [stunned] I've got a hole in my head? From playing?
+pacjent!stoma | [relieved] Ale wyrywać nie będziecie? Można leczyć? [grumbling] To trzeba było tak od razu! | [relieved] But you're not gonna pull it? You can fix it? [grumbling] Well, why didn't you say so!
+pacjent~ | [wistful] Że to starość. Piłkarzom siadają kolana, trębaczom usta. | [wistful] Old age. With ballplayers it's the knees, with trumpet players it's the lips.
+kapelmistrz.s | [strict, brisk] Zenek nie fałszuje. Do Zenka stroję całą resztę. Proszę to naprawić przed niedzielą. | [strict, brisk] Zenek doesn't play wrong notes. I tune everyone else to Zenek. Fix it before Sunday, please.
+kapelmistrz.w0 | [precise] Trzy tygodnie temu, w środę. Potem co próba gorzej. Zaznaczam ołówkiem w nutach. [sighs] Tydzień temu skończył mi się ołówek. | [precise] Three weeks ago, a Wednesday. Then worse every rehearsal. I mark it in the score, in pencil. [sighs] A week ago I ran out of pencil.
+kapelmistrz.w1 | [indignant] Na tubę nakrzyczał. Na Staszka z tuby! Zenek muchy nie skrzywdzi, a tu taka awantura. | [indignant] He yelled at the tuba. At Stan, on tuba! Zenek wouldn't hurt a fly, and he made this big scene.
+kapelmistrz!kieszen | [realizing] Goździki! A ja myślałam, że nową wodę po goleniu kupił. Cała sekcja pachniała piernikiem. | [realizing] Cloves! I thought he'd bought a new aftershave. The whole brass section smelled like gingerbread.
+kapelmistrz!kosz | [guilty] To wszystko jego? Przez dwa miesiące? [quietly] A ja mu kazałam grać głośniej. | [guilty] All of that was his? For two months? [quietly] And I told him to play louder.
+kapelmistrz~ | [dry] Że się zakochał. Zakochani też wchodzą za wcześnie. | [dry] That he's in love. People in love come in early, too.
+corka.s | [quick, worried] Tata mówi, że wszystko gra. [wry] Tata od miesiąca nic nie gra. To znaczy: nie tak. | [quick, worried] Dad says everything's fine. [wry] Nothing's been fine for a month. Trust me, I'm a drummer, I hear it.
+corka.w0 | Wybucha o byle co, a potem siedzi i gapi się w ścianę. W niedzielę zapomniał własnej solówki. [upset] On ją gra, odkąd się urodziłam! | He blows up over nothing, and then he sits there and stares at the wall. On Sunday he forgot his own solo. [upset] He's been playing it since I was born!
+corka.w1 | Nie mierzył. W nocy cały mokry, ale mówi, że to kołdra. [dry] U nas w domu wszystko jest winą kołdry. | He never checked. He wakes up soaked, but he says it's the blanket. [dry] In our house everything's the blanket's fault.
+corka.w2 | [snorts] Tata? Tata wchodzi do płonących domów. Do dentysty nie wejdzie. | [snorts] Dad? Dad walks into burning buildings. He won't walk into a dentist's office.
+corka!zabprz | [furious, scared] Dwa miesiące?! I jadł zupę, bo „lubi zupę”! | [furious, scared] Two months?! And he's eating soup because he “likes soup”!
+corka!dwi | [slow, taking it in] Ropa. Z zęba. W głowie. [resolute] Dobra. Ja mu powiem. Mnie nie przerwie. | [slow, taking it in] Pus. From a tooth. In his head. [resolute] Okay. I'll tell him. He won't interrupt me.
+corka~ | [shaken] Myślałam, że udar. Wsadziłam go do auta i jechałam na czerwonych. | [shaken] I thought it was a stroke. I threw him in the car and ran every red light.
+PB0 | [confident] Dwa miesiące łyka tabletki przeciwbólowe, a one zbijają też gorączkę. [slower] Termometr pokazuje, że jest zdrowy. Od czego on je bierze? Zajrzyjcie mu do ust. | [confident] Two months on painkillers, and those knock down a fever, too. [slower] So the thermometer says he's healthy. What's he taking them for? Look in his mouth.
+PB1 | [sharp] Pierścień w mózgu to może być guz albo ropień. Na oko nikt tego nie rozróżni. [slower] Jest sekwencja rezonansu, na której ropa świeci. Poproście o nią. | [sharp] A ring in the brain can be a tumor or an abscess. Nobody can tell by eye. [slower] There's an MRI sequence where pus lights up. Ask for it.
+dobry.1.kapelmistrz | [strict, pleased] Zenek, jeszcze raz od dwunastego. Za ładnie. | [strict, pleased] Zenek, once more from bar twelve. Too pretty.
+dobry.2.corka | [proud] Tata był u dentysty. Sam! A potem zadzwonił, żeby się pochwalić. | [proud] Dad went to the dentist. By himself! And then he called me to brag.
+dobry.3.pacjent | [cheerful] Gorsze niż pożar. Ale mają tam radio. [amused] Trębacz fałszował. | [cheerful] Worse than a fire. But they've got a radio in there. [amused] The trumpet was flat.
+dobry.4.kruk | A głowa? | And your head?
+dobry.5.pacjent | [deadpan] Pusta, panie docencie. Lekarze potwierdzili. | [deadpan] Empty, Doc. The doctors confirmed it.
+dobry.6.kruk | [dry] U Zielińskiego to by mnie zmartwiło. U pana cieszy. | [dry] In Zieliński that would worry me. In you, it's good news.
+zly.1.pacjent | [quiet, bitter] Mówią, że mogę klaskać. Do rytmu. | [quiet, bitter] They say I can clap. Keep the beat.
+zly.2.corka | [sad] Trąbkę trzyma w szafie. Co niedzielę ją poleruje. | [sad] He keeps the trumpet in the closet. Every Sunday he polishes it.
+zly.3.kruk | [quiet, serious] Od pierwszej minuty wiedzieliśmy, że to mózg. I nie szukaliśmy dość szybko. | [quiet, serious] We knew from the first minute it was the brain. And we didn't look fast enough.
+smierc.1.kapelmistrz | [broken] Od niego stroiłam wszystkich. Teraz nie wiem, od kogo. | [broken] I tuned everyone to him. Now I don't know who to tune to.
+smierc.2.lis | [quiet] Dwa miesiące bał się powiedzieć o zębie. | [quiet] For two months he was afraid to tell anyone about that tooth.
+smierc.3.kruk | [quiet, grave] A my widzieliśmy usta, rękę i goździki w kieszeni. [pause] Byliśmy za wolni. | [quiet, grave] And we saw the mouth, the hand, and the cloves in his pocket. [pause] We were too slow.
+b2.1.corka | [suspicious] Tata znowu je zupę. I pachnie goździkami. | [suspicious] Dad's eating soup again. And he smells like cloves.
+b2.2.nowicka | [concerned] Zęba nikt nie leczył. Nie ma go w zaleceniach. | [concerned] Nobody treated the tooth. It's not in the orders.
+b2.3.kruk | [annoyed] Czyli ropień usunęliśmy, a to, z czego powstał, siedzi dalej w szczęce. Dentysta, dzisiaj. [dry] Córka może trzymać go za rękę. | [annoyed] So we drained the abscess, and what caused it is still in his jaw. Dentist, today. [dry] His daughter can hold his hand.
+b3.1.zielinski | [tense] Miał napad. Krótki, już po wszystkim. Leku przeciwpadaczkowego nie zleciliśmy. | [tense] He had a seizure. Short, it's over. We never ordered seizure medication.
+b3.2.kruk | [serious] Po ropniu mózg jest podrażniony i napad był do przewidzenia. Lek włączyć teraz. | [serious] After an abscess the brain's irritated, and a seizure was predictable. Start the drug now.

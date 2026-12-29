@@ -1,0 +1,53 @@
+K | [observant] Dwa tygodnie temu gorączka i odwołane lekcje. Tydzień temu zdrowa, w górach. Dziś nie wie, że jest maj. [sharp] To nie są trzy sprawy, proszę państwa. To jedna choroba, która zrobiła sobie przerwę. | [observant] Two weeks ago, a fever and canceled classes. Last week she's fine, she's in the mountains. Today she doesn't know it's May. [sharp] That's not three things, people. That's one disease that took a break.
+pacjentka.s | [feverish, teacherly] Proszę siadać, zaraz dzwonek. Kto dziś dyżurny? [wincing] Tak mi jasno w oczy… | [feverish, teacherly] Sit down, please, the bell's about to ring. Who's on duty today? [wincing] It's so bright in here…
+pacjentka.boli | [feverish] Głowa. Cała głowa. Jakby mi ktoś w środku ławki przestawiał. | [feverish] My head. My whole head. Like somebody's dragging desks around in there.
+pacjentka.jadla | [drifting] Ser. Biały, od Jadzi, jeszcze ciepły. Mówiłam dzieciom: to jest lekcja o bakteriach. Tych dobrych. | [drifting] Cheese. White cheese, from Jadzia, still warm. I told the kids: this is a lesson about bacteria. The good kind.
+pacjentka.gory | [dreamy] Tydzień temu? Zdrowa byłam. Śpiewałam. [confused] A potem ktoś górę zgasił. | [dreamy] Last week? I was fine. I was singing. [confused] And then somebody switched off the mountain.
+pacjentka!tk | [feverish, admiring] Ładny ten mózg. Trzeba go na tablicy podpisać. | [feverish, admiring] That's a pretty brain. We should label it on the board.
+pacjentka!surowe | [struggling] Niegotowane… to było w podręczniku. Rozdział siódmy. [frightened] Dlaczego ja nie pamiętam rozdziału siódmego? | [struggling] Unboiled… that was in the textbook. Chapter seven. [frightened] Why can't I remember chapter seven?
+pacjentka~ | [stubborn, feverish] Nie podpowiadać. Ja sama. | [stubborn, feverish] No hints. I'll get it myself.
+maz.s | [trying to joke, scared] Dwadzieścia lat małżeństwa, a ona do mnie: panie dyrektorze. Śmiałem się. Ona zawsze żartuje. [quietly] Tylko że nie żartowała. | [trying to joke, scared] Twenty years of marriage, and she calls me “Mr. Principal.” I laughed. She's always joking. [quietly] Except she wasn't joking.
+maz.wczesniej | Dwa tygodnie temu. Gorączka, łamanie w kościach, pięć dni w łóżku. Grypa jak grypa. Potem tydzień jak nowo narodzona, w góry pojechaliśmy. I dziś rano to. | Two weeks ago. Fever, aches all over, five days in bed. Your basic flu. Then a week good as new, we went to the mountains. And this morning, this.
+maz.szczepiona | [rueful] Nie. Co roku uczniom mówiła, że trzeba. A sama nigdy nie miała czasu. | [rueful] No. Every year she told her students they should. And she never had time herself.
+maz.pewnosc | Bo oboje mamy na tym punkcie fioła. Po każdym spacerze się oglądamy, jak małpy. Nie było. | Because we're both nuts about it. After every walk we check each other over, like monkeys. There wasn't one.
+maz!ser | [realizing] Ser od pani Jadwigi? Ja nie jadłem, koziego nie znoszę. A Lidia zjadła cały krążek. | [realizing] Jadwiga's cheese? I didn't have any, I can't stand goat. Lidia ate the whole wheel.
+maz!wnuk | [stunned] Czyli to nie z lasu. To z naszej lodówki. | [stunned] So it's not from the woods. It's from our fridge.
+maz!igm | [pleading] Jest na to lek? Niech pan powie, że jest na to lek. | [pleading] Is there a drug for it? Tell me there's a drug for it.
+maz~ | [scared] Że to udar. Albo że mnie karze za te góry. | [scared] That it's a stroke. Or she's punishing me for the mountains.
+sasiadka.s | [indignant, elderly countrywoman] Moje kozy zdrowe! Jak kto gada, że to od mojego sera, to niech przyjdzie i spojrzy im w oczy! | [indignant, elderly countrywoman] My goats are healthy! Anybody says it's my cheese, let 'em come here and look those goats in the eye!
+sasiadka.mleko | [evasive] A podgrzewam, podgrzewam. (poprawia chustkę) Jak trzeba. Tak jak mama robiła. | [evasive] I heat it, sure I heat it. (fixes her headscarf) Just right. The way Mama did.
+sasiadka.kto | [proud] Pół wsi! I nikt się nie skarżył. | [proud] Half the county! And nobody's complained.
+sasiadka!palnik | [caught, grumbling] To po co pan pyta, jak pan sam widział? Nie gotuję. Gotowany to nie ser, tylko guma. Mama nie gotowała i dziewięćdziesiątki dożyła! | [caught, grumbling] Why ask me if you saw it yourself? I don't boil it. Boil it and that's not cheese, that's rubber. Mama never boiled it, and she lived to ninety!
+sasiadka!ser | [shocked] Od mojego? Pani Lidka? [voice breaking] Ona mi wnuka czytać nauczyła… Nie gotuję mleka, panie doktorze. Nigdy nie gotowałam. | [shocked] From mine? Lidia? [voice breaking] She taught my grandson to read… I don't boil the milk, Doctor. I never have.
+sasiadka!fazy | [uneasy] Grypa w maju? Mój Krzyś też miał. Tydzień po niej. Pół krążka zjadł. [frightened] Jemu nic nie będzie? | [uneasy] Flu in May? My Krzyś had that too. A week after her. He ate half a wheel. [frightened] He'll be all right, won't he?
+sasiadka!surowe | [frightened] To niech pan i Krzysia obejrzy, wnuka mojego. Też jadł. I też w maju gorączkował. | [frightened] Then you look at Krzyś too, my grandson. He ate it. And he had a fever in May, same thing.
+sasiadka~ | [dismissive] Dzisiaj to ludzie od wszystkiego chorują. Od powietrza nawet. | [dismissive] These days folks get sick from everything. From the air, even.
+PB0 | [confident] Gorączka, tydzień zdrowia, a potem mózg. Grypa tak nie wraca. [slower] Jest wirus, który tak właśnie robi. W dwóch rzutach. | [confident] Fever, one good week, and then the brain. The flu doesn't come back like that. [slower] There's a virus that does exactly that. In two waves.
+PB1 | [sarcastic] Na pani Lidii nie było kleszcza, więc wszyscy go skreślili. [slower] A kozę ktoś obejrzał? Bo jej mleka nikt nie gotuje. | [sarcastic] There was no tick on Lidia, so everybody crossed it off. [slower] Did anyone check the goat? Because nobody's boiling her milk.
+dobry.1.sasiadka | [grumbling proudly] Gotuję. Codziennie gotuję! Siedemdziesiąt jeden lat żyłam bez termometru, a teraz mam trzy. | [grumbling proudly] I boil it. Every day I boil it! Seventy-one years I lived without a thermometer, and now I've got three.
+dobry.2.pacjentka | [playful] I jaki wychodzi ser? | [playful] And how's the cheese?
+dobry.3.sasiadka | [deadpan] Gorszy. Ale klienci poznają własnych mężów. | [deadpan] Worse. But the customers know their own husbands.
+dobry.4.maz | Panie docencie, żona wróciła do pracy. [mock grave] I wczoraj powiedziała do mnie: panie dyrektorze. | Doctor, my wife's back at work. [mock grave] And yesterday she called me “Mr. Principal.”
+dobry.5.kruk | [alert] I? | [alert] And?
+dobry.6.maz | [laughs] Żartowała. Tym razem sprawdziłem. | [laughs] She was joking. This time I checked.
+dobry.7.pacjentka | [cheerful] Całą klasę namówiłam na szczepienie. Rozdział siódmy omawiam teraz z autopsji. | [cheerful] I talked my whole class into the vaccine. Chapter seven, I teach from personal experience now.
+zly.1.pacjentka | [quiet, wry] Łacińskie nazwy pająków pamiętam. Wszystkie. A czy zakręciłam gaz, nie pamiętam. | [quiet, wry] I remember the Latin names of spiders. All of them. Whether I turned off the gas, I don't.
+zly.2.maz | [gently] Zakręciłaś. Ja teraz sprawdzam. | [gently] You did. I check now.
+zly.3.kruk | [quiet, serious] Na tego wirusa nie ma leku. Zostaje pilnować chorego. A myśmy nie dopilnowali. | [quiet, serious] There's no drug for this virus. All you can do is watch the patient closely. And we didn't.
+zly.4.pacjentka | [wistful] W klasie jest za głośno, nie wytrzymuję. A ja za tym hałasem tak tęsknię, panie docencie. | [wistful] The classroom's too loud, I can't take it. And I miss that noise so much, Doctor.
+smierc.1.lis | [quiet] Pani Jadwiga go przyniosła. Pyta, czy to od niej. | [quiet] Jadwiga brought it. She's asking if it was hers.
+smierc.2.kruk | [quiet] I co jej pani powiedziała? | [quiet] What did you tell her?
+smierc.3.lis | [quiet] Że od wirusa. | [quiet] That it was a virus.
+smierc.4.kruk | [quiet, grave] Dobrze. To prawda. [pause] Resztę powie jej sanepid. Ja zadzwonię pierwszy, że wnuk jest zdrowy. | [quiet, grave] Good. That's true. [pause] The health department will tell her the rest. I'll call first, to say her grandson's fine.
+b0.1.nowicka | [concerned] Opryszczki nie wykluczyliśmy. A acyklowiru nie ma w zleceniach. | [concerned] We haven't ruled out herpes. And there's no acyclovir in the orders.
+b0.2.kruk | [serious] Bo byliśmy pewni kleszcza. A jeśli się mylimy, zapłaci za to jej mózg. | [serious] Because we were sure it was the tick virus. And if we're wrong, her brain pays for it.
+b0.3.nowicka | [decisive] Podaję, do wyniku. | [decisive] I'm starting it until the result's back.
+b1.1.maz | [scared] Jest rozpalona i od południa nic nie wypiła. Kogo ja mam wołać? | [scared] She's burning up, and she hasn't had a sip since noon. Who do I call?
+b1.2.nowicka | [brisk] W zleceniach nie ma ani płynów, ani nadzoru. Podłączam. | [brisk] There's no fluids and no monitoring in the orders. I'm hooking her up.
+b1.3.kruk | [serious] Na wirusa leku nie ma, więc nikt nie zlecił niczego. [annoyed] A płyny i pilnowanie to jest całe leczenie. | [serious] There's no drug for the virus, so nobody ordered anything. [annoyed] And fluids and watching her are the whole treatment.
+b2.1.sasiadka | [cheerful] Ser? Idzie jak woda! Wczoraj cztery sprzedałam. | [cheerful] The cheese? It's flying off the table! Sold four yesterday.
+b2.2.kruk | [alarmed] Nikt pani nie powiedział? [sighs] To my nie zgłosiliśmy. Proszę nie sprzedać już ani jednego. | [alarmed] Nobody told you? [sighs] That's on us, we never reported it. Please don't sell another one.
+b2.3.sasiadka | [frightened] A wnuk? On przecież gorączkował. | [frightened] What about my grandson? He had that fever.
+b2.4.kruk | [firm] Wnuka chcę zobaczyć dzisiaj. | [firm] I want to see him today.
+s4.1.nowicka | [puzzled] Przyszła szczepionka. Tylko że pani Lidia już jest chora. | [puzzled] The vaccine's here. Except she's already sick.
+s4.2.kruk | [dry] Szczepi się przed zakażeniem. Teraz nic nie da. Do apteki z tym. | [dry] You vaccinate before the infection. It won't do a thing now. Send it back to the pharmacy.
