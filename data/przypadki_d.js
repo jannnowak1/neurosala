@@ -16306,7 +16306,7 @@ window.PRZYPADKI_D = {
    "img": "er_met"
   },
   "intro": "Niedziela, wieczór. Grzegorz Wrona (47 lat), stolarz, wraca z sobotniego wesela siostrzenicy. Rano czuł się dobrze, zjadł nawet jajecznicę. Po południu wróciły ból głowy i mdłości, a teraz widzi jak przez zamieć. W skierowaniu jedno słowo: „kac”.",
-  "kruk": "Kruk wręcza choremu zaproszenie ślubne i prosi o przeczytanie daty. Pan Grzegorz długo mruży oczy i mówi, że ładna czcionka. Kruk: „Bardzo ładna. Tylko trzyma ją pan do góry nogami. Po kacu boli głowa, proszę państwa. Po kacu się nie ślepnie.”",
+  "kruk": "Kruk wręcza choremu zaproszenie ślubne i prosi o przeczytanie daty. Pan Grzegorz długo mruży oczy i mówi, że ładna czcionka. Kruk: „Trzyma je pan do góry nogami, panie Grzegorzu.  Kto mu wpisał kaca? Po kacu boli głowa. Po kacu się nie ślepnie.”",
   "dowody": {
    "mgla": {
     "t": "Od popołudnia widzi jak w śnieżycy",
@@ -16464,25 +16464,29 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Zgaście to, błagam… Ten telewizor na suficie śnieży i śnieży. Łeb mi pęka.",
+      "t": "Mógłby ktoś zgasić to światło? Przepraszam. Głowa mi pęka. I śnieży mi wszędzie, gdzie nie spojrzę.",
       "op": [
        {
-        "t": "Co dokładnie pan widzi?",
+        "t": "Co pan teraz widzi? Po kolei.",
         "do": "widzi"
        },
        {
-        "t": "Kiedy to się zaczęło?",
+        "t": "Kiedy się zaczęło?",
         "do": "kiedy"
        },
        {
-        "t": "Co pan pił?",
+        "t": "Co pan pił na weselu?",
         "do": "pil"
        }
       ]
      },
      "widzi": {
-      "t": "No biało. Biało i takie kropki latają. Was tu widzę jak przez firankę. Stolarz jestem, a sęka bym teraz nie znalazł, jakbym na nim usiadł.",
+      "t": "Białe. Taka mgła. Jak się pan ruszy, to widzę, że się coś ruszyło. Ale twarzy panu nie widzę.",
       "op": [
+       {
+        "t": "Czego się pan boi?",
+        "do": "boi"
+       },
        {
         "t": "Wróćmy do początku.",
         "do": "s"
@@ -16490,7 +16494,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kiedy": {
-      "t": "No po obiedzie. Rano, słowo daję, jak młody bóg! Jeszcze się śmiałem, że kac mnie ominął.",
+      "t": "Po południu dopiero. Rano nic mi nie było, naprawdę. Zjadłem, pomogłem chłopakom krzesła znosić. Potem usiadłem na chwilę w kuchni. No i już tak zostało.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16499,10 +16503,10 @@ window.PRZYPADKI_D = {
       ]
      },
      "pil": {
-      "t": "Oj, a czego ja nie piłem… Co stało, to się piło. Najpierw normalnie, sklepową. A potem Zdzichu wyjął swoją. „Dla rodziny”, mówi.",
+      "t": "Wódkę. Jak to na weselu. Najpierw tę ze stołu. A później szwagier przyniósł swoją.",
       "op": [
        {
-        "t": "Jak smakowała ta „swoja”?",
+        "t": "Swoją, to znaczy jaką?",
         "do": "swoja"
        },
        {
@@ -16512,7 +16516,29 @@ window.PRZYPADKI_D = {
       ]
      },
      "swoja": {
-      "t": "No wódka jak wódka. Nic nie poczułem, kompletnie nic. I to mnie teraz najbardziej wkurza.",
+      "t": "Nie wiem. Nie pytałem. Córkę wydawał, chodził od jednego do drugiego i polewał. To się wtedy nie pyta. Normalnie smakowała.",
+      "op": [
+       {
+        "t": "Ile pan tego wypił?",
+        "do": "ilep"
+       },
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "boi": {
+      "t": "Stolarz jestem. Trzydzieści lat przy pile, wszystkie palce mam. Sęka bym teraz nie znalazł. Żonie proszę nie mówić, że pytałem, ale… to wróci?",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "ilep": {
+      "t": "Nie liczyłem. Sześć kieliszków, może siedem. Głupio mi, wie pan. Ja tyle normalnie nie piję.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16523,16 +16549,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kwas": {
-      "t": "Zakwaszony? Że co, jak ogórek? To odkwaście mnie, ludzie, bo ja we wtorek schody oddaję!"
+      "t": "Od wódki? Panie doktorze, ja nie jestem pijak. W przychodni też tak na mnie patrzyli."
      },
      "kanister": {
-      "t": "Z jakiego kanistra? Zdzichu mówił, że z butelki. Zdzichu! Chodź no tu!"
+      "t": "Z kanistra?  On mi sam nalewał. Do kieliszka. Jeszcze mówił: Grzesiek, za młodych."
      },
      "dno": {
-      "t": "Od środka mam chore? Kurczę… Doktorze, ja z oczu żyję."
+      "t": "Czyli nie przejdzie, jak się wyśpię.  Niech pan mówi wprost. Ja wolę wiedzieć."
      }
     },
-    "domysl": "No kac, a co. Tylko jakiś taki… spóźniony."
+    "domysl": "Wszyscy mówią, że kac. Ja kaca w życiu miałem. To nie jest kac."
    },
    "zona": {
     "n": "Bożena Wrona",
@@ -16540,25 +16566,29 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Z przychodni nas odesłali. Niech się wyśpi, powiedzieli. Trzydzieści lat go budzę po weselach. I jeszcze nigdy mnie nie spytał: a kto to?",
+      "t": "W przychodni kazali mu się wyspać. On mnie na korytarzu nie poznał. Stałam przed nim, tak jak teraz przed panem. I spytał, kto to.",
       "op": [
        {
-        "t": "Jak czuł się dziś rano?",
+        "t": "A rano? Jaki był?",
         "do": "rano"
        },
        {
-        "t": "Dużo wypił?",
+        "t": "Wypił więcej niż zwykle?",
         "do": "ile"
        },
        {
-        "t": "Ktoś jeszcze choruje?",
+        "t": "Kto jeszcze źle się czuje?",
         "do": "inni"
        }
       ]
      },
      "rano": {
-      "t": "Zdrowy jak koń! Jajecznicę zjadł, kawę wypił, krzesła z chłopakami nosił. A o czwartej siada i mówi: Bożena, skąd ta mgła w kuchni?",
+      "t": "Normalny. Jajecznicę zjadł, śmiał się, że chłopaków przetrzymał. A po czwartej siedzi w kuchni i pyta, co ja przypaliłam. Że dym. Nie było żadnego dymu.",
       "op": [
+       {
+        "t": "Co pani wtedy zrobiła?",
+        "do": "zrob"
+       },
        {
         "t": "Wróćmy do początku.",
         "do": "s"
@@ -16567,7 +16597,7 @@ window.PRZYPADKI_D = {
       "daje": "przerwa"
      },
      "ile": {
-      "t": "Tyle co zawsze. Do drugiej tańczył! Oberka! Niech mi ktoś zatańczy oberka po pijaku.",
+      "t": "Wypił, nie będę kłamać. Ale on po wódce śpiewa, a potem śpi. Nigdy nie było czegoś takiego.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16576,7 +16606,16 @@ window.PRZYPADKI_D = {
       ]
      },
      "inni": {
-      "t": "Pół wsi leży, normalnie, po weselu. Ale Zdzicha niech pan przyciśnie. On rodzinę przy stole sadzał.",
+      "t": "Nie wiem. Wszyscy odsypiają. Niech pan Zdzicha zapyta. On ich przy stole sadzał i on im polewał. Mnie dzisiaj unika.",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
+     },
+     "zrob": {
+      "t": "Nic. Powiedziałam, żeby nie wymyślał. Dwie godziny tak siedział, a ja garnki myłam.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16587,16 +16626,16 @@ window.PRZYPADKI_D = {
     },
     "przedstaw": {
      "kanister": {
-      "t": "Z kanistra?! Zabiję go. No zabiję! Pan mi męża ratuje, a ja idę do Zdzicha."
+      "t": "Siedział naprzeciwko. Patrzył na niego i mu dolewał. Proszę mnie teraz do Zdzicha nie wpuszczać."
      },
      "wujek": {
-      "t": "Heniek? Matko Boska. Heniek ma siedemdziesiąt lat i sam mieszka! Kto tam do niego zajrzy?"
+      "t": "Heniek? On sam mieszka. Ma siedemdziesiąt lat, nikt tam do jutra nie zajrzy. Gdzie ja mam telefon?"
      },
      "etanol": {
-      "t": "Czyli trzeźwy. To czemu mi po ścianach chodzi?"
+      "t": "Trzeźwy?  To czemu go odesłali? Nawet go nie zbadali. Powiedzieli, że od niego czuć."
      }
     },
-    "domysl": "Myślałam, że udaje, żeby garów nie myć. Do czwartej tak myślałam."
+    "domysl": "Myślałam, że przesadza. Do czwartej wszystko było dobrze, a potem myślałam, że przesadza."
    },
    "szwagier": {
     "n": "Zdzisław Pyrka",
@@ -16604,25 +16643,29 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "No wesele jak wesele. Wszystko legalnie, z paragonem. No… prawie wszystko.",
+      "t": "Pyrka, szwagier. To moja córka wczoraj za mąż wychodziła. Co z nim? Mówiłem mu, żeby podjadał.",
       "op": [
        {
-        "t": "Skąd była „swojska”?",
+        "t": "Skąd była ta druga wódka?",
         "do": "swoja"
        },
        {
-        "t": "Kto siedział przy waszym stole?",
+        "t": "Kto ją z panem pił?",
         "do": "kto"
        },
        {
-        "t": "Wszyscy zdrowi?",
+        "t": "Jak się czuje reszta?",
         "do": "zdrowi"
        }
       ]
      },
      "swoja": {
-      "t": "(poprawia krawat) A ze sprawdzonego źródła. Od swoich.",
+      "t": "(poprawia krawat) Od znajomego. Wszyscy tak na wesela biorą. Wie pan, ile kosztuje wesele na sto dwadzieścia osób?",
       "op": [
+       {
+        "t": "Od jakiego znajomego?",
+        "do": "znaj"
+       },
        {
         "t": "Wróćmy do początku.",
         "do": "s"
@@ -16630,7 +16673,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "kto": {
-      "t": "No swoi. Grzesiek, ja, Heniek, dwóch kuzynów i kierowca od orkiestry. Ja to ledwo usta umoczyłem, bo mam wrzody.",
+      "t": "Tylko rodzina. Grzesiek, ja, Heniek, dwóch kuzynów. I kierowca od orkiestry, bo się dosiadł. Ja prawie nie piłem. Wrzody mam.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16639,7 +16682,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "zdrowi": {
-      "t": "Heniek dzwonił, że z łóżka nie wstanie. Ale Heniek po weselu zawsze tak ma.",
+      "t": "Heniek dzwonił, że z łóżka nie wstanie. Ale to Heniek. On po weselu nigdy nie wstaje.",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -16647,26 +16690,35 @@ window.PRZYPADKI_D = {
        }
       ],
       "daje": "wujek"
+     },
+     "znaj": {
+      "t": "No znajomego. Nazwisko mam podać? To jest szpital czy komenda?",
+      "op": [
+       {
+        "t": "Wróćmy do początku.",
+        "do": "s"
+       }
+      ]
      }
     },
     "przedstaw": {
      "butelki": {
-      "t": "Byliście w remizie… No dobra. Był kanister. Pięć litrów. Rozrobiliśmy z wodą i cytryną, po ludzku.",
+      "t": "Byliście w remizie. Dobra. Był kanister. Pięć litrów. Sam to rozrabiałem, z wodą i z cytryną, i lałem do butelek. Nic nie było czuć.",
       "daje": "kanister"
      },
      "mgla": {
-      "t": "Jak to: nie widzi? Grzesiek nie widzi? (siada) O Jezu. To z tego kanistra. Pięć litrów tego było. Chciałem młodym trochę oszczędzić…",
+      "t": "Jak to nie widzi? W ogóle? (siada) To było z kanistra. Ja im chciałem zaoszczędzić. Osiem stów. O osiem stów mi chodziło.",
       "daje": "kanister"
      },
      "kanister": {
-      "t": "Od gościa z parkingu, przy obwodnicy. Czysty spirytus, mówił. A jak nie wypijecie, to będzie do szyb. Ja myślałem, że on żartuje!",
+      "t": "Od faceta z parkingu. Miał tego pełną pakę. Czysty spirytus, mówi. I że szyby też tym umyję. Zaśmiał się. To ja też się zaśmiałem.",
       "daje": "zrodlo"
      },
      "kwas": {
-      "t": "Ja się na tym nie znam. Ale po minie widzę, że jest źle."
+      "t": "Ja nie wiem, co to znaczy. On z tego wyjdzie? Niech mi pan powie, że wyjdzie."
      }
     },
-    "domysl": "Sałatka jarzynowa. Mówię wam, sałatka. Ja bym sprawdził sałatkę."
+    "domysl": "Sałatka. W cieple stała, od razu mówiłem.  To na pewno ta sałatka."
    }
   },
   "wizyta": {
@@ -16784,7 +16836,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "zona",
-       "Panie docencie, Heniek nie odbiera! Od południa do niego dzwonię!"
+       "Panie docencie, Heniek nie odbiera. Od południa dzwonię. Od południa!"
       ],
       [
        "kruk",
@@ -17046,11 +17098,11 @@ window.PRZYPADKI_D = {
      ],
      [
       "zona",
-      "Zdzichu przeprasza. Wódkę ci kupił na urodziny. Sklepową! Z paragonem!"
+      "Zdzichu siedzi w samochodzie. Boi się wejść. Przywiózł ci wódkę. Sklepową, z paragonem."
      ],
      [
       "pacjent",
-      "I co z nią zrobiłaś?"
+      "Niech wejdzie. A wódka?"
      ],
      [
       "zona",

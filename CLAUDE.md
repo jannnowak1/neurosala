@@ -297,6 +297,7 @@ Plik 512×320 może mieć w środku dwa razy grubszy piksel (tak było z `er_met
 3. W wierszu `K` nie używaj cudzysłowów „ ” ani “ ”, bo ucinają kwestię: po polsku » «, po angielsku ‘ ’.
 4. Przed nagraniem przeczytaj **każdą** kwestię w obu językach: gramatyka, płeć, wiek i region mówiącego, sens w tym przypadku. Po angielsku uważaj na dosłowne tłumaczenia („putting her down” znaczy usypianie zwierzęcia), litry i kilogramy, polskie imiona zwierząt.
 5. `glosy.py --watki=N`: ile nagrań naraz (dwa języki jednocześnie: 3 i 2).
+6. **Bez kabaretu** (uwaga Jana, 2026-12-30): chory i rodzina mówią poważnie i po ludzku, ze strachem, wstydem, unikami. Kwestia nie kończy się puentą, żart najwyżej raz na przypadek i z charakteru postaci. Pytania gracza jak w rozmowie, z dopytywaniem (węzeł pod węzłem). Wzór: `met`. Głosy rozmowne, nie lektorskie.
 
 ### Dźwięki i tło (od 2026-12-29)
 1. `tools/dzwieki.py` nagrywa w ElevenLabs efekty i tła (40 kredytów za sekundę) i składa `data/dzwieki.js` (base64, bo gra działa też z dysku). Wspólne dla obu języków.
