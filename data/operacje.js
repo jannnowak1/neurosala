@@ -24,7 +24,7 @@ window.OPERACJE = {
 dek: {t: 'Odbarczenie tylnego dołu czaszki',
  cel: 'Dolne części móżdżku, migdałki, wpadły w otwór wielki jak korek. Płyn mózgowo-rdzeniowy nie może swobodnie przepływać, a w rdzeniu powstaje jama. Operacja robi miejsce: zdejmuje kość, która ściska, i poszerza oponę.',
  kroki: [
-  ['Marker: linia środkowa', 'Dostęp idzie dokładnie środkiem karku. Mięśnie prawej i lewej strony spotykają się tam w pasmie, które prawie nie krwawi.', 'Zejście w bok oznacza krwawienie z mięśni i zbliża do tętnic kręgowych.'],
+  ['Marker: linia środkowa', 'Dostęp idzie dokładnie środkiem karku. Mięśnie prawej i lewej strony spotykają się tam w paśmie, które prawie nie krwawi.', 'Zejście w bok oznacza krwawienie z mięśni i zbliża do tętnic kręgowych.'],
   ['Skalpel: cięcie skóry', 'Cięcie od potylicy w dół karku odsłania tył czaszki i dwa pierwsze kręgi.', 'Prowadź po linii. Najpierw time-out.'],
   ['Haki: odsunięcie mięśni', 'Rozchylają mięśnie karku. Widać kość potyliczną, otwór wielki i łuk pierwszego kręgu.', ''],
   ['Elewator: płatek okostnej', 'Okostna to cienka błona na kości. Kawałek pobrany teraz posłuży na końcu jako łata do opony. Własnej tkanki organizm nie odrzuci.', 'Pobierz ją z gładkiej kości u góry pola, zanim zaczniesz wiercić.'],
@@ -89,7 +89,7 @@ crani: {t: 'Kraniotomia: krwiak nadtwardówkowy',
  koniec: 'Chory jedzie na intensywną terapię. Co godzinę sprawdza się przytomność i źrenice, a kontrolną tomografię robi się w ciągu doby, przy pogorszeniu natychmiast. Największe błędy tej operacji to zła strona, za małe okno i otwarcie opony bez potrzeby.',
  zrodla: [{tytul: 'Craniotomy, Craniectomy', wydawca: 'Mayfield Brain & Spine', url: 'https://mayfieldclinic.com/pe-craniotomy.htm', dostep: '2026-12-26'}, {tytul: 'Epidural hematoma', wydawca: 'MedlinePlus', url: 'https://medlineplus.gov/ency/article/001412.htm', dostep: '2026-12-26'}, {tytul: 'Surgical site infections: prevention and treatment (NG125)', wydawca: 'NICE', url: 'https://www.nice.org.uk/guidance/ng125/chapter/Recommendations', dostep: '2026-12-26'}]},
 cranis: {t: 'Kraniotomia: ostry krwiak podtwardówkowy',
- cel: 'Tym razem krew leży głębiej: pod oponą twardą, na samej powierzchni mózgu. Droga przez skórę i kość jest taka sama jak przy krwiaku nadtwardówkowym, ale oponę trzeba otworzyć, a na końcu szczelnie zszyć.',
+ cel: 'Tym razem krew leży głębiej: pod oponą twardą, na samej powierzchni mózgu. Droga przez skórę i kość jest taka sama jak przy krwiaku nadtwardówkowym, ale oponę trzeba otworzyć, a na końcu zszyć tak, żeby nic nie przeciekało.',
  kroki: [
   ['Marker: linia cięcia', 'Marker rysuje plan na skórze i jeszcze niczego nie przecina. Krwiak podtwardówkowy rozlewa się szeroko, dlatego linia musi dać miejsce na duże okno w kości.', 'Sprawdź stronę. Ten krwiak jest po lewej, więc lewa strona głowy musi być u góry.', 'Weź MARKER i kliknij nad uchem, w środek krwiaka z tomografii (na poziomie Nauka pokazuje go żółty celownik). Gra sama narysuje wokół linię cięcia.'],
   ['Skalpel: cięcie skóry', 'Duży łuk pozwala odchylić płat skóry razem z jego naczyniami i odsłonić dużo kości.', 'Chory brał lek przeciwkrzepliwy. Jeśli jego działanie nie zostało odwrócone, każde cięcie krwawi mocniej.', 'Weź SKALPEL, przytrzymaj przycisk przy jednym końcu linii i prowadź po niej aż do drugiego końca.'],

@@ -37,6 +37,20 @@ if ANG:  # w angielskiej grze imiona są podmienione na gotowym tekście
         a, _, b = w.partition('=')
         if a and b and not a.startswith('#'):
             GRA_AKT = {re.sub(rf'\b{re.escape(a)}\b', b, k): re.sub(rf'\b{re.escape(a)}\b', b, v) for k, v in GRA_AKT.items()}
+# wykłady: skróty i zapisy, które głos czyta źle (tylko do mowy)
+SKROTY = [(r'cm³', 'cubic centimeters'), (r'ABC/2', 'A B C over two'), (r'L(\d)/L(\d)', r'L \1, L \2'), (r'L5/S1', 'L 5, S 1'), (r'L1–L2', 'L 1, L 2'), (r'(\d)–(\d)', r'\1 to \2'), (r'anti-NMDA', 'anti N M D A'), (r'LGI1', 'L G I one'),
+          (r'\bPRES\b', 'press'), (r'NMOSD', 'N M O S D')] if ANG else [
+          (r'cm³', 'centymetrów sześciennych'), (r'ABC/2', 'a be ce przez dwa'), (r'L4/L5', 'el cztery, el pięć'), (r'L5/S1', 'el pięć, es jeden'), (r'L1–L2', 'el jeden, el dwa'), (r'L4 i L5', 'el cztery i el pięć'), (r'(\d)–(\d)', r'\1 do \2'),
+          (r'\bTK\b', 'te-ka'), (r'\bGCS\b', 'gie-ce-es'), (r'\bABCDE\b', 'a-be-ce-de-e'), (r'\bCPP\b', 'ce-pe-pe'), (r'\bCRASH\b', 'krasz'), (r'\bINR\b', 'i-en-er'), (r'\bEEG\b', 'e-e-gie'), (r'\bMR\b', 'em-er'), (r'\bNMOSD\b', 'en-em-o-es-de'),
+          (r'\bNMDA\b', 'en-em-de-a'), (r'\bLGI1\b', 'el-gie-i jeden'), (r'\bPSP\b', 'pe-es-pe'), (r'\bSLA\b', 'es-el-a'), (r'\bCIDP\b', 'ce-i-de-pe'), (r'\bXa\b', 'dziesięć a')]
+
+
+def wymow(t):
+    for a, b in SKROTY:
+        t = re.sub(a, b, t)
+    return t
+
+
 NAPIS = r"'((?:[^'\\\n]|\\.)*)'"  # napis w kodzie JS w pojedynczych cudzysłowach
 
 
@@ -98,6 +112,11 @@ def kwestie(obs):
         raise SystemExit('Liczba przypadków klasycznych nie zgadza się z obsadą')
     for c, w in zip(obs['klasyczne'], slowa):
         o += [('klasyczne', c, czysty(t), '') for t in re.findall(NAPIS, w) if t]
+    # wykłady: teksty składa ta sama funkcja co w grze
+    r = subprocess.run(['deno', 'run', '--allow-read', 'tools/wyklady.js', STRONA.relative_to(ROOT).as_posix(), DANE.relative_to(ROOT).as_posix()], capture_output=True, cwd=ROOT)
+    if r.returncode:
+        raise SystemExit('wyklady.js: ' + r.stderr.decode('utf-8', 'replace'))
+    o += [('wyklady', k, t, '') for k, t in json.loads(r.stdout) if t]
     return list({(g, k, t): (g, k, t, s) for g, k, t, s in o}.values())
 
 
@@ -146,6 +165,8 @@ def main():
         # didaskalia w nawiasach są na ekranie, ale nikt ich nie mówi
         akt = GRA_AKT.get(re.sub(r'[„“”]', '"', t))
         mowa = re.sub(r'\([^)]*\)\s*', '', akt or t).strip()
+        if g == 'wyklady':
+            mowa = '[explaining, engaged] ' + wymow(mowa)
         for z, na in MOWA.items():
             mowa = mowa.replace(z, na)
         rola.setdefault(i, set()).update((g, k))

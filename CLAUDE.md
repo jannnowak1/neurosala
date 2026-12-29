@@ -303,6 +303,12 @@ Plik 512×320 może mieć w środku dwa razy grubszy piksel (tak było z `er_met
 2. `SND.play('klucz')` gra nagranie, a gdy go brak, starą syntezę. Tło wybiera się samo po grafice sceny na ekranie: tabela `AMBN`. Nowa scena spoza wzorców dostaje „dom”. Pod głosem tło cichnie.
 3. Przycisk dźwięku ma trzy stany: wszystko, bez tła, cisza. Test: `review/test/dzwiek.py [--en]`.
 
+### Głosy wykładów (od 2026-12-29)
+1. Każdy slajd wykładu i każdy krok operacji ma nagranie. Tekst składa `wykT` w `index.html`; `tools/wyklady.js` bierze tę funkcję i spis wykładów prosto z gry, a `glosy.py` nagrywa. Obsada: klucz `wyklady` (`prof`, `rad`, `vas`) w obu plikach obsady.
+2. Skróty (TK, GCS, cm³, L4/L5) mają zapis do mowy w `SKROTY` w `glosy.py`. Nowy skrót w wykładzie dopisz tam.
+3. `glosy.py` i `wyklady.js` szukają linii zaczynających się od `const LEC=[`, `const OPS={`, `const wykT=` oraz dwóch linii z `LEC.push`: nie dziel ich na kilka.
+4. Przycisk „Wyłącz głos” dotyczy tylko wykładów (localStorage `neurosalaWyklad`). Test: `review/test/wykl_glos.py [--en]`.
+
 ### Telefon (od 2026-12-29)
 1. Układ telefonu to klasa `.tel` na `<html>` (`.poz` poziomo, `.dotyk` ekran dotykowy, `.okno` otwarte okienko), blok CSS „TELEFON” i blok JS „TELEFON” w `index.html`. Komputer zostaje bez zmian.
 2. Gabinet ma trzy zakładki na dole (`kZak`: `s` śledztwo, `t` tablica, `z` zespół). Dowód: stuknięcie otwiera arkusz `kArk` z przyciskami ZA i PRZECIW, a palcem wyciąga się kartę ze skrzynki; przypiętą kartę trzeba przytrzymać.

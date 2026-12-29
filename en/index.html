@@ -380,7 +380,7 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 <script src="en/data/przypadki_d.js?v=aea99d48"></script>
 <script src="en/data/wiedza.js?v=c12e5cbe"></script>
 <script src="en/data/operacje.js?v=d9a44a6b"></script>
-<script src="en/data/glosy.js?v=5e43026c"></script>
+<script src="en/data/glosy.js?v=1359d35a"></script>
 <script src="assets/scene_home_bath.hit.js"></script>
 <script src="assets/scene_kitchen.hit.js"></script>
 <script src="assets/scene_garage.hit.js"></script>
@@ -2994,6 +2994,12 @@ function popupTemp(lv,txt){let on=0,done=0;const F='bad_twarz_'+kogo(),cv=docume
 const OPS={dek:['chi_op','prof'],crani:['edh','prof'],cranis:['asdh','prof'],burr:['csdh','prof'],evd:['sah','vas'],shunt:['nph_op','vas'],tss:['pit_op','rad'],mvd:['tn_op','vas'],spine:['ces_op','prof'],aspi:['rop_op','vas'],biop:['chl_op','rad'],lar:['oph_op','vas']},OPD=window.OPERACJE||{};
 const opKlucz=()=>MODE()||(SUB()?'cranis':'crani'),opKey=()=>'op_'+opKlucz();
 Object.entries(OPS).forEach(([k,[,who]])=>LEC.push({id:'op_'+k,who,t:OPD[k].t,fig:'op_'+k,op:k,enc:[],sl:[...Array(OPD[k].kroki.length+4)].map(()=>['','']),zrodla:OPD[k].zrodla}));
+/* wykłady mówione: wykT składa tekst slajdu do nagrania; tools/wyklady.js bierze tę funkcję i spis wykładów prosto stąd, a tools/glosy.py nagrywa. Kto mówi: 'wyklady/prof|rad|vas' */
+const wykT=(L,i)=>{let t;if(L.op){const O=OPD[L.op],n=O.kroki.length;t=i===0?O.cel:i===1?Object.values(PRZYGOTOWANIE).map(x=>x[0]+'. '+x[1]).join(' '):i===n+2?O.leki:i===n+3?O.koniec:O.kroki[i-2].slice(1,3).filter(Boolean).join(' ')}else t=L.sl[i][1];return t.replace(/<[^>]+>/g,'')};
+let wykG=(()=>{try{return localStorage.getItem('neurosalaWyklad')!=='0'}catch(e){return true}})(),wykOn=0;
+const wykCisza=()=>{if(wykOn){wykOn=0;VOICE.stop()}};
+function wykMow(L,i){const b=document.createElement('button');b.className='btn';b.id='lGl';$('lAll').before(b);const u=()=>{b.textContent=wykG?'Mute voice':'Unmute voice'},m=()=>{wykCisza();if(wykG&&SND.on){wykOn=1;VOICE.say(wykT(L,i),L.who==='rad'?'f':'m',null,null,'wyklady/'+(L.who||'prof'))}};
+ b.onclick=()=>{wykG=!wykG;try{localStorage.setItem('neurosalaWyklad',wykG?'1':'0')}catch(e){}u();m()};u();m()}
 /* pokaz biopsji zdradza rozwiązanie przypadku, więc czeka, aż gracz go skończy */
 const opWolno=k=>k!=='lar'||(save.kd||{}).oph!=null||!!(s&&screen==='game'&&s.cid==='oph_op')||!!(K&&K.cid==='oph'&&K.done);
 /* bieżący krok operacji: numer w OPD[klucz].kroki albo zadanie z panelu ZESPÓŁ */
@@ -3084,7 +3090,7 @@ function opWyklad(L,ii,inG){const kl=L.op;if(!opWolno(kl)){lecList();return}cons
   :`<h3>After the operation</h3><p>${O.koniec}</p>${O.zrodla?`<details class="mut"><summary>Sources (${O.zrodla.length})</summary><ul>${O.zrodla.map(z=>`<li><a href="${z.url}" target="_blank" rel="noopener">${z.tytul}</a>, ${z.wydawca}</li>`).join('')}</ul></details>`:''}`;
  $('mbox').className='mbox panel lec';$('mbox').innerHTML=`<div class="ttl"><span>THE OPERATION FROM A TO Z · ${P.n}</span><span>${i+1}/${N}</span></div><div class="pb"><p class="mut" style="margin:0">${O.t}</p>${nav}<div class="opw">${lek?`<div class="plyny">${PLYNY.map(([a,k,u])=>{const m=MEDS.find(x=>x[0]===a);return`<div><img src="assets/icon_${m[2]}.png" alt="" width="48" height="48"><p><b>${m[1]}.</b> ${k}${u?` <span class="uw2">${u}</span>`:''}</p></div>`}).join('')}</div>`:`<canvas id="${krok?'opC':'hall'}" aria-label="${krok?'Demonstration of the step':'Lecture hall'}"></canvas>`}<div>${tx}</div></div>
  <div class="row" style="flex-wrap:wrap"><button class="btn" id="lPrev" ${i===0?'disabled':''}>◄ Back</button>${i<N-1?'<button class="btn pri" id="lNext">Next ►</button>':''}${na?`<button class="btn ${i===N-1?'pri':''}" id="opT">Practice this operation</button>`:''}<button class="btn" id="lAll">All lectures</button><button class="btn ${i===N-1&&!na||nr!=null?'pri':''}" id="lX">${screen==='kruk'?(opWr?'Back to the decision':'Back to the board'):s&&screen==='game'?(s.scene==='or'?'Back to the operation':'Back to the patient'):'Close'}</button></div></div>`;openM();
- hallFig=null;opW=null;if(krok){opW={kl,i:kr,st:[opStan(kl,kr),opStan(kl,kr+1)],t0:performance.now(),dl:5600};opGraj(performance.now())}else if(!lek)drawHall($('hall'),i===1?'check':'op_'+kl+(i===0?'#0':'#99'));
+ wykMow(L,i);hallFig=null;opW=null;if(krok){opW={kl,i:kr,st:[opStan(kl,kr),opStan(kl,kr+1)],t0:performance.now(),dl:5600};opGraj(performance.now())}else if(!lek)drawHall($('hall'),i===1?'check':'op_'+kl+(i===0?'#0':'#99'));
  $('mbox').querySelectorAll('[data-opi]').forEach(b=>b.onclick=()=>opWyklad(L,+b.dataset.opi,inG));$('lPrev').onclick=()=>opWyklad(L,i-1,inG);if($('lNext'))$('lNext').onclick=()=>opWyklad(L,i+1,inG);$('lAll').onclick=lecList;if($('opT'))$('opT').onclick=()=>opCwicz(D1);
  $('lX').onclick=()=>{closeM();opW=null;if(opWr&&screen==='kruk'){const f=opWr;opWr=null;f();return}if(s&&screen==='game')render()}}
 /* wykład o bieżącej operacji: zawsze dostępny i bez kary (życzenie Jana); na poziomie Nauka otwiera się na bieżącym kroku, wyżej od początku */
@@ -3194,8 +3200,8 @@ function lecture(id,i=0,inGame=!!s&&screen==='game'&&s.scene!=='end'){const L=LE
  ${last&&h?`<div class="hintbox"><b>CLEAR HINT: WHAT TO DO NOW</b><p style="margin:4px 0 0">${h}</p>${D().lp?`<p class="mut" style="margin:4px 0 0;font-size:18px">On this level every lecture hint costs ${D().lp} pts.</p>`:''}</div>`:''}
  ${last?`<p class="mut" style="margin-top:8px">In the encyclopedia: ${L.enc.map(e=>`<button class="btn" style="min-height:34px;padding:2px 8px;margin:2px" data-encn="${e}">${e}</button>`).join('')}</p>${L.zrodla?`<details class="mut"><summary>Sources (${L.zrodla.length})</summary><ul>${L.zrodla.map(z=>`<li><a href="${z.url}" target="_blank" rel="noopener">${z.tytul}</a>, ${z.wydawca}</li>`).join('')}</ul></details>`:''}`:''}</div>
  <div class="row"><button class="btn" id="lPrev" ${i===0?'disabled':''}>◄ Back</button>${last?'':`<button class="btn pri" id="lNext">Next ►</button>`}<button class="btn" id="lAll">All lectures</button><button class="btn ${last?'pri':''}" id="lX">${screen==='kruk'?'Back to the board':s&&screen==='game'?'Back to the patient':'Close'}</button></div></div>`;openM();
- drawHall($('hall'),L.fig);$('lPrev').onclick=()=>lecture(id,i-1,inGame);if($('lNext'))$('lNext').onclick=()=>lecture(id,i+1,inGame);$('lAll').onclick=lecList;$('lX').onclick=()=>{closeM();if(s&&screen==='game')render()}}
-function lecList(){const cur=s&&screen==='game'?lecFor():null;$('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>LECTURE HALL</span><span>three lecturers</span></div><div class="pb"><p>Choose a lecture. ★ marks lectures on whole groups of diseases: how to tell them apart and where the traps are. ${cur?'The lecture for the current stage is highlighted and ends with a clear hint.':''}</p>
+ drawHall($('hall'),L.fig);wykMow(L,i);$('lPrev').onclick=()=>lecture(id,i-1,inGame);if($('lNext'))$('lNext').onclick=()=>lecture(id,i+1,inGame);$('lAll').onclick=lecList;$('lX').onclick=()=>{closeM();if(s&&screen==='game')render()}}
+function lecList(){wykCisza();const cur=s&&screen==='game'?lecFor():null;$('mbox').className='mbox panel';$('mbox').innerHTML=`<div class="ttl"><span>LECTURE HALL</span><span>three lecturers</span></div><div class="pb"><p>Choose a lecture. ★ marks lectures on whole groups of diseases: how to tell them apart and where the traps are. ${cur?'The lecture for the current stage is highlighted and ends with a clear hint.':''}</p>
  <h4 style="color:var(--ye);margin:10px 0 4px">OPERATIONS FROM A TO Z: every step shown on the picture from the operation</h4>${opLista()}
  ${Object.entries(LECT).map(([k,P])=>`<h4 style="color:var(--ye);margin:10px 0 4px">${P.n} · ${P.r}</h4><div class="lecl">${LEC.filter(l=>!l.op&&(l.who||'prof')===k).sort((a,b)=>!a.grupa-!b.grupa).map(l=>`<button class="btn ${l.id===cur?'pri':''} ${s&&screen==='game'&&l.enc.some(e=>C().enc.includes(e))?'done':''}" data-lec="${l.id}">${l.grupa?'★ ':''}${l.t}</button>`).join('')}</div>`).join('')}<div class="row"><button class="btn" id="lX">Close</button></div></div>`;openM();$('lX').onclick=()=>{closeM();if(s&&screen==='game')render()}}
 
@@ -3689,7 +3695,7 @@ function lupa(e){let L=$('lupa');if(!e){lupE=null;if(L)L.hidden=true;return}if(!
 /* okno, którego nie da się zamknąć kliknięciem obok ani Esc (nagły objaw) */
 let modalLock=false;
 function openM(){paused=true;$('modal').hidden=false;document.documentElement.classList.add('okno');const z=$('mbox').querySelector('.pb');if(z&&!modalLock&&!z.querySelector('.kbcz'))z.insertAdjacentHTML('afterbegin',kBedCz())}
-function closeM(){$('modal').hidden=true;paused=false;document.documentElement.classList.remove('okno')}
+function closeM(){wykCisza();$('modal').hidden=true;paused=false;document.documentElement.classList.remove('okno')}
 function warn(t,go,lab){$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl" style="background:var(--ye)"><span>CAUTION</span></div><div class="pb"><div class="mentor"><canvas id="wspr"></canvas><div><b>Dr. Holly Harper</b><p>${t}</p></div></div><div class="row"><button class="btn pri" id="wBack">I'll change my decision</button><button class="btn" id="wGo">${lab}</button></div></div>`;openM();drawMentor($('wspr'));$('wBack').focus();
  $('wBack').onclick=()=>{closeM();render()};$('wGo').onclick=()=>{closeM();go();render()}}
 let encTab='case',encDz='choroby';

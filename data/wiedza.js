@@ -1795,7 +1795,7 @@ window.WYKLADY_GRUP = [
    ],
    [
     "Gdy mózg atakuje sam siebie",
-    "Psychoza z napadami i dziwnymi ruchami u młodej osoby: przeciwciała anty-NMDA. Pamięć ginąca w tygodnie, niski sód i szarpnięcia ręki z twarzą: LGI1. MR bywa wtedy prawidłowy."
+    "Psychoza z napadami i dziwnymi ruchami u młodej osoby: przeciwciała anty-NMDA. Pamięć ginąca w tygodnie, niski sód i szarpnięcia ręki i twarzy: LGI1. MR bywa wtedy prawidłowy."
    ],
    [
     "Pułapki",
@@ -2246,7 +2246,7 @@ window.WYKLADY_GRUP = [
    ],
    [
     "Kiedy nie operować",
-    "Większość rw mija sama. Zwężenie na obrazie bez objawów zostawiamy w spokoju. Nożem leczy się pacjenta, a nie zdjęcie."
+    "Rwa kulszowa zwykle mija sama. Zwężenie na obrazie bez objawów zostawiamy w spokoju. Nożem leczy się pacjenta, a nie zdjęcie."
    ]
   ],
   "zrodla": [

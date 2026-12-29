@@ -1,4 +1,6 @@
 {
+"Wyłącz głos": "Mute voice",
+"Włącz głos": "Unmute voice",
 "TK": "CT",
 "USG": "Ultrasound",
 "RTG": "X-ray",
@@ -294,7 +296,7 @@
 "Hakami odchylamy płat skórno-mięśniowy w stronę ucha. Odsłania się kość skroniowa.": "With retractors we turn the scalp and muscle flap toward the ear. The temporal bone is exposed.",
 "Kraniotomia: otwory i kraniotom": "Craniotomy: burr holes and craniotome",
 "Otwory": "Burr holes",
-"Perforatorem wiercimy trzy, cztery otwory na obwodzie przyszłego okna. Rozstawiamy je szeroko, wokół całego krwiaka z TK, inaczej część skrzepu zostanie pod kością.": "With the perforator we drill three or four holes around the edge of the future window. Space them widely, around the whole hematoma seen on CT, or some clot will stay under the bone.",
+"Perforatorem wiercimy trzy, cztery otwory na obwodzie przyszłego okna. Rozstawiamy je szeroko, wokół całego krwiaka widocznego na tomografii, inaczej część skrzepu zostanie pod kością.": "With the perforator we drill three or four holes around the edge of the future window. Space them widely, around the whole hematoma seen on CT, or some clot will stay under the bone.",
 "Piłę ze stopką prowadzimy od otworu do sąsiedniego otworu, po obwodzie, aż obejdziemy cały płat. Nigdy na skos przez środek.": "We guide the footplate saw from one hole to the next, around the edge, until we are all the way around the flap. Never diagonally across the middle.",
 "Elewatorem podważamy płat i zdejmujemy go. Pod spodem ciemnoczerwony, galaretowaty skrzep.": "We lift the flap with the elevator and take it off. Underneath is dark red, jelly-like clot.",
 "Ewakuacja krwiaka i hemostaza": "Evacuating the hematoma and hemostasis",
