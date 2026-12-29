@@ -75,7 +75,7 @@ def main():
     o = {}
     for k, s, t, petla, f in W:
         if not f.exists(): continue
-        fl = 'loudnorm=I=-24:TP=-3' if petla else 'silenceremove=start_periods=1:start_threshold=-45dB,loudnorm=I=-18:TP=-2'
+        fl = 'highpass=f=110,highpass=f=110,loudnorm=I=-24:TP=-3' if petla else 'silenceremove=start_periods=1:start_threshold=-45dB,loudnorm=I=-18:TP=-2'
         m = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-af', fl, '-ar', '44100' if not petla else '32000', '-ac', '1', '-b:a', '56k' if petla else '64k', '-f', 'mp3', '-'], capture_output=True, check=True).stdout
         o[k] = base64.b64encode(m).decode()
     p = R / 'data/dzwieki.js'

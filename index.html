@@ -378,9 +378,9 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 
 <script src="data/choroby.js?v=64f19045"></script>
 <script src="data/przypadki_d.js?v=ccf160ba"></script>
-<script src="data/wiedza.js?v=606e7e56"></script>
+<script src="data/wiedza.js?v=4af030fe"></script>
 <script src="data/operacje.js?v=d10d7b03"></script>
-<script src="data/glosy.js?v=c25cc63d"></script>
+<script src="data/glosy.js?v=1878dceb"></script>
 <script src="assets/scene_home_bath.hit.js"></script>
 <script src="assets/scene_kitchen.hit.js"></script>
 <script src="assets/scene_garage.hit.js"></script>
@@ -528,7 +528,7 @@ const SND=(()=>{let ac=null,master=null,nb=null,on=(()=>{try{return localStorage
  /* nagrane efekty i tła (tools/dzwieki.py): plik wczytuje się po pierwszym dźwięku; zanim dojdzie albo gdy go brak, gra synteza */
  let tlo=(()=>{try{return localStorage.getItem('neurosalaTlo')!=='0'}catch(e){return true}})(),pob=0,cisz=0,tl=null,tlN='';const B={},GL={suck:.35,krani:.45,drill:.5,telefon:.4,karetka:.5,drzwi:.6,scalpel:.4,scratch:.45};
  function dek(k){const z=(window.DZWIEKI||{})[k];if(!z||B[k]!==undefined)return;B[k]=null;const b=atob(z),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);const g=x=>{B[k]=x};const r=ac.decodeAudioData(u.buffer,g,()=>{});r&&r.catch&&r.catch(()=>{})}
- function pobierz(){if(pob)return;pob=1;const e=document.createElement('script');e.src='data/dzwieki.js?v=0';e.onload=()=>Object.keys(window.DZWIEKI||{}).forEach(k=>k.startsWith('amb_')||dek(k));document.head.append(e)}
+ function pobierz(){if(pob)return;pob=1;const e=document.createElement('script');e.src='data/dzwieki.js?v=11107a71';e.onload=()=>Object.keys(window.DZWIEKI||{}).forEach(k=>k.startsWith('amb_')||dek(k));document.head.append(e)}
  /* ssak trzyma się, dopóki kolejne wywołania przychodzą; reszta to pojedyncze strzały, nowy ucina poprzedni taki sam */
  const gr={};
  function smp(k,ms){const b=B[k];if(!b)return false;const t=T(),st=gr[k];if(ms&&k!=='suck'&&st&&st.do>t+.12)return true;
@@ -745,7 +745,7 @@ const eBtn=x=>`<button class="btn" style="min-height:30px;padding:1px 8px;margin
 const LEC=[
  {id:'gcs',t:'Badanie po urazie głowy: GCS i źrenice',fig:'gcs',enc:['Ocena ABCDE','Skala Glasgow (GCS)','Źrenice'],sl:[
   ['Najpierw ABCDE','Proszę państwa, zanim zachwycicie się neurologią, sprawdźcie, czy pacjent oddycha. Drogi oddechowe, oddech, krążenie. Dopiero potem D jak „disability”: stan neurologiczny.'],
-  ['Skala Glasgow','Trzy pytania. Czy otwiera oczy, i na co: samo, na głos, na ból? Czy odpowiada z sensem? Czy spełnia polecenie „proszę ścisnąć moją rękę”? Każda rubryka ma punkty, razem od 3 do 15. Ważny jest trend: spadek o dwa punkty to alarm.'],
+  ['Skala Glasgow','Trzy pytania. Czy otwiera oczy, a jeśli tak, to kiedy: sam z siebie, na głos, na ból? Czy odpowiada z sensem? Czy spełnia polecenie „proszę ścisnąć moją rękę”? Każda rubryka ma punkty, razem od 3 do 15. Ważny jest trend: spadek o dwa punkty to alarm.'],
   ['Źrenice i strony ciała','Latarka do oka, potem do drugiego. Szersza, leniwa źrenica po jednej stronie to nerw okoruchowy uciskany przez wgłabiający się mózg. Niedowład pojawia się zwykle po stronie przeciwnej. Babiński dodatni? Droga piramidowa cierpi.']]},
  {id:'edh',t:'Przerwa jasna i krwiak nadtwardówkowy',fig:'pupil',enc:['Przerwa jasna','Tętnica oponowa środkowa','Wgłobienie'],sl:[
   ['Historia jak z podręcznika','Uderzenie w skroń, krótka utrata przytomności, chory wstaje i rozmawia. Godzinę później jest senny i wymiotuje. To przerwa jasna: tętnica oponowa środkowa krwawi pod kością.'],
@@ -754,7 +754,7 @@ const LEC=[
  {id:'ct',who:'rad',t:'Jak czytać TK głowy',fig:'lens',enc:['Czytanie TK: strony i okna','Krwiak nadtwardówkowy a podtwardówkowy','Objętość krwiaka: wzór ABC/2'],sl:[
   ['Strony','Pierwsza pułapka: prawa strona pacjenta jest po lewej stronie obrazu. Patrzycie od stóp. Co roku ktoś na egzaminie operuje złą stronę.'],
   ['Kształt mówi wszystko','Dwuwypukła soczewka, jaśniejsza od mózgu, przyklejona do kości: krwiak nadtwardówkowy. Sierp wzdłuż całej półkuli: podtwardówkowy. Przewińcie warstwy i zmieńcie okno na kostne: zobaczycie złamanie.'],
-  ['Ile tego jest','Wzór ABC/2: dwie średnice razy wysokość, przez dwa. Do tego przesunięcie linii środkowej. Powyżej 30 cm³ krwiaka nadtwardówkowego nie ma dyskusji.']]},
+  ['Ile tego jest','Wzór ABC/2: dwie średnice razy wysokość, przez dwa. Do tego przesunięcie linii środkowej. Krwiak nadtwardówkowy powyżej 30 cm³? Tu nie ma dyskusji.']]},
  {id:'dec',t:'Kwalifikacja i ochrona mózgu przed salą',fig:'cpp',enc:['Wskazania do operacji','Ochrona mózgu przed salą','Kortykosteroidy w urazie'],sl:[
   ['Decyzja','Krwiak nadtwardówkowy powyżej 30 cm³ operujemy niezależnie od GCS. Obserwacja ma sens tylko przy małym, cienkim krwiaku bez objawów.'],
   ['Zanim pojedzie na salę','Mózg potrzebuje ciśnienia: CPP to ciśnienie tętnicze minus śródczaszkowe. Ciśnienie skurczowe co najmniej 110, saturacja powyżej 94, wezgłowie 30 stopni. Mannitol może kupić chwilę czasu.'],
@@ -802,7 +802,7 @@ const LEC=[
   ['Kiedy wrócić','Do leku przeciwkrzepliwego wracamy dopiero po kontrolnym TK, zwykle po kilku tygodniach, razem z kardiologiem.']]},
  {id:'csdh',who:'prof',t:'Przewlekły krwiak podtwardówkowy',fig:'csdh',enc:['Przewlekły krwiak podtwardówkowy','Leki przeciwpłytkowe','Kortykosteroidy w przewlekłym krwiaku'],sl:[
   ['Wielki naśladowca','Proszę państwa, starszy pan „zrobił się dziwny”, potyka się, boli go głowa. Rodzina mówi: starość. A to krwiak, który zbiera się tygodniami po drobnym urazie, często na aspirynie.'],
-  ['Obraz','Na tomografii sierp ciemniejszy od mózgu, czasem z poziomem płynu albo przegrodami. Stary krew się rozpuszcza i wygląda jak płyn.'],
+  ['Obraz','Na tomografii sierp ciemniejszy od mózgu, czasem z poziomem płynu albo przegrodami. Stara krew się rozpuszcza i wygląda jak płyn.'],
   ['Leczenie','Objawowy krwiak z efektem masy operujemy, ale nie kraniotomią. Jeden albo dwa otwory, płukanie ciepłą solą, dren na dobę lub dwie. Deksametazon szkodzi, sprawdzono to w dużym badaniu.']]},
  {id:'burr',who:'prof',t:'Otwory trepanacyjne i dren podtwardówkowy',fig:'burr',enc:['Otwory trepanacyjne i dren','Przewlekły krwiak podtwardówkowy'],sl:[
   ['Cięcie','Krótkie cięcie nad krwiakiem, wystarczy na dwa otwory: z przodu i z tyłu zbiornika.'],

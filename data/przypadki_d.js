@@ -3470,7 +3470,7 @@ window.PRZYPADKI_D = {
       "daje": "najpierw_chod"
      },
      "praca": {
-      "t": "Stolarz. Jeszcze rok temu wnukom meble robił. Rzucił to, bo mówił, że go nogi nie słuchają. Ręce miał pewne do końca.",
+      "t": "Stolarz. Jeszcze rok temu wnukom meble robił. Rzucił to, bo mówił, że go nogi nie słuchają. Ręce cały czas miał pewne.",
       "op": [
        {
         "t": "Rozumiem.",
@@ -5629,7 +5629,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "pacjentka",
-      "Pasożyt na „C”, dziewięć liter. Nie mieści się w kratkach, doktorze!"
+      "Pasożyt na „C”, a tu tylko dziewięć kratek. Nie mieści się, doktorze!"
      ],
      [
       "kruk",
@@ -9599,7 +9599,7 @@ window.PRZYPADKI_D = {
      "horner"
     ],
     "t": "W dyżurce miga jedna z dwóch lampek nad lustrem. Elektryk mówi, że żarówka jest dobra, tylko kabel przetarł się w ścianie, za rurą.",
-    "m": "Powieka opadła, źrenica się zwęziła, a oko zdrowe. Nerw do tego oka biegnie przez szyję, tuż przy tętnicy. A szyja ją boli od środy. Połączcie to ktoś."
+    "m": "Powieka opadła, źrenica się zwęziła, a oko zdrowe. Nerw do tego oka biegnie przez szyję, tuż przy tętnicy. A szyja ją boli od środy. Niech to ktoś wreszcie połączy."
    },
    {
     "wym": [
@@ -11362,7 +11362,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "zona",
-      "Kalosze ma, skarpety ma. A wieczorem z lampką go oglądam, od stóp do głów."
+      "Kalosze ma, skarpety ma. A co wieczór z latarką go oglądam, od stóp do głów."
      ],
      [
       "lesniczy",
@@ -15673,7 +15673,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Kuba mówi, że powtarzam. Czy ja powtarzam? Kuba mówi, że powtarzam.",
+      "t": "Kuba mówi, że się powtarzam. Czy ja się powtarzam? Kuba mówi, że powtarzam.",
       "op": [
        {
         "t": "Co się działo rok temu?",
@@ -17643,7 +17643,7 @@ window.PRZYPADKI_D = {
       ],
       [
        "kruk",
-       "Za pół roku może nie mieć czego badać. Pani doktor Nowicka, bierze pani panią Irenę pod rękę i wchodzicie do okulisty. Bez pukania."
+       "Za pół roku może nie mieć czego badać. Pani doktor Nowicka, proszę wziąć chorą pod rękę i wejść z nią do okulisty. Bez pukania."
       ],
       [
        "nowicka",
@@ -19943,7 +19943,7 @@ window.PRZYPADKI_D = {
     "start": "s",
     "w": {
      "s": {
-      "t": "Tata mówi, że wszystko gra. Tata od miesiąca nic nie gra. To znaczy: nie tak.",
+      "t": "Tata mówi, że wszystko gra. A od miesiąca nic nie gra. Dosłownie.",
       "op": [
        {
         "t": "Co się zmieniło w domu?",
@@ -20487,7 +20487,7 @@ window.PRZYPADKI_D = {
      ],
      [
       "kapelmistrz",
-      "Od niego stroiłam wszystkich. Teraz nie wiem, od kogo."
+      "Do niego stroiłam wszystkich. Teraz nie wiem, do kogo."
      ],
      [
       "lis",
@@ -21205,7 +21205,7 @@ window.PRZYPADKI_D = {
      "steroid"
     ],
     "t": "Sprzątaczka myje szybę w pracowni. Lis jęczy: na szybie był odcisk palca, którego szukała cały dzień.",
-    "m": "Jeszcze jedna dawka steroidu i biopsja nic nie pokaże. Najpierw igła, potem steroid. Zadzwońcie do tamtego doktora, zanim komuś znowu ręka się wyciągnie."
+    "m": "Jeszcze jedna dawka steroidu i biopsja nic nie pokaże. Najpierw igła, potem steroid. Zadzwońcie do tamtego doktora, zanim znowu komuś tak pomoże."
    }
   ],
   "zrodla": [
@@ -22531,7 +22531,7 @@ window.PRZYPADKI_D = {
       ]
      },
      "zegar": {
-      "t": "Kukułka z Ustronia. Skończyłem wczoraj. (żona kręci głową) To było trzeci raz?",
+      "t": "Kukułka z Ustronia. Skończyłem wczoraj. (żona kręci głową) To był trzeci raz?",
       "op": [
        {
         "t": "Wróćmy do początku.",
@@ -24118,7 +24118,7 @@ window.PRZYPADKI_D = {
    "img": "er_fnd"
   },
   "intro": "Piątek, przed południem. Oliwia Skoczna (29 lat), listonoszka. Trzy tygodnie temu wywróciła się na rowerze i stłukła biodro. Od tamtej pory lewa noga nie rusza. Trzy szpitale, trzy wypisy. W ostatnim jedno słowo: „symulacja”.",
-  "kruk": "Kruk czyta wypis na głos, dochodzi do słowa „symulacja” i wyjmuje długopis. Skreśla je starannie, dwa razy. Kruk: „»Symulacja«. Skreślam to. W tym szpitalu udaje tylko drukarka w rejestracji, że działa. Pani noga naprawdę nie rusza, pani Oliwio. Sprawdzimy dlaczego.”. Skreślam to. W tym szpitalu udaje tylko drukarka w rejestracji, że działa. Pani noga naprawdę nie rusza, pani Oliwio. Sprawdzimy dlaczego.”",
+  "kruk": "Kruk czyta wypis na głos, dochodzi do słowa „symulacja” i wyjmuje długopis. Skreśla je starannie, dwa razy. Kruk: „»Symulacja«. Skreślam to. W tym szpitalu udaje tylko drukarka w rejestracji. Udaje, że działa. Pani noga naprawdę nie rusza, pani Oliwio. Sprawdzimy dlaczego.”. Skreślam to. W tym szpitalu udaje tylko drukarka w rejestracji, że działa. Pani noga naprawdę nie rusza, pani Oliwio. Sprawdzimy dlaczego.”",
   "dowody": {
    "noga": {
     "t": "Lewa noga nie słucha od upadku z roweru",
@@ -24459,7 +24459,7 @@ window.PRZYPADKI_D = {
       "t": "Proszę bardzo. Czyste jak łza. Tylko że czyste zdjęcie to nie rozpoznanie. Teraz już wiem."
      }
     },
-    "domysl": "Że chodzi o odszkodowanie. Zawsze chodzi. (po chwili) U niej jakoś jeszcze nikt o nie nie zapytał."
+    "domysl": "Że chodzi o odszkodowanie. Zawsze chodzi. (po chwili) Dziwne. Tu jeszcze nikt o pieniądze nie zapytał."
    }
   },
   "zblizenie": {
@@ -24777,7 +24777,7 @@ window.PRZYPADKI_D = {
      "kot"
     ],
     "t": "Zieliński nagle zapomina PIN do ekspresu, którego używa od lat. Odwraca się, rozmawia o meczu, a palce same wpisują kod.",
-    "m": "Kiedy na nogę patrzy, noga stoi. Kiedy o niej zapomni, noga działa. Zajmijcie czymś jej uwagę i sprawdźcie siłę jeszcze raz."
+    "m": "Kiedy na nogę patrzy, noga ani drgnie. Kiedy o niej zapomni, noga działa. Zajmijcie czymś jej uwagę i sprawdźcie siłę jeszcze raz."
    },
    {
     "wym": [

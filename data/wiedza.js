@@ -1799,7 +1799,7 @@ window.WYKLADY_GRUP = [
    ],
    [
     "Pułapki",
-    "Pogorszenie w gorącej kąpieli to nie rzut. Obie przyczyny da się leczyć, ale różnie, więc przeciwciała bada się przed wyborem leku. Do czasu wykluczenia opryszczki podaje się acyklowir."
+    "Pogorszenie w gorącej kąpieli to nie rzut. Stwardnienie rozsiane i NMOSD leczy się inaczej, więc przeciwciała bada się przed wyborem leku. Do czasu wykluczenia opryszczki podaje się acyklowir."
    ]
   ],
   "zrodla": [

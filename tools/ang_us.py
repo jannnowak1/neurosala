@@ -37,6 +37,7 @@ ZWROTY = [(r'\bthe waste bin\b', 'the trash can'), (r'\bwaste bin\b', 'trash can
           (r'\b[Ff]lask\b', lambda m: 'Thermos' if m[0][0] == 'F' else 'thermos'), (r'\bcheck-up', 'checkup'), (r'\b(bedside (?:table|cabinet))\b', 'nightstand'), (r'\bward maid\b', 'nurse\'s aide'), (r'\bward rounds?\b', 'rounds'), (r'\bordinary ward\b', 'regular floor'),
           (r'\blegal highs\b', 'designer drugs'), (r'\bantenatal\b', 'prenatal'), (r'\btummy\b', 'stomach'), (r'\bmedicines\b', 'medications'), (r'\bstudent residence\b', 'dorm'), (r'\bstraight afterwards\b', 'right after'),
           (r'\bkerb\b', 'curb'), (r'\bcupboard\b', 'cabinet'), (r'\brucksack\b', 'backpack'), (r'\bwashing-up\b', 'dish soap'), (r'\b([Tt])elephone call\b', lambda m: 'Phone call' if m[1] == 'T' else 'phone call'), (r'\(telephone\)', '(on the phone)'), (r'\ba tin with\b', 'a can with'),
+          (r'\bextradural\b', 'epidural'), (r'\bExtradural\b', 'Epidural'), (r'\bnoradrenaline\b', 'norepinephrine'), (r'\bNoradrenaline\b', 'Norepinephrine'), (r'\baciclovir\b', 'acyclovir'), (r'\bAciclovir\b', 'Acyclovir'), (r'\bstraight away\b', 'right away'), (r'\bstraight after\b', 'right after'), (r'\btunneller\b', 'tunneler'), (r'\bTunneller\b', 'Tunneler'), (r'\bdownwards\b', 'downward'), (r'\bupwards\b', 'upward'), (r'\ball the way round\b', 'all the way around'), (r'\banti-seizure medicine\b', 'antiseizure drug'),
           (r'\bmaths\b', 'math'), (r'\bDr (?=[A-Z])', 'Dr. '), (r'\b(Mrs?) (?=[A-Z])', r'\1. ')]
 
 
