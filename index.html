@@ -2,7 +2,13 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06061a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/ikona_180.png">
 <title>Neurosala: sala operacyjna</title>
 <meta name="claude:search" content="Neurosala to retro gra symulacyjna o neurochirurgii w pikselowej grafice VGA, w stylu klasycznych symulatorów chirurgii z lat 90. Gracz bada pacjenta, klikając narzędziem w ciało, przegląda warstwy tomografii na negatoskopie, a na sali operacyjnej wybiera narzędzia z tacki i tnie, wierci, odsysa krwiaka i tamuje krwawienie, gdy parametry życiowe zmieniają się na żywo. Ma salę wykładową z wykładami do każdego etapu, encyklopedię i mentora.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,7 +60,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 </style>
 <header class="top">
   <div class="brand"><canvas id="logo" width="16" height="16" style="width:32px;height:32px"></canvas><span>NEUROSALA <small>symulator neurochirurgii</small></span></div>
-  <nav><button class="btn" id="bSnd" aria-pressed="true">Dźwięk: wł.</button><button class="btn" id="bLec">Sala wykładowa</button><button class="btn" id="bEnc">Encyklopedia</button><button class="btn" id="bMenu">Menu</button></nav>
+  <nav><button class="btn" id="bSnd" aria-pressed="true">Dźwięk: wł.</button><button class="btn" id="bLec" data-kr="Wykłady">Sala wykładowa</button><button class="btn" id="bEnc">Encyklopedia</button><button class="btn" id="bMenu">Menu</button></nav>
 </header>
 
 <style>
@@ -86,6 +92,7 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges}
       <div id="gCont"></div>
       <div class="lbl">JĘZYK / LANGUAGE</div>
       <div class="jez"><a class="btn" href="index.html" lang="pl" hreflang="pl" aria-current="true">Polski</a><a class="btn" href="en/index.html" lang="en" hreflang="en">English</a></div>
+      <div class="skok" id="skok"></div>
       <div class="lbl">POZIOM TRUDNOŚCI</div>
       <div class="diffs" id="diffs"></div>
       <div class="lbl">PRZYPADKI</div>
@@ -293,6 +300,79 @@ select{width:100%;min-height:44px;background:#000;border:2px solid var(--hi);pad
 .kmed{display:flex;gap:12px;align-items:center;border:2px solid #585878;background:#1c1c3a;padding:6px 12px;margin:0 0 10px}.kmed b{color:var(--ye)}
 .stars.m2{color:#c8c8d4}.stars.m1{color:#c4803e}
 .stars{font:40px var(--vt);color:var(--ye);letter-spacing:6px}
+/* ======================= TELEFON (klasa `tel` na <html>, ustawia telUst) ======================= */
+.zakl,.kskr #kTac,.skok{display:none}#lupa{position:fixed;z-index:98;width:136px;height:136px;border:2px solid #ffd800;box-shadow:0 0 0 3px #000;pointer-events:none;image-rendering:pixelated}
+.evc.ghost[data-cel]:not([data-cel=""])::after{content:attr(data-cel);display:block;margin-top:3px;background:#14142a;color:#ffd800;padding:1px 5px;font:600 13px var(--px)}
+.tel{--dol:env(safe-area-inset-bottom,0px);--hh2:calc(44px + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.tel body{font-size:19px;overscroll-behavior-y:none}.tel.okno body{overflow:hidden}
+.tel button,.tel label{touch-action:manipulation}.tel .btn,.tel .evc,.tel .tb{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tel .btn small,.tel .diff span,.tel .case span{font-size:16px}.tel .ttl{font-size:14px;padding:3px 8px}.tel #main .ttl span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tel #main .ttl span+span{flex:none}.tel .pb{padding:8px}.tel .panel{margin-bottom:8px;border-width:2px}
+/* nagłówek: jeden rząd */
+.tel .top{flex-wrap:nowrap;gap:4px;padding:env(safe-area-inset-top,0px) 6px 0;height:var(--hh2)}.tel .brand span{display:none}.tel .brand canvas{width:28px!important;height:28px!important}
+.tel .top nav{flex-wrap:nowrap;gap:4px}.tel .top .btn{min-height:36px;padding:2px 9px;font-size:14px;white-space:nowrap}
+.tel #bSnd{font-size:0;width:38px;text-align:center;padding:0}.tel #bSnd::before{content:'♪';font:20px/1 var(--vt)}.tel #bSnd[aria-pressed=false]::before{content:'♪̸';color:#8a1a10}
+.tel #bLec{font-size:0}.tel #bLec::before{content:attr(data-kr);font-size:14px}
+/* menu */
+.tel #menu{padding:8px 8px 32px}.tel .hero{gap:8px}.tel .hero h1{font-size:28px;margin:4px 0}.tel .hero p{margin:0 0 6px}.tel .hero h1~p.mut:nth-of-type(2){display:none}
+.tel .diffs{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.tel .diff{padding:6px 4px;text-align:center}.tel .diff b{font-size:15px}.tel .diff span{display:none}.tel .diffs::after{content:attr(data-d);grid-column:1/-1;font:17px/1.1 var(--vt);color:var(--mut)}
+.tel .case{grid-template-columns:38px minmax(0,1fr) auto;gap:8px;padding:5px 6px;margin-bottom:4px}.tel .case .num{width:36px;height:36px;font-size:19px}.tel .case b{font-size:16px}.tel .case em{font-size:15px;max-width:82px;text-align:right}.tel .case em img{width:30px;height:30px}
+.tel .skok{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;position:sticky;top:var(--hh2);z-index:4;background:var(--bg);padding:5px 0;margin-top:6px}.tel .skok .btn{min-height:40px;padding:2px;font-size:13px;text-align:center}.tel #cases,.tel #kcases,.tel #bOpe{scroll-margin-top:calc(var(--hh2) + 78px)}
+/* okna: cały ekran, treść przewijana, przyciski zawsze pod kciukiem */
+.tel .modal{padding:0;place-items:stretch;z-index:60}.tel .mbox,.tel .mbox:has(#epCv),.tel .mbox:has(#adCv){max-width:none;width:100%;height:100dvh;max-height:100dvh;display:flex;flex-direction:column;border:0;overflow:hidden;padding-top:env(safe-area-inset-top,0px)}
+.tel .mbox>.ttl{flex:none;min-height:30px;align-items:center}.tel .mbox>.pb{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:8px 8px 0;display:flex;flex-direction:column}.tel .mbox>.pb>*{flex:none}
+.tel .mbox>.pb>p{margin:6px 0}.tel .mbox>.pb>.row:last-child{position:sticky;bottom:0;z-index:7;margin:auto -8px 0;padding:8px 8px calc(8px + var(--dol));background:#0a1430;border-top:2px solid var(--hi)}.tel .anb>.pb>.row:last-child:has(.btn:nth-child(7)){position:static}.tel .mbox>.pb>.row:last-child .btn{flex:1 1 auto;text-align:center}
+.tel .tev,.tel .kgrid,.tel .enc article{max-height:none;overflow:visible}.tel .cgrid,.tel .kgrid{grid-template-columns:minmax(0,1fr)}
+.tel .mbox>.pb>.kbcz{top:-8px;margin:-8px -8px 6px}
+.tel .mbox.ark{align-self:end;height:auto;max-height:86dvh;border-top:3px solid var(--hi)}.pbs{padding:10px;overflow-y:auto}.tel .pbs{padding-bottom:calc(10px + var(--dol))}.arkt{background:#fff3b0;color:#14142a;padding:8px 10px;margin:0 0 6px;font-size:21px;box-shadow:2px 2px 0 #000}
+.arkw{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;align-items:center;padding:5px 0;border-bottom:1px solid #2e3e5e}.arkw .btn{min-height:46px;font-size:14px;padding:2px 10px}.arkw .btn:nth-of-type(1){background:#a9d8b0}.arkw .btn:nth-of-type(2){background:#eab4ac}.arkw .btn[aria-pressed=true]{background:var(--ye)}
+/* zegar śledztwa: jeden rząd, pasek na dolnej krawędzi */
+.tel .kbcz{position:sticky;gap:0 10px;padding:3px 8px 6px;font-size:17px;justify-content:space-between;border-width:0 0 1px;margin:0}.tel #kruk .kbcz{top:var(--hh2);margin:0 -8px 8px}.tel .kbcz .tarcza{display:none}.tel .kbcz .ktb{position:absolute;left:0;right:0;bottom:0;height:4px;border:0;flex:none}
+/* gabinet: zakładki */
+.tel #kruk{padding:0 8px calc(76px + var(--dol))}.tel .kk{display:flex;flex-direction:column;gap:0;align-items:stretch}.tel .kmain,.tel .kside{display:contents}.tel .kk .panel{margin:0 0 8px}
+.tel .zakl{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:5px 6px calc(5px + var(--dol));background:#000;border-top:3px solid var(--hi)}
+.tel .zakl .btn{position:relative;min-height:50px;padding:2px;font-size:13px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}.tel .zakl .btn[aria-current=true]{background:var(--ye);border-color:var(--blo) var(--bhi) var(--bhi) var(--blo)}.zakl img{image-rendering:pixelated}.zakl b{position:absolute;top:1px;right:calc(50% - 32px);min-width:20px;background:#d4141a;color:#fff;font:700 13px/18px var(--px);text-align:center}
+.tel [data-zak=s]>*>:is(.ktab,.kzes,.kskr),.tel [data-zak=t]>*>:is(.kter,.kmed,.kmet,.kzes,.ktip,.ksle,.kpac),.tel [data-zak=z]>*>:is(.kter,.kmed,.kmet,.ktab,.kskr,.ktip,.ksle,.kpac){display:none}
+.tel .kgab{order:-1}.tel .kter{order:-2;font-size:17px;padding:5px 8px;margin-bottom:8px}.tel .ktip{order:1}.tel .kmet{order:3}.tel .ksle{order:2}.tel .kpac{order:4}.tel .kmed{order:5;font-size:17px;padding:4px 8px}
+.tel .ksay{font-size:18px}.tel [data-zak=t] .kgab .ttl,.tel [data-zak=t] #kcv,.tel [data-zak=z] #kcv,.tel [data-zak=z] .kgab .ttl{display:none}.tel [data-zak=t] .kgab .pb{padding:4px 8px}.tel [data-zak=t] .kgab .ksay:not(.cala){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.tel .kmet .mrow{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.tel .mstep{flex-direction:column;text-align:center;padding:4px 2px;font-size:12px;gap:2px}.tel .mstep .mut{font-size:15px;line-height:1}
+.tel .kinv .btn{min-height:46px}.tel .kmysz{display:none}
+/* tablica: hipoteza w dwóch polach obok siebie, przyciski tylko przy wybranej */
+.tel .ktab .pb{padding:4px}.tel .board{grid-template-columns:minmax(0,1fr);gap:5px;padding:5px;min-height:0;border-width:3px}.tel .hyp{display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:3px 4px;box-shadow:2px 2px 0 #3b2a1f}.tel .hyp h4,.tel .hyp .hb{grid-column:1/-1}.tel .hyp h4{font-size:15px}.tel .hyp h4 button{padding:3px 0}.tel .hyp .hb{display:none}.tel .hyp.act .hb,.tel .hyp.x .hb{display:flex}.tel .hyp.act{outline-width:3px}
+.tel .hb .btn{min-height:36px;flex:1 1 auto;text-align:center;font-size:12px;padding:2px 5px}.tel .hyp .dz{min-height:44px;padding:1px 3px 3px}.tel .hyp .dzl{font-size:13px;line-height:1}.tel .hyp .evc{font-size:15px;line-height:1;padding:3px 4px;margin:2px 0}.tel .hyp .evc .src{display:none}.tel .evc{touch-action:auto}
+.tel .dz.hot{background:#ffe98a}
+.tel #kruk:has(.kk[data-zak=t]){padding-bottom:calc(196px + var(--dol))}
+.tel .kk .kskr{position:fixed;left:0;right:0;bottom:calc(58px + var(--dol));z-index:19;margin:0;border-width:2px 0 0;background:#10204a}.tel .kskr .ttl{align-items:center;padding:0 4px 0 8px}.tel .kskr .ttl span:first-child{flex:1}.tel .kskr #kTac{display:block;min-height:28px;padding:0 10px;font-size:13px;margin:2px 0}
+.tel .kskr .box{display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;min-height:78px;padding:5px 8px 7px;touch-action:pan-x;border:0;align-items:stretch;scrollbar-width:none}.tel .kskr .box .evc{flex:0 0 172px;width:172px;margin:0;max-height:66px;overflow:hidden;font-size:16px;line-height:1;touch-action:pan-x}.tel .kskr .box .evc .src{font-size:12px}.tel .kskr .box .dzl{display:none}
+.tel .kskr.otw .box{flex-direction:column;overflow:auto;max-height:52dvh;touch-action:pan-y}.tel .kskr.otw .box .evc{flex:none;width:100%;max-height:none;font-size:18px;padding:6px 8px;touch-action:pan-y}
+.tel .leci .kskr{pointer-events:none;opacity:.25}.tel .leci .kskr.otw{opacity:.08}
+.tel .rez{grid-template-columns:54px minmax(0,1fr)}.tel .rez canvas{width:54px;height:71px}.tel .krez{grid-template-columns:minmax(0,1fr)}
+.tel .klec label{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;background:#18306a;border:2px solid #2e4a8a;padding:9px 8px;min-height:46px}.tel .klec input{width:22px;height:22px}
+/* badanie przy łóżku: obraz, wynik, narzędzia, okolice */
+.tel .kbed{display:contents}.tel .kbed>canvas{order:1;width:min(100%,calc(27dvh*1.6))!important;margin:0 auto}.tel #kbRes{order:2;min-height:2.4em;margin:4px 0!important}.tel .kbed>div{order:3}.tel .mbox>.pb:has(.kbed)>.row{order:4}.tel .kbt{grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.tel .kbt .tb{min-height:48px;padding:2px 0;font-size:11px;overflow:hidden}.tel .kbt .tb img{width:26px;height:26px}.tel .kbr .btn{min-height:40px;flex:1 1 auto;text-align:center;font-size:14px}.tel .kbed .lbl{margin:4px 0 3px;font-size:13px}
+.tel .anb #anc{align-self:center;max-height:62dvh;width:auto!important;max-width:100%;min-width:min(100%,280px)}.tel .anb #anc{width:100%!important;object-fit:contain;max-height:none}
+.tel .nmap{display:flex;flex-direction:column;align-items:stretch;gap:4px}.tel .nmap>div{display:contents}.tel #nlab{order:-1;text-align:center;margin:2px 0}.tel .nmap canvas{align-self:center;width:min(78vw,40dvh);height:auto;aspect-ratio:3/4;touch-action:none}.tel .nleg{display:grid;grid-template-columns:1fr 1fr;gap:4px}.tel .nleg .btn{min-height:40px;font-size:13px}
+.tel .kfil{flex-wrap:nowrap;overflow-x:auto;margin:0 -8px 6px;padding:2px 8px 6px;scrollbar-width:none}.tel .kfil .btn{flex:none;min-height:38px;white-space:nowrap}.tel .kcard{min-height:52px;font-size:18px}
+.tel .tport{grid-template-columns:92px 1fr;gap:8px}.tel .tport canvas{width:92px}.tel .tsay{font-size:19px}.tel .tev .evc{min-height:40px;margin:5px 0;font-size:18px}.tel .topt .btn{min-height:44px}.tel .tex{font-size:16px}
+.tel .epd{grid-template-columns:96px 1fr;gap:10px}.tel .epd canvas{width:96px;height:96px}.tel .scena{width:min(100%,calc(56dvh*1.6))}
+.tel .enc{gap:6px}.tel .enc nav{max-height:26dvh;border:1px solid #2e3e5e}.tel .enc nav button{min-height:40px}.tel .lec .slide{min-height:0}
+.tel .opi{flex-wrap:nowrap;overflow-x:auto;margin:0 -8px 6px;padding:2px 8px 6px;scrollbar-width:none}.tel .opi .btn{flex:none;min-width:44px}.tel .opm{align-items:center}.tel .lec .opm canvas{width:64px;height:80px}.tel .opm h3{font-size:19px}
+/* izba, sala, OIOM: pole zawsze na wierzchu, dr Zaręba pod spodem, szuflada na cały ekran */
+.tel #game:not([hidden]){display:flex;flex-direction:column;padding:4px 6px calc(68px + var(--dol));gap:0}.tel #mbar{order:3}.tel .mon{grid-template-columns:minmax(0,1fr);gap:2px;padding:2px 4px;margin-bottom:5px;border-width:2px}.tel .mon canvas{height:30px}.tel .vit{flex-wrap:nowrap;gap:2px}.tel .vit div{padding:1px 3px;flex:1 1 auto;border-width:1px}.tel .vit span{font-size:12px;line-height:1}.tel .vit b{font-size:21px}.tel .monfoot{font-size:14px;line-height:1;flex-wrap:nowrap;white-space:nowrap;overflow:hidden}
+.tel #main .panel{margin-bottom:5px}.tel #field{width:100%;min-width:0}.tel .tray{grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;margin:0}.tel .tray .tb{min-height:50px;font-size:11px;padding:2px 0;overflow:hidden}.tel .tray .tb img{width:28px;height:28px}.tel #orsay{display:none}.tel .tray .tb,.tel .belt .tb,.tel .kbt .tb{font:14px/.9 var(--vt);letter-spacing:-.3px}
+.tel .room{grid-template-columns:minmax(0,1fr);gap:4px}.tel .pview,.tel .scene{min-width:0;width:100%}.tel #hov{display:none}.tel .belt{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;overflow:visible}.tel .belt .tb{flex:none;min-height:50px;font-size:11px;padding:2px 0;overflow:hidden}.tel .belt .tb img{width:28px;height:28px}.tel .say{margin-top:5px;min-height:0;padding:5px 8px}
+.tel .mentor{grid-template-columns:64px minmax(0,1fr);gap:8px}.tel .mentor canvas{width:64px;height:64px}.tel .mentor .mut{font-size:16px}.tel #mbar .side-btns{display:grid;grid-template-columns:1fr 1fr}.tel #mbar .side-btns .btn{text-align:center;font-size:14px;width:auto}
+.tel #side{left:0;width:100%;top:0;z-index:40;border:0;padding:calc(8px + env(safe-area-inset-top,0px)) 8px calc(72px + var(--dol));transform:translateY(102%);box-shadow:none;overscroll-behavior:contain;visibility:hidden}.tel #game.open #side{transform:none;visibility:visible}.tel .say.bok{position:sticky;top:-8px;z-index:2;margin:0 0 8px;border-color:var(--ye)}
+.tel .sidetab,.tel #game.open .sidetab{writing-mode:horizontal-tb;left:0;right:0;top:auto;bottom:0;transform:none;text-align:center;min-height:calc(54px + var(--dol));padding:6px 6px calc(6px + var(--dol));font-size:17px}.tel .sidetab.glow{outline-offset:-7px;outline-color:#d4141a;background:var(--ye)}
+.tel .stats,.tel .big{gap:5px}.tel .big b{font-size:32px}.tel .lb canvas{max-height:46dvh;width:auto;max-width:100%;margin:0 auto}.tel #lbs{width:min(100%,calc(24dvh*1.6))!important;min-width:0!important}
+@media(max-width:385px){.tel .tray .tb,.tel .belt .tb,.tel .kbt .tb{font-size:13px;letter-spacing:-.6px}}
+@media(max-height:700px){.tel #ecg,.tel .monfoot{display:none!important}}
+/* telefon poziomo */
+.tel.poz{--hh2:38px}.tel.poz .top .btn{min-height:32px}.tel.poz .mbox.ark{max-height:100dvh;width:min(620px,100%);justify-self:center}
+.tel.poz .anb>.pb{display:grid;grid-template-columns:minmax(0,58vw) minmax(0,1fr);grid-auto-rows:min-content;column-gap:10px;align-content:start}.tel.poz .anb>.pb>.kbcz{grid-column:1/-1}.tel.poz .anb #anc{grid-row:2/span 4;max-height:calc(100dvh - 72px);width:auto!important;justify-self:center}.tel.poz .anb>.pb>.row:last-child{margin:4px 0 0;padding:6px 0 8px;border:0;background:none;flex-wrap:wrap}
+.tel.poz .kbed>canvas{width:min(100%,calc(46dvh*1.6))!important}.tel.poz .kbt{grid-template-columns:repeat(10,minmax(0,1fr))}.tel.poz .nmap canvas{width:52dvh}
+.tel.poz #kruk,.tel.poz #kruk:has(.kk[data-zak=t]){padding:0 8px 8px calc(76px + env(safe-area-inset-left,0px))}.tel.poz .zakl{top:var(--hh2);right:auto;width:calc(70px + env(safe-area-inset-left,0px));grid-template-columns:1fr;grid-template-rows:repeat(3,1fr);border:0;border-right:3px solid var(--hi);padding:4px 4px 4px calc(4px + env(safe-area-inset-left,0px))}
+.tel.poz #kruk:has(.kk[data-zak=t]){padding-right:226px}.tel.poz .kk .kskr{top:var(--hh2);left:auto;width:218px;bottom:0;border-width:0 0 0 3px;display:none;flex-direction:column}.tel.poz [data-zak=t] .kskr{display:flex!important}.tel.poz .kskr #kTac{display:none}.tel.poz .kskr .box,.tel.poz .kskr.otw .box{flex-direction:column;flex:1;min-height:0;max-height:none;overflow:hidden auto;touch-action:pan-y}.tel.poz .kskr .box .evc{flex:none;width:100%;max-height:none;touch-action:pan-y}.tel.poz .board{grid-template-columns:1fr 1fr}
+.tel.poz #game:not([hidden]){display:grid;grid-template-columns:min(60vw,calc((100dvh - 72px)*1.54)) minmax(0,1fr);column-gap:8px;align-items:start;grid-auto-rows:min-content;padding-bottom:64px}.tel.poz .lay,.tel.poz #main{display:contents}.tel.poz #main>.panel:first-child{grid-column:1;grid-row:1/span 6;position:sticky;top:calc(var(--hh2) + 4px)}.tel.poz .mon,.tel.poz #mbar,.tel.poz #main>.panel:nth-child(n+2){grid-column:2}.tel.poz .mon{order:-1}.tel.poz .monfoot,.tel.poz #ecg{display:none}.tel.poz .tray{grid-template-columns:repeat(5,minmax(0,1fr))}.tel.poz .sidetab,.tel.poz #game.open .sidetab{left:auto;width:calc(100vw - min(60vw,(100dvh - 72px)*1.54) - 20px);min-height:44px}.tel.poz #game.open .sidetab{width:100%}
 </style>
 <div class="modal" id="modal" hidden><div class="mbox panel" id="mbox"></div></div>
 
@@ -487,11 +567,13 @@ const VOICE=(()=>{const ss=window.speechSynthesis;let vs=[],q=[],cur=null,onEnd=
   u.onend=u.onerror=()=>{if(cur===u)setTimeout(()=>{if(cur===u)next()},c.g)};cur=u;ss.speak(u)}
  const choose=(who,k)=>{const p=P[who]||P.doctor;return pick(p[0],k==null?p[3]:k)};
  /* nagrania aktorskie (tools/glosy.py): assets/glosy/<skrót tekstu>.mp3, spis w data/glosy.js */
- let au=null;
+ let au=null,au0=null,auN=0;
+ /* telefon gra tylko z odtwarzacza uruchomionego dotknięciem: pierwszy dotyk odblokowuje jeden element i wszystkie kwestie idą przez niego */
+ addEventListener('touchend',()=>{if(au0)return;au0=new Audio('data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=');const p=au0.play();p&&p.catch(()=>{})},{passive:true});
  const gid=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),0x01000193)>>>0;return h.toString(16).padStart(8,'0')};
  /* w grze słychać tylko nagrania: przy potknięciu sieci druga próba, potem cisza (tekst jest na ekranie). Syntezator działa wyłącznie w teście wymowy */
  function say(t,who='doctor',k,raw,kto){if(!t||!SND.on)return;if(raw!=null&&raw!==false)return synt(t,who,k,raw===1);
-  stop();const G=window.GLOSY||{},wl=gid(t+'|'+kto),id=G[wl]?wl:gid(String(t)),mow=n=>{const a=au=new Audio('assets/glosy/'+id+'.mp3'+(n?'?r='+n:'')),zle=()=>{if(au!==a)return;au=null;if(!n&&G[id])setTimeout(()=>{if(!au)mow(1)},400)};a.onended=()=>{if(au===a)au=null};a.onerror=zle;const pl=a.play();pl&&pl.catch(zle)};
+  stop();const G=window.GLOSY||{},wl=gid(t+'|'+kto),id=G[wl]?wl:gid(String(t)),mow=n=>{const u='assets/glosy/'+id+'.mp3'+(n?'?r='+n:''),a=au=au0||new Audio(u),nr=++auN,zle=()=>{if(au!==a||nr!==auN)return;au=null;if(!n&&G[id])setTimeout(()=>{if(!au)mow(1)},400)};a.onended=()=>{if(au===a&&nr===auN)au=null};a.onerror=zle;if(a===au0)a.src=u;const pl=a.play();pl&&pl.catch(zle)};
   if(!G[id])(VOICE.brak=VOICE.brak||[]).push(t);if(G[id]||!String(t).startsWith('('))mow(0)}
  function synt(t,who,k,raw){if(!raw)t=String(t).replace(/\([^)]*\)\s*/g,'');if(!ss)return;if(!t.trim())return stop();if(!vs.length)load();if(!vs.length)return;stop();const p=P[who]||P.doctor,v=choose(who,k),
    bp=p[1]*(p[0]&&!MALE.test(v.name)?.84:1),j=()=>1+(Math.random()-.5)*.07;
@@ -884,7 +966,7 @@ function erAct(reg){if(!tool){say('Najpierw wybierz narzędzie z pasa obok pacje
 function say(t,bad){s.say={t,bad}}
 /* badania z animacją: okienko z płótnem, wspólna pętla i obsługa wskaźnika */
 let AN=null;
-function animBox(title,text,hint,btn,cw,ch,cur,step,act,sc=1){$('mbox').className='mbox panel sm';
+function animBox(title,text,hint,btn,cw,ch,cur,step,act,sc=1){$('mbox').className='mbox panel sm anb';
  const bs=Array.isArray(btn)?btn:[[btn,'btn']];
  $('mbox').innerHTML=`<div class="ttl"><span>${title}</span></div><div class="pb">${kBedCz()}<canvas id="anc" width="${Math.round(cw*sc)}" height="${Math.round(ch*sc)}" style="width:100%;touch-action:none;cursor:${cur};background:#14142a"></canvas><p class="mut" style="margin:6px 0 2px">${hint}</p><p style="margin:2px 0" id="anT" aria-live="polite">${text}</p><div class="row" style="flex-wrap:wrap">${bs.map(b=>`<button class="btn" data-anb="${b[1]}">${b[0]}</button>`).join('')}<button class="btn pri" id="mX">Zamknij</button></div></div>`;openM();
  const cv=$('anc'),c=cv.getContext('2d'),st={down:false,x:-99,y:-99,x0:0,y0:0,path:0};c.imageSmoothingEnabled=false;c.setTransform(sc,0,0,sc,0,0);
@@ -1199,7 +1281,7 @@ function retina(t){const cv=document.createElement('canvas');cv.width=400;cv.hei
 function popupFundus(){const t=BED('dno').tarcza,R=retina(t);let onT=0,done=0;
  const T={prawidlowa:'Tarcza nerwu wzrokowego ostro odgraniczona, różowożółta, naczynia prawidłowe.',zastoinowa:'Tarcza nerwu wzrokowego uniesiona, granice zatarte, naczynia giną na jej brzegu, obok drobne wylewy: tarcza zastoinowa. Świadczy o przewlekle podwyższonym ciśnieniu śródczaszkowym.',zanik:'Tarcza blada, ostro odgraniczona: zanik nerwu wzrokowego.',przekrwiona:'Tarcza obrzęknięta i przekrwiona, granice zatarte. Naczynia bez wylewów. Tak wygląda nerw wzrokowy zatruty, a nie uciśnięty.',blada_obrzek:'Tarcza blada i obrzęknięta, granice zatarte, obok drobne wylewy: nerw wzrokowy nie dostaje krwi.'}[t];
  animBox('OFTALMOSKOP: DNO OKA','…','Prowadź wziernik myszą po siatkówce i odszukaj tarczę nerwu wzrokowego (jasną plamę, z której wychodzą naczynia).',[],160,120,'none',(c,dt,st)=>{
-  pr(c,BK.ink,0,0,160,120);if(st.x<-50){plk(c,'najedź wziernikiem na oko',80,53);return}
+  pr(c,BK.ink,0,0,160,120);if(st.x<-50){plk(c,dotS('najedź wziernikiem na oko'),80,53);return}
   const rx=st.x/160*200,ry=st.y/120*150;c.save();c.beginPath();c.arc(Math.round(st.x),Math.round(st.y),30,0,7);c.clip();c.drawImage(R,Math.round(st.x-rx),Math.round(st.y-ry),200,150);c.restore();
   if(Math.hypot(rx-142,ry-74)<15){onT+=dt;if(onT>.8&&!done){done=1;bedDone(T,'Dno oka',T)}}else onT=0},()=>{},2);
  return null}
@@ -1766,8 +1848,8 @@ function openLB(mod){mod=mod||lbMod;lbMod=mod;const c=C(),im=c.img[mod];lbScan=i
  $('lbs').onclick=e=>{const r=$('lbs').getBoundingClientRect(),x=(e.clientX-r.left)/r.width*320,k=Math.floor((x-62)/66);if(k<0||k>2)return;const n=Math.max(0,Math.min(4,lbSlice+k-1));if(n!==lbSlice){lbSlice=n;$('lbr').value=n+1;dr()}};
  $('lbr').oninput=e=>{lbSlice=e.target.value-1;dr()};$('lbW').onclick=()=>{lbBone=!lbBone;openLB(mod)};$('lbX').onclick=()=>{closeM();render()};$('lbL').onclick=()=>lecture('ct',0,true);
  if($('lbR'))$('lbR').onclick=()=>{s.f[rk]=1;advance(20);log('Opis '+im.t+' od radiologa');openLB(mod)}}
-function goOR(){T=PR().T;s.scene='or';s.m0=s.mistakes;s.or=newOR();tool=null;s.mentor='Sala nr 7. Najpierw przygotowanie: Ty, anestezjolog i pielęgniarka macie swoje zadania (panel ZESPÓŁ). Potem narzędzia z tacki.';$('main').innerHTML='';render();scrollTo(0,0)}
-function goWard(m){s.scene='icu';s.flags.evac=1;tool=null;s.mentor=m||'Dobra decyzja. Teraz nadzór: nie każdy krwiak trzeba operować, ale każdego trzeba pilnować.';$('main').innerHTML='';render();scrollTo(0,0)}
+function goOR(){if(tel())sideOpen=false;T=PR().T;s.scene='or';s.m0=s.mistakes;s.or=newOR();tool=null;s.mentor='Sala nr 7. Najpierw przygotowanie: Ty, anestezjolog i pielęgniarka macie swoje zadania (panel ZESPÓŁ). Potem narzędzia z tacki.';$('main').innerHTML='';render();scrollTo(0,0)}
+function goWard(m){if(tel())sideOpen=false;s.scene='icu';s.flags.evac=1;tool=null;s.mentor=m||'Dobra decyzja. Teraz nadzór: nie każdy krwiak trzeba operować, ale każdego trzeba pilnować.';$('main').innerHTML='';render();scrollTo(0,0)}
 function decide(k,force){const c=C(),d=c.dec.find(x=>x.id===k);if(!d)return;
  if(!d.ok){if(D().warn&&!force&&d.warn){warn(d.warn,()=>decide(k,true),d.wl||'Mimo to');return}snapshot(d.l);advance(d.t||5);mistake(d.w,d.h||1,d.log||d.l,1);render();return}
  const ni=c.needImg||'ct';if(!s.ord[ni]){mistake('Bez obrazowania nie podejmuje się takiej decyzji: dopiero TK pokazuje rodzaj, stronę i rozmiar zmiany.',0,'Decyzja bez TK');render();return}
@@ -1978,7 +2060,7 @@ function spr(c,n,x,y,oy=0){if(!ok(n))return;const im=IMG[n];c.drawImage(im,Math.
 function drawField(cv=$('field')){if(!cv)return;if(s.or.pos&&SEQ[MODE()]){MODE()==='lar'?drawLar(cv):drawOp(cv);return}if(klHD()){drawKl(cv);return}if(cv.width!==LW){cv.width=LW;cv.height=LH}const c=cv.getContext('2d'),o=s.or,now=performance.now()/1000;
  c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=false;c.fillStyle='#174f62';c.fillRect(0,0,LW,LH);
  const L=(t,x,y,col)=>{c.fillStyle='#000';c.fillText(t,x+1,y+1);c.fillStyle=col||'#f2f2e4';c.fillText(t,x,y)};
- if(!o.pos){if(ok('scene_or'))c.drawImage(IMG.scene_or,0,6);c.fillStyle='#000';c.globalAlpha=.6;c.fillRect(0,0,LW,LH);c.globalAlpha=1;c.font='16px VT323';L('PACJENT NIE JEST UŁOŻONY',168,160,'#ffd800');L('Panel ZESPÓŁ po prawej',186,180);return}
+ if(!o.pos){if(ok('scene_or'))c.drawImage(IMG.scene_or,0,6);c.fillStyle='#000';c.globalAlpha=.6;c.fillRect(0,0,LW,LH);c.globalAlpha=1;c.font='16px VT323';L('PACJENT NIE JEST UŁOŻONY',168,160,'#ffd800');L(tel()?'Przycisk ZESPÓŁ na dole ekranu':'Panel ZESPÓŁ po prawej',tel()?160:186,180);return}
  const bg=o.prep?'or_skin':'or_skin_hair';
  c.save();if(o.pos==='L'){c.translate(LW,0);c.scale(-1,1)}if(ok(bg)){const im=IMG[bg];/* z lewej odbicie brzegu, u góry osobny pas obłożenia */c.save();c.translate(BX,BY);c.scale(-1,1);c.drawImage(im,0,0);c.restore();c.drawImage(im,BX,BY);if(ok('or_pas'))c.drawImage(IMG.or_pas,0,0)}c.restore();
  c.setTransform(SC,0,0,SC,0,0);const I=()=>c.setTransform(1,0,0,1,0,0),G=()=>c.setTransform(SC,0,0,SC,0,0);
@@ -2124,7 +2206,8 @@ function kLok(k,msg){const P=K.P,L=K.lok||{},na=K.diff==='nauka'||kLv()===1,hint
  const ans=v=>{if(L[k])return;kStop(.25,()=>kLok(k,kLokRes(k,v)))};
  if(k==='gdzie'){const cv=$('nmap'),c=cv.getContext('2d');let hov=null;const draw=()=>drawNeuro(c,{k:2,lit:L.gdzie,ok:!!L.gdzie,hov}),pt=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width*120,(e.clientY-r.top)/r.height*160]};draw();
   cv.onpointermove=e=>{const h=neuroHit(...pt(e));if(h!==hov){hov=h;draw();$('nlab').textContent=h?NREGN[h]:'najedź na mapę'}};
-  cv.onpointerdown=e=>{const h=neuroHit(...pt(e));if(h)ans(h)};
+  cv.onpointerdown=e=>{if(e.pointerType==='mouse'){const h=neuroHit(...pt(e));if(h)ans(h)}else{cv.setPointerCapture(e.pointerId);cv.onpointermove(e)}};
+  cv.onpointerup=e=>{if(e.pointerType==='mouse')return;const h=neuroHit(...pt(e));if(h)ans(h)};
   document.querySelectorAll('[data-nreg]').forEach(b=>{b.onclick=()=>ans(b.dataset.nreg);b.onmouseenter=()=>{hov=b.dataset.nreg;draw()}})}
  else document.querySelectorAll('[data-kans]').forEach(b=>b.onclick=()=>ans(b.dataset.kans));
  document.querySelectorAll('#mbox [data-klok]').forEach(b=>b.onclick=()=>kLok(b.dataset.klok));$('kLX').onclick=()=>{closeM();render()}}
@@ -3001,7 +3084,8 @@ function drawOpFig(c,k,fg){const {st,K,W,H,h}=opSiatka(k),i=+(k.split('#')[1]||0
  if(i===0||lo<0){c.font='12px VT323';c.fillStyle=i===0?fg:'#ff5a4a';c.fillText(i===0?'najpierw ZESPÓŁ, potem narzędzia':'UWAGA: pułapki!',1,h-2)}}
 function renderOR(){const o=s.or,hint=nextHint(),gl=D().auto;
  if(!$('field')){$('main').innerHTML=`<div class="panel"><div class="ttl"><span>SALA OPERACYJNA NR 7 · POLE OPERACYJNE</span><span>${C().pat.name}</span></div><div class="orwrap"><canvas id="field" width="${LW}" height="${LH}" aria-label="Pole operacyjne. Wybierz narzędzie z tacki i działaj w polu."></canvas></div></div><div class="panel"><div class="ttl"><span>TACKA Z NARZĘDZIAMI</span><span id="curT"></span></div><div class="pb" style="padding:6px"><div class="tray" id="tray" role="toolbar" aria-label="Tacka z narzędziami"></div></div></div><div class="say" id="orsay" aria-live="polite"></div>`;
-  const f=$('field');f.addEventListener('pointerdown',e=>{f.setPointerCapture(e.pointerId);fDown(e)});f.addEventListener('pointermove',e=>{last=fieldPt(e);fMove(e)});f.addEventListener('pointerup',fUp);f.addEventListener('pointercancel',fUp)}
+  const f=$('field');f.addEventListener('pointerdown',e=>{f.setPointerCapture(e.pointerId);if(e.pointerType!=='mouse'){lupa(e);if(!opTrzyma()){last=fieldPt(e);fCel=e.pointerId;return}}fDown(e)});f.addEventListener('pointermove',e=>{if(lupE)lupa(e);last=fieldPt(e);fMove(e)});
+  f.addEventListener('pointerup',e=>{lupa();if(fCel===e.pointerId){fCel=null;const r=f.getBoundingClientRect();if(e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom)fDown(e)}fUp()});f.addEventListener('pointercancel',()=>{lupa();fCel=null;fUp()})}
  $('tray').innerHTML=TOOLS.filter(t=>TRAY[MODE()]?TRAY[MODE()].includes(t[0]):!t[3]||t[3]===MODE()).map(t=>`<button class="btn tb ${gl&&hint.tool===t[0]&&tool!==t[0]?'glow':''}" data-tool="${t[0]}" aria-pressed="${tool===t[0]}">${iconImg(t[0])}${t[1]}</button>`).join('');
  $('curT').textContent=tool?'w ręku: '+TN[tool]:'';$('orsay').textContent=s.mentor;
  const B=(k,l,done)=>`<button class="btn ${done?'done':''} ${gl&&hint.team===k?'pri':''}" data-team="${k}">${l}</button>`;
@@ -3094,11 +3178,11 @@ function mentorCard(){const inf=x=>x>=99?'∞':x,auto=D().auto;const ht=nextHint
  setTimeout(()=>{drawMentor($('mspr'));if(t!==mentorSaid){mentorSaid=t;talkT=performance.now()+1800}if(s.mentor!==staffSaid){staffSaid=s.mentor;const m=/^(Anestezjolog|Pielęgniarka): „([^”]+)”/.exec(s.mentor||'');if(m)VOICE.say(m[2],m[1]==='Anestezjolog'?'anest':'nurse')}},0);
  const html=`<div class="panel"><div class="pb"><div class="mentor"><canvas id="mspr"></canvas><div><b>dr Halina Zaręba</b> <span class="mut">· ${D().n} · błędy ${s.mistakes}${opLimT()} · powikłania ${Math.round(s.harm)} · wykłady ${s.lectures}</span>${kr?`<p class="krok">${kr[0]}</p>`:''}<p>${t}</p>${kr?`<details class="pcd" ${innerWidth>700?'open':''}><summary>Po co i na co uważać</summary><p class="pc"><b>Po co:</b> ${kr[1]}</p>${kr[2]?`<p class="pc uw"><b>Uważaj:</b> ${kr[2]}</p>`:''}</details>`:''}${auto&&s.mentor&&s.mentor!==t?`<p class="mut" style="margin-top:4px">${s.mentor}</p>`:''}</div></div>
  <div class="side-btns">${s.scene!=='end'?`<button class="btn lecbtn" id="bRecall">${s.scene==='or'?(D().auto?'Pokaż ten krok':'Wykład o operacji'):'Przypomnij wykład'}${D().lp&&s.scene!=='or'?` (−${D().lp} pkt)`:''}</button>`:''}${s.scene==='or'?`<button class="btn lecbtn" id="bTools">Instrukcja narzędzi${D().lp?` (−${D().lp} pkt)`:''}</button>`:''}<button class="btn" id="bUndo" ${undoOk()?`title="Cofnij: ${s.snapL||'ostatni błąd'}"`:'disabled'}>↶ Cofnij (${inf(s.undos)})</button><button class="btn" id="bEnc2">Encyklopedia</button></div></div></div>`;
- if($('mbar').innerHTML!==html)$('mbar').innerHTML=html;return ''}
+ if($('mbar').innerHTML!==html)$('mbar').innerHTML=html;return tel()?`<div class="say bok">${t}</div>`:''}
 /* szuflada: etykieta zależna od sceny, świeci, gdy podpowiedź wskazuje coś w środku */
 let sideOpen=localStorage.getItem('neurosalaSide')==='1';
 function sideUI(){const g=$('game');g.classList.toggle('open',sideOpen);const b=$('bSide');if(!s)return;const h=nextHint();
- $('sideLab').textContent=(sideOpen?'▸ ':'◂ ')+({er:'ZLECENIA · KARTA',or:'ZESPÓŁ · DZIENNIK',icu:'DZIENNIK',end:'DZIENNIK'}[s.scene]||'PANEL');
+ $('sideLab').textContent=tel()&&sideOpen?TT.zamk:(tel()?'▲ ':sideOpen?'▸ ':'◂ ')+({er:'ZLECENIA · KARTA',or:'ZESPÓŁ · DZIENNIK',icu:'DZIENNIK',end:'DZIENNIK'}[s.scene]||'PANEL');
  b.setAttribute('aria-expanded',sideOpen);b.classList.toggle('glow',!sideOpen&&D().auto&&!!(h.ord||h.dec||h.team||(s.scene==='er'&&!h.tool&&!h.ord&&!h.dec)))}
 function logCard(){return `<div class="panel"><div class="ttl"><span>DZIENNIK</span></div><div class="pb"><ul class="log">${s.log.slice(0,8).map(l=>`<li><time>${fmt(l.t)}</time><span class="${l.k}">${l.x}</span></li>`).join('')}</ul></div></div>`}
 function vitals(){if(!s)return;const v=s.v,op=s.scene==='or'&&s.or&&s.or.anes,gk=s.f.E&&s.f.M;const g=s.scene==='icu'||s.scene==='end'?gNow():Math.round(s.gcsF);const a=c=>c?' al':'';
@@ -3111,7 +3195,7 @@ function render(){$('menu').hidden=screen!=='menu';$('game').hidden=screen!=='ga
  if(screen==='kruk'){renderKruk();return}
  if(s.scene==='er')renderER();else if(s.scene==='or')renderOR();else if(s.scene==='icu')renderICU();else renderEnd();if(s.scene==='end')mentorCard();vitals();sideUI()}
 function renderMenu(){const GA=gList(),inG=k=>GA.some(x=>x[0]===k);$('gCont').innerHTML=(gBad?'<p class="warn">Przeglądarka nie pozwala zapisać partii (tryb prywatny albo brak miejsca).</p>':'')+(GA.length?`<div class="lbl">KONTYNUUJ</div>`+GA.slice(0,3).map(([k,g])=>`<button class="btn case gcont" data-gres="${k}"><span class="num">▶</span><span><b>${gName(k,g)}</b><span>${gWhere(g)}</span></span><em>graj dalej</em></button>`).join('')+(GA.length>3?`<p class="mut">Zaczętych przypadków: ${GA.length}. Pozostałe mają na liście napis „w toku”.</p>`:''):'');
- sceneCv('heroArt',ok('scene_title')?'scene_title':'scene_hall');if($('kcases'))$('kcases').innerHTML=kLevels().map(([lv,n,L,open])=>`<div class="lvh lbl">POZIOM ${lv}: ${n}${open?'':' <span class="mut">(zalecane po ukończeniu poziomu '+(lv-1)+')</span>'}</div>`+L.map((P)=>`<button class="btn case" data-kcase="${P.id}"${open?'':' style="opacity:.6"'}><span class="num">D${Object.keys(window.PRZYPADKI_D).indexOf(P.id)+1}</span><span><b>${P.tytul}</b><span>${P.sub||'przypadek detektywistyczny'}</span></span><em>${(save.med||{})[P.id]?medImg(save.med[P.id],48)+' ':''}${(save.kd||{})[P.id]!=null?(inG('d:'+P.id)?'w toku · ':'')+'rekord: '+save.kd[P.id]+' pkt':inG('d:'+P.id)?'w toku':'nowy'}</em></button>`).join('')).join('');if($('kBest'))$('kBest').textContent=save.kruk?(inG('cw')?'w toku · ':'')+'rekord: '+save.kruk+' pkt':inG('cw')?'w toku':'nowy';$('diffs').innerHTML=Object.entries(DIFF).map(([k,d])=>`<button class="btn diff" data-diff="${k}" aria-pressed="${k===diff}"><b>${d.n}</b><span>${d.d}</span><span class="mut">Tryb detektywa: ${KDIFF[k].d}</span></button>`).join('');
+ sceneCv('heroArt',ok('scene_title')?'scene_title':'scene_hall');if($('kcases'))$('kcases').innerHTML=kLevels().map(([lv,n,L,open])=>`<div class="lvh lbl">POZIOM ${lv}: ${n}${open?'':' <span class="mut">(zalecane po ukończeniu poziomu '+(lv-1)+')</span>'}</div>`+L.map((P)=>`<button class="btn case" data-kcase="${P.id}"${open?'':' style="opacity:.6"'}><span class="num">D${Object.keys(window.PRZYPADKI_D).indexOf(P.id)+1}</span><span><b>${P.tytul}</b><span>${P.sub||'przypadek detektywistyczny'}</span></span><em>${(save.med||{})[P.id]?medImg(save.med[P.id],48)+' ':''}${(save.kd||{})[P.id]!=null?(inG('d:'+P.id)?'w toku · ':'')+'rekord: '+save.kd[P.id]+' pkt':inG('d:'+P.id)?'w toku':'nowy'}</em></button>`).join('')).join('');if($('kBest'))$('kBest').textContent=save.kruk?(inG('cw')?'w toku · ':'')+'rekord: '+save.kruk+' pkt':inG('cw')?'w toku':'nowy';$('diffs').dataset.d=DIFF[diff].d+' '+KDIFF[diff].d;$('skok').innerHTML=[['cases','Izba przyjęć'],['bOpe','Same operacje'],['kcases','Tryb detektywa']].map(x=>`<button class="btn" data-skok="${x[0]}">${x[1]}</button>`).join('');$('diffs').innerHTML=Object.entries(DIFF).map(([k,d])=>`<button class="btn diff" data-diff="${k}" aria-pressed="${k===diff}"><b>${d.n}</b><span>${d.d}</span><span class="mut">Tryb detektywa: ${KDIFF[k].d}</span></button>`).join('');
  const B=save.best,bst=k=>typeof B==='object'&&B?B[k]:k==='edh'?B:null;
  $('cases').innerHTML=Object.entries(CASES).filter(([k,c])=>!c.hidden).map(([k,c],i)=>`<button class="btn case" data-case="${k}"><span class="num">${i+1}</span><span><b>${c.n}</b><span>${c.sub}</span></span><em>${bst(k)!=null?(inG('c:'+k)?'w toku · ':'')+'rekord: '+bst(k)+' pkt':inG('c:'+k)?'w toku':'nowy'}</em></button>`).join('')+CASE_SOON.map((c,i)=>`<button class="btn case" disabled><span class="num">${Object.keys(CASES).length+i+1}</span><span><b>${c[0]}</b><span>w przygotowaniu: ${c[1]}</span></span><em></em></button>`).join('');}
 
@@ -3246,21 +3330,21 @@ function renderKruk(){const el=$('kruk'),hd=document.querySelector('header');if(
   ${kBad().length?`<h4>Błędy na tablicy</h4><ul>${kBad().map(b=>`<li>„${K.ev[b[0]].t}” ${b[2]==='za'?'za hipotezą':'przeciw hipotezie'} „${hypName(b[1])}”${K.ev[b[0]].pul?': '+K.ev[b[0]].pul:''}</li>`).join('')}</ul>`:''}<h4>Źródła</h4><ul>${[...D.zrodla,...((K.P&&K.P.zrodla)||[])].filter((z,i,a)=>a.findIndex(y=>y.url===z.url)===i).map(z=>`<li><a href="${z.url}" target="_blank" rel="noopener">${z.tytul}</a> (${z.wydawca})</li>`).join('')}</ul>
   <div class="row"><button class="btn" data-encn="${D.nazwa}">Hasło w encyklopedii</button>${K.P&&K.P.sceny?'<button class="btn" id="kEpiB">Epilog jeszcze raz</button>':''}<button class="btn pri" id="kNew">${K.P?'Jeszcze raz':'Nowe ćwiczenie'}</button><button class="btn" id="kMenu">Menu</button></div></div></div></div>`;return}
  const team=kTeamHtml(),act=kAct(),nau=kNau(),wyk=act&&CHB[act]&&LEC.find(l=>l.grupa===CHB[act].grupa);
- el.innerHTML=`${kBedCz()}<div class="kk"><div class="kmain">
-  ${kTerm()}${kMedPas()}${kLokPanel()}<div class="panel"><div class="ttl"><span>TABLICA RÓŻNICOWA</span><span>dzień ${K.day} · zostało ${kH()} dyżuru</span></div><div class="pb">
+ el.innerHTML=`${kBedCz()}<div class="kk" data-zak="${kZak}"><div class="kmain">
+  ${kTerm()}${kMedPas()}${kLokPanel()}<div class="panel ktab"><div class="ttl"><span>TABLICA RÓŻNICOWA</span><span>dzień ${K.day} · zostało ${kH()} dyżuru</span></div><div class="pb">
    <div class="board" id="board">${K.hyps.length?K.hyps.map(h=>`<div class="hyp${h.x?' x':''}${h.id===act?' act':''}"><h4><button data-kact="${h.id}" aria-pressed="${h.id===act}" title="Weź tę hipotezę na warsztat"><img class="hmini" src="${neuroImg(GDZ[h.id]||[])}" alt="" width="15" height="20">${hypName(h.id)}</button></h4><div class="hb"><button class="btn" data-kbaza="${h.id}" title="Porównaj z bazą chorób i źródłami">Baza</button><button class="btn" data-khs="${h.id}">${h.x?'Przywróć':'Skreśl'}</button><button class="btn" data-khd="${h.id}" title="Zdejmij z tablicy">Zdejmij</button>${kEncBtn(h.id)}${nau&&!h.x?`<button class="btn" data-khint="${h.id}" aria-pressed="${kHintOn()===h.id}">${kHintOn()===h.id?'● ':''}Za i przeciw</button>`:''}<button class="btn pri" data-khf="${h.id}">To jest to</button></div>
     <div class="dz za" data-dz="${h.id}:za" role="button" tabindex="0" aria-label="Za hipotezą ${hypName(h.id)}"><span class="dzl">ZA</span>${K.pins[h.id].za.map(e=>kCard(e,1)).join('')}</div>
     <div class="dz pr" data-dz="${h.id}:pr" role="button" tabindex="0" aria-label="Przeciw hipotezie ${hypName(h.id)}"><span class="dzl">PRZECIW</span>${K.pins[h.id].pr.map(e=>kCard(e,1)).join('')}</div></div>`).join(''):'<p class="mut" style="color:#14142a">Tablica jest pusta. Weź hipotezę z panelu zespołu poniżej albo z kartoteki.</p>'}</div>
    <div class="row" style="flex-wrap:wrap;margin-top:8px">${kNews()?'<button class="btn pri glow" data-kodp="1">★ ODPRAWA: zespół ma coś nowego</button>':''}<button class="btn pri" id="kKart">＋ Dodaj hipotezę z kartoteki</button>${wyk?`<button class="btn" data-lec="${wyk.id}" title="${wyk.t}">Przypomnij sobie wykład: ${GRN[wyk.grupa].toLowerCase()}</button>`:''}<span class="mut">${kLive()}/5 na tablicy (skreślone się nie liczą)</span></div>
-   <p class="mut" style="margin:6px 0 0">Przeciągnij dowód ze skrzynki pod hipotezę: do pola ZA albo PRZECIW. Bez myszy: kliknij dowód, potem pole. Kliknięcie przypiętego dowodu odkłada go do skrzynki.</p>${kHintHtml()}</div></div><div class="panel kzes"><div class="ttl"><span>ZESPÓŁ: HIPOTEZY</span><span>odprawy: ${K.briefs}</span></div><div class="pb">${team}
+   ${tel()?`<p class="mut" style="margin:6px 0 0">${TT.jak}</p>`:''}<p class="mut kmysz" style="margin:6px 0 0">Przeciągnij dowód ze skrzynki pod hipotezę: do pola ZA albo PRZECIW. Bez myszy: kliknij dowód, potem pole. Kliknięcie przypiętego dowodu odkłada go do skrzynki.</p>${kHintHtml()}</div></div><div class="panel kzes"><div class="ttl"><span>ZESPÓŁ: HIPOTEZY</span><span>odprawy: ${K.briefs}</span></div><div class="pb">${team}
    <div class="row" style="flex-wrap:wrap"><button class="btn" id="kNew">${K.P?'Od nowa':'Nowe ćwiczenie'}</button><button class="btn" id="kMenu">Menu</button></div></div></div>
   </div><div class="kside">
-  <div class="panel"><div class="ttl"><span>GABINET DOC. IGNACEGO KRUKA</span></div><canvas id="kcv" width="320" height="120" aria-label="Gabinet: Kruk z termosem, tablica, szachownica i trójka rezydentów"></canvas><div class="pb"><p class="ksay"><b>Kruk:</b> ${K.say}</p>${kUndoBtn()}</div></div>
-  <div class="panel"><div class="ttl"><span>SKRZYNKA DOWODÓW</span><span>${K.box.length}</span></div><div class="pb box dz" data-dz="box">${K.box.map(e=>kCard(e)).join('')||'<p class="mut">Pusta: wszystko jest na tablicy.</p>'}</div></div>
-  ${kTipPanel()}${K.P?`<div class="panel"><div class="ttl"><span>ŚLEDZTWO</span><span>${K.P.tytul}</span></div><div class="pb kinv">${Object.entries(K.P.osoby).map(([k,o])=>`<button class="btn" data-ktalk="${k}">Rozmowa: ${o.n} <span class="mut">(${o.rola})</span><span class="pt">${kPersonTag(k)}</span></button>`).join('')}${kPlaces().map((w,i)=>`<button class="btn" data-kvisit="${i}">Wizyta: ${w.n} ${K.vis[i]===K.day?'(już tu dziś byłeś)':'('+w.h+' h)'}</button>`).join('')}${K.P.zblizenie?`<button class="btn" data-kzbl="1">Popatrz jak Kruk: ${K.P.zblizenie.n.toLowerCase()}</button>`:''}<button class="btn" data-kbed="1">Badanie przy łóżku (kwadrans za badanie)</button><button class="btn${kFlashAvail()>=0&&(kLv()>=3||K.diff==='nauka')?' glow':''}" data-kflash="1">Przerwa na kawę z Krukiem (½ h): może przyjdzie przebłysk</button>${K.P.zlecenia?`<div class="lbl" style="margin:6px 0 0">ZLECENIA</div>${kUndoBtn()}${Object.entries(K.P.zlecenia).map(([k,z])=>`<button class="btn${K.ordered[k]?' done':''}" data-kord="${k}"${K.ordered[k]?' disabled':''}>${K.ordered[k]?'✓ ':''}${z.n} (${z.h} h)</button>`).join('')}`:''}<p class="mut" style="margin:4px 0 0">Każde nowe pytanie zajmuje kwadrans, przedstawienie dowodu też.</p></div></div>`:''}
-  <div class="panel"><div class="ttl"><span>PACJENT</span>${K.P?`<span>${K.P.pacjent.n}, ${K.P.pacjent.wiek} ${lat(K.P.pacjent.wiek)}</span>`:''}</div><div class="pb">${kStan()}<p style="margin:0">${K.intro}</p></div></div>
+  <div class="panel kgab"><div class="ttl"><span>GABINET DOC. IGNACEGO KRUKA</span></div><canvas id="kcv" width="320" height="120" aria-label="Gabinet: Kruk z termosem, tablica, szachownica i trójka rezydentów"></canvas><div class="pb"><p class="ksay"><b>Kruk:</b> ${K.say}</p>${kUndoBtn()}</div></div>
+  <div class="panel kskr${kTacka?' otw':''}"><div class="ttl"><span>SKRZYNKA DOWODÓW</span><span>${K.box.length}</span><button class="btn" id="kTac" aria-expanded="${kTacka}">${kTacka?TT.zwin:TT.lista}</button></div><div class="pb box dz" data-dz="box">${K.box.map(e=>kCard(e)).join('')||'<p class="mut">Pusta: wszystko jest na tablicy.</p>'}</div></div>
+  ${kTipPanel()}${K.P?`<div class="panel ksle"><div class="ttl"><span>ŚLEDZTWO</span><span>${K.P.tytul}</span></div><div class="pb kinv">${Object.entries(K.P.osoby).map(([k,o])=>`<button class="btn" data-ktalk="${k}">Rozmowa: ${o.n} <span class="mut">(${o.rola})</span><span class="pt">${kPersonTag(k)}</span></button>`).join('')}${kPlaces().map((w,i)=>`<button class="btn" data-kvisit="${i}">Wizyta: ${w.n} ${K.vis[i]===K.day?'(już tu dziś byłeś)':'('+w.h+' h)'}</button>`).join('')}${K.P.zblizenie?`<button class="btn" data-kzbl="1">Popatrz jak Kruk: ${K.P.zblizenie.n.toLowerCase()}</button>`:''}<button class="btn" data-kbed="1">Badanie przy łóżku (kwadrans za badanie)</button><button class="btn${kFlashAvail()>=0&&(kLv()>=3||K.diff==='nauka')?' glow':''}" data-kflash="1">Przerwa na kawę z Krukiem (½ h): może przyjdzie przebłysk</button>${K.P.zlecenia?`<div class="lbl" style="margin:6px 0 0">ZLECENIA</div>${kUndoBtn()}${Object.entries(K.P.zlecenia).map(([k,z])=>`<button class="btn${K.ordered[k]?' done':''}" data-kord="${k}"${K.ordered[k]?' disabled':''}>${K.ordered[k]?'✓ ':''}${z.n} (${z.h} h)</button>`).join('')}`:''}<p class="mut" style="margin:4px 0 0">Każde nowe pytanie zajmuje kwadrans, przedstawienie dowodu też.</p></div></div>`:''}
+  <div class="panel kpac"><div class="ttl"><span>PACJENT</span>${K.P?`<span>${K.P.pacjent.n}, ${K.P.pacjent.wiek} ${lat(K.P.pacjent.wiek)}</span>`:''}</div><div class="pb">${kStan()}<p style="margin:0">${K.intro}</p></div></div>
   
- </div></div>`;
+ </div></div>${kZakl()}`;if(kTacX)el.querySelector('.box').scrollLeft=kTacX;
  const c=scCv($('kcv'),320,120,hdS('scene_office'));kScene(c,{t:kT});kLoop();
  el.querySelectorAll('canvas[data-coi]').forEach(cv=>coIcon(cv.getContext('2d'),cv.dataset.coi));
  el.querySelectorAll('[data-rspr]').forEach(cv=>{const x=cv.getContext('2d'),k=cv.dataset.rspr;x.imageSmoothingEnabled=false;if(ok(REZ[k].spr))x.drawImage(IMG[REZ[k].spr],(K.briefs%2)*512+26,30,77,102,0,0,77,102);else{pell(x,REZ[k].col,24,46,10,18);pell(x,'#e2b496',24,18,7,8)}})}
@@ -3515,24 +3599,69 @@ function kAdmission(){const P=K.P;$('mbox').className='mbox panel';$('mbox').inn
 function kDropAt(eid,target){if(!target)return false;const z=target.closest('[data-dz]');if(!z)return false;const v=z.dataset.dz;if(v==='box')kToBox(eid);else{const [h,side]=v.split(':');kPin(eid,h,side)}return true}
 function kInit(){const el=$('kruk');
  el.addEventListener('click',e=>{if(!K)return;if(kDrag&&kDrag.moved){kDrag=null;return}kDrag=null;const t=e.target,b=t.closest('button'),d=b?b.dataset:{};
-  if(d.ev){if(d.pinned&&K.sel!==d.ev){kToBox(d.ev)}else K.sel=K.sel===d.ev?null:d.ev;renderKruk();return}
+  if(b&&b.id==='kTac'){kTacka=!kTacka;renderKruk();return}if(d.zak){kZak=d.zak;kTacX=0;SND.play('click');renderKruk();scrollTo(0,0);return}if(t.closest('.kgab .ksay')){t.closest('.ksay').classList.toggle('cala');return}
+  if(d.ev&&tel()){kArk(d.ev);return}if(d.ev){if(d.pinned&&K.sel!==d.ev){kToBox(d.ev)}else K.sel=K.sel===d.ev?null:d.ev;renderKruk();return}
   if(!b){const z=t.closest('[data-dz]');if(z&&K.sel){kDropAt(K.sel,z);renderKruk()}return}
   if(d.khs){kStrike(d.khs);renderKruk();return}if(d.khd){kDelHyp(d.khd);renderKruk();return}if(d.khf){kFinal(d.khf);return}
   if(d.kact){K.act=d.kact;K.hintOff=0;if(K.sel)K.sel=null;renderKruk();return}if(d.khint){if(kHintOn()===d.khint)K.hintOff=1;else{K.act=d.khint;K.hintOff=0}renderKruk();return}if(b.id==='kZop'){K.zopen=!K.zopen;renderKruk();return}
   if(d.kprop){kAddHyp(d.kprop);renderKruk();return}if(b.id==='kAllH'){kTeam().filter(x=>!kOut(x)&&!K.hyps.some(h=>h.id===x.h)).slice(0,Math.max(0,5-kLive())).forEach(x=>kAddHyp(x.h));renderKruk();return}
-  if(b.id==='kTreat'){kTreat();return}if(b.id==='kBackB'){kBackBoard();return}if(d.kundo){kUndo();return}if(b.id==='kEpiB'){kEpilog();return}if(d.kbed){kBed();return}if(d.kord){const Z=K.P.zlecenia[d.kord];if(Z&&!K.ordered[d.kord])kStop(Z.h||1,()=>kOrder(d.kord));return}if(b.id==='kBrief'||d.kodp){kNews()?kBrief():kStop(1,kBrief);return}if(b.id==='kTut'){kTut();return}if(b.id==='kKart'){kKart();return}if(d.kbaza){kBaza(d.kbaza);return}if(d.kflash){kStop(.5,kFlash);return}if(d.klok){if(!b.disabled)kLok(d.klok);return}if(b.id==='kTip'){K.tips=(K.tips||0)+1;K.tipAt=K.min;SND.play('pick');render();return}if(d.ktalk){kTalk(d.ktalk);return}if(d.kvisit){const n=+d.kvisit;K.vis[n]===K.day?kVisit(n):kStop(kPlaces()[n].h,()=>kVisit(n));return}if(d.kzbl){kZbliz();return}if(b.id==='kNew'){autosave();const P=K.P,c=K.cid;gAsk(gKey(),()=>P?kruStart(c):kruNew());return}if(b.id==='kMenu'){goMenu()}});
+  if(b.id==='kTreat'){kTreat();return}if(b.id==='kBackB'){kBackBoard();return}if(d.kundo){kUndo();return}if(b.id==='kEpiB'){kEpilog();return}if(d.kbed){kBed();return}if(d.kord){const Z=K.P.zlecenia[d.kord];if(Z&&!K.ordered[d.kord])kStop(Z.h||1,()=>kOrder(d.kord));return}if(b.id==='kBrief'||d.kodp){if(tel())kZak='z';kNews()?kBrief():kStop(1,kBrief);return}if(b.id==='kTut'){kTut();return}if(b.id==='kKart'){kKart();return}if(d.kbaza){kBaza(d.kbaza);return}if(d.kflash){kStop(.5,kFlash);return}if(d.klok){if(!b.disabled)kLok(d.klok);return}if(b.id==='kTip'){K.tips=(K.tips||0)+1;K.tipAt=K.min;SND.play('pick');render();return}if(d.ktalk){kTalk(d.ktalk);return}if(d.kvisit){const n=+d.kvisit;K.vis[n]===K.day?kVisit(n):kStop(kPlaces()[n].h,()=>kVisit(n));return}if(d.kzbl){kZbliz();return}if(b.id==='kNew'){autosave();const P=K.P,c=K.cid;gAsk(gKey(),()=>P?kruStart(c):kruNew());return}if(b.id==='kMenu'){goMenu()}});
  el.addEventListener('change',e=>{if(K&&e.target.matches('[data-kle]'))K.lSel=[...el.querySelectorAll('[data-kle]:checked')].map(x=>x.dataset.kle)});
  el.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-dz]')&&K&&K.sel){e.preventDefault();kDropAt(K.sel,e.target);renderKruk()}});
- el.addEventListener('pointerdown',e=>{const b=e.target.closest('.evc');if(!b||!K)return;kDrag={id:b.dataset.ev,x:e.clientX,y:e.clientY,moved:false,g:null,src:b}});
- addEventListener('pointermove',e=>{if(!kDrag)return;if(!kDrag.moved&&Math.hypot(e.clientX-kDrag.x,e.clientY-kDrag.y)>6){kDrag.moved=true;const g=kDrag.src.cloneNode(true);g.className='evc ghost';document.body.appendChild(g);kDrag.g=g;kDrag.src.style.opacity=.35}
-  if(kDrag.moved){kDrag.g.style.left=e.clientX-90+'px';kDrag.g.style.top=e.clientY-14+'px';document.querySelectorAll('.dz.hot').forEach(z=>z.classList.remove('hot'));const z=document.elementFromPoint(e.clientX,e.clientY);const dz=z&&z.closest('#kruk [data-dz]');if(dz)dz.classList.add('hot')}});
- addEventListener('pointerup',e=>{if(!kDrag)return;if(kDrag.moved){if(kDrag.g)kDrag.g.remove();const t=document.elementFromPoint(e.clientX,e.clientY);if(!kDropAt(kDrag.id,t))kDrag.src.style.opacity='';renderKruk();setTimeout(()=>{kDrag=null},0)}else kDrag=null})}
+ /* mysz: karta rusza po 6 px. Dotyk: karta ze skrzynki rusza, gdy palec idzie w poprzek kierunku jej przewijania, każda inna po krótkim przytrzymaniu;
+    w pozostałych wypadkach palec przewija stronę, a stuknięcie otwiera kartę dowodu (kArk) */
+ let px=0,py=0,raf=0;
+ const hot=()=>{document.querySelectorAll('.dz.hot').forEach(z=>z.classList.remove('hot'));const z=document.elementFromPoint(px,py),dz=z&&z.closest('#kruk [data-dz]');if(dz)dz.classList.add('hot');const v=dz&&dz.dataset.dz.split(':');kDrag.g.dataset.cel=!v?'':v[0]==='box'?TT.odloz:(v[1]==='za'?'＋ ':'− ')+hypName(v[0])};
+ const jedz=()=>{if(!kDrag||!kDrag.moved){raf=0;return}const g=66+(tel()?46:0),d=innerHeight-(tel()&&!poz()?150:70);const kr=py<g||py>d;if(!kr)kDrag.wol=1;if(!poz()&&kDrag.wol&&kr){scrollBy(0,py<g?-9:9);hot()}raf=requestAnimationFrame(jedz)};
+ const lift=()=>{const D=kDrag;D.moved=true;clearTimeout(D.tm);const g=D.src.cloneNode(true);g.className='evc ghost';document.body.appendChild(g);D.g=g;D.src.style.opacity=.35;if(D.dot){if(!D.src.dataset.pinned)el.classList.add('leci');navigator.vibrate&&navigator.vibrate(12);SND.play('pick');if(!raf)raf=requestAnimationFrame(jedz)}mov()};
+ const mov=()=>{const g=kDrag.g;g.style.left=Math.max(4,Math.min(innerWidth-184,px-90))+'px';g.style.top=(kDrag.dot?Math.max(4,py-g.offsetHeight-26):py-14)+'px';hot()};
+ const drop=()=>{if(kDrag){clearTimeout(kDrag.tm);if(kDrag.g)kDrag.g.remove();kDrag.src.style.opacity=''}el.classList.remove('leci');document.querySelectorAll('.dz.hot').forEach(z=>z.classList.remove('hot'))};
+ el.addEventListener('pointerdown',e=>{const b=e.target.closest('.evc');if(!b||!K||kDrag&&kDrag.moved)return;px=e.clientX;py=e.clientY;kDrag={id:b.dataset.ev,x:px,y:py,moved:false,g:null,src:b,pid:e.pointerId,dot:e.pointerType!=='mouse',tac:!!b.closest('.kskr')};if(kDrag.dot)kDrag.tm=setTimeout(()=>{if(kDrag&&!kDrag.moved)lift()},280)});
+ addEventListener('pointermove',e=>{if(!kDrag||e.pointerId!==kDrag.pid)return;px=e.clientX;py=e.clientY;if(kDrag.moved){mov();return}const dx=Math.abs(px-kDrag.x),dy=Math.abs(py-kDrag.y);
+  if(!kDrag.dot){if(Math.hypot(dx,dy)>6)lift();return}
+  const [w,p]=kTacka||poz()?[dx,dy]:[dy,dx];if(kDrag.tac&&tel()&&w>9&&w>p)lift();else if(Math.max(dx,dy)>12){clearTimeout(kDrag.tm);kDrag=null}});
+ addEventListener('touchmove',e=>{if(kDrag&&kDrag.moved)e.preventDefault()},{passive:false});
+ addEventListener('contextmenu',e=>{if(e.target.closest&&(e.target.closest('.evc')||e.target.closest('#field')))e.preventDefault()});
+ addEventListener('pointercancel',()=>{if(!kDrag)return;drop();kDrag=null});
+ el.addEventListener('scroll',e=>{if(e.target.classList&&e.target.classList.contains('box'))kTacX=e.target.scrollLeft},true);
+ addEventListener('pointerup',e=>{if(!kDrag||e.pointerId!==kDrag.pid)return;if(kDrag.moved){const id=kDrag.id,dot=kDrag.dot;kDrag.g.style.display='none';const t=document.elementFromPoint(e.clientX,e.clientY),h=dot&&t&&t.closest('.hyp');drop();const tr=kDropAt(id,t);renderKruk();if(!tr&&h)kArk(id);setTimeout(()=>{kDrag=null},0)}else{clearTimeout(kDrag.tm);kDrag=null}})}
+/* ======================= TELEFON =======================
+   Klasa `tel` na <html>: wąski ekran albo telefon poziomo (`poz`). Układ jest w CSS (blok „telefon”), tu tylko zachowanie:
+   zakładki gabinetu (kZak: s śledztwo, t tablica, z zespół), skrzynka dowodów nad zakładkami (kTacka: rozwinięta), karta dowodu (kArk), lupa na sali */
+const TELQ=matchMedia('(max-width:760px),(max-height:520px) and (pointer:coarse)'),POZQ=matchMedia('(max-height:520px) and (orientation:landscape)');
+const tel=()=>TELQ.matches,poz=()=>TELQ.matches&&POZQ.matches;
+let kZak='s',kTacka=false,kTacX=0,fCel=null,lupE=null;
+const TT={lista:'cała lista',zwin:'zwiń',zamk:'✕ Zamknij',jak:'Dotknij dowodu, żeby wybrać hipotezę, albo wyciągnij go palcem na tablicę. Przypiętą kartę przytrzymaj, żeby ją przenieść. Dotknij nazwy hipotezy: pokażą się jej przyciski.',odloz:'Odłóż do skrzynki',gdzie:'Za którą hipotezą przemawia, a której przeczy?',pusto:'Na tablicy nie ma żywej hipotezy. Powieś którąś z zakładki Zespół albo z kartoteki.',anul:'Zamknij',sle:'Śledztwo',tab:'Tablica',zes:'Zespół',zakl:'Części gabinetu',wis:'Wisi teraz pod: ',dow:'DOWÓD'};
+function telUst(){const u=()=>{const h=document.documentElement;h.classList.toggle('tel',tel());h.classList.toggle('poz',poz());h.classList.toggle('dotyk',matchMedia('(pointer:coarse)').matches)},z=()=>{u();if(!$('modal').hidden)return;if(screen==='kruk'||(s&&screen==='game'))render()};
+ u();TELQ.addEventListener('change',z);POZQ.addEventListener('change',z);
+ new MutationObserver(L=>{if(!document.documentElement.classList.contains('dotyk'))return;L.forEach(m=>m.addedNodes.forEach(dotk))}).observe(document.body,{childList:true,subtree:true})}
+/* podpowiedzi pisane dla myszy: na ekranie dotykowym te same zdania mówią o palcu */
+const DOTK=[['Przytrzymaj przycisk myszy nad okiem','Przytrzymaj palec na oku'],['przytrzymaj przycisk myszy na obrazku','przytrzymaj palec na obrazku'],['przytrzymaj przycisk myszy','przytrzymaj palec'],['Prowadź wziernik myszą po siatkówce','Prowadź wziernik palcem po siatkówce'],['najedź wziernikiem na oko','przesuń wziernik na oko'],['najedź na mapę','dotknij mapy'],['Przytrzymaj przycisk i','Przytrzymaj palec i'],['Najedź kursorem na przedmiot i kliknij, żeby go obejrzeć.','Dotknij przedmiotu, żeby go obejrzeć.'],['prowadź kursor po głowie','prowadź palec po głowie'],['Gdy krzyżyk trafi w ognisko na rezonansie, kliknij.','Gdy krzyżyk trafi w ognisko na rezonansie, puść.'],['Prowadź kursor powoli i kliknij dopiero wtedy, gdy krzyżyk jest na celu.','Prowadź palec powoli i puść dopiero wtedy, gdy krzyżyk jest na celu.'],['Prowadź kursor powoli','Prowadź palec powoli']];
+const dotS=t=>{if(document.documentElement.classList.contains('dotyk'))for(const [a,b] of DOTK)if(t.includes(a))t=t.split(a).join(b);return t};
+function dotk(n){if(n.nodeType===3){const t=dotS(n.data);if(t!==n.data)n.data=t}else if(n.nodeType===1&&n.tagName!=='CANVAS'&&n.tagName!=='SVG')n.childNodes.forEach(dotk)}
+const kZakl=()=>`<nav class="zakl" aria-label="${TT.zakl}">${[['s','lupa',TT.sle,''],['t','tablica',TT.tab,K.box.length||''],['z','zespol',TT.zes,kNews()?'★':'']].map(([k,i,n,l])=>`<button class="btn${k==='z'&&kNews()&&kZak!=='z'?' glow':''}" data-zak="${k}" aria-current="${kZak===k}"><img src="assets/tel_${i}.png" alt="" width="24" height="24"><span>${n}</span>${l?`<b>${l}</b>`:''}</button>`).join('')}</nav>`;
+/* karta dowodu: hipotezy z dwoma dużymi przyciskami, zamiast przeciągania */
+function kArk(id){const e=K.ev[id],w=kWhere(id),H=K.hyps.filter(h=>!h.x);SND.play('pick');
+ $('mbox').className='mbox panel ark';$('mbox').innerHTML=`<div class="ttl"><span>${TT.dow}</span><span>${e.src||''}</span></div><div class="pbs"><p class="arkt">${e.t}</p>${w?`<p class="mut">${TT.wis}${hypName(w[0])}</p>`:''}
+  ${H.length?`<p class="lbl">${TT.gdzie}</p>${H.map(h=>`<div class="arkw"><span>${hypName(h.id)}</span><button class="btn" data-ark="${h.id}:za" aria-pressed="${!!w&&w[0]===h.id&&w[1]==='za'}">＋ ZA</button><button class="btn" data-ark="${h.id}:pr" aria-pressed="${!!w&&w[0]===h.id&&w[1]==='pr'}">− PRZECIW</button></div>`).join('')}`:`<p>${TT.pusto}</p>`}
+  <div class="row">${w?`<button class="btn" id="arkO">${TT.odloz}</button>`:''}<button class="btn pri" id="arkX">${TT.anul}</button></div></div>`;openM();
+ $('mbox').querySelectorAll('[data-ark]').forEach(b=>b.onclick=()=>{const [h,k]=b.dataset.ark.split(':');closeM();kPin(id,h,k);renderKruk()});
+ if(w)$('arkO').onclick=()=>{closeM();kToBox(id);renderKruk()};$('arkX').onclick=()=>closeM()}
+/* sala: narzędzia prowadzone (cięcie, ssak, zszywacz…) działają od dotknięcia, wskazujące dopiero po puszczeniu palca, żeby było czym wycelować */
+function opTrzyma(){const o=s&&s.or;if(!o||!tool)return false;if(SEQ[MODE()]&&o.pos){const st=(o.lar&&o.lar.st)||0;if(MODE()==='lar')return LAS[st][0]===tool&&[1,5,7,10,11,13,17].includes(st);const S=LSQ()[st];return S[0]===tool&&['slad','plyn','wyjmij','unies'].includes(S[3].r)}
+ return tool==='ssak'||tool==='zszyw'||tool==='skalpel'&&!!o.mark&&!o.cutDone}
+/* lupa: powiększone pole nad palcem, bo palec zasłania cel */
+function lupa(e){let L=$('lupa');if(!e){lupE=null;if(L)L.hidden=true;return}if(!L){L=document.createElement('canvas');L.id='lupa';L.width=L.height=132;document.body.appendChild(L)}
+ const byl=!!lupE;lupE={x:e.clientX,y:e.clientY};L.hidden=false;if(byl)return;
+ const f=()=>{const F=$('field');if(!lupE||!F){L.hidden=true;return}const r=F.getBoundingClientRect(),k=F.width/r.width,c=L.getContext('2d'),n=66*k,{x,y}=lupE;
+  c.imageSmoothingEnabled=false;c.fillStyle='#000';c.fillRect(0,0,132,132);c.drawImage(F,(x-r.left)*k-n/2,(y-r.top)*k-n/2,n,n,0,0,132,132);c.strokeStyle='#000';c.lineWidth=3;const kr=()=>{c.beginPath();c.moveTo(66,50);c.lineTo(66,60);c.moveTo(66,72);c.lineTo(66,82);c.moveTo(50,66);c.lineTo(60,66);c.moveTo(72,66);c.lineTo(82,66);c.stroke()};kr();c.strokeStyle='#ffd800';c.lineWidth=1;kr();
+  const gora=y-160>=0;L.style.left=Math.max(4,Math.min(innerWidth-140,gora?x-68:x>innerWidth/2?x-190:x+56))+'px';L.style.top=Math.max(4,gora?y-160:y-68)+'px';requestAnimationFrame(f)};f()}
 
 /* ======================= OKNA ======================= */
 /* okno, którego nie da się zamknąć kliknięciem obok ani Esc (nagły objaw) */
 let modalLock=false;
-function openM(){paused=true;$('modal').hidden=false;const z=$('mbox').querySelector('.pb');if(z&&!modalLock&&!z.querySelector('.kbcz'))z.insertAdjacentHTML('afterbegin',kBedCz())}
-function closeM(){$('modal').hidden=true;paused=false}
+function openM(){paused=true;$('modal').hidden=false;document.documentElement.classList.add('okno');const z=$('mbox').querySelector('.pb');if(z&&!modalLock&&!z.querySelector('.kbcz'))z.insertAdjacentHTML('afterbegin',kBedCz())}
+function closeM(){$('modal').hidden=true;paused=false;document.documentElement.classList.remove('okno')}
 function warn(t,go,lab){$('mbox').className='mbox panel sm';$('mbox').innerHTML=`<div class="ttl" style="background:var(--ye)"><span>UWAGA</span></div><div class="pb"><div class="mentor"><canvas id="wspr"></canvas><div><b>dr Halina Zaręba</b><p>${t}</p></div></div><div class="row"><button class="btn pri" id="wBack">Zmienię decyzję</button><button class="btn" id="wGo">${lab}</button></div></div>`;openM();drawMentor($('wspr'));$('wBack').focus();
  $('wBack').onclick=()=>{closeM();render()};$('wGo').onclick=()=>{closeM();go();render()}}
 let encTab='case',encDz='choroby';
@@ -3581,7 +3710,7 @@ requestAnimationFrame(loop);
 
 /* ======================= ZDARZENIA ======================= */
 document.addEventListener('click',e=>{const b=e.target.closest('button,[data-reg]');if(!b)return;const d=b.dataset;
- if(b.id==='bSide'){sideOpen=!sideOpen;try{localStorage.setItem('neurosalaSide',sideOpen?'1':'0')}catch(e){}sideUI();return}
+ if(b.id==='bSide'){sideOpen=!sideOpen;if(tel()){sideUI();$('side').scrollTop=0;return}try{localStorage.setItem('neurosalaSide',sideOpen?'1':'0')}catch(e){}sideUI();return}
  if(b.id==='bSnd'){const v=SND.toggle();b.textContent='Dźwięk: '+(v?'wł.':'wył.');b.setAttribute('aria-pressed',v);if(v)SND.play('pick');else VOICE.stop();return}
  if(d.tool||d.ert)SND.play('pick');else if(b.tagName==='BUTTON')SND.play('click');
  if(d.diff){diff=d.diff;renderMenu();return}
@@ -3597,6 +3726,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,[data-reg
  if(b.id==='bLec'){lecList();return}
  if(b.id==='bMenu'){goMenu();return}
  if(b.id==='bKruk'){gAsk('cw',()=>kruNew());return}
+ if(d.skok){$(d.skok).scrollIntoView({block:'start'});return}
  if(d.kcase){gAsk('d:'+d.kcase,()=>kruStart(d.kcase));return}
  if(!s)return;
  if(b.id==='bRecall'){if(s.scene==='or'){opTeraz();return}lecture(lecFor()||'gcs',0,true);return}if(b.id==='bTools'){toolLec();return}
@@ -3616,7 +3746,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('modal').hidden&&!modalLo
 addEventListener('pointerup',fUp);
 
 function start(d){if(d&&d.s){s=d.s;screen=d.screen||'menu';diff=d.diff||diff}
- sprite($('logo'),'zar');kInit();loadArt();{const b=$('bSnd');b.textContent='Dźwięk: '+(SND.on?'wł.':'wył.');b.setAttribute('aria-pressed',SND.on)}render();if(location.hash==='#wymowa')wymowa();
+ telUst();sprite($('logo'),'zar');kInit();loadArt();{const b=$('bSnd');b.textContent='Dźwięk: '+(SND.on?'wł.':'wył.');b.setAttribute('aria-pressed',SND.on)}render();if(location.hash==='#wymowa')wymowa();
  document.fonts&&document.fonts.ready.then(()=>{if(s&&screen==='game')render()})}
 function artReady(){sceneCv('heroArt',ok('scene_title')?'scene_title':'scene_hall');const p=$('pcv');if(p)delete p.dataset.ok;if((s&&screen==='game')||screen==='kruk')render();if($('hall')&&hallFig)drawHall($('hall'),hallFig)}
 window.claude?.hot?.snapshot?.(()=>({s,screen,diff}));

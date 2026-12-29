@@ -291,6 +291,13 @@ Plik 512×320 może mieć w środku dwa razy grubszy piksel (tak było z `er_met
 2. `tools/zageszcz.py`: obraz z pikselem 2×2 dostaje krawędzie w pełnej gęstości bez zmiany kadru i współrzędnych, za darmo. Używaj go, zanim zapłacisz za nową grafikę tylko z powodu grubego piksela. `grubosc()` mierzy: ok. 0,5 pełna gęstość, powyżej 0,65 gruby piksel.
 3. Opis, który w RD Pro zwykle dawał pełną gęstość: „Surgical atlas view from directly above, full-bleed to all edges: … Highly detailed, fine one-pixel linework, delicate shading, realistic medical illustration, no text”. Kadry symetryczne i głębokie (kąt, worek) i tak wychodziły grube.
 
+### Telefon (od 2026-12-29)
+1. Układ telefonu to klasa `.tel` na `<html>` (`.poz` poziomo, `.dotyk` ekran dotykowy, `.okno` otwarte okienko), blok CSS „TELEFON” i blok JS „TELEFON” w `index.html`. Komputer zostaje bez zmian.
+2. Gabinet ma trzy zakładki na dole (`kZak`: `s` śledztwo, `t` tablica, `z` zespół). Dowód: stuknięcie otwiera arkusz `kArk` z przyciskami ZA i PRZECIW, a palcem wyciąga się kartę ze skrzynki; przypiętą kartę trzeba przytrzymać.
+3. Na sali dotyk celuje, a narzędzie działa po puszczeniu (`opTrzyma` mówi, które działa od razu); nad palcem jest `lupa`. Pole i tacka muszą się mieścić na jednym ekranie.
+4. Zdania o myszy i kursorze podmienia tabela `DOTK`. Nowa podpowiedź „kliknij i przytrzymaj przycisk myszy” potrzebuje tam wpisu, także w angielskim słowniku.
+5. Testy: `review/test/tel_palec.py [WxH] [--en]` (prawdziwy dotyk), `tel_bad.py` (każde badanie i operacja w 360×640), `tel_ekrany.py <przyrostek> [WxH]`, `mysz.py` (komputer).
+
 ## Czwarta faza: wiedza (od 2026-12-24)
 
 ### Etap 19: baza ok. 100 chorób, encyklopedia i wykłady

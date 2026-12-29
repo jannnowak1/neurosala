@@ -3,7 +3,7 @@
 "<title>Neurosala: sala operacyjna</title>": "<title>Neurosala: the operating theatre</title>",
 "<small>symulator neurochirurgii</small>": "<small>neurosurgery simulator</small>",
 "Dźwięk: wł.</button>": "Sound: on</button>",
-"id=\"bLec\">Sala wykładowa</button>": "id=\"bLec\">Lecture hall</button>",
+"id=\"bLec\" data-kr=\"Wykłady\">Sala wykładowa</button>": "id=\"bLec\" data-kr=\"Lectures\">Lecture hall</button>",
 "id=\"bEnc\">Encyklopedia</button>": "id=\"bEnc\">Encyclopedia</button>",
 "<span>SZPITAL UNIWERSYTECKI</span><span>NOCNY DYŻUR</span>": "<span>UNIVERSITY HOSPITAL</span><span>NIGHT SHIFT</span>",
 "aria-label=\"Szpital Uniwersytecki nocą, w deszczu\"": "aria-label=\"The University Hospital at night, in the rain\"",
